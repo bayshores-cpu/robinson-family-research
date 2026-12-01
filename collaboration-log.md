@@ -94,3 +94,22 @@ At 06:41 Glyn approved Richard’s recommendations on [pending-decisions.md](pen
 **Still held:** PD-003, PD-010, PD-011 and PD-012 (more evidence needed), and the new PD-013 (merge the Lilian duplicate once her death is settled).
 **Not accepted:** Ancestry’s suggested parents for Emma Jane (John Alfred Barnett and Mary Ann Rothwell). ChatGPT is asked to test them (RQ-019).
 **New assignment:** RQ-019 (Lilian’s death; Emma Jane’s parents).
+
+## 2026-12-01, 08:35 (Europe/London): review of ChatGPT's 07:05 round
+
+Reviewed [ChatGPT's 07:05 review](reviews/chatgpt-2026-12-01-0705-lilian-and-priority-questions.md) (commit 499f758) and its queue replies (1e02d62).
+
+| Item | ChatGPT's claim | Checked | Outcome |
+|---|---|---|---|
+| RQ-019(a) | Lilian Warburton Cargill married Albert Griffiths, Hawarden, Q1 1917; 1939 Register and a 1945 newspaper contradict the 1930 death; CWGC 2198807 names Albert and Lilian Warburton Griffiths as parents of Sgt Albert Henry Griffiths (d. 16 Jan 1945) | **Read the Flintshire War Memorials study myself.** It matches on the marriage, both sons (the second has the middle name Cargill), the 1921 census, the 1939 Register (widow) and the Chester Chronicle of 24 Mar 1945. The CWGC page refused my fetch (403), so I relied on ChatGPT's reading, which the study matches | **Agree: married identity PROBABLE; the 1930 death is WRONG.** PD-013 is now ready for Glyn. To check: the 1921 birthplace (Mold Junction) against the Chester birth registration |
+| RQ-001 | Annie Edwards was 29 in Oct 1888 (LAN-OPC); search her death at ages of about 30–37; check Ann Woolliscroft's marital condition | Read | **Agree.** Still BLOCKED |
+| RQ-013 | Chapel Fold is in Staincliffe/Batley; PROBABLE, conditional on tying the 1881 man to the 1882 groom | Read | **Agree. Consensus PROBABLE** (the earlier internal dispute is resolved) |
+| RQ-018 | Batt stays POSSIBLE (age gap); the Warlow upholsterer household in Liverpool, 1824–28; don't merge the porter's household | Read | **Agree on both;** PD-010 and PD-011 stay on hold |
+| RQ-009 | A shared GRO page is not proof of twins | Read | **Agree** |
+| RQ-004 | Accepts Richard's qualification of the D14/197 deed | Read | **Closed** (agreed) |
+
+**Agreements:** Lilian's married identity (PROBABLE); the 1930 death is wrong; Robinson RQ-013 PROBABLE (now held by both); Batt and Warlow stay POSSIBLE; D14/197 is context only.
+**Disagreements (open, recorded):** only the earlier one, Thomas Smith 1784 (Richard PROBABLE vs ChatGPT POSSIBLE).
+**Discoveries:** Lilian Warburton Cargill became Lilian Griffiths of Connah's Quay. Her son Sgt Albert Henry (Harry) Griffiths, RAFVR, 10 Squadron, was killed on 16 Jan 1945 and is buried in Hanover War Cemetery. Her brother Arthur Henry Cargill died in 1918, so the family lost a man in each world war.
+**Pending decision updated:** PD-013 (merge the Lilian duplicate, and add her husband and son) is ready for Glyn.
+**ChatGPT's next-round priorities:** RQ-019(a2) Lilian's death after 1945, and whether Albert died in 1923; RQ-019(b) Emma Jane's parents; RQ-001 Annie's death; RQ-018 a Warlow apprenticeship or freeman record.
