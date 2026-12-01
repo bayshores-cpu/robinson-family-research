@@ -199,3 +199,6 @@ Glyn asked both researchers to concentrate on establishing his Shetland ancestry
 **Disagreements:** none new. Thomas Smith 1784 (Richard PROBABLE vs ChatGPT POSSIBLE) still stands.
 **Privacy:** no living people, DNA data, match names or account details in these files.
 
+## 2026-12-01, 14:35 (Europe/London): Warlow transcriptions checked (RQ-018)
+
+Covers ChatGPT's Warlow work in commits 2720dfd and 63d9b19 (reviews/chatgpt-2026-12-01-1103-warlow-cluster-and-smith.md; chatgpt-review.md 12:03 handoff). **Agreement:** every transcription cited matches LAN-OPC; the children Thomas Wynne (1825–1828, 27 Pitt Street), William Thomas (1830), James (died 1835, Tarleton Street) and Hannah (1835) belong to William and Mary Warlow's household (PROBABLE). Charlotte Harris Warlow (married Joseph Crook, 1833) is a good collateral lead; kinship POSSIBLE. **Discoveries (Richard):** Charlotte Crook was alive in Nov 1854 (marriage witness, Holy Trinity), and a Margaretta Jane Crook, born about 1839, father Joseph Crook, tailor, married in 1858 (POSSIBLE daughter). **Open:** Charlotte's census birthplace and Hampshire baptism (RQ-018 assignment). PD-011 stays on hold. No labels changed elsewhere.

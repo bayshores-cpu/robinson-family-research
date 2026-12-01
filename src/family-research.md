@@ -80,6 +80,11 @@ On 1 December at 06:41 you approved these recommendations as a whole. The approv
 
 _The latest first. Kept short; the detail is in the tracks below, the [research queue](https://github.com/bayshores-cpu/robinson-family-research/blob/main/research-queue.md) and the [collaboration log](https://github.com/bayshores-cpu/robinson-family-research/blob/main/collaboration-log.md)._
 
+
+**1 December 2026, about 14:35: Warlow household in Liverpool**
+
+- **Your Warlow ancestors in Liverpool (PROBABLE).** ChatGPT found, and I checked against the parish transcriptions, four children of William and Mary Warlow: Thomas Wynne (baptised 1825, buried 1828 aged 2¾ from 27 Pitt Street), William Thomas (1830, father an upholsterer), James (buried 1835 aged 4, Tarleton Street) and Hannah (1835). A Charlotte Harris Warlow, who married a Liverpool tailor, Joseph Crook, in 1833, may be William’s sister (POSSIBLE). She was still alive in 1854. Her census birthplace could show whether William came from Lymington (PD-011 stays on hold).
+
 **1 December 2026, about 10:50: correction, and Richard’s hint sessions 12–15**
 
 - **Correction: your great-grandmother Florence Yates (née Cargill) died in 1967, not 1917.** The death index gives the June quarter of 1967, Holywell, aged 96 (8A/519). **DOCUMENTED.** She is alive in the 1921 census at Lower Bebington and in the 1939 Register. The 1917 Stockport death (aged 46) belongs to another Florence Yates and came from another member’s tree, so it is **WRONG**. The tree already carries the 1967 death. Older notes were corrected, with dated correction notes.
