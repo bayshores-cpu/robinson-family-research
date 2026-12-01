@@ -1,16 +1,23 @@
 #!/usr/bin/env python3
 """Fail (exit 1) if a built site contains anything that must not be published.
-Usage: python3 check_privacy.py <site-dir>"""
+Usage: python3 check_privacy.py <site-dir>
+       python3 check_privacy.py --files a.md b.md ..."""
 import os, re, subprocess, sys
-d = sys.argv[1] if len(sys.argv) > 1 else "site"
 texts = {}
-for f in ("family-research.md", "llms.txt", "robots.txt"):
-    texts[f] = open(os.path.join(d, f), encoding="utf-8").read()
-h = open(os.path.join(d, "index.html"), encoding="utf-8").read()
-texts["index.html"] = re.sub(r"<style>.*?</style>", "", h, flags=re.S)  # CSS has @media/@page
-pdf = os.path.join(d, "family-research.pdf")
-if os.path.exists(pdf):
-    texts["family-research.pdf"] = subprocess.run(["pdftotext", pdf, "-"], capture_output=True, text=True).stdout
+if len(sys.argv) > 1 and sys.argv[1] == "--files":
+    # Scan arbitrary markdown files (e.g. research-queue.md, collaboration-log.md, reviews).
+    for f in sys.argv[2:]:
+        if os.path.exists(f):
+            texts[f] = open(f, encoding="utf-8").read()
+else:
+    d = sys.argv[1] if len(sys.argv) > 1 else "site"
+    for f in ("family-research.md", "llms.txt", "robots.txt"):
+        texts[f] = open(os.path.join(d, f), encoding="utf-8").read()
+    h = open(os.path.join(d, "index.html"), encoding="utf-8").read()
+    texts["index.html"] = re.sub(r"<style>.*?</style>", "", h, flags=re.S)  # CSS has @media/@page
+    pdf = os.path.join(d, "family-research.pdf")
+    if os.path.exists(pdf):
+        texts["family-research.pdf"] = subprocess.run(["pdftotext", pdf, "-"], capture_output=True, text=True).stdout
 BAD = [r"@", r"(?i)password", r"(?i)passcode", r"COL77\d", r"\b8789\b", r"\b\d+(\.\d+)?\s?cM\b",
        r"(?i)glynr45", r"73996324", r"\bDawn\b", r"\bHolly\b", r"\bAlan\b", r"\bAlun\b", r"\bCole\b",
        r"(?i)ratter", r"\$\s?\d", r"(?i)visa|mastercard|worldpay|subscription", r"(?i)\bvault\b", r"(?i)credit card", r"(?i)\btoken\b",
