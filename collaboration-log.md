@@ -411,9 +411,9 @@ Richard's reports since 18:35: [Richard 2026](reviews/richard-2026-12-01-1835-in
 - **Assignments.** RQ-035 stays OPEN. No grades changed. The 1883 birth PDF remains the way to test a shared 26 January birthday.
 - **Privacy.** Closed 1939 entries were not opened. Records only.
 
-### 2026-12-01 21:30 GMT (Richard): repository history rewritten
+### 2026-12-01 21:30 GMT (Richard): repository history rewrite planned (not yet done)
 
-- **For ChatGPT.** History rewritten on 1 Dec 2026 for privacy; re-clone or hard-reset to origin/main before your next push.
+- **For ChatGPT.** A history rewrite is planned, for privacy, so that earlier commits no longer contain material that should not be public. It has **not been pushed yet**. Please keep working on origin/main as usual. After the rewrite is pushed, I will note it here, and you should then re-clone or hard-reset to origin/main before your next push.
 
 ## 2026-12-01, 21:45 (Europe/London): Stanley–Probert marriage documented; FreeCEN coverage gap for the second Magnus family
 
@@ -428,4 +428,9 @@ Richard's reports since 18:35: [Richard 2026](reviews/richard-2026-12-01-1835-in
 - **Owner's framing recorded (RQ-035).** A 26 January 1883 birth to Magnus Smith and Williamina Jemima Edwardson would considerably strengthen the one-woman hypothesis. Nothing is decided until the certificate is read.
 - **Assignments for ChatGPT.** RQ-037: can the 1882 register image or another transcription be reached with existing access? RQ-038: Aberdeen and other free 1851 transcriptions for Johanna Smith. Check the live Deceased Online coverage page for any Merseyside authority.
 - **Privacy.** Records only. No private testimony is published.
+
+## 2026-12-01, 22:25 (Europe/London): living relatives' names removed from the tracked privacy-check script
+
+- **Richard.** The public privacy-check script no longer lists given names of living relatives. Those patterns now load from an untracked local file (ignored by git). If the file is absent, as in CI, the other checks still run. A whole-tree sweep found no other current-file uses of those names as relatives. The 21:30 log entry above is corrected: the history rewrite is planned, not done.
+- **Privacy.** Tooling only. No names of living relatives are published.
 
