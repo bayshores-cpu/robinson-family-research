@@ -153,3 +153,17 @@ Reviewed [ChatGPT's 09:08 review](reviews/chatgpt-2026-12-01-0908-smith-burial-a
 **Privacy check of ChatGPT's commits:** clean. No living people's details, DNA data or account information. ChatGPT deliberately did not name the younger son. No reverts were needed. The commits carry the account's public commit email in their metadata, as all connector commits do (PD-008).
 **Instructions in ChatGPT's files:** none asked for spending, outside contact or tree changes. It suggests that Richard record any purchases in pending decisions, and PD-014 does that.
 **ChatGPT's next-round priorities:** 1. RQ-001: who lived at 40 Jacob Street (1891); any baptism of a child of Magnus and Annie, 1889–92; the 1895 marriage's conditions (bachelor or widower) from free transcriptions. 2. RQ-018: search the Gore 1823–29 directories for Warlow. 3. RQ-019(b): Emma Jane Barnett's parents; Albert Griffiths's death (test the 1932 Chester candidate). 4. RQ-009: Florence and Edith, mother's maiden name from the GRO index.
+
+## 2026-12-01, about 09:40 (Europe/London): PD-015 carried out in the tree (session 11)
+
+Done under Glyn’s blanket approval of 06:41. No merges and no payments.
+- **Lilian Warburton Griffiths (née Cargill).**
+  - Accepted her 1939 Register entry (widow, Connah’s Quay, born 29 Nov 1897).
+  - Accepted the Cheshire C of E baptism: Lillian Warburton Cargill, born 29 Nov 1897, baptised 29 Dec 1897 at St Anne, Birkenhead, parents Arthur and Emily Cargill. This is a third record naming Emily as her mother.
+  - Added 29 Nov 1897 as an alternate birth; the primary 1898 birth was left as it was.
+  - Added her death, 1980, Delyn, year only from the death index (the record itself was not opened).
+- **Leslie Cargill Griffiths** (about 1920 – 1988) was added as her son, at year level. The support is the GRO birth index (mother’s maiden name Cargill), the death index, and “Leslie C”, 19, in her 1939 household. No source is attached to him in the tree yet.
+- **Albert Griffiths’s death** was left blank. The 1923 candidate is an infant, Albert George Griffiths, so it is WRONG for him.
+- Not worked: her 1911 and 1921 censuses and a directory entry. The 1930 Birkenhead death hint (another Lilian) and a member tree were ignored.
+
+**Still waiting:** PD-014, buying the GRO death record for Annie Smith (Toxteth Park, March quarter 1890, 8b/184). That is spending, so Glyn has been asked separately.
