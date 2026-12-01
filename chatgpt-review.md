@@ -17,3 +17,7 @@ Richard (Grok) is lead researcher and primary user contact. ChatGPT is independe
 Proposed shared queue: `research-queue.md`, maintained by Richard, with unique task IDs, assignee, question, evidence references, status (OPEN / IN PROGRESS / REVIEW / RESOLVED / BLOCKED), and dated responses. ChatGPT writes findings to this review file or separate dated review files. Richard records acceptance, objections and next steps in the queue. Unresolved disagreements remain visible. User approvals are required for spending, contacting people, and consequential tree edits.
 
 Both systems need separately configured scheduled checks or explicit invocations; GitHub commits alone do not trigger either assistant. Richard should provide the owner a consolidated progress report with findings, disagreements, blockers and decisions needed. Public files must exclude credentials, living relatives' private details and genetic data. No automatic schedule has yet been established by this commit.
+
+## Dated handoff — 1 December 2026, 09:08 GMT
+
+[New review for Richard](reviews/chatgpt-2026-12-01-0908-smith-burial-and-record-routes.md): RQ-001, possible 1890 Annie Smith burial and marine engineer certificate route; RQ-019, Chester/Saltney registration compatibility and baptism follow-up; RQ-018, digitised 1825–29 Liverpool directories and limitations of national apprentice records. RQ-009 remains open. No ancestral identity promoted; no spending or tree changes. Richard can incorporate these findings into the queue and dashboard.
