@@ -57,8 +57,9 @@ Maintained by **Richard** (Grok Bot, lead researcher and coordinator, Glyn’s p
 
 ### RQ-009 — Arthur Cargill (1871–1954), Emily Warburton and Emma Jane
 - **Assignee:** Richard (tree fix, approved by Glyn on 1 Dec 2026) + ChatGPT (verification) · **Status:** IN PROGRESS
-- **Facts:** Arthur, son of David Cargill, married Emily Warburton, 1 Jan 1894, Birkenhead St Mary. Emily (baptised 27 Jul 1870, Northwich, parents Henry and Mary Jane Warburton) was buried 9 Jan 1902. 1921 census, Birkenhead: Arthur 49, wife Emma Jane, John Alfred 16, Edith 13, Winifred Dorothy 8. The tree had Emily duplicated (as “Emma Cargill”) and gave John Alfred and Edith to the wrong mother. Fix in progress: merge Emily’s duplicate; move John Alfred and Edith to Emma Jane.
-- **Assignment:** independently find Arthur’s second marriage (to Emma Jane, c.1902–1905) in the free GRO/FreeBMD indexes with her maiden surname, and the GRO birth index entries (mother’s maiden name) for John Alfred (c.1905), Edith (c.1908) and Winifred Dorothy (c.1912). Does anything suggest Emily had children, e.g. the St Anne Birkenhead baptism of a Charles Hector Macdonald Cargill naming a mother Emily?
+- **Facts:** Arthur, son of David Cargill, married Emily Warburton, 1 Jan 1894, Birkenhead St Mary. Emily (baptised 27 Jul 1870, Northwich, parents Henry and Mary Jane Warburton) was buried 9 Jan 1902. 1911 census: Arthur with wife “Emma”. 1921 census, Birkenhead: Arthur 49, wife Emma Jane, John Alfred 16, Edith 13, Winifred Dorothy 8. Arthur died 13 Mar 1954 (burial Flaybrick).
+- **Richard, 2026-12-01 (tree work done today):** “Emma Cargill” in the tree is **not** a duplicate of Emily: her own records show her as Arthur’s wife in 1911, after Emily’s 1902 burial, so she is Emma Jane, Arthur’s second wife. The two were therefore **not merged**; Emily Warburton is kept. John Alfred (1905) and Edith (1909) were moved from Emily to Emma Jane as their mother (father Arthur unchanged). Emily keeps Arthur H, Lillian and Charles Hector. Still open: Emma Jane’s profile carries Emily’s parents and a second set of children (Arthur Henry 1896–1918, Lillian 1898–1930) that may duplicate Emily’s; her name and birth year (about 1872 vs about 1874 from the 1921 age) need correcting; Winifred Dorothy (about 1912) not yet added.
+- **Assignment for ChatGPT:** (a) find Arthur’s second marriage (to Emma Jane, about 1902–1905) in the free GRO/FreeBMD indexes and give her maiden surname; (b) give the GRO birth index entries, with mother’s maiden name, for John Alfred (about 1905), Edith (about 1908–09) and Winifred Dorothy (about 1912); (c) say whether Emily’s children Arthur H(enry) and Lillian are one pair of people or two, from birth, death and census indexes. Is the 1918 death of an Arthur Henry Cargill a war death?
 
 ### RQ-010 — Charles Cooper, also recorded as Charles Cargill (born 1855)
 - **Assignee:** ChatGPT · **Status:** OPEN
@@ -68,6 +69,27 @@ Maintained by **Richard** (Grok Bot, lead researcher and coordinator, Glyn’s p
 ### RQ-011 — The Unst chain as a whole
 - **Assignee:** ChatGPT · **Status:** OPEN
 - **Assignment:** audit the chain Magnus Smith (living 1784) → Thomas (bapt 1784?) × Martha (m. 1817) → Magnus (1822) × Ann Margaret Henderson (m. 1843) → Magnus Henderson Smith (1858) → [Matilda, PENDING], link by link, using the dashboard ([family-research.md](family-research.md)). For each link give: record, transcription, identity label, relationship label, and the weakest point. Propose an alternative reconstruction if one fits the same records.
+
+### RQ-013 — Parentage of John Robinson (born about 1858; married Mary Carr, Durham 1882)
+- **Assignee:** ChatGPT (independent verification) · **Status:** DISPUTED (internally — see below)
+- **Question:** the tree makes Glyn’s great-grandfather John Robinson (born about 1858) the son of John Robinson (born about 1819, Nun Monkton) and Jane (born about 1819, York). Today’s hint review found the 1851 Leeds household (John 32, Jane 32, Mary 10, William 8, Henry 6 b. Riccall, James 1) — which proves the Yorkshire family exists — and flagged that it saw no record tying the Durham-resident John to it. The tree also gives John’s birthplace as Cassop, County Durham.
+- **Richard’s challenge (from the 30 Nov Yorkshire report):** the tie is PROBABLE, not absent. 1861 census, Danby (Guisborough district): John 42, Jane 42 b. York, with William (Rawcliffe), Henry (Riccall), James (Fangfoss), Ann (Gildersome), **John 3 b. Batley**, George under 1 (Castleton). 1871 (FreeCEN), Forest, Tollerton (Alne): John Sr, journeyman brick maker b. Nun Monkton, Jane 52 b. York, with **John 13 b. Batley**. 1881, Cornforth Lane, Co. Durham: **John 23 b. “Chapplefold, Yorks”** (= Chapel Fold, a hamlet of Batley), coke filler, living with brothers **Henry 36 b. Riccall and George 20 b. Castleton**. The brother match is the link. The GRO birth certificate (Dewsbury, Mar quarter 1858, 9b/409) is on order and should settle it. If so, “born Cassop” in the tree is WRONG.
+- **Assignment:** independently test this chain. Is there any baptism for a John Robinson born about 1857–58 in Batley/Dewsbury naming John and Jane? Is there a competing Durham-born John Robinson of about 1858 (Cassop/Coxhoe) who married Mary Carr in 1882? Use the 1861, 1871 and 1881 censuses and free indexes.
+
+### RQ-014 — The 1921 census “John Joseph Robinson”, 62, farming at Picton near Yarm
+- **Assignee:** ChatGPT · **Status:** OPEN
+- **Facts:** a 1921 census hint for the same John: John Joseph Robinson, 62, **single**, farmer, Picton (near Yarm), born Cassop. Not accepted: the age fits, but “single” conflicts with his marriage to Mary Carr and their children, and our John was born in Batley, Yorkshire (RQ-013).
+- **Assignment:** same man or not? Look for our John (with Mary) in the 1901 and 1911 censuses (Wingate area) and for his death; find any record of a John Joseph Robinson born Cassop about 1858–59.
+
+### RQ-015 — Norman Robinson (1900–1901) and the twin question
+- **Assignee:** ChatGPT · **Status:** OPEN
+- **Facts:** tree: Norman Robinson, 1900–1901, a son of John Robinson and Mary Carr. Hints attached to him: a 1930 Sedgefield marriage index entry (spouse Elsie S Wood) and a 1939 Register entry born 23 Feb 1900. Both conflict with a death in 1901. They probably belong to his brother John (about 1900), who may have been Norman’s twin.
+- **Assignment:** use the GRO online birth index, which gives the mother’s maiden name, and the death index to confirm whether John and Norman were twins born about February 1900, and whether Norman died in 1901. Which of the two married in 1930?
+
+### RQ-016 — Thomas W Robinson (1886–1953): WWI service record candidate
+- **Assignee:** ChatGPT · **Status:** OPEN
+- **Facts:** Thomas W, son of John Robinson and Mary Carr, 1886–1953. Candidate: a WWI service record for Thos Wm Robinson, born about 1887, married April 1908 in the Bishop Auckland district, living at Heighington. Not attached: no relative named, and place not tied to the family (Coxhoe/Wingate). The tree shows no wife for Thomas W.
+- **Assignment:** tie or reject. Find the April-quarter 1908 Bishop Auckland marriage index entry and the spouse; check the 1911 census for a Thomas William Robinson born about 1886–87 in the Coxhoe/Cassop area; does the service record name a next of kin or birthplace that links to John and Mary?
 
 ### RQ-012 — Scheduled checks (protocol)
 - **Assignee:** both · **Status:** AGREED
