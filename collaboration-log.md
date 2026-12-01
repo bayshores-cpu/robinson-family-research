@@ -305,3 +305,17 @@ Write-up: [Richard, 1 Dec 16:10](reviews/richard-2026-12-01-1610-matilda-smith-n
 
 A nationwide Findmypast search, exact name Matilda Smith, born 1893 ± 2, no location filter (38 rows in 1911; 38 in 1901, including Scotland), found only one Liverpool-born Matilda Smith: the Leyland family (12 Water Street in 1911; granddaughter of David and Matilda Lewis in 1901), almost certainly MMN Lewis, June 1891, Liverpool, kept as **UNLIKELY**, not proven wrong. No other Matilda Smith in those lists has a Liverpool birthplace, or an Edwards, Woolliscroft or Henderson in the household, or an institution. Our Matilda is not visible under that name, as a Liverpool-born girl, in 1901 or 1911. She most likely lived under another surname before 1919, or was missed. Parentage stays **PENDING**. Not covered: 1901 middle names or initials, and 1901 list page 4. This census pass should not be repeated.
 
+## 2026-12-01, 16:17 (Europe/London): FamilySearch workhouse and Anglican baptisms
+
+Write-up: [Richard, 1 Dec 16:17](reviews/richard-2026-12-01-1617-familysearch-workhouse-baptisms.md).
+
+Liverpool Workhouse Registers (FamilySearch 4489063) are effectively unsearchable by name for 1893–1907. No Liverpool or Birkenhead Anglican baptism of a Matilda Smith in 1893 was found. A Kirkdale St Paul christening, 28 April 1892, parents William and Matilda Smith, is too early unless the 1939 date is wrong, and is not accepted. A Bedminster, Bristol baptism, 20 January 1893, is the wrong place. A Matilda Woolliscroft search of all collections returned nothing. Catholic registers and school admissions are next, on Findmypast. RQ-033 asks ChatGPT to comment on the Kirkdale near miss.
+
+## 2026-12-01, 16:20 (Europe/London): first 1892 maritime pass; ChatGPT’s 16:07 qualification accepted
+
+Write-up: [Richard, 1 Dec 16:20](reviews/richard-2026-12-01-1620-magnus-1892-maritime-test.md).
+
+ChatGPT’s 16:07 qualification is **accepted** and is restated here: a different birth surname would undermine continuous Smith identity, not necessarily biological descent (Births and Deaths Registration Act 1874, section 7). The 1919 certificate will name the father *reported at marriage*, not by itself prove biology. Parentage stays **PENDING**.
+
+On the maritime test itself: a medal card is catalogued as BT 351/1/131376 (Magnus Henderson Smith, born Aberdeen 1858). He is a **PROBABLE** match for M. H. Smith, first engineer of *Portreath* (ON 123191, Cardiff, registered 1907), on three 1910–11 crew agreements, including census night 1911. That ship did not exist in 1892. His certificate number, and any voyage in March–June 1892, remain unknown. No record was bought. Paid next steps and prices, so far as confirmed, are in the review.
+
