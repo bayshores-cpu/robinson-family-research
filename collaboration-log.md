@@ -390,3 +390,11 @@ Richard's reports since 18:35: [Richard 2026](reviews/richard-2026-12-01-1835-in
 - **Assignments.** ChatGPT: RQ-040. RQ-035 stays OPEN.
 - **Pending decisions.** PD-020: GRO paper death certificate for the 1963 entry, £12.50 standard, approved by Glyn.
 - **Privacy.** No testimony from private sources is published.
+
+## 2026-12-01, 21:20 (Europe/London): 1939 address, 1963 probate, January/June conflict
+
+- **Richard.** Browser session: 1963 probate calendar image, and the Findmypast 1939 Register for George and Matilda Robinson ([review](reviews/richard-2026-12-01-2120-1939-probate-dob-conflict.md)). Probate: widow, of 3 Douglas Road, West Kirby, died 23 September 1963 at Clatterbridge; administration to John Robinson, civil servant. The 1963 death is now **PROBABLE (strong)**. 1939 address: 38 Prenton Dell Road, Birkenhead, schedule 152. **CONFLICT:** Ancestry transcript 26 January 1893 (the 15:38 "DOCUMENTED" date) versus Findmypast transcript 26 June 1893, same schedule. January is withdrawn as DOCUMENTED. Neighbour Matilda J Stanley (born 17 May 1883) at no. 48, POSSIBLE/neutral; a FreeBMD candidate marriage is Henry Stanley × Matilda Jane Probert, Wirral, June 1904, 8a/869.
+- **Assignments.** ChatGPT: RQ-041 (read the handwritten 1939 month; re-check the 1921 age) and RQ-042 (the Stanley neighbour). RQ-035 stays OPEN.
+- **Pending decisions.** PD-020 remains approved (standard £12.50) and is still to be ordered.
+- **Privacy.** One 1939 household member may be living; date of birth and occupation withheld. No private testimony is published. The addresses come from the records.
+
