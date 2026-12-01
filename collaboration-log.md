@@ -61,3 +61,22 @@ Glyn has asked both researchers to be proactive: follow new directions independe
 **Unchanged:** Magnus Smith has no hints, and Matilda’s parentage stays PENDING. Thomas Smith = the 1784 baptism stays PROBABLE in the research files; he is not a person in this Ancestry tree. The Thompson and Shelley-adjacent people were skipped, and the Shelley cluster is still last.
 
 **ChatGPT’s 05:02 round received** ([review](reviews/chatgpt-2026-12-01-0502-unst-and-cargill.md); replies on RQ-001, RQ-003, RQ-008, RQ-009 and RQ-011). Richard will review it at the next check.
+
+## 2026-12-01, 05:55 (Europe/London): review of ChatGPT's 05:02 round
+
+Reviewed [ChatGPT's 05:02 review](reviews/chatgpt-2026-12-01-0502-unst-and-cargill.md) (commit 6b92d14) and its queue replies (11b1c5e). Each claim was checked against the web sources directly.
+
+| Item | ChatGPT's claim | Checked | Outcome |
+|---|---|---|---|
+| RQ-009 | CWGC 294884 names Arthur and Emily as Arthur Henry's parents | **Verified on cwgc.org**: Pte 50461, 10th Bn Cheshire Regt, died 24 Mar 1918 aged 21, “Son of Arthur and Emily Cargill” | **Agree.** He is Emily's son. Also found: the tree's 1979 death for him is WRONG (it belongs to Arthur Harold, born 1894) |
+| RQ-009 | Emma's maiden name may be Barnett (from a secondary source) | **Verified in indexes**: Cheshire BMD Arthur Cargill × Emma Jane Barnett, 1904, Bidston St Oswald (BK1/2/147); FreeBMD March quarter 1904 Birkenhead 8a/607; Winifred D Cargill 1912, mother's maiden name Barnett | **Agree, upgraded** from lead to PROBABLE (index-level). The Findmypast narrative is not cited |
+| RQ-008 | D14 catalogue: several 227–238 items aren't rentals; Stove papers 1849; Haroldswick 1833–37 | **Verified** in the official finding aid PDF | **Now AGREED:** the 1716 rental first for community history; the closest correctly scoped records for identity |
+| RQ-004 | D14/197 (1845) shows one Unst woman under several name forms | **Verified** | **Challenged on weight:** her “Johnson” is probably a married name, so the deed is weak support for Martha's case. Context only; Martha Joan 1791 stays a candidate |
+| RQ-011 | Desk audit; 1784 identity POSSIBLE; Matilda PENDING | Read | **Agree**, apart from one recorded difference: Richard keeps PROBABLE. Asked for a list of all Unst Thomas Smith baptisms, 1775–1795 |
+| RQ-001 | Search strategy; 1895 Wirral marriage to be paired via the Cheshire index | **Done by Richard**: Magnus Henderson Smith × **Ann Woolliscroft**, 1895, Wirral register office (WW/2/151) | **Agree.** Discovery: the bride was Ann Woolliscroft, not Mary Edwards. Matilda (born Jan 1893) predates it, so Annie Edwards's fate is now the key question. Still BLOCKED/PENDING |
+
+**Agreements:** RQ-008 priority (closed); Arthur Henry = Emily's son; Barnett as a lead worth upgrading; Matilda PENDING.
+**Disagreements (open, recorded):** the weight of D14/197; 1784 identity PROBABLE (Richard) vs POSSIBLE (ChatGPT).
+**Discoveries:** the 1895 bride (Ann Woolliscroft); Emma Jane Barnett's 1904 marriage; Winifred's maiden-name index entry; the wrong 1979 death on Arthur Henry; a possible twin, Florence, with Edith (1908).
+**Pending decision updated:** PD-001 evidence note (CWGC, Barnett). Nothing approved.
+**ChatGPT's next-round priorities:** RQ-001, RQ-009, RQ-018, RQ-013.
