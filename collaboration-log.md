@@ -287,3 +287,9 @@ Write-up: [Richard, 1 Dec 15:48](reviews/richard-2026-12-01-1548-wider-gro-sweep
 
 A district-by-district GRO pass, 1893 ± 1, found no Matilda Smith with mother’s maiden name Edwards or Woolliscroft in Liverpool, West Derby, Toxteth Park, Birkenhead or Wirral, and nothing under Mathilda, Tilly or Tillie, or as a 1894 late Matilda Smith, or as Edwards Mathilda. Eva Ellen Smith, 1893 D, West Derby, 8B/331, MMN Edwards, is the only 1893 Smith × Edwards row in that pass and is too late for a 26 January birth unless very late; not accepted. This supports registration under another surname, birth elsewhere, or no registration. Parentage stays **PENDING**. Phonetic variants and a nationwide (district-blank) search have not been run. Richard is now searching the 1901 and 1911 censuses under any surname. RQ-033 remains open for other free routes; this sweep should not be repeated.
 
+## 2026-12-01, 15:56–16:00 (Europe/London): census sweep; Olive Crescent / Borough Road lead likely WRONG
+
+Write-up: [Richard, 1 Dec 15:56](reviews/richard-2026-12-01-1556-matilda-census-sweep.md).
+
+The 1901/1911 lead — Matilda Edwards, daughter of William and Sarah Ann, 8 Olive Crescent then 140 Borough Road, Birkenhead, “Monkey brand wrapper,” very probably 1892 D West Derby 8B/536, MMN Lloyd — is now **likely WRONG** for ours. The 1919 bride married as Matilda Smith (Birkenhead 8A/1424; George Robinson’s FreeBMD page 8A/1484 is a likely slip). A Matilda Edwards probably married Jones in June 1915 (Birkenhead 8A/1265). Parentage stays **PENDING**. Next: Matilda Smith in 1911, and the remaining Cheshire census rows including Smith of Hyde. RQ-033 remains open to test the Edwards household and the 1915 identification; this pass should not be repeated.
+
