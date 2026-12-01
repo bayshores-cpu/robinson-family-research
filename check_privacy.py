@@ -3,6 +3,34 @@
 Usage: python3 check_privacy.py <site-dir>
        python3 check_privacy.py --files a.md b.md ..."""
 import os, re, subprocess, sys
+
+def load_private_name_patterns():
+    """Word-boundary patterns for living relatives' given names.
+    Loaded from an untracked local file so the names are not in the repository.
+    If the file is missing (as in CI), return no name patterns; other checks still run.
+    Override the path with PRIVACY_NAMES_FILE. Default files: private-names.txt
+    next to this script, or in the current working directory. One name per line;
+    blank lines and # comments are ignored.
+    """
+    env = os.environ.get("PRIVACY_NAMES_FILE", "").strip()
+    candidates = [env] if env else []
+    here = os.path.dirname(os.path.abspath(__file__))
+    candidates += [
+        os.path.join(here, "private-names.txt"),
+        os.path.join(os.getcwd(), "private-names.txt"),
+    ]
+    path = next((c for c in candidates if c and os.path.isfile(c)), None)
+    if not path:
+        return []
+    pats = []
+    with open(path, encoding="utf-8") as f:
+        for line in f:
+            name = line.strip()
+            if not name or name.startswith("#"):
+                continue
+            pats.append(r"\b" + re.escape(name) + r"\b")
+    return pats
+
 texts = {}
 if len(sys.argv) > 1 and sys.argv[1] == "--files":
     # Scan arbitrary markdown files (e.g. research-queue.md, collaboration-log.md, reviews).
@@ -19,9 +47,9 @@ else:
     if os.path.exists(pdf):
         texts["family-research.pdf"] = subprocess.run(["pdftotext", pdf, "-"], capture_output=True, text=True).stdout
 BAD = [r"@", r"(?i)password", r"(?i)passcode", r"COL77\d", r"\b8789\b", r"\b\d+(\.\d+)?\s?cM\b",
-       r"(?i)glynr45", r"73996324", r"\bDawn\b", r"\bHolly\b", r"\bAlan\b", r"\bAlun\b", r"\bCole\b",
+       r"(?i)glynr45", r"73996324",
        r"(?i)ratter", r"\$\s?\d", r"(?i)visa|mastercard|worldpay|subscription", r"(?i)\bvault\b", r"(?i)credit card", r"(?i)\btoken\b",
-       r"\b3227457\b", r"(?i)coeur d"]
+       r"\b3227457\b", r"(?i)coeur d"] + load_private_name_patterns()
 bad = 0
 # Certificate costs in GBP are published on purpose (Glyn, t562u); phone-number
 # check runs on md/html only (PDF table layout puts numbers side by side).
