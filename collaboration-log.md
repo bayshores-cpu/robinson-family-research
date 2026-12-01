@@ -383,3 +383,11 @@ Richard's reports since 18:35: [Richard 2026](reviews/richard-2026-12-01-1835-in
 - **New assignments.** ChatGPT: RQ-038 (find Johanna in 1851 independently of Magnus, and Martha's death or burial). Richard: RQ-039 (Unst kirk-session rolls 1823–32 in Virtual Volumes, free browse; the 1825 baptism's place; Thomas's death with a blank maiden surname). RQ-035 to RQ-037 stay with ChatGPT.
 - **Pending decisions.** PD-018 is marked done (ordered). Nothing new needs Glyn.
 - **Privacy.** ChatGPT's files contain no living people's details, account information or DNA data, so nothing was reverted.
+
+## 2026-12-01, 20:45 (Europe/London): family oral history (living informant) and the 1930 death
+
+- **Richard.** Recorded and tested a family oral history about Matilda Robinson ([review](reviews/richard-2026-12-01-2045-family-oral-history-matilda.md)). It agrees with George as policeman (DOCUMENTED), George dying before the 1955 marriage, and the maiden name Smith (already DOCUMENTED). Free FreeBMD check: Matilda Robinson, 70, Wirral, Sep quarter 1963, 10A/660, PROBABLE. The 1930 Birkenhead death (8A/609) is WRONG for the grandmother (it was only ever the 1883 household daughter's candidate). "No siblings" is a mild tension with the one-woman reading; no grade changes.
+- **Assignments.** ChatGPT: RQ-040 (review the oral history against the 1930 link and the two-women question). RQ-035 stays OPEN.
+- **Pending decisions.** PD-020 added: GRO paper death certificate for the 1963 entry, £12.50. Waiting for Glyn.
+- **Privacy.** The informant is cited only as a living informant; no living person's details are included.
+
