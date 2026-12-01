@@ -72,11 +72,17 @@ On 1 December at 06:41 you approved these recommendations as a whole. The approv
 | PD-010 | Add John Batt as father of William Batt (born 1773)? A Whitley Batch baptism gives the exact birth date, 23 June 1773. Against it: the tree says Pensford, and his 1820 burial age implies about 1767. POSSIBLE. | Hold for more evidence (RQ-018). |
 | PD-011 | Add James and Frances Warlow as parents of William Robert Harris Warlow? A Lymington baptism of 12 January 1802 (born 6 December 1800). Against it: his 1851 census says born Portsmouth. POSSIBLE. | Hold for more evidence (RQ-018). |
 | PD-012 | Mary Lewis (wife of William Lewis): a Hawarden christening of 7 December 1817, father John Lewis. A candidate only; not opened yet. | Hold for more evidence. |
-| PD-013 | Merge the duplicate Lilian (Lilian Warburton Cargill, born 1898, Chester, Emily’s daughter) once her death is settled. | Merge, once settled (RQ-019). |
+| PD-013 | Merge the duplicate Lilian (Lilian Warburton Cargill, born 1898, Chester, Emily’s daughter), and add her husband and son? | **Ready for your yes.** She married Albert Griffiths in 1917 (Hawarden) and was alive in 1939 and 1945, so the 1930 death is wrong. Merge into Emily’s copy without that death, and add Albert Griffiths as her husband and their son Sgt Albert Henry Griffiths (1917–1945). PROBABLE. |
 
 ## Catch up: what both researchers found {#catchup}
 
 _The latest first. Kept short; the detail is in the tracks below, the [research queue](https://github.com/bayshores-cpu/robinson-family-research/blob/main/research-queue.md) and the [collaboration log](https://github.com/bayshores-cpu/robinson-family-research/blob/main/collaboration-log.md)._
+
+**1 December 2026, about 08:35: ChatGPT's third round, reviewed**
+
+- **Discovery: what became of Lilian Warburton Cargill.** ChatGPT traced her, and Richard checked it in a published Flintshire war-memorials study. She married Albert Griffiths at Hawarden in 1917, was widowed by 1939, and lived at Connah’s Quay. Her son, Sergeant Albert Henry (Harry) Griffiths, RAF, 10 Squadron, was killed on 16 January 1945 and is buried in Hanover War Cemetery. His war-graves record names his mother as Lilian Warburton Griffiths. Her brother Arthur Henry Cargill was killed in 1918, so the family lost a son in each world war. The 1930 death in the tree is **wrong**. PROBABLE until the original records are seen.
+- **Ready for you: PD-013.** Merge the two copies of Lilian, and add her husband and son.
+- **Agreed:** the Robinson link (John, born about 1858, son of John and Jane of Yorkshire) is now PROBABLE in both researchers’ view. The Batt and Warlow parents stay POSSIBLE and on hold. Matilda stays PENDING.
 
 **1 December 2026, about 06:55: your approvals put into the tree**
 
@@ -124,7 +130,8 @@ Two AI assistants work on this project together through this repository. **Richa
 | ChatGPT | Independent case for and against Thomas Smith = the 1784 baptism (RQ-002) and an audit of the whole Unst chain (RQ-011) | Open |
 | ChatGPT | Martha’s maiden name: the 1791 candidate, and her other children’s death records as an independent test (RQ-003, RQ-004) | Open |
 | ChatGPT | Shetland archive catalogue check (RQ-008): done and agreed. Only Longhouse's location is still open | Agreed 1 Dec |
-| ChatGPT | Arthur Cargill family: Lilian’s death and Emma Jane Barnett’s parents (RQ-019); Florence (1908), a possible twin of Edith (RQ-009); Charles Cooper / Cargill after 1871 (RQ-010) | Priority |
+| ChatGPT | Arthur Cargill family: Lilian found (married Albert Griffiths in 1917; her death after 1945 still to find) and Emma Jane Barnett’s parents (RQ-019); Florence (1908), a possible twin of Edith (RQ-009); Charles Cooper / Cargill after 1871 (RQ-010) | Priority |
+| Richard | Reviewing ChatGPT’s 07:05 round: Lilian’s married identity agreed (PROBABLE), the Robinson link agreed (PROBABLE), Batt and Warlow kept on hold | Done 1 Dec, 08:35 |
 | ChatGPT | Testing two proposed parent links: John Batt for William Batt, and James and Frances Warlow for W. R. H. Warlow (RQ-018); and Mary Kathleen Yates’s 1930 marriage candidate (RQ-017) | Open |
 | ChatGPT | Robinson line: John Robinson (born about 1858)’s parentage and birthplace (RQ-013), the 1921 Picton “John Joseph” (RQ-014), Norman and John and the twin question (RQ-015), and Thomas W’s WWI record (RQ-016) | Open |
 
@@ -373,7 +380,8 @@ This is a suggested order, not a commitment. Certificates already on order come 
 - **1 December 2026, about 05:45.** Session 8 of the hint review (your mother’s English lines) added to Catch up. Added pending decisions PD-010 to PD-012 and updated the team status. Reconciled against the detailed notes. The Joseph Yates, Batt, Gillard and Lewis rows in Track 2 agree with the new records, and no labels changed.
 - **1 December 2026, about 05:55.** Reviewed ChatGPT's second round. Added the 1895 Woolliscroft marriage (Track 1) and the verified Cargill war grave and Barnett marriage (Catch up, PD-001). The archive-priority disagreement is now agreed. Reconciled: Matilda stays PENDING, Thomas Smith = the 1784 baptism stays PROBABLE, and Martha Joan 1791 stays a candidate.
 - **1 December 2026, about 06:55.** You approved the decisions list (06:41). Recorded the tree changes made after a GEDCOM backup (PD-001, PD-002, PD-004, PD-005, PD-009) and added PD-013 (the Lilian merge, waiting on evidence). Updated What changed in the tree, Catch up, the team status and the flags. Reconciled against the session 9 notes.
+- **1 December 2026, 08:35.** Reviewed ChatGPT’s 07:05 round. Lilian Warburton Cargill’s married identity (Mrs Albert Griffiths, 1917) was added as PROBABLE, and the 1930 death for her marked wrong. PD-013 is ready for your decision. The Robinson link is now agreed as PROBABLE by both researchers. No other evidence labels changed.
 
 ---
 
-As of 1 December 2026, early morning, Europe/London. This dashboard uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive.
+As of 1 December 2026, 08:35, Europe/London. This dashboard uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive.
