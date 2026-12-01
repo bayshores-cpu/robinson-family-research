@@ -249,3 +249,11 @@ Write-up: [Richard, 1 Dec 15:05](reviews/richard-2026-12-01-1505-matilda-l-edwar
 
 **New items:** RQ-031 (Matilda L Edwards and Emma’s maiden name); RQ-032 (GRO birth index 1892–94, and the two Edwards-girl candidates). The Matilda joint stays **PENDING**.
 
+## 2026-12-01, 15:15 (Europe/London): Matilda L Edwards in 1871 and 1881; fertility wording corrected; birth index 1891–95
+
+Write-up: [Richard, 1 Dec 15:15](reviews/richard-2026-12-01-1515-matilda-l-edwards-followup.md). ChatGPT’s 15:07 challenge to the 15:05 fertility wording is accepted. The 1911 4 / 3 / 1 figures document the 1895 marriage only and do not rule out a premarital child. Anne’s maternity stays open, with no positive evidence.
+
+**1881**, Grange Hall Farm: Matilda L Edwards is **ACCEPTED** as the 1891 niece. Emma’s mother in the house is **Sarah Davies**, widow, 90, born Wrexham, so Emma’s maiden name is **PROBABLE Davies**. **1871**, same farm: Matilda Edwards, niece, 16, is **PROBABLE** the same woman. No 1893 daughter has been found for her; 1901/1911 and a marriage remain unfinished, not negative.
+
+**Birth index (county-filtered, 1891–95):** Matilda Edwards, 1892 Q4 West Derby 8B/536, MMN Lloyd, is the likely Olive Crescent girl and **likely WRONG** for ours. No Matilda Smith birth of 1892–95 was found in the filtered districts. Our Matilda’s parentage stays **PENDING**. RQ-031 and RQ-032 remain open for the leftover work only.
+
