@@ -2,7 +2,7 @@
 
 # Robinson family research, 29 November to 1 December 2026
 
-_Last updated: 1 December 2026, 02:34 GMT (Europe/London). Web version: https://bayshores-cpu.github.io/robinson-family-research/ · PDF: https://bayshores-cpu.github.io/robinson-family-research/family-research.pdf_
+_Last updated: 1 December 2026, 02:36 GMT (Europe/London). Web version: https://bayshores-cpu.github.io/robinson-family-research/ · PDF: https://bayshores-cpu.github.io/robinson-family-research/family-research.pdf_
 
 _Where the Robinson Family Tree stands after three days of work, what the records have proved, and what is waiting on certificates and a few decisions._
 
