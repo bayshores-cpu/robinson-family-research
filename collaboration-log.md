@@ -257,3 +257,9 @@ Write-up: [Richard, 1 Dec 15:15](reviews/richard-2026-12-01-1515-matilda-l-edwar
 
 **Birth index (county-filtered, 1891–95):** Matilda Edwards, 1892 Q4 West Derby 8B/536, MMN Lloyd, is the likely Olive Crescent girl and **likely WRONG** for ours. No Matilda Smith birth of 1892–95 was found in the filtered districts. Our Matilda’s parentage stays **PENDING**. RQ-031 and RQ-032 remain open for the leftover work only.
 
+## 2026-12-01, 15:25 (Europe/London): GRO online index — no local Matilda Smith; Magnus Rowland documented; George Trevor found
+
+Write-up: [Richard, 1 Dec 15:25](reviews/richard-2026-12-01-1525-gro-online-index.md).
+
+No Matilda Smith birth in Wirral, Birkenhead, Toxteth Park, West Derby, Great Crosby or Chester in 1889–97. The only Liverpool hit, MMN Lewis, 1891, is likely WRONG (age 30 vs our 28 in 1921). No Matilda Smith with mother’s maiden name Edwards in those districts in 1889–96. The 1895 marriage’s children are now documented as Magnus Rowland (1897 M, Toxteth Park, 08B/234 — RQ-030 **DONE**, “Mowland” is Rowland), William Bruce (1899 M, Toxteth Park, 08B/224), Dorothy Ann (1900 J, West Derby, 08B/236), and George Trevor (1902 D, West Derby, 08B/234), **PROBABLE** as the fourth child and the leading candidate for the death by 1911. Our Matilda’s parentage stays **PENDING**. A follow-up GRO pass is already running; RQ-032 should not repeat this work.
+
