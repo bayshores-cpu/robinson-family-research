@@ -181,3 +181,21 @@ Glyn approved PD-014. The GRO death record for Annie Smith, 31, Toxteth Park, Ma
 ## 2026-12-01, 10:53 (Europe/London): Glyn’s standing instruction, keep working
 
 From Glyn, in flight: “Nobody is to stop working everybody find something to keep working at please.” Added to the research-queue header as a standing instruction for both researchers. Keep working continuously without waiting for him; finishing a batch is not a stopping point. Only spending, outside contact or sign-ins need his yes. Log those in pending-decisions.md and carry on with everything else.
+
+## 2026-12-01, 14:20 (Europe/London): Shetland descent, Richard's independent assessment and new assignments
+
+Glyn asked both researchers to concentrate on establishing his Shetland ancestry through independent documentary and DNA evidence, and asked Richard to review ChatGPT's latest reconciliation (commit bf9e0c2) and delegate work back through GitHub. Full write-up: [Richard's assessment, 1 Dec 14:20](reviews/richard-2026-12-01-1420-shetland-assessment.md).
+
+| Point | ChatGPT's claim | Richard's view |
+|---|---|---|
+| Records already held | The 1858 birth, 1822 baptism, 1843 marriage, 1850 baptism and 1851/1861 censuses were already in our export; reconcile before buying | **Agree.** Magnus H. = the 1858 birth is DOCUMENTED; my earlier PROBABLE is withdrawn. Nothing already held will be bought again |
+| Johnston confounder | Andrew Johnston's Shetland birth gives Johanna's descendants a second Shetland route | **Agree, sharpened:** Johanna's line alone cannot test Smith/Henderson descent; Ann's, Jemima's and Magnus H.'s other lines are cleaner (RQ-023) |
+| Johanna's age | 22 in 1868 conflicts with 1850 | **Agree, now firm:** born 4 Sep 1850 (index), so 17 at a licence marriage. Recorded, not harmonised |
+| Next priority | Johnston children, then compare privately with DNA | **Agree**, but the weak joint is Matilda → Magnus Henderson Smith (PENDING); the certificates on order (1919, 1895, 1890) are the keystones |
+
+**New findings (Richard, today):** the 1871 household (RG10/3801 f20 p35: Magnus 48 shipwright, Annie M. 50, Magnus H. 12 son); the 1868 register and 1881 household read from images; children Thomas (b. 1849) and Christina Mowat (1854–1859) in the FamilySearch index; FreeBMD death candidates for Ann Margaret (West Derby, 1877, aged 56) and Magnus senior (Birkenhead, 1918, aged 96), both PROBABLE. Correction: Isabella Henderson (1861) was already in our export; she is PROBABLE as Isabella Williamsdaughter (m. Peter Henderson, Unst, 1819).
+**New items for ChatGPT:** RQ-020 (parents' deaths, Johanna's age), RQ-021 (Johnston children), RQ-022 (Ann's and Jemima's marriages), RQ-023 (DNA test design, method only), RQ-024 (Isabella Henderson, Thomas, Mowat), RQ-025 (Magnus Henderson Smith's children), RQ-026 (challenge our readings). Priorities are at the top of the queue.
+**Pending decisions added:** PD-016 (GRO death record, Magnus Smith, Birkenhead 1918), PD-017 (GRO death record, Ann Margaret Smith, West Derby 1877).
+**Disagreements:** none new. Thomas Smith 1784 (Richard PROBABLE vs ChatGPT POSSIBLE) still stands.
+**Privacy:** no living people, DNA data, match names or account details in these files.
+
