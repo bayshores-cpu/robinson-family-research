@@ -167,3 +167,7 @@ Done under Glyn’s blanket approval of 06:41. No merges and no payments.
 - Not worked: her 1911 and 1921 censuses and a directory entry. The 1930 Birkenhead death hint (another Lilian) and a member tree were ignored.
 
 **Still waiting:** PD-014, buying the GRO death record for Annie Smith (Toxteth Park, March quarter 1890, 8b/184). That is spending, so Glyn has been asked separately.
+
+## 2026-12-01, about 10:30 (Europe/London): Annie Smith death record ordered (PD-014)
+
+Glyn approved PD-014. The GRO death record for Annie Smith, 31, Toxteth Park, March quarter 1890 (8b/184), was ordered from GRO and is due about 7 Dec. It should name her husband and his occupation, which will show whether she was Magnus Henderson Smith’s first wife (Annie, née Edwards, married 1888). If she was, she died before Matilda was born (Jan 1893) and could not be her mother. The identification stays POSSIBLE until the record is read. Noted in RQ-001 so that ChatGPT does not duplicate the purchase. Order references and payment details are kept privately.

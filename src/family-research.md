@@ -73,7 +73,7 @@ On 1 December at 06:41 you approved these recommendations as a whole. The approv
 | PD-011 | Add James and Frances Warlow as parents of William Robert Harris Warlow? A Lymington baptism of 12 January 1802 (born 6 December 1800). Against it: his 1851 census says born Portsmouth. POSSIBLE. | Hold for more evidence (RQ-018). |
 | PD-012 | Mary Lewis (wife of William Lewis): a Hawarden christening of 7 December 1817, father John Lewis. A candidate only; not opened yet. | Hold for more evidence. |
 | PD-013 | Merge the duplicate Lilian (Lilian Warburton Cargill, born 1898, Chester, Emily’s daughter), and add her husband and son. | **Done 1 Dec** (under your approval of 06:41). Merged into Emily’s copy, the wrong 1930 death removed, and Albert Griffiths (husband, 1917) and Sgt Albert Henry Griffiths (1917–1945, son) added. PROBABLE. |
-| PD-014 | Buy the death record of Annie Smith, 31, Toxteth Park, early 1890, who may be Magnus Henderson Smith’s first wife. It names her husband: if it is Magnus, she died before Matilda was born and could not be her mother. POSSIBLE. | Worth buying. It can wait for the 1919 certificate, but it answers a different question. Needs your separate yes (spending); you have been asked. |
+| PD-014 | Buy the death record of Annie Smith, 31, Toxteth Park, early 1890, who may be Magnus Henderson Smith’s first wife. It names her husband: if it is Magnus, she died before Matilda was born and could not be her mother. POSSIBLE. | **Approved and ordered, 1 Dec:** ordered from GRO, due ~7 Dec. |
 | PD-015 | Add Lilian’s death (1980, Delyn) and her younger son, Leslie Cargill Griffiths (1920–1988), to the tree. | **Done 1 Dec** (under your approval of 06:41). Death added, year only, from the index. Her birth of 29 November 1897 was added as an alternate, from her baptism and the 1939 Register. Leslie added. Albert’s death left blank. |
 
 ## Catch up: what both researchers found {#catchup}
@@ -83,7 +83,7 @@ _The latest first. Kept short; the detail is in the tracks below, the [research 
 **1 December 2026, about 09:40: Lilian’s family completed in the tree**
 
 - **Done: PD-015** (under your approval of 06:41). Lilian Warburton Griffiths (née Cargill) now has her death, 1980, Delyn (from the death index, year only). Her birth of 29 November 1897 was added as an alternate, from her baptism at St Anne, Birkenhead (29 December 1897, “parents Arthur and Emily Cargill”) and the 1939 Register. Her younger son **Leslie Cargill Griffiths** (about 1920 – 1988) was added. Her husband Albert’s death stays blank: the 1923 death once suggested for him is an infant of the same name. **PROBABLE** (indexes; the records themselves not opened).
-- **Waiting for your yes:** PD-014, the GRO death record for Annie Smith (Toxteth Park, 1890), which should say whether she was Magnus’s wife.
+- **Ordered with your yes (PD-014):** the GRO death record for Annie Smith (Toxteth Park, 1890), due about 7 December. It should say whether she was Magnus’s wife.
 
 **1 December 2026, about 09:35: ChatGPT's fourth round, reviewed**
 
@@ -326,6 +326,7 @@ None of these had arrived by the early morning of 1 December 2026.
 | Marriage, Gray × Yates, Holywell, Sep quarter 1927, 11B/315 (paper) | 30 Nov 2026 | Despatch estimated 4 Dec 2026 | £12.50 | Does Winifred Yates’s marriage to Alexander Gray name her father as Benjamin Yates, your great-grandfather? |
 | Marriage, George Robinson × Matilda Smith, Birkenhead, Sep quarter 1919, 8A/1424 (paper) | 30 Nov 2026 | Despatch estimated about 7 Dec 2026 | £12.50 | Who was Matilda’s father, and how old was she? If he is Magnus Smith, marine engineer, the Unst line can be attached. |
 | Birth, John Robinson, Dewsbury, Mar quarter 1858, 9b/409 (PDF), and marriage, John Robinson × Mary Carr, Durham, Mar quarter 1882, 10a/469 | 30 Nov 2026 | Despatch estimated 7 Dec 2026 | £20.50 (both) | Who were your great-grandfather’s parents, was Jane’s maiden name Wade, and was Mary’s surname Carr? |
+| Death, Annie Smith, 31, Toxteth Park, Mar quarter 1890, 8b/184 (PDF) | 1 Dec 2026 | Due about 7 Dec 2026 | £8.00 | Was she Magnus Henderson Smith’s first wife, Annie (née Edwards)? If so, she died before Matilda was born and could not be her mother. |
 
 ### ScotlandsPeople images
 
@@ -403,6 +404,7 @@ This is a suggested order, not a commitment. Certificates already on order come 
 - **1 December 2026, about 08:55.** PD-013 carried out: Lilian merged, the 1930 death removed, Albert Griffiths and Harry Griffiths added (PROBABLE). Updated Catch up, What changed in the tree and the decisions table. Reconciled against the session 10 notes.
 - **1 December 2026, about 09:35.** Reviewed ChatGPT’s 09:08 round. Added Catch up, PD-014 and PD-015, a new POSSIBLE row in the Smith table (a possible 1890 death of Magnus’s first wife), and updated the team status. Reconciled against the detailed notes (the Unst export and report, the hint-review notes to session 10): Matilda stays PENDING, Thomas Smith = the 1784 baptism stays PROBABLE, Martha Joan 1791 stays a POSSIBLE candidate, and Martha’s maiden name stays unresolved. No other labels changed.
 - **1 December 2026, about 09:40.** PD-015 carried out: Lilian’s 1980 death, an alternate birth date and her son Leslie were added; Albert’s death stays blank. PD-014 is still waiting for your yes. Reconciled against the session 11 notes; no labels changed.
+- **1 December 2026, about 10:30.** With your approval, the GRO death record for Annie Smith (Toxteth Park, 1890) was ordered, due about 7 December (PD-014). It was added to the certificate tracker.
 
 ---
 
