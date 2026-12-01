@@ -26,9 +26,12 @@ bad = 0
 # Certificate costs in GBP are published on purpose (Glyn, t562u); phone-number
 # check runs on md/html only (PDF table layout puts numbers side by side).
 PHONE = r"\+?\d[\d\s().-]{9,}\d"
+ISO = r"\b\d{4}-\d{2}-\d{2}(?:[ T-]\d{2}:?\d{2})?\b"
 for name, t in texts.items():
     for pat in BAD + ([PHONE] if not name.endswith(".pdf") else []):
-        for mt in re.finditer(pat, t):
+        # ISO dates and date-stamped file names (2026-12-01, 2026-12-01-0502) are not phone numbers.
+        tt = re.sub(ISO, lambda m: "D" * len(m.group()), t) if pat == PHONE else t
+        for mt in re.finditer(pat, tt):
             s = t[max(0, mt.start()-40):mt.end()+40].replace("\n", " ")
             print(f"PRIVACY HIT {name}: /{pat}/ …{s}…"); bad += 1
 print("privacy check:", "FAILED" if bad else "clean", f"({len(texts)} files)")
