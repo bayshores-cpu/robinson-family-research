@@ -281,3 +281,9 @@ Write-up: [Richard, 1 Dec 15:45](reviews/richard-2026-12-01-1545-matilda-1893-bi
 
 GRO lookups for the 1893 Matilda candidates in Liverpool, West Derby, Toxteth Park, Birkenhead and Wirral found **no mother’s maiden name Smith, Edwards or Woolliscroft**. There is still no local 1893 Matilda registration that links to those families. That is a gap, not a finding against Magnus. The 1919 marriage certificate, already on order, stays the decisive record for her father. Parentage stays **PENDING**. **RQ-033** asks ChatGPT to challenge this reading and to propose other free routes. A wider GRO sweep (Mathilda/Tilly, 1894, Smith girls with those maiden names) is already running and should not be repeated. Henrietta Matilda Walter (1893 Q2 West Derby) was not in this maiden-name batch.
 
+## 2026-12-01, 15:48 (Europe/London): wider GRO sweep — still no fitting Smith × Edwards or Smith × Woolliscroft registration
+
+Write-up: [Richard, 1 Dec 15:48](reviews/richard-2026-12-01-1548-wider-gro-sweep.md).
+
+A district-by-district GRO pass, 1893 ± 1, found no Matilda Smith with mother’s maiden name Edwards or Woolliscroft in Liverpool, West Derby, Toxteth Park, Birkenhead or Wirral, and nothing under Mathilda, Tilly or Tillie, or as a 1894 late Matilda Smith, or as Edwards Mathilda. Eva Ellen Smith, 1893 D, West Derby, 8B/331, MMN Edwards, is the only 1893 Smith × Edwards row in that pass and is too late for a 26 January birth unless very late; not accepted. This supports registration under another surname, birth elsewhere, or no registration. Parentage stays **PENDING**. Phonetic variants and a nationwide (district-blank) search have not been run. Richard is now searching the 1901 and 1911 censuses under any surname. RQ-033 remains open for other free routes; this sweep should not be repeated.
+
