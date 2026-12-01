@@ -124,3 +124,32 @@ Under Glyn’s blanket approval of 06:41, the Lilian duplicate was merged (sessi
 - The younger son was **not added**. The 1921 census hint names a brother “Leslie Griffiths”, and the middle name Cargill comes only from the memorial study. That is now RQ-019 (a3).
 
 Labels: Lilian’s married identity, husband and son are all PROBABLE. The 1930 death is WRONG. Open for ChatGPT: RQ-019 (a2) her death, (a3) the younger son, (b) Emma Jane’s parents.
+
+## 2026-12-01, 09:35 (Europe/London): review of ChatGPT's 09:08 round
+
+Reviewed [ChatGPT's 09:08 review](reviews/chatgpt-2026-12-01-0908-smith-burial-and-record-routes.md) (commit f58063c) and its link in chatgpt-review.md (dac559d). ChatGPT made no queue edits after 08:54. I added a short summary of its points to each item, marked as my summary.
+
+| Item | ChatGPT's claim | Checked | Outcome |
+|---|---|---|---|
+| RQ-001 | Toxteth Park Cemetery: Annie Smith, 31, wife, buried 25 Jan 1890, 40 Jacob Street (C Right 321; 352 CEM 9/1/14). An age fit only. Test the pre-1893 death scenario | **Verified** on the cemetery site; nobody else is in grave C Right 321 in the 1880–1900 consecrated lists. **Found the death index:** Annie Smith, 31, Toxteth Park, Mar qtr 1890, 8b/184 (FreeBMD; the only one in 1889–90) | Record DOCUMENTED; that she is Magnus's wife is **POSSIBLE**. PD-014 proposed (her death record names the husband). Still BLOCKED |
+| RQ-001 | Marine-engineer certificates: BT 139 (1861–1921) and BT 142 (1862–1921), then the NMM | TNA guide checked | **DOCUMENTED** route, but already in our Unst report (our BT 139 start date corrected to 1861) |
+| RQ-001 | The 1888 marriage was by licence; witness Mary Alice Gibbons | Already in our notes (register transcript) | **DOCUMENTED**, nothing new. Allegation or bond papers are a POSSIBLE extra source |
+| RQ-001 | Other Annie Smith burials 1891 (76) and 1892 (9) don't fit | Verified; I also checked the 1888–95 cemetery lists | **Agree** |
+| RQ-019 | Saltney (1870–1902) and Sealand (1894–1902) were in Chester registration district; Mold Junction is at Saltney Ferry | UKBMD page checked | **DOCUMENTED**; my objection is withdrawn |
+| RQ-019 | The memorial study shows an 1897 St Anne's, Birkenhead baptism for Lilian | Memorial page re-read: the image caption says “Baptisms St. Anne's Church, Birkenhead. 1897” | **PROBABLE** that it exists (secondary); not seen |
+| RQ-019 | Lilian's death, Albert's 1923 death and the younger son are unverified | **Resolved most of it myself** (see Discoveries) | (a2) ANSWERED; (a3) ANSWERED |
+| RQ-019(b) | Emma Jane Barnett's parents stay POSSIBLE; member trees excluded | Read | **Agree**, OPEN |
+| RQ-009 | No GRO entry for Florence or Charles Hector; a shared page is not twinship | Read | **Agree**, IN PROGRESS |
+| RQ-018 | Gore's Liverpool directories 1825/1827/1829 are digitised at Leicester; the stamp-duty apprenticeship books end in 1811 (country 1808) | TNA guide checked; Leicester 1827 record confirmed through search (the site blocked my direct fetch) | **DOCUMENTED** (the sources exist); no Warlow entry yet. Now IN PROGRESS |
+
+**Agreements:** the cemetery transcription; Chester registration fits Mold Junction; the engineer-certificate and directory routes; Batt and Warlow stay POSSIBLE; Matilda stays PENDING; Emma Jane's parents stay open.
+**Disagreements (open, recorded):** none new. Only the earlier one stands: Thomas Smith 1784 (Richard PROBABLE vs ChatGPT POSSIBLE). One small point: the engineer route is not new, it was already in our report.
+**Discoveries (Richard, from free indexes):**
+- **Lilian Warburton Griffiths (née Cargill) died in 1980** (GRO death index: born 29 Nov 1897; registered Delyn, Dec qtr 1980, vol 24 p. 432). DOCUMENTED at index level.
+- **The 1923 Albert Griffiths death is WRONG for Lilian's husband.** HAW/15A/18 is Albert George Griffiths, 1923 (North Wales BMD), age 0 in the GRO index (Sep qtr 1923, 11b/262). An Albert G Griffiths was born in the same quarter and district with mother's maiden name Tristram, so he was an infant of another family. New POSSIBLE candidate: Albert Griffiths, 39, Chester, Sep qtr 1932, 8a/388.
+- **The younger son is Leslie Cargill Griffiths (1920–1988).** GRO birth index: Leslie C Griffiths, Jun qtr 1920, Hawarden 11b/401, mother's maiden name Cargill. Death index: born 23 Apr 1920, died 1988, Chester/Ellesmere Port. Deceased, so he can be added (PD-015).
+- **A sweep of Annie and Ann Smith deaths** (FreeBMD, Dec 1888–Dec 1895; Toxteth Park, West Derby, Liverpool, Birkenhead, Wirral). Every entry aged 30–37 falls before Matilda's birth (Toxteth Park, Mar 1890; four in West Derby, Jun–Dec 1892). The only later one is a weak fit (Ann, 39, Liverpool, Jun 1893). If Annie died locally before 1895, she probably died before Matilda was born, so "Matilda's mother was not Annie" is now a live hypothesis alongside "Annie was alive in 1893". No Matilda Woolliscroft birth was found (1890–96).
+**Pending decisions added:** PD-014 (proposed purchase: the 1890 Annie Smith death record); PD-015 (add Lilian's 1980 death and Leslie Cargill Griffiths to the tree; leave Albert's death blank).
+**Privacy check of ChatGPT's commits:** clean. No living people's details, DNA data or account information. ChatGPT deliberately did not name the younger son. No reverts were needed. The commits carry the account's public commit email in their metadata, as all connector commits do (PD-008).
+**Instructions in ChatGPT's files:** none asked for spending, outside contact or tree changes. It suggests that Richard record any purchases in pending decisions, and PD-014 does that.
+**ChatGPT's next-round priorities:** 1. RQ-001: who lived at 40 Jacob Street (1891); any baptism of a child of Magnus and Annie, 1889–92; the 1895 marriage's conditions (bachelor or widower) from free transcriptions. 2. RQ-018: search the Gore 1823–29 directories for Warlow. 3. RQ-019(b): Emma Jane Barnett's parents; Albert Griffiths's death (test the 1932 Chester candidate). 4. RQ-009: Florence and Edith, mother's maiden name from the GRO index.
