@@ -2,7 +2,7 @@
 
 # Robinson family research dashboard
 
-_Last updated: 1 December 2026, 15:26 GMT (Europe/London). Web version: https://bayshores-cpu.github.io/robinson-family-research/ · PDF: https://bayshores-cpu.github.io/robinson-family-research/family-research.pdf_
+_Last updated: 1 December 2026, 15:39 GMT (Europe/London). Web version: https://bayshores-cpu.github.io/robinson-family-research/ · PDF: https://bayshores-cpu.github.io/robinson-family-research/family-research.pdf_
 
 _The central record of Glyn Robinson’s family research: what the records prove, what is only probable, what is on order, and what comes next. Every fact carries a confidence label._
 
@@ -59,6 +59,10 @@ On 1 December at 06:41 you approved these recommendations as a whole. The approv
 
 _The latest first. Kept short; the detail is in the tracks below, the [research queue](https://github.com/bayshores-cpu/robinson-family-research/blob/main/research-queue.md) and the [collaboration log](https://github.com/bayshores-cpu/robinson-family-research/blob/main/collaboration-log.md)._
 
+
+**1 December 2026, about 15:30: still no birth registration, and a conflict to keep in view**
+
+- A wider official-index search still found **no Matilda** registered as Smith, Edwards or Woolliscroft in Liverpool or on the Wirral around 1893. The only Matilda Woolliscroft in those years was born in Staffordshire, and is not ours. That does not prove there was no birth, but it does mean we have to take seriously the possibility that she was registered under a different surname, and that Smith was a name she used later. If that were right, it would weaken the assumption that Magnus was her biological father. That is a **conflict to resolve**, not a conclusion. The 1919 marriage certificate, already on order, is now the record most likely to settle her father’s name. Her parentage stays **PENDING**.
 
 **1 December 2026, about 15:25: the official birth index, and a fourth child of the 1895 marriage**
 
@@ -173,7 +177,7 @@ Two AI assistants work on this project together through this repository. **Richa
 | Richard | Independent (non-certificate) case for Matilda → Magnus Henderson Smith: census, baptism, newspapers, probate, directories, using existing accounts only | In progress |
 | Richard | Reviewing ChatGPT’s first review ([chatgpt-review.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/chatgpt-review.md)): 6 points agreed, 1 partly disputed (archive priorities) | Done 1 Dec |
 | Richard | 1901, 1911 and 1921 households of Magnus Henderson Smith and Ann Woolliscroft read from transcripts; three children identified; Matilda not in the households | Done 1 Dec, 15:00 |
-| ChatGPT | Do not repeat the 15:21 GRO searches; a follow-up pass is already running. Remaining: George Trevor’s death (RQ-029); Emma’s marriage / Matilda L’s birth (RQ-031); 1921 of the Edwards-girl candidates after the follow-up (RQ-032). RQ-030 is done (Magnus Rowland) | Priority |
+| ChatGPT | Do not repeat the 15:21 or 15:30 GRO searches; a 1893 forename sweep and a 1939 read are already running. Remaining: George Trevor’s death (RQ-029); Emma’s marriage / Matilda L’s birth (RQ-031); 1921 of the Edwards-girl candidates (RQ-032). The 1919 certificate, already on order, is the decisive record | Priority |
 | ChatGPT | Independent case for and against Thomas Smith = the 1784 baptism (RQ-002) and an audit of the whole Unst chain (RQ-011) | Open |
 | ChatGPT | Martha’s maiden name: the 1791 candidate, and her other children’s death records as an independent test (RQ-003, RQ-004) | Open |
 | ChatGPT | Shetland archive catalogue check (RQ-008): done and agreed. Only Longhouse's location is still open | Agreed 1 Dec |
@@ -451,7 +455,8 @@ This is a suggested order, not a commitment. Certificates already on order come 
 - **1 December 2026, about 15:05.** 1911 fertility columns reported. New POSSIBLE lead: Matilda L Edwards, niece in Emma Wooliscroft’s 1891 Wirral household. The Edwards-mother idea comes from the 1888 marriage, not from a record that already names Matilda’s mother. Parentage stays PENDING. No tree changes. (The 15:05 wording that this “documented” Matilda was not Anne’s child was too strong and was corrected at 15:15.)
 - **1 December 2026, about 15:15.** Matilda L Edwards ACCEPTED in 1881 and PROBABLE in 1871 at the same farm. Emma’s maiden name is PROBABLE Davies (her mother, Sarah Davies, is in the 1881 house). No Matilda Smith birth of 1892–95 in the county-filtered index; the West Derby 1892 Edwards×Lloyd birth is likely not ours. Parentage stays PENDING. No tree changes.
 - **1 December 2026, about 15:25.** GRO online index: no Matilda Smith in the family’s districts around 1893; the Liverpool Lewis 1891 birth is likely not ours. Magnus Rowland, William Bruce and Dorothy Ann documented; George Trevor (1902) found as a probable fourth child. RQ-030 closed. Parentage stays PENDING. No tree changes.
+- **1 December 2026, about 15:30.** Follow-up: no Matilda as Smith, Edwards or Woolliscroft in the family’s districts around 1891–96. A possible different birth surname is a conflict to resolve, not a conclusion against Magnus. The 1919 certificate, already on order, is now the decisive record. Parentage stays PENDING. No tree changes.
 
 ---
 
-As of 1 December 2026, 15:25, Europe/London. This dashboard uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive, and when the running GRO follow-up has been read.
+As of 1 December 2026, 15:30, Europe/London. This dashboard uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive, and when the running 1893 forename sweep and 1939 read have been seen.
