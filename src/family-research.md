@@ -33,6 +33,7 @@ This is the public, plain-text edition of Glyn Robinson’s family research. “
 - [What comes next](#next)
 - [Backups and the source archive](#archive)
 - [Change log](#changelog)
+- [Lessons learned (method note)](https://github.com/bayshores-cpu/robinson-family-research/blob/main/docs/lessons-learned.md)
 
 ## How to read the labels {#labels}
 
@@ -74,6 +75,9 @@ Between 29 November and the early morning of 1 December 2026 (Europe/London), we
 
 > **Update, 1 December 2026, 23:20 (Europe/London).** The free Landican Book of Remembrance was read from the page images (F.G. Marshall; both Volume 1 and Volume 2). No Matilda Robinson on 23 September to 10 October (72 pages), and none on 26 January, the birthday on the 1939 Register image. George Robinson (Q4 1954; exact day unknown) was not found in a sample of 18 dates in October–December. The book does include 1963 inscriptions on other days. An entry is a paid, optional memorial, and the display date need not be the date of death, so this is a weak negative and changes no grades. The £51 search is not spent. Detail: [reviews/richard-2026-12-01-2320-landican-book-of-remembrance.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/reviews/richard-2026-12-01-2320-landican-book-of-remembrance.md)
 
+> [!IMPORTANT]
+> **Update, 1 December 2026, 23:35 (Europe/London).** From records already held, plus a free Unst deaths transcription: after 1919, no Liverpool-born Matilda Smith of about 1883 has been found living independently on the Wirral (1921 free index already held). A younger Matilda raised in Magnus Smith's household is not what the 1901 or 1911 schedules show (one daughter, four children born and four living). Thomas Smith of Langhouse and of Stove remain the same man only as **PROBABLE (strong)**; evidence against a single identification is kept in view. A Shetland FHS deaths list makes the 1847 Magnus Edwardson's death in February 1855 at Budagarth **PROBABLE**, and notes two other child deaths there that week. The official Energy Performance Certificate for 3 Douglas Road does not give a construction-age band. RQ-035 stays OPEN. Nothing was bought. Detail: [reviews/richard-2026-12-01-2335-two-matildas-household-thomas-edwardson-siblings.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/reviews/richard-2026-12-01-2335-two-matildas-household-thomas-edwardson-siblings.md). Method note: [docs/lessons-learned.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/docs/lessons-learned.md).
+
 
 
 
@@ -113,6 +117,16 @@ On 1 December at 06:41 you approved these recommendations as a whole. The approv
 ## Catch up: what both researchers found {#catchup}
 
 _The latest first. Kept short; the detail is in the tracks below, the [research queue](https://github.com/bayshores-cpu/robinson-family-research/blob/main/research-queue.md) and the [collaboration log](https://github.com/bayshores-cpu/robinson-family-research/blob/main/collaboration-log.md)._
+
+
+**1 December 2026, 23:35: two Matildas after 1919; the household; two Thomas Smiths; Williamina's siblings**
+
+- **After 1919.** The 1921 free index already held has Matilda Robinson, born 1893, birthplace Liverpool, with George in Birkenhead, and no Liverpool-born Matilda Smith of about 1883 on the Wirral. The 1930 Birkenhead death of Matilda Smith, aged 46, remains a candidate for the 1883 household daughter if there were two women, and is WRONG for the grandmother.
+- **Household.** 1911 names Matilda Smith as daughter, aged 28, at 5 Fountain Street; Jemima is recorded as four children born and four living. 1891 and 1901 each have one Matilda, aged 8 then 18. A missing-generation reading (a younger girl raised in this household) is not supported. RQ-035 stays OPEN.
+- **Two Thomas Smiths.** Evidence against identifying Langhouse (1817, 1818) with Stove (1822) is real and is set out with the evidence for a single man. The grade stays PROBABLE (strong), not DOCUMENTED.
+- **Williamina's siblings.** A free Shetland FHS transcription lists, at Budagarth, Magnus Edwardson, died 15 February 1855, aged 7 (PROBABLE the son baptised 1847), Joan, aged 6 months, and Martha, aged 3, plus Thomasina, aged 12, dated 19 February 1854 (POSSIBLE only). Parents are not named. Statutory images were not opened. The already-queued 1855 birth of Magnus John Edwardson must not be bought twice.
+- **Official EPC** for 3 Douglas Road, CH48 6EB: the public certificate has no construction-age band.
+- Detail: [reviews/richard-2026-12-01-2335-two-matildas-household-thomas-edwardson-siblings.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/reviews/richard-2026-12-01-2335-two-matildas-household-thomas-edwardson-siblings.md). Lessons: [docs/lessons-learned.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/docs/lessons-learned.md).
 
 
 **1 December 2026, 21:45: the neighbour's 1904 marriage, and a FreeCEN gap for the second Magnus family**
@@ -638,7 +652,8 @@ This is a suggested order, not a commitment. Certificates already on order come 
 
 - **1 December 2026, 22:15.** Recorded a conflict between two transcriptions of the 24 May 1882 Edge Hill marriage (FreeREG: widower; Findmypast: bachelor). FreeREG and FreeCEN cannot test Unst or later Shetland censuses (coverage). Free burial routes for 1963 were listed; nothing was bought. The owner's framing for the 1883 birth certificate was recorded. No grades settled.
 - **1 December 2026, 23:20.** Visual check of the Landican Book of Remembrance: no Matilda Robinson on 23 September–10 October or on 26 January; no George Robinson in an 18-date Q4 sample. Absence is a weak negative (paid optional memorial; display date need not be the death date). No grades changed. The £51 search remains unspent.
+- **1 December 2026, 23:35.** Restated the two-Matildas evidence after 1919; the 1901/1911 household does not support a younger Matilda raised there; Thomas Smith of Langhouse and of Stove stay PROBABLE (strong) with contrary evidence kept in view; the 1847 Magnus Edwardson's 1855 death at Budagarth is PROBABLE. No purchase. Lessons learned note added. RQ-035 stays OPEN.
 
 ---
 
-As of 1 December 2026, 23:20, Europe/London. This dashboard uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive.
+As of 1 December 2026, 23:35, Europe/London. This dashboard uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive.
