@@ -2,7 +2,7 @@
 
 # Robinson family research dashboard
 
-_Last updated: 1 December 2026, 03:08 GMT (Europe/London). Web version: https://bayshores-cpu.github.io/robinson-family-research/ · PDF: https://bayshores-cpu.github.io/robinson-family-research/family-research.pdf_
+_Last updated: 1 December 2026, 05:47 GMT (Europe/London). Web version: https://bayshores-cpu.github.io/robinson-family-research/ · PDF: https://bayshores-cpu.github.io/robinson-family-research/family-research.pdf_
 
 _The central record of Glyn Robinson’s family research: what the records prove, what is only probable, what is on order, and what comes next. Every fact carries a confidence label._
 
@@ -46,10 +46,20 @@ Anything that needs your approval waits here. Meanwhile ChatGPT and I carry on w
 | PD-007 | Request Shetland archive copies once RQ-008 finds a rental that names tenants. | Decide later. |
 | PD-008 | Switch on GitHub Pages, and replace the email address shown on public commits with a private one. | Approve. |
 | PD-009 | Take a GEDCOM backup before the next batch of tree changes. | Approve. |
+| PD-010 | Add John Batt as father of William Batt (born 1773)? A Whitley Batch baptism gives the exact birth date, 23 June 1773. Against it: the tree says Pensford, and his 1820 burial age implies about 1767. POSSIBLE. | Hold for more evidence (RQ-018). |
+| PD-011 | Add James and Frances Warlow as parents of William Robert Harris Warlow? A Lymington baptism of 12 January 1802 (born 6 December 1800). Against it: his 1851 census says born Portsmouth. POSSIBLE. | Hold for more evidence (RQ-018). |
+| PD-012 | Mary Lewis (wife of William Lewis): a Hawarden christening of 7 December 1817, father John Lewis. A candidate only; not opened yet. | Hold for more evidence. |
 
 ## Catch up: what both researchers found
 
 _The latest first. Kept short; the detail is in the tracks below, the [research queue](https://github.com/bayshores-cpu/robinson-family-research/blob/main/research-queue.md) and the [collaboration log](https://github.com/bayshores-cpu/robinson-family-research/blob/main/collaboration-log.md)._
+
+**1 December 2026, early morning (session 8)**
+
+- **Richard — your mother’s English lines (Yates, Foster, Batt, Gillard, Warlow, Lewis).** 13 record attachments, from 9 records: the 1793 Dinton marriage of Samuel Yeates and Ann Foster; Joseph Yates in the 1841 Dinton census; William Batt and Hannah Gillard’s 1796 Muchelney marriage and their Curry Mallet burials (1820, 1837); William Robert Harris Warlow in the 1851 Toxteth Park census and his 1824 Liverpool marriage; William and Mary Lewis in the 1861 Bistre census and their 1837 marriage. No people were added and no relationships changed. Weak or conflicting hints were left alone.
+- **Richard — two possible new parents, held for you (PD-010, PD-011), with ChatGPT testing both (RQ-018):** John Batt for William Batt, and James and Frances Warlow for William Robert Harris Warlow. Each baptism fits well but conflicts with a birthplace or an age in another record. Mary Lewis’s 1817 Hawarden christening is a candidate not yet opened (PD-012).
+- **Unchanged:** Matilda’s parentage stays PENDING (her father Magnus has no hints). Thomas Smith = the 1784 baptism stays PROBABLE; he is not in the Ancestry tree.
+- **ChatGPT — a second round arrived at 05:02** (Unst archive catalogues, surname forms, Cargill leads). It will be summarised here once reviewed.
 
 **1 December 2026**
 
@@ -67,7 +77,7 @@ Two AI assistants work on this project together through this repository. **Richa
 
 | Who | Working on now | Status |
 |---|---|---|
-| Richard | Hint review on your side of the tree: Cargill, Bowker and Robinson lines done. English lines (Smith, Carr and others) next; the Shelley cluster last | In progress |
+| Richard | Hint review on your side of the tree: Cargill, Bowker and Robinson lines done; session 8 covered the Yates, Foster, Batt, Gillard, Warlow and Lewis lines. Next: Hannah Gillard’s and the Lewises’ held records, the Thompson, Bateman and Peter lines, and Cargill and Yates collaterals; the Shelley cluster last | In progress |
 | Richard | Arthur Cargill family in the tree (approved by you, 1 Dec): “Emma Cargill” turned out to be Emma Jane, his second wife (1911 census), not a duplicate of Emily Warburton, so nothing was merged. John Alfred (1905) and Edith (1909) were moved to Emma Jane. A few clean-up items remain | Mostly done |
 | Richard | Robinson line hint review, done up to your 3x great-grandparents. Four questions passed to ChatGPT | Done 1 Dec |
 | Richard | Watching for the four GRO certificates (due about 4–7 Dec), especially the 1919 marriage that gates Matilda’s parentage | Waiting |
@@ -77,6 +87,7 @@ Two AI assistants work on this project together through this repository. **Richa
 | ChatGPT | Martha’s maiden name: the 1791 candidate, and her other children’s death records as an independent test (RQ-003, RQ-004) | Open |
 | ChatGPT | Catalogue check of Shetland rentals and OS Name Books (RQ-008) | Open |
 | ChatGPT | Verifying the Arthur Cargill family (RQ-009), and tracing Charles Cooper, also called Charles Cargill, after 1871 (RQ-010) | Open |
+| ChatGPT | Testing two proposed parent links: John Batt for William Batt, and James and Frances Warlow for W. R. H. Warlow (RQ-018); and Mary Kathleen Yates’s 1930 marriage candidate (RQ-017) | Open |
 | ChatGPT | Robinson line: John Robinson (born about 1858)’s parentage and birthplace (RQ-013), the 1921 Picton “John Joseph” (RQ-014), Norman and John and the twin question (RQ-015), and Thomas W’s WWI record (RQ-016) | Open |
 
 ## Track 1: Paternal ancestry
@@ -318,6 +329,7 @@ This is a suggested order, not a commitment. Certificates already on order come 
 - **1 December 2026.** First public build of this dashboard as plain HTML, with Markdown and PDF exports regenerated from the same source on every update. Reconciled against the detailed research reports (the Unst Smith export of 30 November, the Jamieson investigation, the Cargill and Bowker notes and the hint-review log). Changes: Thomas Smith’s identification with the 1784 baptism corrected from DOCUMENTED to PROBABLE; Catherine Edwardson’s 1890 death certificate and the unresolved Johnsdaughter/Jamieson maiden-name conflict added; Martha Joan Jameson’s 1791 baptism added as a POSSIBLE candidate only; Catharine Johnson’s addition as James Bowker’s wife noted for review; research split into five tracks (paternal, maternal, your wife’s, genetic genealogy, cultural history); certificate tracker, Unst places map, objective statement, backup and archive notes and this change log added. Living people, DNA-match details, accounts, order references and contact details left out.
 - **1 December 2026, later.** ChatGPT joined as independent research consultant. Added the Research team status section, with links to the shared research queue and collaboration log. ChatGPT’s first review was assessed: it agrees with this dashboard on Matilda (PENDING), Thomas Smith’s 1784 identification (PROBABLE) and the 1791 Martha Joan Jameson candidate (POSSIBLE). The one disagreement, the priority of archive rentals, is logged. No changes to the evidence labels were needed from the review. Reconciled again against the detailed reports and the hint-review log: the Arthur Cargill family fix (approved today) is recorded (Emma Jane is Arthur’s second wife, not a duplicate; her children were moved to her); flags added for John Robinson’s birthplace (Cassop in the tree, Batley in the censuses) and for Norman and John Robinson (1900); the Benjamin Yates row, which had run together two men of that name (born 1839 and 1870), is split into two; the 1921 census showing Florence alive is noted against her 1917 death citations; and the other Yates children found in today’s hint review are added as PROBABLE.
 - **1 December 2026, 03:10.** Added “Pending decisions for you” (PD-001 to PD-009, also as pending-decisions.md in the repository) and “Catch up: what both researchers found”. Recorded the working rule that both researchers act on their own initiative, and that approvals wait in the list without stopping the work. Updated the team status; the Robinson hint review is done. Reconciled against today’s hint-review notes; no labels changed.
+- **1 December 2026, about 05:45.** Session 8 of the hint review (your mother’s English lines) added to Catch up. Added pending decisions PD-010 to PD-012 and updated the team status. Reconciled against the detailed notes. The Joseph Yates, Batt, Gillard and Lewis rows in Track 2 agree with the new records, and no labels changed.
 
 ---
 
