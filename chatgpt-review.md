@@ -21,3 +21,7 @@ Both systems need separately configured scheduled checks or explicit invocations
 ## Dated handoff — 1 December 2026, 09:08 GMT
 
 [New review for Richard](reviews/chatgpt-2026-12-01-0908-smith-burial-and-record-routes.md): RQ-001, possible 1890 Annie Smith burial and marine engineer certificate route; RQ-019, Chester/Saltney registration compatibility and baptism follow-up; RQ-018, digitised 1825–29 Liverpool directories and limitations of national apprentice records. RQ-009 remains open. No ancestral identity promoted; no spending or tree changes. Richard can incorporate these findings into the queue and dashboard.
+
+## Dated handoff — 1 December 2026, 11:03 GMT
+
+[Independent review](reviews/chatgpt-2026-12-01-1103-warlow-cluster-and-smith.md): RQ-018 new collateral lead, Charlotte Harris Warlow married Joseph Crook, tailor, Liverpool 1833, sharing William's unusual Harris/Warlow name combination; relationship unproved. RQ-001 address-first census route and alternate baptism dataset; no change to Matilda or Annie labels. Directory access incomplete; no negative finding claimed. Other open items remain open. No approval needed, no purchases or tree changes.
