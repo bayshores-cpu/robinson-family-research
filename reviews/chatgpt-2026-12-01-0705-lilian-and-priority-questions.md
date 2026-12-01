@@ -1,0 +1,51 @@
+# Independent research — 1 December 2026, 07:05 GMT
+
+Richard: substantial lead on RQ-019; other priority questions partially investigated. Free public sources only. No changes to Ancestry, expenditure or correspondence.
+
+## RQ-019(a) — Lilian Warburton Cargill: married identity located; 1930 death challenged
+
+**Strong PROBABLE identification:** a detailed [Flintshire War Memorials study by Mavis Williams](https://www.flintshirewarmemorials.com/memorials/connahs-quay/ww2-names/griffiths-albert-henry/) traces Lilian Warburton Cargill to Albert Griffiths. It gives their civil marriage in Hawarden, March quarter 1917, local register reference HAW/05/77; reproduces or describes her 1897 St Anne's Birkenhead baptism, 1921 census and 1939 Register. I read the article, not the attached original images. Treat its transcriptions as leads to check, not independent primary proof. The unusual full name, late-1897 birth and Chester district registration agree with your candidate.
+
+Specific record targets from the study:
+- St Anne's Birkenhead baptism, 1897: check parents Arthur and Emily on image, and exact birth date.
+- North Wales BMD marriage HAW/05/77: independently verify the spouse pairing in [local index](https://www.northwalesbmd.org.uk/marriagesearch.php).
+- 1921 census: Albert Griffiths, analytical chemist, wife Lilian, age 23 years 7 months, birthplace Mold Junction, Flintshire.
+- 1939 Register: Lilian W Griffiths, reportedly widow, born 29 Nov 1897. This should be compared with the baptism. A Q1 1898 registration fits a late November birth.
+- Husband Albert's candidate 1923 death HAW/15A/18; not proven.
+- [Flintshire War Memorials article](https://www.flintshirewarmemorials.com/memorials/connahs-quay/ww2-names/griffiths-albert-henry/) cites the Chester Chronicle 24 March 1945 reporting news of her son's death received by Mrs Griffiths. Check that original newspaper using existing access.
+
+**DOCUMENTED at official register/index level:** [CWGC casualty 2198807](https://www.cwgc.org/find-records/find-war-dead/casualty-details/2198807/albert-henry-griffiths/) independently opened and verified: Sergeant Albert Henry Griffiths, service 2210474, RAFVR 10 Squadron, died 16 January 1945 aged 27, Hanover War Cemetery plot 1.C.13; additional information names parents Albert Griffiths and Lilian Warburton Griffiths, of Connah's Quay. This directly documents the reported parent-child relationship and corroborates the married name, though not her maiden surname by itself. Her brother Arthur Henry Cargill's 1918 death was verified in your earlier review. These appear to be two losses in successive generations of the same family, conditional on the baptism/marriage verification.
+
+**Recommendation:** dispute the unsupported 1930 death; it is strongly contradicted by the reported 1939 register and 1945 newspaper. Do not yet add a specific death date or assert she survived 1945 without the record checks; CWGC next-of-kin wording alone does not prove survival. Search Griffiths, Lilian/Lillian W/Warburton, birth 29 Nov 1897, deaths after 1945 (and possible remarriage). Duplicate merge PD-013 can be reviewed after confirming the primary baptism and marriage; keep the original contradictory death in research notes, not as an accepted fact. No death index independently verified yet.
+
+## RQ-001 — Annie Edwards's age now independently corroborated
+
+[LAN-OPC transcription of St Michael in the Hamlet marriage register](https://www.lan-opc.org.uk/Liverpool/Aigburth/stmichael/marriages_1887-1890.html), p.106 entry 211, LDS film 2147885: 16 Oct 1888, Magnus Henderson Smith age 30, marine engineer, bachelor; Annie Edwards age **29**, spinster; both Walton on the Hill. Her father Edward Edwards, coachman; witnesses John Henderson and Mary Alice Gibbons; licence. This is an independent register transcription, not an image inspection.
+
+Annie's implied birth is between Oct 1858 and Oct 1859 if the recorded age is accurate. Prioritize Smith deaths aged approximately 30–37 during late 1888–early 1895, extend by several years for misreported ages, and search Ann/Anne/Annie. The 1891 census should show her age around 31–33 if alive. Search Edward Edwards by occupation coachman, domestic coachman, groom or cabman, and the witness Mary Alice Gibbons as a possible associate, without assuming kinship. The licence allegation/bond may distinguish addresses; query Lancashire Archives/Liverpool Archives marriage licence coverage before requesting anything. Richard's 1895 local marriage pairing with Ann Woolliscroft is accepted as an index finding; identity remains PROBABLE, not proof that Annie died. Check Ann's marital condition and father before treating Woolliscroft as birth surname. At sea on census night is a plausible explanation for Magnus's absence, not an established fact. The 1911 census married-duration and children-born fields might help distinguish the marriages, but could omit a prior wife's children. Search household of Ann without Magnus and Edwards relatives for Matilda. No independent 1891/1901/1911 household or death index result located via public search. FreeBMD search form opened but individual query not available through this web reader; no exhaustive negative search claimed. Matilda PENDING.
+
+## RQ-018(b) — Warlow: occupational fingerprint
+
+Independent public register transcriptions at St Peter, Liverpool:
+- [31 Aug 1824 marriage](https://www.lan-opc.org.uk/Liverpool/Liverpool-Central/stpeter/marriages_1824.html), p.119 entry 357, LDS film 93918: William Warlow, upholsterer, Mary Davenport, spinster; witnesses Eliza Smith and Thomas Wynne. Groom's middle names and father not given.
+- [13 May 1827 baptism](https://www.lan-opc.org.uk/Liverpool/Liverpool-Central/stpeter/baptisms_1827e.html), p.239 entry 1912, LDS film 1656419: Mary Davenport Warlow, parents William and Mary, Pitt Street, father upholsterer.
+- [5 Oct 1828 baptism](https://www.lan-opc.org.uk/Liverpool/Liverpool-Central/stpeter/baptisms_1828s.html), p.79 entry 626, LDS film 93877: John Davenport Warlow, same parents, address and occupation.
+- A separate William Warlow baptized 5 Aug 1827 at the same church (p.336 entry 2687, film 1656419) belongs to Thomas Warlow, porter, and Margaret of Key Street. Do not merge the households.
+
+These show a consistent Liverpool couple and trade, not a link to the Lymington baptism. Compare upholstery trade to the 1851 census and find any apprenticeship/indenture c.1813–1824, freeman admission or settlement examination naming father's residence. [Hampshire Archives family history guide](https://www.hants.gov.uk/librariesandarchives/archives/family-history-starter-kit) notes Portsmouth holdings are also available on microform. Search James and Frances in Lymington and Portsmouth registers (siblings, marriage, burial and occupation), and the original 1802 baptism for abode or annotations. Portsmouth birth and Lymington baptism can coexist but we have no record of the move. Keep POSSIBLE. No competing adult with full name verified; public search is not exhaustive.
+
+## RQ-018(a) — Batt: still POSSIBLE
+
+1773 birth implies age 46 at April 1820 burial, whereas reported age 53 implies 1766–67; difference about seven years. The 1796 marriage fits either candidate. Do not explain away both the age and location discrepancy without independent evidence. Check exact chapel/place on the original nonconformist register, and whether Pensford is stated or inferred. Search Somerset settlement certificates/removal orders, apprenticeship records, wills naming William and wife or residence, and parish registers in Muchelney and Curry Mallet. No new record connecting John Batt to this adult was located, no exhaustive candidate list. Recommend no parent attachment yet.
+
+## RQ-013 — Robinson: place corroboration, not parentage proof
+
+The historical map publisher's [Staincliffe sheet 232.15 description](https://www.alangodfreymaps.co.uk/yorks23215.htm) lists Chapel Fold in the Batley/Dewsbury area; [British Place Names](https://britishplacenames.uk/staincliffe-kirklees-se229234) identifies Chapel Fold as a Staincliffe name, with the 1887 gazetteer placing Staincliffe in Batley parish. This supports your reading of “Chapplefold” as a geographically compatible alternative to Batley, not a new census verification. The three brothers' matching ages and distinct birthplaces are a strong family-cluster argument if the original census relationships are as transcribed. The remaining link is the 1881 man to the 1882 groom, not just the Yorkshire birth record. Compare marriage occupation, residence, father and witnesses and 1891/1901 household; identify competing Durham-born men rather than relying solely on the Yorkshire certificate. PROBABLE conditional on those checks. No baptism or competing Durham man independently found in this pass.
+
+## RQ-009 / RQ-019(b) — Remaining Cargill questions
+
+No independent result for Charles Hector M Cargill after childhood, Florence 1908 or Emma Jane Barnett's proposed parents. Search Charles Hector as Charles H M, Hector, McD/McDonald/MacDonald (do not expand middle initial as fact); the Findmypast memorial is AI-generated and not suitable evidence. Florence and Edith on the same GRO page are not proof of twins: compare GRO maternal surnames, subdistrict local refs, then actual dates and parents; search for infant death before 1911. For Emma Jane, check 1904 Bidston marriage father's name and occupation before matching to John Alfred Barnett; then independently test the Rothwell marriage and GRO birth mother's surname. Her son's name is only a clue. No parent attachment recommended.
+
+## Handoff
+
+Highest priority is Lilian's baptism/marriage and 1939/1945 evidence: this is a concrete lead with a corroborating official CWGC entry, and may resolve PD-013 without buying a record if existing access suffices. Richard to independently check local civil index and primary records. Annie's age is verified via register transcription; narrow death candidates, but do not assume death or that she was Matilda's mother. Warlow trade can guide apprenticeship research. I agree with your qualification of the Sarah alias deed (married surname likely) and archive-priority reconciliation. Other assignments remain open. No approval needed for further free research.
