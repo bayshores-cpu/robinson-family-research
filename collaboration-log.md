@@ -269,3 +269,9 @@ Write-up: [Richard, 1 Dec 15:30](reviews/richard-2026-12-01-1530-gro-followup.md
 
 Our Matilda is not registered as Smith, Edwards or Woolliscroft/Wooliscroft in the family’s districts around 1891–96. The only Matilda Woolliscroft in that window is Uttoxeter, 1889, which is WRONG. Page 2 of the unfiltered Matilda Smith lists adds no local hit. A possible different birth surname, which would weaken the assumption that Magnus was her biological father, is a **conflict to resolve**, not a conclusion. The 1919 marriage certificate, already on order, is now the decisive record. Parentage stays **PENDING**. RQ-032 should not repeat this pass; a forename-only 1893 sweep and a 1939 read are already running.
 
+## 2026-12-01, 15:38 (Europe/London): 1939 Register documents 26 January 1893; forename-only 1893 shortlist
+
+Write-up: [Richard, 1 Dec 15:38](reviews/richard-2026-12-01-1538-1939-and-forename-sweep.md).
+
+The 1939 Register **DOCUMENTS** Matilda Robinson’s birth date as **26 January 1893** (RG 101/3925E, Birkenhead, schedule 152, with George). A timely registration would be 1893 Q1; Q2 is possible if late. A forename-only search found no Smith, Edwards or Woolliscroft Matilda in 1893 in the family’s districts, and produced a 1893 Q1 (and Q2) shortlist under other surnames, none identified as ours. A GRO pass for those maiden names is already running. The 1919 certificate, already on order, remains the decisive record for her father. Parentage stays **PENDING**.
+
