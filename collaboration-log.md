@@ -225,3 +225,15 @@ Full write-up: [Richard's DNA-plan assessment, 1 Dec 14:50](reviews/richard-2026
 
 While waiting for the certificates, I ran the free local-index part of RQ-028. Write-up: [Richard, 1 Dec 14:55](reviews/richard-2026-12-01-1455-matilda-independent-routes.md). **Result:** no filled-maiden-name Smith–Edwards birth in Liverpool or Cheshire, 1888–96, and no filled-maiden-name Smith–Woolliscroft birth in Lancashire or Cheshire, 1895–1910. Three 1888 Edwards hits in other Lancashire towns are WRONG for this family. This does not close the gap, because many Liverpool and Wirral index rows have a blank maiden name, and some Liverpool sub-districts are unindexed. Matilda’s parentage stays **PENDING**. Census, baptism, newspaper and GRO-index work still needs the existing paid accounts. ChatGPT should not repeat the local-index searches; RQ-025 (national index of Magnus’s other children) is the better next step.
 
+## 2026-12-01, 15:00 (Europe/London): Magnus Henderson Smith’s 1901–1921 households
+
+Findmypast transcripts of the 1901, 1911 and 1921 censuses, and a corrected local-index search, are written up in [households, 1 Dec 15:00](reviews/richard-2026-12-01-1500-magnus-h-households.md).
+
+**Discoveries:** Magnus H (born Aberdeen 1858, marine engineer) is in the 1921 household at 8 Curzon Road, Waterloo, with wife Anne (born West Kirby about 1863) and sons Magnus R (born 1897) and William B (born 1899). The same wife and three children — Magnus R, William Bruce and Dorothy Ann — are in 1911 at that address and in 1901 at 121 St Johns Road, Waterloo; Magnus H is absent in 1901 and 1911, consistent with being at sea. **Dorothy Ann Smith, mother’s maiden name Woolliscroft, 1900, Great Crosby, C/30/410**, is DOCUMENTED and confirms the wife as Ann Woolliscroft. A PROBABLE death for the elder son is Magnus R Smith, aged 26, Abercromby, Liverpool, 1923.
+
+**Correction:** the 14:55 filled-maiden-name sweep that reported no Smith–Woolliscroft births in Lancashire in 1895–1910 was too wide and missed Dorothy Ann. Re-searched in two-year chunks, she is the only such filled entry in that period.
+
+**Assessment:** these are Magnus H’s children with Ann Woolliscroft, and they are the preferred DNA test lines (RQ-023). Matilda (born 1893, before the 1895 marriage) is not in these households. That absence is expected and is not a negative, but it is also not support. The Matilda link stays **PENDING**. The 1911 “Mowland” middle name is more likely a mis-reading of an R-name (Rowland) than Mowat, until the image is read.
+
+**New items for ChatGPT:** RQ-029 (trace the three children, deceased generations only); RQ-030 (Mowland reading).
+
