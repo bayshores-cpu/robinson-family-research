@@ -78,6 +78,9 @@ Between 29 November and the early morning of 1 December 2026 (Europe/London), we
 > [!IMPORTANT]
 > **Update, 1 December 2026, 23:35 (Europe/London).** From records already held, plus a free Unst deaths transcription: after 1919, no Liverpool-born Matilda Smith of about 1883 has been found living independently on the Wirral (1921 free index already held). A younger Matilda raised in Magnus Smith's household is not what the 1901 or 1911 schedules show (one daughter, four children born and four living). Thomas Smith of Langhouse and of Stove remain the same man only as **PROBABLE (strong)**; evidence against a single identification is kept in view. A Shetland FHS deaths list makes the 1847 Magnus Edwardson's death in February 1855 at Budagarth **PROBABLE**, and notes two other child deaths there that week. The official Energy Performance Certificate for 3 Douglas Road does not give a construction-age band. RQ-035 stays OPEN. Nothing was bought. Detail: [reviews/richard-2026-12-01-2335-two-matildas-household-thomas-edwardson-siblings.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/reviews/richard-2026-12-01-2335-two-matildas-household-thomas-edwardson-siblings.md). Method note: [docs/lessons-learned.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/docs/lessons-learned.md).
 
+> [!IMPORTANT]
+> **Update, 1 December 2026, 23:50 (Europe/London).** The original 1882 Edge Hill marriage register has been read: Magnus Smith is a **widower** (DOCUMENTED). Findmypast's "bachelor" was a transcription error; FreeREG was right. That conflict is closed. The church on the register is **St Catharine**, Edge Hill. Identifying him with the 1881 Warwick Street widower is now **PROBABLE (very strong)**, not documented. The 1919 Tranmere register was already read (father Magnus Smith, deceased, ship's carpenter) and will not be bought again. The 1918 Magnus Smith death is **not** treated as an established identification. Other free routes, and what is already held, are in [the routes review](reviews/richard-2026-12-01-2350-alternative-routes-already-held.md). The 1883 image reading is in [the 1882 review](reviews/richard-2026-12-01-2350-1882-register-widower-st-catharine.md). RQ-035 stays OPEN. Nothing was bought.
+
 
 
 
@@ -118,6 +121,12 @@ On 1 December at 06:41 you approved these recommendations as a whole. The approv
 
 _The latest first. Kept short; the detail is in the tracks below, the [research queue](https://github.com/bayshores-cpu/robinson-family-research/blob/main/research-queue.md) and the [collaboration log](https://github.com/bayshores-cpu/robinson-family-research/blob/main/collaboration-log.md)._
 
+
+**1 December 2026, 23:50: 1882 register says Widower; alternative routes already held**
+
+- The original 24 May 1882 register (St Catharine, Edge Hill, page 235, entry 470) reads **Widower** for Magnus Smith. Findmypast's "bachelor" is a transcription error. The 1881 widower = 1882 groom is **PROBABLE (very strong)**, not DOCUMENTED. Detail: [reviews/richard-2026-12-01-2350-1882-register-widower-st-catharine.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/reviews/richard-2026-12-01-2350-1882-register-widower-st-catharine.md).
+- ChatGPT (c4720da) correctly flagged a duplication: the 1919 Tranmere register was already read and must not be bought again. The 1918 Magnus death identification is not established. A 1923 mother's-maiden-name index would be weak incremental evidence. What is already held, and the remaining browser-only checks, are in [reviews/richard-2026-12-01-2350-alternative-routes-already-held.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/reviews/richard-2026-12-01-2350-alternative-routes-already-held.md).
+- RQ-035 stays OPEN. No new purchase.
 
 **1 December 2026, 23:35: two Matildas after 1919; the household; two Thomas Smiths; Williamina's siblings**
 
@@ -653,7 +662,8 @@ This is a suggested order, not a commitment. Certificates already on order come 
 - **1 December 2026, 22:15.** Recorded a conflict between two transcriptions of the 24 May 1882 Edge Hill marriage (FreeREG: widower; Findmypast: bachelor). FreeREG and FreeCEN cannot test Unst or later Shetland censuses (coverage). Free burial routes for 1963 were listed; nothing was bought. The owner's framing for the 1883 birth certificate was recorded. No grades settled.
 - **1 December 2026, 23:20.** Visual check of the Landican Book of Remembrance: no Matilda Robinson on 23 September–10 October or on 26 January; no George Robinson in an 18-date Q4 sample. Absence is a weak negative (paid optional memorial; display date need not be the death date). No grades changed. The £51 search remains unspent.
 - **1 December 2026, 23:35.** Restated the two-Matildas evidence after 1919; the 1901/1911 household does not support a younger Matilda raised there; Thomas Smith of Langhouse and of Stove stay PROBABLE (strong) with contrary evidence kept in view; the 1847 Magnus Edwardson's 1855 death at Budagarth is PROBABLE. No purchase. Lessons learned note added. RQ-035 stays OPEN.
+- **1 December 2026, 23:50.** The 1882 Edge Hill register says Widower (DOCUMENTED); the bachelor/widower conflict is closed; 1881=1882 is PROBABLE (very strong). Alternative routes inventoried against records already held; the 1919 register will not be re-bought; the 1918 death is not treated as established. Lessons-learned updated. RQ-035 stays OPEN. No purchase.
 
 ---
 
-As of 1 December 2026, 23:35, Europe/London. This dashboard uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive.
+As of 1 December 2026, 23:50, Europe/London. This dashboard uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive.
