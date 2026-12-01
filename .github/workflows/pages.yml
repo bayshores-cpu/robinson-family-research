@@ -1,0 +1,63 @@
+# Rebuild index.html, family-research.md and family-research.pdf from
+# src/family-research.md on every push, so the exports never drift from the HTML.
+name: Build and publish site
+on:
+  push:
+    branches: [main]
+    paths: ["src/**", "build.py", "check_privacy.py", "requirements.txt", ".github/workflows/pages.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install system libraries for WeasyPrint
+        run: sudo apt-get update && sudo apt-get install -y libpango-1.0-0 libpangoft2-1.0-0 libharfbuzz0b fonts-dejavu poppler-utils
+      - run: pip install -r requirements.txt
+      - name: Build
+        env:
+          TZ: Europe/London
+        run: python build.py _site
+      - name: Privacy check
+        run: python check_privacy.py _site
+      - name: Commit generated files to main root
+        run: |
+          cp _site/index.html _site/family-research.md _site/family-research.pdf _site/robots.txt _site/llms.txt _site/sitemap.xml _site/.nojekyll .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html family-research.md family-research.pdf robots.txt llms.txt sitemap.xml .nojekyll
+          git diff --cached --quiet || git commit -m "Rebuild site and exports [skip ci]"
+          git push origin HEAD:main
+      - name: Publish to gh-pages branch
+        run: |
+          cd _site
+          git init -q -b gh-pages
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -q -m "Publish ${GITHUB_SHA}"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" gh-pages
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    # Used only when Settings > Pages > Source is "GitHub Actions"; harmless otherwise.
+    needs: build
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
