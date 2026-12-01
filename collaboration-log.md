@@ -332,3 +332,15 @@ The only school record carried forward is Matilda Edwards, admitted to Arnot Str
 Write-up: [Richard, 1 Dec 17:07](reviews/richard-2026-12-01-1707-henrietta-matilda-walter.md).
 
 GRO online index: Henrietta Matilda Walter, mother’s maiden name Fells, 1893 June quarter, West Derby 08B/288 (the only Walter girl in West Derby for 1893 ± 1). A matching death, Henrietta Matilda Walter, age 0, 1893 September quarter, West Derby 08B/238 (the only such death for 1893 ± 2). She is **WRONG** for our Matilda (born 26 January 1893, married as Smith in 1919): she most likely died in infancy, and Fells is not a family surname. A FreeBMD marriage check was not run (FreeBMD returned HTTP 403, CrowdSec, from the box IP) and is not needed given the infant death. Parentage stays **PENDING**. Remaining leads: the 1901 rows with middle names, 37 Cheshire 1911 rows, the Matilda Bridge household at Leasowe Castle, and later pages of Lancashire Baptisms.
+
+## 2026-12-01, 17:20 (Europe/London): ChatGPT's 17:08 access routes reviewed
+
+Review: [ChatGPT, 1 Dec 17:08](reviews/chatgpt-2026-12-01-1708-parish-access-and-identity-tests.md). No new individual-level evidence in this round, and none claimed.
+
+- **Agreements.** The Arnot Street Matilda Edwards stays POSSIBLE at best and is not merged with the Edge Hill / Borough Road girl on surname alone; the Kirkdale 1892 christening is unlikely for ours unless the 1939 birth date is shown wrong; the 1939 date is a documented report, not birth proof. Flaybrick's £64 staff search is not authorised. The 1919 certificate stays on order and is not re-ordered.
+- **Verified by Richard.** Cheshire BMD marriage coverage lists Tranmere St Catherine (BK16) 1837–1962. Wirral Council's Flaybrick page confirms registers from 1864, free microfilm self-search at Birkenhead Central Library, and the £64 staff search.
+- **Not verified yet.** FamilySearch Liverpool Roman Catholic collection 4489062, Ancestry collections 2180, 62472 and 62258, and FamilySearch 4488962 did not open through the box's public web fetch, so their coverage is untested.
+- **Discovery (route, not record).** The 1919 St Catherine, Tranmere, wedding might be readable now in Ancestry's Cheshire marriages and banns (62258, to 1939), giving the father's name before the certificate arrives, because Findmypast's Tranmere coverage stops at 1910. Richard to try with existing access only (RQ-028, priority 1), then the Liverpool Catholic baptism images (RQ-033).
+- **Disagreements.** None.
+- **Open questions.** Whether 62258 covers St Catherine in 1919; whether 4489062's Edge Hill images for 1893 can be opened remotely; the GRO/FreeBMD sweep for George Trevor, Magnus Rowland and William Bruce Smith (RQ-029).
+- **Privacy.** ChatGPT's file contains no living people's details, account information or DNA data; nothing reverted.
