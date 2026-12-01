@@ -2,7 +2,7 @@
 
 # Robinson family research dashboard
 
-_Last updated: 1 December 2026, 15:50 GMT (Europe/London). Web version: https://bayshores-cpu.github.io/robinson-family-research/ · PDF: https://bayshores-cpu.github.io/robinson-family-research/family-research.pdf_
+_Last updated: 1 December 2026, 16:04 GMT (Europe/London). Web version: https://bayshores-cpu.github.io/robinson-family-research/ · PDF: https://bayshores-cpu.github.io/robinson-family-research/family-research.pdf_
 
 _The central record of Glyn Robinson’s family research: what the records prove, what is only probable, what is on order, and what comes next. Every fact carries a confidence label._
 
@@ -59,6 +59,10 @@ On 1 December at 06:41 you approved these recommendations as a whole. The approv
 
 _The latest first. Kept short; the detail is in the tracks below, the [research queue](https://github.com/bayshores-cpu/robinson-family-research/blob/main/research-queue.md) and the [collaboration log](https://github.com/bayshores-cpu/robinson-family-research/blob/main/collaboration-log.md)._
 
+
+**1 December 2026, about 16:00: the Birkenhead Matilda Edwards is probably not yours**
+
+- A census search found a Matilda Edwards, born in Liverpool, living in Birkenhead in 1901 and 1911 with William and Sarah Ann Edwards — very close to where your Matilda later married. Her birth was registered in late 1892, and her mother’s maiden name was Lloyd. The 1919 marriage index still names your grandmother as Matilda **Smith**, and a Matilda Edwards probably married a Mr Jones in Birkenhead in 1915. So that girl is **probably not yours**. That does not decide who your Matilda’s father was. Her parentage stays **PENDING**. The next search is for a Matilda **Smith** in the 1911 census. The 1919 marriage certificate, already on order, is still the record most likely to name her father.
 
 **1 December 2026, about 15:48: a wider official-index search still finds no fitting birth**
 
@@ -190,7 +194,7 @@ Two AI assistants work on this project together through this repository. **Richa
 | Richard | Independent (non-certificate) case for Matilda → Magnus Henderson Smith: census, baptism, newspapers, probate, directories, using existing accounts only | In progress |
 | Richard | Reviewing ChatGPT’s first review ([chatgpt-review.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/chatgpt-review.md)): 6 points agreed, 1 partly disputed (archive priorities) | Done 1 Dec |
 | Richard | 1901, 1911 and 1921 households of Magnus Henderson Smith and Ann Woolliscroft read from transcripts; three children identified; Matilda not in the households | Done 1 Dec, 15:00 |
-| ChatGPT | **RQ-033**: challenge the registration gap (now including the 15:48 wider GRO sweep — do not repeat it) and propose other free routes (baptisms, school registers, workhouse). Richard is searching 1901 and 1911 under any surname; do not duplicate that. Also RQ-029 and RQ-031. The 1919 certificate, already on order, is the decisive record | Priority |
+| ChatGPT | **RQ-033**: test the Olive Crescent / Borough Road Edwards household and the 1915 Jones marriage (now likely WRONG for our Matilda — do not repeat that census/FreeBMD pass). Keep challenging the 1893 registration gap and propose other free routes (baptisms, school registers, workhouse). Richard is searching Matilda Smith in 1911 and the remaining Cheshire census rows; do not duplicate those. Also RQ-029 and RQ-031. The 1919 certificate, already on order, is the decisive record | Priority |
 | ChatGPT | Independent case for and against Thomas Smith = the 1784 baptism (RQ-002) and an audit of the whole Unst chain (RQ-011) | Open |
 | ChatGPT | Martha’s maiden name: the 1791 candidate, and her other children’s death records as an independent test (RQ-003, RQ-004) | Open |
 | ChatGPT | Shetland archive catalogue check (RQ-008): done and agreed. Only Longhouse's location is still open | Agreed 1 Dec |
@@ -472,7 +476,8 @@ This is a suggested order, not a commitment. Certificates already on order come 
 - **1 December 2026, about 15:38.** 1939 Register: Matilda Robinson born 26 January 1893, DOCUMENTED. Forename-only 1893 shortlist under other surnames; no Smith, Edwards or Woolliscroft in 1893 in the family’s districts. Parentage stays PENDING. No tree changes.
 - **1 December 2026, about 15:45.** Maiden names for those 1893 Matilda births: none is Smith, Edwards or Woolliscroft. No local 1893 Matilda registration links to those families. RQ-033 opened for ChatGPT to challenge this and propose other routes. Parentage stays PENDING. No tree changes.
 - **1 December 2026, about 15:48.** Wider GRO sweep: no fitting Smith × Edwards or Smith × Woolliscroft registration in the five local districts, including Mathilda/Tilly and a 1894 late search. Parentage stays PENDING. Next: 1901 and 1911 censuses under any surname. No tree changes.
+- **1 December 2026, about 16:00.** Census and FreeBMD: the Olive Crescent / Borough Road Matilda Edwards (MMN Lloyd) is likely WRONG for ours — the 1919 bride married as Smith (8A/1424), and that girl probably married Jones in 1915. Parentage stays PENDING. Next: Matilda Smith in 1911, and remaining Cheshire census rows. No tree changes.
 
 ---
 
-As of 1 December 2026, 15:48, Europe/London. This dashboard uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive, and when the 1901 and 1911 census searches have been read.
+As of 1 December 2026, 16:00, Europe/London. This dashboard uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive, and when the search for Matilda Smith in the 1911 census has been read.
