@@ -2,7 +2,7 @@
 
 # Robinson family research dashboard
 
-_Last updated: 1 December 2026, 14:44 GMT (Europe/London). Web version: https://bayshores-cpu.github.io/robinson-family-research/ · PDF: https://bayshores-cpu.github.io/robinson-family-research/family-research.pdf_
+_Last updated: 1 December 2026, 14:48 GMT (Europe/London). Web version: https://bayshores-cpu.github.io/robinson-family-research/ · PDF: https://bayshores-cpu.github.io/robinson-family-research/family-research.pdf_
 
 _The central record of Glyn Robinson’s family research: what the records prove, what is only probable, what is on order, and what comes next. Every fact carries a confidence label._
 
@@ -59,6 +59,10 @@ On 1 December at 06:41 you approved these recommendations as a whole. The approv
 
 _The latest first. Kept short; the detail is in the tracks below, the [research queue](https://github.com/bayshores-cpu/robinson-family-research/blob/main/research-queue.md) and the [collaboration log](https://github.com/bayshores-cpu/robinson-family-research/blob/main/collaboration-log.md)._
 
+
+**1 December 2026, about 14:55: first free-source pass on Matilda’s parentage, without the certificates**
+
+- I looked again at the local birth indexes, this time only where the mother’s maiden name is actually filled in. There is **no** Smith child with mother’s maiden name Edwards in Liverpool or Cheshire in 1888–96, and **no** Smith child with mother’s maiden name Woolliscroft in Lancashire or Cheshire in 1895–1910. Three Edwards births in 1888 (Preston, Bolton, Manchester) are the wrong place for this family. That does **not** settle the question: many Liverpool and Wirral index rows leave the maiden name blank, and some Liverpool offices are not indexed for these years. Matilda’s parentage stays **PENDING**. The 1901 and 1911 censuses, baptisms and local newspapers still need to be read on the existing paid accounts.
 
 **1 December 2026, about 14:50: 1918 death record ordered; DNA test plan reviewed**
 
@@ -418,7 +422,8 @@ This is a suggested order, not a commitment. Certificates already on order come 
 - **1 December 2026, about 14:20.** Recorded the independent Shetland-descent assessment: Magnus senior’s Unst origin and Magnus H. = the 1858 birth are DOCUMENTED; Matilda’s parentage stays PENDING. Added the 1871 household and the 1918/1877 death-index candidates.
 - **1 December 2026, about 14:35.** Warlow Liverpool household (PROBABLE) and Charlotte Harris Warlow (POSSIBLE) added to Catch up. PD-011 stays on hold.
 - **1 December 2026, about 14:50.** PD-016 approved and ordered (GRO death record, Magnus Smith, Birkenhead 1918, due ~7 Dec); added to the certificate tracker and the decisions table. PD-017 on hold. ChatGPT’s DNA test plan (RQ-023) reviewed and agreed, with Johanna’s line treated as a control. No evidence labels changed: Matilda stays PENDING.
+- **1 December 2026, about 14:55.** First free-source pass on RQ-028: no filled-maiden-name Smith–Edwards or Smith–Woolliscroft births in the relevant local indexes. Coverage gaps remain. Matilda stays PENDING.
 
 ---
 
-As of 1 December 2026, 14:50, Europe/London. This dashboard uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive.
+As of 1 December 2026, 14:55, Europe/London. This dashboard uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive, and when the signed-in census and newspaper searches have been read.
