@@ -130,8 +130,8 @@ This man was the earlier candidate for Matilda's father. After the 1919 register
 | Birth, 2 July 1858, 110 Upper Kirkgate, St Nicholas, Aberdeen | ScotlandsPeople statutory birth 168/1/834; image viewed. | Father Magnus Smith, ship builder's labourer; mother Ann Margaret Smith, maiden name Henderson. | DOCUMENTED |
 | In the 1861 and 1881 Toxteth households above; 1881 occupation engine fitter. | Censuses already cited. | Son of Magnus the shipwright. | DOCUMENTED |
 | Marriage to Annie Edwards, 16 October 1888, St Michael in the Hamlet, Toxteth | GRO Toxteth Park, December quarter 1888, 8B/421. LAN-OPC transcription (Aigburth St Michael, page 106, entry 211, LDS film 2147885), independently confirmed by ChatGPT. | Aged 30, marine engineer; father named as Magnus Smith, shipwright. Annie, 29, father Edward Edwards, coachman. | DOCUMENTED |
-| Possible death of Annie, 1890 | Toxteth Park Cemetery transcription: Annie Smith, 31, wife, buried 25 January 1890, last address 40 Jacob Street. Death index: Annie Smith, 31, Toxteth Park, March quarter 1890, 8b/184. Certificate on order (PD-014, COL774385/2026). | Age fits Annie Edwards (29 in October 1888). Husband not named on the index or burial transcript. | POSSIBLE |
-| Second marriage, Magnus Henderson Smith × Ann Woolliscroft, 1895, Wirral register office | Cheshire BMD local index, WW/2/151; GRO Wirral, March quarter 1895, 8A/594. Certificate on order (COL775172/2026). | Same unusual full name; later censuses and Dorothy Ann's 1900 birth (MMN Woolliscroft) support the identification. | PROBABLE (same man). Certificate on order. |
+| Possible death of Annie, 1890 | Toxteth Park Cemetery transcription: Annie Smith, 31, wife, buried 25 January 1890, last address 40 Jacob Street. Death index: Annie Smith, 31, Toxteth Park, March quarter 1890, 8b/184. Certificate on order (PD-014; GRO PDF ordered, pending (ref held privately)). | Age fits Annie Edwards (29 in October 1888). Husband not named on the index or burial transcript. | POSSIBLE |
+| Second marriage, Magnus Henderson Smith × Ann Woolliscroft, 1895, Wirral register office | Cheshire BMD local index, WW/2/151; GRO Wirral, March quarter 1895, 8A/594. Certificate on order (GRO PDF ordered, pending (ref held privately)). | Same unusual full name; later censuses and Dorothy Ann's 1900 birth (MMN Woolliscroft) support the identification. | PROBABLE (same man). Certificate on order. |
 | 1901 and 1911 households at Waterloo (121 St Johns Road; 8 Curzon Road) with Anne/Annie (born West Kirby about 1863) and children Magnus R, William Bruce and Dorothy Ann. Matilda is not in these households. | Censuses; Dorothy Ann's 1900 birth index. | His children with Ann Woolliscroft. Preferred comparison lines if DNA work is done later (data held privately). | DOCUMENTED (the three children, at census and index level) |
 | Merchant Navy medal card BT 351/1/131376, born Aberdeen 1858; probable 1910–11 *Portreath* first engineer; 1915 crew lists. Died 1937, Liverpool North, aged 79 (index). | Catalogue and index work, 16:20 review. | 1892 whereabouts and engineer's certificate number still unknown. | Medal card DOCUMENTED; 1910–11 ship PROBABLE. |
 
@@ -155,20 +155,20 @@ None of the following had been read by 19:00 Europe/London on 1 December 2026. A
 
 | Record | GRO order | Ordered | Est. despatch | Cost | Why it matters |
 |---|---|---|---|---|---|
-| Birth PDF, Matilda Smith, March quarter 1883, Toxteth Park 08B/240, mother's maiden name Edwardson (PD-018) | COL776656/2026 | 1 December 2026 (owner-approved) | 8 December 2026 | £8.00 | Exact birth date (does 26 January appear, and in which year?); both parents' names and the father's occupation; address. Keystone for parentage and for RQ-035. |
-| Death PDF, Matilda Smith, age 46, October–December 1930, Birkenhead 8A/609 | COL776701/2026 | 1 December 2026, 18:51 Europe/London (owner-approved and paid) | 8 December 2026 | £8.00 | Address, occupation, informant. The strongest current discriminator for RQ-035. Identity UNKNOWN until read. |
-| Death PDF, Magnus Smith, 96, December quarter 1918, Birkenhead 8A/1186 (PD-016) | COL775484/2026 | 1 December 2026 | 7 December 2026 | £8.00 | Last address, occupation, informant; does this man tie to 5 Fountain Street and to the 1919 register? Identity PROBABLE until read. |
-| Marriage, George Robinson × Matilda Smith, Birkenhead, September quarter 1919, 8A/1424 (paper) | COL771967/2026 | 30 November 2026 | about 7 December 2026 | £12.50 | Official GRO copy of the marriage already read in the Tranmere register. Still useful as an independent official copy (age, father's details). |
-| Death PDF, Annie Smith, 31, Toxteth Park, March quarter 1890, 8b/184 (PD-014) | COL774385/2026 | 1 December 2026 | about 7 December 2026 | £8.00 | Was she Magnus Henderson Smith's first wife? If so, she died before January 1893 and could not be the mother of a 1893 Matilda. |
-| Marriage, Magnus Henderson Smith × Ann Woolliscroft, Wirral, March quarter 1895, 8A/594 (local ref. WW/2/151) | COL775172/2026 | 1 December 2026 | about 7 December 2026 | £12.50 (paper, as ordered) | Address, condition (bachelor or widower), and confirmation it is the same man. |
+| Birth PDF, Matilda Smith, March quarter 1883, Toxteth Park 08B/240, mother's maiden name Edwardson (PD-018) | GRO PDF ordered, pending (ref held privately) | 1 December 2026 (owner-approved) | 8 December 2026 | £8.00 | Exact birth date (does 26 January appear, and in which year?); both parents' names and the father's occupation; address. Keystone for parentage and for RQ-035. |
+| Death PDF, Matilda Smith, age 46, October–December 1930, Birkenhead 8A/609 | GRO PDF ordered, pending (ref held privately) | 1 December 2026, 18:51 Europe/London (owner-approved and paid) | 8 December 2026 | £8.00 | Address, occupation, informant. The strongest current discriminator for RQ-035. Identity UNKNOWN until read. |
+| Death PDF, Magnus Smith, 96, December quarter 1918, Birkenhead 8A/1186 (PD-016) | GRO PDF ordered, pending (ref held privately) | 1 December 2026 | 7 December 2026 | £8.00 | Last address, occupation, informant; does this man tie to 5 Fountain Street and to the 1919 register? Identity PROBABLE until read. |
+| Marriage, George Robinson × Matilda Smith, Birkenhead, September quarter 1919, 8A/1424 (paper) | GRO PDF ordered, pending (ref held privately) | 30 November 2026 | about 7 December 2026 | £12.50 | Official GRO copy of the marriage already read in the Tranmere register. Still useful as an independent official copy (age, father's details). |
+| Death PDF, Annie Smith, 31, Toxteth Park, March quarter 1890, 8b/184 (PD-014) | GRO PDF ordered, pending (ref held privately) | 1 December 2026 | about 7 December 2026 | £8.00 | Was she Magnus Henderson Smith's first wife? If so, she died before January 1893 and could not be the mother of a 1893 Matilda. |
+| Marriage, Magnus Henderson Smith × Ann Woolliscroft, Wirral, March quarter 1895, 8A/594 (local ref. WW/2/151) | GRO PDF ordered, pending (ref held privately) | 1 December 2026 | about 7 December 2026 | £12.50 (paper, as ordered) | Address, condition (bachelor or widower), and confirmation it is the same man. |
 
 ### Other GRO orders already pending (not the main test of this file, but still outstanding)
 
 | Record | GRO order | Ordered | Est. despatch | Cost |
 |---|---|---|---|---|
-| Five birth records (1914–1942) and three marriages (1938–1941), Robinson and Henderson lines | COL771091/2026 | 30 November 2026 | 4 December 2026 | £86.50 |
-| Marriage, Gray × Yates, Holywell, September quarter 1927, 11B/315 (paper) | COL771532/2026 | 30 November 2026 | 4 December 2026 | £12.50 |
-| Birth PDF, John Robinson, Dewsbury, March quarter 1858, 9b/409, and marriage, John Robinson × Mary Carr, Durham, March quarter 1882, 10a/469 | COL773041/2026 | 30 November 2026 | 7 December 2026 | £20.50 (both) |
+| Five birth records (1914–1942) and three marriages (1938–1941), Robinson and Henderson lines | GRO PDF ordered, pending (ref held privately) | 30 November 2026 | 4 December 2026 | £86.50 |
+| Marriage, Gray × Yates, Holywell, September quarter 1927, 11B/315 (paper) | GRO PDF ordered, pending (ref held privately) | 30 November 2026 | 4 December 2026 | £12.50 |
+| Birth PDF, John Robinson, Dewsbury, March quarter 1858, 9b/409, and marriage, John Robinson × Mary Carr, Durham, March quarter 1882, 10a/469 | GRO PDF ordered, pending (ref held privately) | 30 November 2026 | 7 December 2026 | £20.50 (both) |
 
 PD-017 (death record of Ann Margaret Smith, 56, West Derby, late 1877, 8b/197) is **not** ordered. Recommendation revised 18:35: try a free burial index first (RQ-037), then buy an £8.00 PDF only if that does not settle it.
 
@@ -205,7 +205,7 @@ Until RQ-036 is answered, the disagreement should stay visible. This file does n
 - A record that names Magnus's mother, or that places Magnus and Catherine in one parental household, or that otherwise shows they were (or were not) children of the same Thomas and Martha: Unst kirk-session minutes; the 1841 households of every Thomas Smith; Johanna's 1825 baptism (parents and place); the other "Thomas Smith" baptism entries with their place-names; Martha's place and date of death after 1851.
 - The strongest alternative pedigree that Magnus and Catherine had different parents, or only one parent in common (the task of RQ-036, still OPEN).
 - The 1882 marriage register image (not yet viewed): ages, condition, residences, and any other particulars. This tests whether the groom is the 1881 widower / Unst-born Magnus, but it will not, by itself, prove the sibling link.
-- The 1883 birth PDF (COL776656/2026, pending): parents' names, occupations and address for the daughter Matilda.
+- The 1883 birth PDF (GRO PDF ordered, pending (ref held privately)): parents' names, occupations and address for the daughter Matilda.
 - Edwardson household links are already partly in hand (1849 baptism; 1851 Budagarth; 1861 011/2/1, wife's forename still uncertain). The 1855 statutory birth of Magnus John Edwardson could corroborate Catherine's husband and marriage details; ChatGPT notes that it would not prove Catherine's sibling relationship with Magnus Smith.
 - Williamina's own baptism and parents are already DOCUMENTED from the 1849 OPR image. That step does not need to be done again.
 
@@ -226,7 +226,7 @@ Please review and challenge the following. Argue from the evidence; keep disagre
 
 ### Next steps already identified (Richard)
 
-1. Wait for and read the 1883 birth PDF (COL776656/2026) and the 1930 death PDF (COL776701/2026), both estimated for despatch on 8 December 2026; also the 1918 Magnus death PDF (COL775484/2026, about 7 December).
+1. Wait for and read the 1883 birth PDF and the 1930 death PDF (both GRO PDFs ordered, pending (refs held privately); estimated despatch 8 December 2026); also the 1918 Magnus death PDF (GRO PDF ordered, pending (ref held privately); about 7 December).
 2. Open the 1921 transcripts only after the cost is known and, if a purchase is required, after approval.
 3. Flaybrick / Wirral / Liverpool burial indexes, self-search only, as above.
 4. View the 1882 Edge Hill marriage image if it is available under existing access (not yet viewed).
