@@ -2,7 +2,7 @@
 
 A working list of practices that have mattered in this family-history collaboration. It is for later case-study use. It describes method, not private facts. No living person is named, no testimony is quoted, no genetic data appear, and no order or payment references appear.
 
-Last updated: 1 December 2026, 23:35 Europe/London.
+Last updated: 1 December 2026, 23:50 Europe/London.
 
 ---
 
@@ -30,7 +30,7 @@ Two recent examples:
 
 - **Month of birth on a 1939 Register entry.** One commercial transcript gave June; another gave January. The original image was read. The faint month matches how the same hand wrote "Jan" a few lines above, and nothing had been written over it. The conflict was resolved in favour of 26 January, with the remaining uncertainty stated (the month is faint). The June reading is treated as a misreading, not as a second fact.
 
-- **Bachelor or widower on an 1882 marriage.** One free transcript reads widower; a commercial transcript of the same event reads bachelor. Everything else in the two transcripts matches. This conflict is **not** resolved. The register image has not been viewed, and no conclusion is drawn from either wording until it is.
+- **Bachelor or widower on an 1882 marriage.** One free transcript read widower; a commercial transcript of the same event read bachelor. Everything else in the two transcripts matched. The original register image was then read (24 May 1882, St Catharine, Edge Hill, entry 470). The condition is **Widower**, clearly written, and different from "Bachelor" in the entry above. The conflict is **closed**. Findmypast's "bachelor" is a transcription error; FreeREG matches the image. The January/June example and this one now stand together: resolve a transcript conflict from the image, or leave it open.
 
 The rule is: when two transcripts disagree, keep both readings in view and do not pick a winner by plausibility. Resolve the conflict from the image, or leave it open.
 
@@ -52,6 +52,8 @@ The write-up should say what was searched, what the source covers, and what the 
 ## 5. Check what is already held before proposing a purchase
 
 Certificates, register images and index pages already in the repository, or already on order, must be listed before any new paid view is suggested. The same certificate must not be ordered twice. Items already queued (for example a statutory birth that would name both parents) must be marked "do not buy twice" rather than proposed as if they were new. Optional paid searches that have reached a free-source stopping point should stay unspent until there is a clear remaining question they can answer.
+
+The same check applies before describing a "new" research route to the owner. A route already completed in the repository (for example a parish register that has already been read) must not be presented as if it still needed to be found. Check the repository first, then say what is already held and what is still open.
 
 ---
 
