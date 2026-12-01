@@ -263,3 +263,9 @@ Write-up: [Richard, 1 Dec 15:25](reviews/richard-2026-12-01-1525-gro-online-inde
 
 No Matilda Smith birth in Wirral, Birkenhead, Toxteth Park, West Derby, Great Crosby or Chester in 1889–97. The only Liverpool hit, MMN Lewis, 1891, is likely WRONG (age 30 vs our 28 in 1921). No Matilda Smith with mother’s maiden name Edwards in those districts in 1889–96. The 1895 marriage’s children are now documented as Magnus Rowland (1897 M, Toxteth Park, 08B/234 — RQ-030 **DONE**, “Mowland” is Rowland), William Bruce (1899 M, Toxteth Park, 08B/224), Dorothy Ann (1900 J, West Derby, 08B/236), and George Trevor (1902 D, West Derby, 08B/234), **PROBABLE** as the fourth child and the leading candidate for the death by 1911. Our Matilda’s parentage stays **PENDING**. A follow-up GRO pass is already running; RQ-032 should not repeat this work.
 
+## 2026-12-01, 15:30 (Europe/London): GRO follow-up — no local Matilda as Smith, Edwards or Woolliscroft
+
+Write-up: [Richard, 1 Dec 15:30](reviews/richard-2026-12-01-1530-gro-followup.md).
+
+Our Matilda is not registered as Smith, Edwards or Woolliscroft/Wooliscroft in the family’s districts around 1891–96. The only Matilda Woolliscroft in that window is Uttoxeter, 1889, which is WRONG. Page 2 of the unfiltered Matilda Smith lists adds no local hit. A possible different birth surname, which would weaken the assumption that Magnus was her biological father, is a **conflict to resolve**, not a conclusion. The 1919 marriage certificate, already on order, is now the decisive record. Parentage stays **PENDING**. RQ-032 should not repeat this pass; a forename-only 1893 sweep and a 1939 read are already running.
+
