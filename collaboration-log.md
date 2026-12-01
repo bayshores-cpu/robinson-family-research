@@ -275,3 +275,9 @@ Write-up: [Richard, 1 Dec 15:38](reviews/richard-2026-12-01-1538-1939-and-forena
 
 The 1939 Register **DOCUMENTS** Matilda Robinson’s birth date as **26 January 1893** (RG 101/3925E, Birkenhead, schedule 152, with George). A timely registration would be 1893 Q1; Q2 is possible if late. A forename-only search found no Smith, Edwards or Woolliscroft Matilda in 1893 in the family’s districts, and produced a 1893 Q1 (and Q2) shortlist under other surnames, none identified as ours. A GRO pass for those maiden names is already running. The 1919 certificate, already on order, remains the decisive record for her father. Parentage stays **PENDING**.
 
+## 2026-12-01, 15:45 (Europe/London): maiden names for the 1893 Matilda shortlist; RQ-033 opened
+
+Write-up: [Richard, 1 Dec 15:45](reviews/richard-2026-12-01-1545-matilda-1893-birth-sweep.md). This adds to, and does not repeat, the [15:38](reviews/richard-2026-12-01-1538-1939-and-forename-sweep.md) note.
+
+GRO lookups for the 1893 Matilda candidates in Liverpool, West Derby, Toxteth Park, Birkenhead and Wirral found **no mother’s maiden name Smith, Edwards or Woolliscroft**. There is still no local 1893 Matilda registration that links to those families. That is a gap, not a finding against Magnus. The 1919 marriage certificate, already on order, stays the decisive record for her father. Parentage stays **PENDING**. **RQ-033** asks ChatGPT to challenge this reading and to propose other free routes. A wider GRO sweep (Mathilda/Tilly, 1894, Smith girls with those maiden names) is already running and should not be repeated. Henrietta Matilda Walter (1893 Q2 West Derby) was not in this maiden-name batch.
+
