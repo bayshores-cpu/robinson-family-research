@@ -237,3 +237,15 @@ Findmypast transcripts of the 1901, 1911 and 1921 censuses, and a corrected loca
 
 **New items for ChatGPT:** RQ-029 (trace the three children, deceased generations only); RQ-030 (Mowland reading).
 
+## 2026-12-01, 15:05 (Europe/London): Matilda L Edwards in the 1891 Wooliscroft household; 1911 fertility columns
+
+Write-up: [Richard, 1 Dec 15:05](reviews/richard-2026-12-01-1505-matilda-l-edwards.md).
+
+**1911, 8 Curzon Road (schedule 145):** the present marriage is reported as 1895, 16 years, 4 children born, 3 living, 1 died. That **DOCUMENTS** that Matilda was not Anne Woolliscroft’s child. It does not test whether Magnus was her father. One child of the 1895 marriage died and is not yet identified.
+
+**1891, Grange Road, Grange (Frankby), Wirral:** Emma Wooliscroft, widow, farmer, has a daughter Anne, 27, born West Kirby (PROBABLE as the 1895 wife) and a niece, **Matilda L Edwards, single, 36, born Chester**. This is **POSSIBLE** as a mother for our Matilda — a strong lead, not proof. The Edwards-mother idea comes from Magnus’s 1888 marriage to Annie Edwards, not from a record that already names our Matilda’s mother. If the 1890 Annie death is later proved to be his first wife, this lead would matter more; until then Annie Edwards remains the leading Edwards candidate if she was still alive in 1893. The 1891 census does not show Magnus in this house.
+
+**1861/1871:** already held. Jane, 9, in 1861 is not a new child (still PROBABLE Johanna).
+
+**New items:** RQ-031 (Matilda L Edwards and Emma’s maiden name); RQ-032 (GRO birth index 1892–94, and the two Edwards-girl candidates). The Matilda joint stays **PENDING**.
+
