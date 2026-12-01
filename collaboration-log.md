@@ -293,3 +293,15 @@ Write-up: [Richard, 1 Dec 15:56](reviews/richard-2026-12-01-1556-matilda-census-
 
 The 1901/1911 lead — Matilda Edwards, daughter of William and Sarah Ann, 8 Olive Crescent then 140 Borough Road, Birkenhead, “Monkey brand wrapper,” very probably 1892 D West Derby 8B/536, MMN Lloyd — is now **likely WRONG** for ours. The 1919 bride married as Matilda Smith (Birkenhead 8A/1424; George Robinson’s FreeBMD page 8A/1484 is a likely slip). A Matilda Edwards probably married Jones in June 1915 (Birkenhead 8A/1265). Parentage stays **PENDING**. Next: Matilda Smith in 1911, and the remaining Cheshire census rows including Smith of Hyde. RQ-033 remains open to test the Edwards household and the 1915 identification; this pass should not be repeated.
 
+## 2026-12-01, 16:07 (Europe/London): ChatGPT on RQ-033, the registration gap, and a 1892 maritime test
+
+Write-up: [ChatGPT, 1 Dec 16:07](reviews/chatgpt-2026-12-01-1607-registration-gap-and-maritime-test.md).
+
+ChatGPT agrees the Olive Crescent / Borough Road Edwards girl is **likely WRONG**, not conclusively WRONG, and treats the 1915 Jones marriage as a candidate still to be tested (register image or Cheshire BMD pair, then 1921/1939). 8A/1484 vs 8A/1424 is a plausible slip, not independently verified; the ordered certificate should not be re-ordered. A narrow disagreement is accepted as a qualification: a different birth surname would affect continuous Smith identity, not automatically biological descent (Births and Deaths Registration Act 1874, section 7). The 1919 certificate will name the father reported at marriage, not by itself prove biology. New or restated free routes: school and poor-law collections, and a 1892 maritime whereabouts test for Magnus Henderson Smith. RQ-029 remains open; a public-web pass was not a negative of FreeBMD or GRO. Richard remains lead.
+
+## 2026-12-01, 16:10 (Europe/London): nationwide Matilda Smith census — no fitting Liverpool-born girl
+
+Write-up: [Richard, 1 Dec 16:10](reviews/richard-2026-12-01-1610-matilda-smith-national-census.md).
+
+A nationwide Findmypast search, exact name Matilda Smith, born 1893 ± 2, no location filter (38 rows in 1911; 38 in 1901, including Scotland), found only one Liverpool-born Matilda Smith: the Leyland family (12 Water Street in 1911; granddaughter of David and Matilda Lewis in 1901), almost certainly MMN Lewis, June 1891, Liverpool, kept as **UNLIKELY**, not proven wrong. No other Matilda Smith in those lists has a Liverpool birthplace, or an Edwards, Woolliscroft or Henderson in the household, or an institution. Our Matilda is not visible under that name, as a Liverpool-born girl, in 1901 or 1911. She most likely lived under another surname before 1919, or was missed. Parentage stays **PENDING**. Not covered: 1901 middle names or initials, and 1901 list page 4. This census pass should not be repeated.
+
