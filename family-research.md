@@ -2,7 +2,7 @@
 
 # Robinson family research dashboard
 
-_Last updated: 1 December 2026, 10:50 GMT (Europe/London). Web version: https://bayshores-cpu.github.io/robinson-family-research/ · PDF: https://bayshores-cpu.github.io/robinson-family-research/family-research.pdf_
+_Last updated: 1 December 2026, 14:35 GMT (Europe/London). Web version: https://bayshores-cpu.github.io/robinson-family-research/ · PDF: https://bayshores-cpu.github.io/robinson-family-research/family-research.pdf_
 
 _The central record of Glyn Robinson’s family research: what the records prove, what is only probable, what is on order, and what comes next. Every fact carries a confidence label._
 
@@ -56,6 +56,11 @@ On 1 December at 06:41 you approved these recommendations as a whole. The approv
 ## Catch up: what both researchers found
 
 _The latest first. Kept short; the detail is in the tracks below, the [research queue](https://github.com/bayshores-cpu/robinson-family-research/blob/main/research-queue.md) and the [collaboration log](https://github.com/bayshores-cpu/robinson-family-research/blob/main/collaboration-log.md)._
+
+
+**1 December 2026, about 14:35: Warlow household in Liverpool**
+
+- **Your Warlow ancestors in Liverpool (PROBABLE).** ChatGPT found, and I checked against the parish transcriptions, four children of William and Mary Warlow: Thomas Wynne (baptised 1825, buried 1828 aged 2¾ from 27 Pitt Street), William Thomas (1830, father an upholsterer), James (buried 1835 aged 4, Tarleton Street) and Hannah (1835). A Charlotte Harris Warlow, who married a Liverpool tailor, Joseph Crook, in 1833, may be William’s sister (POSSIBLE). She was still alive in 1854. Her census birthplace could show whether William came from Lymington (PD-011 stays on hold).
 
 **1 December 2026, about 10:50: correction, and Richard’s hint sessions 12–15**
 
