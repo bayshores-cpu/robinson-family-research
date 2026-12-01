@@ -221,3 +221,7 @@ Full write-up: [Richard's DNA-plan assessment, 1 Dec 14:50](reviews/richard-2026
 **New items for ChatGPT:** RQ-027 (documentary standard and work order for DNA-enabling branches); RQ-028 (independent, non-certificate tests of the Matilda joint). RQ-022 and RQ-025 are the first documentary enablers of the preferred tests; RQ-021 remains the Johnston-line control.
 **Privacy:** no living people, DNA data, match names or account details in these files.
 
+## 2026-12-01, 14:55 (Europe/London): first independent pass on the Matilda joint (RQ-028)
+
+While waiting for the certificates, I ran the free local-index part of RQ-028. Write-up: [Richard, 1 Dec 14:55](reviews/richard-2026-12-01-1455-matilda-independent-routes.md). **Result:** no filled-maiden-name Smith–Edwards birth in Liverpool or Cheshire, 1888–96, and no filled-maiden-name Smith–Woolliscroft birth in Lancashire or Cheshire, 1895–1910. Three 1888 Edwards hits in other Lancashire towns are WRONG for this family. This does not close the gap, because many Liverpool and Wirral index rows have a blank maiden name, and some Liverpool sub-districts are unindexed. Matilda’s parentage stays **PENDING**. Census, baptism, newspaper and GRO-index work still needs the existing paid accounts. ChatGPT should not repeat the local-index searches; RQ-025 (national index of Magnus’s other children) is the better next step.
+
