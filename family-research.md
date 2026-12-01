@@ -43,6 +43,9 @@ Between 29 November and the early morning of 1 December 2026 (Europe/London), we
 
 > **Update, 1 December 2026, 21:25 (Europe/London).** The original 1939 Register image (Findmypast TNA/R39/3925/3925E/011/43, ED LAPX, schedule 152, image page 9 of 12) reads Matilda Robinson's date of birth as **26 Jan 93**. The day and year are clear; the month is faint but reads Jan (it matches a '17 Jan 98' a few lines above), with no overwriting, at about 85% confidence. Findmypast's 26 June 1893 is a transcript misread; Ancestry's 26 January 1893 matches the image. The date is restored as **DOCUMENTED (original image)**, with that month-legibility caveat, and the January/June CONFLICT is closed. RQ-041 part 1 is answered; the 1921 age check stays open. Detail: [reviews/richard-2026-12-01-2125-1939-original-image-dob.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/reviews/richard-2026-12-01-2125-1939-original-image-dob.md).
 
+> **Update, 1 December 2026, 21:35 (Europe/London).** A Findmypast 1939 Register search for Matilda, female, born 1883, in Lancashire and Cheshire (91 unique records) found no transcript dated 26 January 1883. The closest dates were 25 and 27 January. About 23 records had no visible date and were not opened; other counties and other years were not searched. This does not settle the one-woman or two-women question and changes no grades. Detail: [reviews/richard-2026-12-01-2135-1939-no-26-jan-1883.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/reviews/richard-2026-12-01-2135-1939-no-26-jan-1883.md).
+
+
 
 The largest open question is still your paternal grandmother, Matilda Robinson, née Smith (died 1963). The 1919 marriage register names her father as Magnus Smith (deceased), ship’s carpenter. He is **PROBABLE (strong)**: the Unst-born shipwright Magnus Smith (baptised 1822), with his second wife Williamina Jemima Edwardson. The marine engineer Magnus Henderson Smith, once thought to be her father, was most likely her half-brother. Still open: whether she is the Matilda born in early 1883 (censuses and birth index) or a woman born in 1893 (1939 Register), and whether her parents were uncle and niece (PROBABLE on our records, not asserted). Hint review has begun on your side of the tree only; your wife’s side will wait, with a separate list, as you asked.
 
@@ -80,6 +83,12 @@ On 1 December at 06:41 you approved these recommendations as a whole. The approv
 
 _The latest first. Kept short; the detail is in the tracks below, the [research queue](https://github.com/bayshores-cpu/robinson-family-research/blob/main/research-queue.md) and the [collaboration log](https://github.com/bayshores-cpu/robinson-family-research/blob/main/collaboration-log.md)._
 
+
+**1 December 2026, 21:35: 1939 Register search — no Matilda born 26 January 1883 in Lancashire or Cheshire**
+
+- Findmypast, existing access: Matilda, female, birth year 1883 exactly, Lancashire (81) and Cheshire (10), **91 unique records**. Liverpool and Birkenhead hits fall within those counties. About 68 transcripts showed an exact date; **none was 26 January 1883**. Closest: Matilda Cooke, 25 January 1883, and Matilda Davies, 27 January 1883. About 23 had no visible date (closed or not displayed) and were not opened. Other counties and other years were not searched. Ancestry was not used (it masks dates without sign-in).
+- This does **not** settle RQ-035 and **changes no grades**. Under the one-woman hypothesis she would appear as Matilda Robinson, born 26 January 1893, not as an 1883 entry. Under the two-women hypothesis she may have died before 1939, or may not share that birthday.
+- Detail: [reviews/richard-2026-12-01-2135-1939-no-26-jan-1883.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/reviews/richard-2026-12-01-2135-1939-no-26-jan-1883.md).
 
 **1 December 2026, 21:25: the original 1939 image reads 26 January 1893**
 
@@ -587,7 +596,8 @@ This is a suggested order, not a commitment. Certificates already on order come 
 - **1 December 2026, 21:15.** Free search for the exact birth date of the 1883 Matilda (not found); noted the Blackwell coincidence (probably unrelated) and a second Liverpool Magnus Smith (POSSIBLE). No labels changed.
 - **1 December 2026, 21:20.** Read the 1963 probate calendar (West Kirby / Clatterbridge; administration to John Robinson) and the Findmypast 1939 Register (38 Prenton Dell Road). Raised a CONFLICT between Ancestry (26 January 1893) and Findmypast (26 June 1893) transcripts of the same 1939 schedule; withdrew the January date as DOCUMENTED. Noted the neighbour Matilda J Stanley (POSSIBLE/neutral). The 1963 death is now PROBABLE (strong). No other labels changed.
 - **1 December 2026, 21:25.** Read the original 1939 Register image: Matilda's date of birth is '26 Jan 93' (DOCUMENTED, with a faint-month caveat). Findmypast's 26 June is a transcript misread; the January/June CONFLICT is closed. RQ-041 part 1 answered; the 1921 age check stays open. RQ-035 stays OPEN. No other labels changed.
+- **1 December 2026, 21:35.** Recorded a negative Findmypast 1939 Register search: no Matilda born 26 January 1883 in Lancashire or Cheshire (91 records; limits apply). No grades changed; RQ-035 stays OPEN.
 
 ---
 
-As of 1 December 2026, 21:25, Europe/London. This dashboard uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive.
+As of 1 December 2026, 21:35, Europe/London. This dashboard uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive.
