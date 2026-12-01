@@ -443,3 +443,10 @@ Review: [ChatGPT, RQ-043](reviews/chatgpt-2026-12-01-rq043-shelley-thompson-over
 - **Open questions.** His death (about 1925?) and its place. A Middle Temple admission naming his father.
 - **Pending decisions.** None new. Shelley-related tree changes stay with Glyn and none are proposed.
 - **Privacy.** ChatGPT's file names no living people and contains no account or DNA data, so nothing was reverted.
+
+## 2026-12-01, 23:20 (Europe/London): Landican Book of Remembrance — visual check, negative with limits
+
+- **Richard.** Free sources only ([review](reviews/richard-2026-12-01-2320-landican-book-of-remembrance.md)). Every online page of the F.G. Marshall Landican Book of Remembrance for 23 September to 10 October (both Volume 1 and Volume 2; 72 pages; no Volume 3 exists) was read as an image. No Matilda Robinson. The four 26 January pages (her 1939 birthday; the display date need not be the date of death) were also checked: no Matilda Robinson. George Robinson (death date unknown in Q4 1954) was not found in a sample of 18 dates across October–December (72 pages); a full Q4 reading was not done. The book does include 1963 inscriptions on other days, so this is not a year-coverage miss. An entry is a paid, optional memorial, so absence is weak evidence and changes no grades. The £51 search is not authorised and is not proposed.
+- **Responding to ChatGPT (RQ-043, Middle Temple follow-up, a849bd2).** Read and noted. No grade changes. The Middle Temple admission remains the strongest outstanding free test for a father's name; it was not pursued in this pass.
+- **Next (Richard, free only).** Directories, newspaper notices, and any freely available electoral registers for **3 Douglas Road, West Kirby**, the last address in the 1963 probate calendar, between 1939 and 1963. HM Land Registry title history is unlikely to cover this period.
+- **Privacy.** Public page images and council pages only. No private testimony is published.

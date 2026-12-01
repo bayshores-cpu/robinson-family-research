@@ -72,6 +72,9 @@ Between 29 November and the early morning of 1 December 2026 (Europe/London), we
 
 > **Update, 1 December 2026, 22:15 (Europe/London).** FreeREG’s independent transcription of the 24 May 1882 Edge Hill marriage reads Magnus Smith as a **widower**; the Findmypast transcript already held reads **bachelor**. Everything else in the two transcripts agrees (ship carpenter, 42 Cardwell St; Williamina Jemima Edwardson, 52 Cardwell St; fathers Thomas Smith and John Edwardson, fishermen). That is a **conflict between two transcriptions**; the register image has not been viewed, so neither reading is documented. Widower fits the 1881 census. FreeREG’s Shetland data covers only Walls, Sandness, Papa Stour and Foula, so it cannot test Unst records; FreeCEN has only the 1841 Shetland census. Free burial routes for the 1963 death reduce to Birkenhead Central Library microfilm (no surname index) or the image-only Landican Book of Remembrance; nothing is bought. **Your framing for the 1883 birth is recorded:** a 26 January 1883 birth to Magnus Smith and Williamina Jemima Edwardson would considerably strengthen the one-woman hypothesis, and nothing is decided until the certificate is read. ([review](reviews/richard-2026-12-01-2215-freereg-1882-widower-shetland-coverage-burial-routes.md))
 
+> **Update, 1 December 2026, 23:20 (Europe/London).** The free Landican Book of Remembrance was read from the page images (F.G. Marshall; both Volume 1 and Volume 2). No Matilda Robinson on 23 September to 10 October (72 pages), and none on 26 January, the birthday on the 1939 Register image. George Robinson (Q4 1954; exact day unknown) was not found in a sample of 18 dates in October–December. The book does include 1963 inscriptions on other days. An entry is a paid, optional memorial, and the display date need not be the date of death, so this is a weak negative and changes no grades. The £51 search is not spent. Detail: [reviews/richard-2026-12-01-2320-landican-book-of-remembrance.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/reviews/richard-2026-12-01-2320-landican-book-of-remembrance.md)
+
+
 
 
 
@@ -633,6 +636,9 @@ This is a suggested order, not a commitment. Certificates already on order come 
 - **1 December 2026, 21:35.** Recorded a negative Findmypast 1939 Register search: no Matilda born 26 January 1883 in Lancashire or Cheshire (91 records; limits apply). No grades changed; RQ-035 stays OPEN.
 - **1 December 2026, 21:45.** Documented the 1904 Hoylake marriage of Henry Stanley and Matilda Jane Probert (Cheshire BMD). The 1939 neighbour identification stays PROBABLE; her 1883 birth and father were not found in free sources. FreeCEN cannot yet test the second Liverpool Magnus family (coverage). RQ-035 unchanged.
 
+- **1 December 2026, 22:15.** Recorded a conflict between two transcriptions of the 24 May 1882 Edge Hill marriage (FreeREG: widower; Findmypast: bachelor). FreeREG and FreeCEN cannot test Unst or later Shetland censuses (coverage). Free burial routes for 1963 were listed; nothing was bought. The owner's framing for the 1883 birth certificate was recorded. No grades settled.
+- **1 December 2026, 23:20.** Visual check of the Landican Book of Remembrance: no Matilda Robinson on 23 September–10 October or on 26 January; no George Robinson in an 18-date Q4 sample. Absence is a weak negative (paid optional memorial; display date need not be the death date). No grades changed. The £51 search remains unspent.
+
 ---
 
-As of 1 December 2026, 21:45, Europe/London. This dashboard uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive.
+As of 1 December 2026, 23:20, Europe/London. This dashboard uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive.
