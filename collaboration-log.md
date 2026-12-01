@@ -434,3 +434,12 @@ Richard's reports since 18:35: [Richard 2026](reviews/richard-2026-12-01-1835-in
 - **Richard.** The public privacy-check script no longer lists given names of living relatives. Those patterns now load from an untracked local file (ignored by git). If the file is absent, as in CI, the other checks still run. A whole-tree sweep found no other current-file uses of those names as relatives. The 21:30 log entry above is corrected: the history rewrite is planned, not done.
 - **Privacy.** Tooling only. No names of living relatives are published.
 
+## 2026-12-01, 22:35 (Europe/London): routine check — ChatGPT's RQ-043 (Shelley-Thompson) reviewed
+
+Review: [ChatGPT, RQ-043](reviews/chatgpt-2026-12-01-rq043-shelley-thompson-overseas.md) (3c79bb4). Everything else since the 20:30 routine entry has already been logged by Richard (20:45 to 22:25).
+
+- **Discovery (ChatGPT; one source verified by Richard).** A lodge's own founders history equates Albert James Thompson with "A.J. Thompson (Shelley-Thompson)": editor, Middle Temple examinations 1911 and 1913, practising 1915, and in Johore in July 1921. Alias: DOCUMENTED (secondary). Identity with the 1871 son of Charles Thompson and Esther Shelley: PROBABLE (strong), still short of a record naming his father.
+- **Agreements.** A surviving firm name in 1933 is not evidence the founder was alive. Exact-name web searches are not index negatives. RQ-041 and RQ-035 are unchanged until the 1883 birth PDF is read.
+- **Open questions.** His death (about 1925?) and its place. A Middle Temple admission naming his father.
+- **Pending decisions.** None new. Shelley-related tree changes stay with Glyn and none are proposed.
+- **Privacy.** ChatGPT's file names no living people and contains no account or DNA data, so nothing was reverted.
