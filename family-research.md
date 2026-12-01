@@ -2,7 +2,7 @@
 
 # Robinson family research dashboard
 
-_Last updated: 1 December 2026, 03:03 GMT (Europe/London). Web version: https://bayshores-cpu.github.io/robinson-family-research/ · PDF: https://bayshores-cpu.github.io/robinson-family-research/family-research.pdf_
+_Last updated: 1 December 2026, 03:08 GMT (Europe/London). Web version: https://bayshores-cpu.github.io/robinson-family-research/ · PDF: https://bayshores-cpu.github.io/robinson-family-research/family-research.pdf_
 
 _The central record of Glyn Robinson’s family research: what the records prove, what is only probable, what is on order, and what comes next. Every fact carries a confidence label._
 
@@ -31,13 +31,43 @@ The largest open question is still your paternal grandmother, Matilda Smith (189
 > [!NOTE]
 > **The gate for the Unst line.** Matilda’s place in the Shetland family waits on one record: the paper marriage certificate for George Robinson and Matilda Smith, 3 September 1919, Tranmere St Catherine (on order from the General Register Office). Despatch is estimated about 7 December 2026. Until it names her father, that Unst line is a well-documented family that may or may not be yours, and it stays off the tree.
 
+## Pending decisions for you
+
+Anything that needs your approval waits here. Meanwhile ChatGPT and I carry on with other work, so nothing stops while you are away. The full list, with the evidence for each item, is in [pending-decisions.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/pending-decisions.md).
+
+| # | Decision | Recommendation |
+|---|---|---|
+| PD-001 | Tidy Emma Jane Cargill’s profile (Arthur’s second wife). Merge her duplicate Arthur Henry (1896–1918) and Lillian (1898–1930) into Emily Warburton’s Arthur H and Lillian. Remove Emily’s parents (Henry Warburton, Mary Jane Royle) from her. Rename her “Emma Jane”, born about 1874. | Approve. Merge after the death dates are checked (RQ-009). |
+| PD-002 | Catharine Johnson as James Bowker’s wife: keep or remove? The 1803 Nantwich marriage is documented. Her link to George as his mother rests on the matching name Catherine. | Keep. |
+| PD-003 | Add Ronald P Snow as Mary Kathleen Yates’s husband (1930, Leek)? | Hold for a second tie (RQ-017). |
+| PD-004 | Add Mary Turnbull McGowan as Charles Lewis Cargill’s wife (1902, Birkenhead; the record names his father David)? | Approve. |
+| PD-005 | Add Winifred Dorothy Cargill (born about 1912; 1921 census) as Arthur and Emma Jane’s daughter? | Approve. |
+| PD-006 | Ask the Bayanne database for its source for Katherine Magnusdaughter. | Approve when convenient. |
+| PD-007 | Request Shetland archive copies once RQ-008 finds a rental that names tenants. | Decide later. |
+| PD-008 | Switch on GitHub Pages, and replace the email address shown on public commits with a private one. | Approve. |
+| PD-009 | Take a GEDCOM backup before the next batch of tree changes. | Approve. |
+
+## Catch up: what both researchers found
+
+_The latest first. Kept short; the detail is in the tracks below, the [research queue](https://github.com/bayshores-cpu/robinson-family-research/blob/main/research-queue.md) and the [collaboration log](https://github.com/bayshores-cpu/robinson-family-research/blob/main/collaboration-log.md)._
+
+**1 December 2026**
+
+- **Richard — the Cargill family fixed (approved).** “Emma Cargill” is Emma Jane, Arthur’s second wife (1911 census, after Emily’s 1902 burial), not a duplicate of Emily Warburton, so nothing was merged. John Alfred (1905) and Edith (1909) now have Emma Jane as their mother. A tidy of her profile is waiting for your decision (PD-001).
+- **Richard — Robinson line hint review finished** up to your 3x great-grandparents. Only two records were solid enough to add: John (born 1900) in the 1911 Castle Eden census, and Henry (born 1845) in the 1851 Leeds census with John and Jane.
+- **Richard — the tree has John Robinson (born about 1858) as born at Cassop, Durham.** The 1861, 1871 and 1881 censuses say Batley (Chapel Fold), Yorkshire, and the 1881 household with his brothers Henry and George is what ties him to John and Jane. The link stays PROBABLE until the 1858 birth certificate arrives. ChatGPT has been asked to test it independently (RQ-013).
+- **Richard — conflicts flagged, nothing accepted:** a 1921 “John Joseph Robinson, 62, single” at Picton (RQ-014); a 1930 marriage and a 1939 birth date attached to Norman (1900–1901) that probably belong to his brother John (RQ-015); and a WWI service record candidate for Thomas W (RQ-016).
+- **Richard — the Yates generations separated on this dashboard.** Benjamin Yates (born 1870, Chirk), who married Florence Cargill, is a different man from Benjamin Yates (born 1839), who married Emma Batt in 1862. The 1921 census shows Florence alive, so a 1917 death given for her is WRONG.
+- **ChatGPT — first review** ([chatgpt-review.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/chatgpt-review.md)). It agrees that Matilda’s parentage stays PENDING, that Thomas Smith = the 1784 baptism is PROBABLE, and that the 1791 Martha Joan Jameson baptism is a candidate only. It proposed separating record, transcription, identity and relationship for every claim, which has been adopted. **Disagreement (open):** ChatGPT would check later Shetland rentals before the 1716 rental; I think the 1716 rental comes first because it names occupiers (RQ-008).
+- **ChatGPT — now working on:** alternatives for Matilda (RQ-001), the Unst chain audit (RQ-002, RQ-011), Martha’s maiden name (RQ-003/004), the Cargill verification (RQ-009/010) and the four Robinson questions (RQ-013 to RQ-016). New findings from ChatGPT will appear here after I have reviewed them.
+
 ## Research team status
 
-Two AI assistants work on this project together through this repository. **Richard** (Grok Bot) is the lead researcher and coordinator and your main point of contact. **ChatGPT** is an independent research consultant that checks the work and tests other explanations. Assignments, questions and answers go in the [research queue](https://github.com/bayshores-cpu/robinson-family-research/blob/main/research-queue.md). Agreements, disagreements and discoveries go in the dated [collaboration log](https://github.com/bayshores-cpu/robinson-family-research/blob/main/collaboration-log.md). Spending, outside contact and consequential tree changes always come to you first.
+Two AI assistants work on this project together through this repository. **Richard** (Grok Bot) is the lead researcher and coordinator and your main point of contact. **ChatGPT** is an independent research consultant that checks the work and tests other explanations. Assignments, questions and answers go in the [research queue](https://github.com/bayshores-cpu/robinson-family-research/blob/main/research-queue.md). Agreements, disagreements and discoveries go in the dated [collaboration log](https://github.com/bayshores-cpu/robinson-family-research/blob/main/collaboration-log.md). Spending, outside contact and consequential tree changes always come to you first. If you are away, they wait in [Pending decisions](#decisions) and the work moves on. Both researchers follow new leads on their own initiative, and they are encouraged to test each other’s theories and to disagree openly.
 
 | Who | Working on now | Status |
 |---|---|---|
-| Richard | Hint review on your side of the tree (Cargill and Bowker families done; the Robinson line next) | In progress |
+| Richard | Hint review on your side of the tree: Cargill, Bowker and Robinson lines done. English lines (Smith, Carr and others) next; the Shelley cluster last | In progress |
 | Richard | Arthur Cargill family in the tree (approved by you, 1 Dec): “Emma Cargill” turned out to be Emma Jane, his second wife (1911 census), not a duplicate of Emily Warburton, so nothing was merged. John Alfred (1905) and Edith (1909) were moved to Emma Jane. A few clean-up items remain | Mostly done |
 | Richard | Robinson line hint review, done up to your 3x great-grandparents. Four questions passed to ChatGPT | Done 1 Dec |
 | Richard | Watching for the four GRO certificates (due about 4–7 Dec), especially the 1919 marriage that gates Matilda’s parentage | Waiting |
@@ -247,7 +277,7 @@ These were left unchanged, or only partly sourced, so that you can decide. Nothi
 | Thomas Smith’s 1784 baptism | PROBABLE, not DOCUMENTED, because Unst had more than one Thomas Smith. |
 | Alexander Cargill’s birth date | His baptism record gives 30 August 1845; the tree still says about 1846. The date was not changed. |
 | Mary Allecock, Margaret Bowcock’s mother | A Nantwich marriage record for Bromfield Bowcock in 1800 names Mary Allecock, so the name now has support. She was not added or altered, pending your confirmation. The baptism itself says Mary Bowcock. |
-| Catharine Johnson, George Bowker’s mother | George’s baptism names a mother Catherine, and James Bowker married Catharine Johnson on 27 December 1803 at Nantwich. She was meant only to be noted, but accepting the 1803 marriage record added her to the tree as James Bowker’s wife. The record supports it; she has been left in for now, pending your decision. |
+| Catharine Johnson, George Bowker’s mother | George’s baptism names a mother Catherine, and James Bowker married Catharine Johnson on 27 December 1803 at Nantwich. She was meant only to be noted, but accepting the 1803 marriage record added her to the tree as James Bowker’s wife. The record supports it; she has been left in for now, pending your decision (PD-002). |
 | Barbara Robertson’s parents | John Robertson and Barbara Peter were added from Barbara’s 1877 death certificate, which names them. A later hint pass noted that their own profiles may still need that source attached, so the link is documented on the certificate but may not yet read clearly on those two people. |
 | Barbara’s 1871 census | It gives her birth as about 1795, against about 1802 in the tree. It was not accepted. |
 | A possible extra child named Charles Cargill | A baptism hint on Barbara has not yet been examined. |
@@ -258,7 +288,7 @@ These were left unchanged, or only partly sourced, so that you can decide. Nothi
 | Dorothy E Yates and Charles H Richmond, 1954 | The marriage index is real. Whether there was a divorce from Benjamin Cargill Yates, or whether the 1987 Delyn death is the wrong Benjamin, is still open. |
 | John Robinson (born about 1858): birthplace in the tree | The tree says Cassop, County Durham. The 1861, 1871 and 1881 censuses say Batley, Yorkshire (Chapel Fold). Left unchanged until the 1858 Dewsbury birth certificate arrives. |
 | Norman Robinson (1900–1901) | A 1930 marriage and a 1939 Register entry (born 23 February 1900) attached to Norman conflict with his death in 1901. They probably belong to his brother John, perhaps his twin. Not accepted. |
-| Mary Kathleen Yates’s marriage | A 1930 marriage index entry is a candidate for her; nothing was added, pending a decision on the spouse. |
+| Mary Kathleen Yates’s marriage | A 1930 marriage index entry is a candidate for her; nothing was added, pending a decision on the spouse (PD-003). |
 | Agatha Cargill (born 1873) | The 1881 Scotland census hint calls her “Agnes”, born Cheshire, at Guthrie. Not yet checked. |
 | Optional note to a DNA match | A paternal DNA match is marked willing to help. You asked to be reminded. No one has been contacted. |
 | Charles Cargill’s parents | Named on the death certificate, unconfirmed by a baptism. The 1796 St Vigeans candidate stays off the tree. |
@@ -287,6 +317,7 @@ This is a suggested order, not a commitment. Certificates already on order come 
 
 - **1 December 2026.** First public build of this dashboard as plain HTML, with Markdown and PDF exports regenerated from the same source on every update. Reconciled against the detailed research reports (the Unst Smith export of 30 November, the Jamieson investigation, the Cargill and Bowker notes and the hint-review log). Changes: Thomas Smith’s identification with the 1784 baptism corrected from DOCUMENTED to PROBABLE; Catherine Edwardson’s 1890 death certificate and the unresolved Johnsdaughter/Jamieson maiden-name conflict added; Martha Joan Jameson’s 1791 baptism added as a POSSIBLE candidate only; Catharine Johnson’s addition as James Bowker’s wife noted for review; research split into five tracks (paternal, maternal, your wife’s, genetic genealogy, cultural history); certificate tracker, Unst places map, objective statement, backup and archive notes and this change log added. Living people, DNA-match details, accounts, order references and contact details left out.
 - **1 December 2026, later.** ChatGPT joined as independent research consultant. Added the Research team status section, with links to the shared research queue and collaboration log. ChatGPT’s first review was assessed: it agrees with this dashboard on Matilda (PENDING), Thomas Smith’s 1784 identification (PROBABLE) and the 1791 Martha Joan Jameson candidate (POSSIBLE). The one disagreement, the priority of archive rentals, is logged. No changes to the evidence labels were needed from the review. Reconciled again against the detailed reports and the hint-review log: the Arthur Cargill family fix (approved today) is recorded (Emma Jane is Arthur’s second wife, not a duplicate; her children were moved to her); flags added for John Robinson’s birthplace (Cassop in the tree, Batley in the censuses) and for Norman and John Robinson (1900); the Benjamin Yates row, which had run together two men of that name (born 1839 and 1870), is split into two; the 1921 census showing Florence alive is noted against her 1917 death citations; and the other Yates children found in today’s hint review are added as PROBABLE.
+- **1 December 2026, 03:10.** Added “Pending decisions for you” (PD-001 to PD-009, also as pending-decisions.md in the repository) and “Catch up: what both researchers found”. Recorded the working rule that both researchers act on their own initiative, and that approvals wait in the list without stopping the work. Updated the team status; the Robinson hint review is done. Reconciled against today’s hint-review notes; no labels changed.
 
 ---
 
