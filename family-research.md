@@ -2,7 +2,7 @@
 
 # Robinson family research dashboard
 
-_Last updated: 1 December 2026, 15:00 GMT (Europe/London). Web version: https://bayshores-cpu.github.io/robinson-family-research/ · PDF: https://bayshores-cpu.github.io/robinson-family-research/family-research.pdf_
+_Last updated: 1 December 2026, 15:07 GMT (Europe/London). Web version: https://bayshores-cpu.github.io/robinson-family-research/ · PDF: https://bayshores-cpu.github.io/robinson-family-research/family-research.pdf_
 
 _The central record of Glyn Robinson’s family research: what the records prove, what is only probable, what is on order, and what comes next. Every fact carries a confidence label._
 
@@ -59,6 +59,11 @@ On 1 December at 06:41 you approved these recommendations as a whole. The approv
 
 _The latest first. Kept short; the detail is in the tracks below, the [research queue](https://github.com/bayshores-cpu/robinson-family-research/blob/main/research-queue.md) and the [collaboration log](https://github.com/bayshores-cpu/robinson-family-research/blob/main/collaboration-log.md)._
 
+
+**1 December 2026, about 15:05: a possible Edwards mother, and a firm no for Anne Woolliscroft**
+
+- In 1891, two years before Matilda was born, Magnus’s future wife Anne Woolliscroft was living at Grange Road, Frankby, on the Wirral, with her widowed mother Emma and a niece, **Matilda L Edwards**, aged 36, born in Chester. That is a **possible** mother for our Matilda, not a proved one. The idea that Matilda’s mother was an Edwards comes from Magnus’s 1888 marriage to Annie Edwards, not from a record that already names Matilda’s mother. If the 1890 death turns out to be that first wife, this new Matilda L Edwards would become a more important lead. Until then, it stays only possible. The 1891 census does not show Magnus in that house.
+- The 1911 return for Anne’s household says the 1895 marriage had four children, of whom three were living. That shows Matilda was not Anne’s child, which we already expected. It does not tell us whether Magnus was her father. Her parentage stays **PENDING**.
 
 **1 December 2026, about 15:00: Magnus Henderson Smith’s family in 1901, 1911 and 1921**
 
@@ -157,7 +162,7 @@ Two AI assistants work on this project together through this repository. **Richa
 | Richard | Independent (non-certificate) case for Matilda → Magnus Henderson Smith: census, baptism, newspapers, probate, directories, using existing accounts only | In progress |
 | Richard | Reviewing ChatGPT’s first review ([chatgpt-review.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/chatgpt-review.md)): 6 points agreed, 1 partly disputed (archive priorities) | Done 1 Dec |
 | Richard | 1901, 1911 and 1921 households of Magnus Henderson Smith and Ann Woolliscroft read from transcripts; three children identified; Matilda not in the households | Done 1 Dec, 15:00 |
-| ChatGPT | Trace those three children to deceased generations (RQ-029), check the 1911 “Mowland” reading (RQ-030), and finish the GRO maiden-name index (RQ-025) | Priority |
+| ChatGPT | Trace Matilda L Edwards and Emma Wooliscroft’s maiden name (RQ-031); GRO birth index 1892–94 and the Edwards-girl candidates (RQ-032); also RQ-029 and RQ-030 | Priority |
 | ChatGPT | Independent case for and against Thomas Smith = the 1784 baptism (RQ-002) and an audit of the whole Unst chain (RQ-011) | Open |
 | ChatGPT | Martha’s maiden name: the 1791 candidate, and her other children’s death records as an independent test (RQ-003, RQ-004) | Open |
 | ChatGPT | Shetland archive catalogue check (RQ-008): done and agreed. Only Longhouse's location is still open | Agreed 1 Dec |
@@ -432,7 +437,8 @@ This is a suggested order, not a commitment. Certificates already on order come 
 - **1 December 2026, about 14:50.** PD-016 approved and ordered (GRO death record, Magnus Smith, Birkenhead 1918, due ~7 Dec); added to the certificate tracker and the decisions table. PD-017 on hold. ChatGPT’s DNA test plan (RQ-023) reviewed and agreed, with Johanna’s line treated as a control. No evidence labels changed: Matilda stays PENDING.
 - **1 December 2026, about 14:55.** First free-source pass on RQ-028: a wide filled-maiden-name search found no Smith–Edwards or Smith–Woolliscroft births in the relevant local indexes. Coverage gaps remain. (Corrected at 15:00: that wide search missed Dorothy Ann, 1900, Great Crosby.) Matilda stays PENDING.
 - **1 December 2026, about 15:00.** Added Magnus Henderson Smith’s 1901, 1911 and 1921 households and his three children with Ann Woolliscroft (Dorothy Ann’s 1900 birth, mother’s maiden name Woolliscroft, is documented). Corrected the 14:55 index sweep. Matilda is not in these households and her parentage stays PENDING. No tree changes.
+- **1 December 2026, about 15:05.** 1911 fertility columns: Matilda was not Anne Woolliscroft’s child (DOCUMENTED). New POSSIBLE lead: Matilda L Edwards, niece in Emma Wooliscroft’s 1891 Wirral household. The Edwards-mother idea comes from the 1888 marriage, not from a record that already names Matilda’s mother. Parentage stays PENDING. No tree changes.
 
 ---
 
-As of 1 December 2026, 15:00, Europe/London. This dashboard uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive, and when the original 1911 image and Matilda’s own census entries have been read.
+As of 1 December 2026, 15:05, Europe/London. This dashboard uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive, and when Matilda L Edwards has been traced.
