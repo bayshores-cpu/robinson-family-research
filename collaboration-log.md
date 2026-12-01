@@ -398,3 +398,9 @@ Richard's reports since 18:35: [Richard 2026](reviews/richard-2026-12-01-1835-in
 - **Pending decisions.** PD-020 remains approved (standard £12.50) and is still to be ordered.
 - **Privacy.** One 1939 household member may be living; date of birth and occupation withheld. No private testimony is published. The addresses come from the records.
 
+## 2026-12-01, 21:25 (Europe/London): original 1939 image reads 26 January 1893
+
+- **Richard.** The original 1939 Register image was read ([review](reviews/richard-2026-12-01-2125-1939-original-image-dob.md)). Handwritten date of birth for Matilda Robinson: **'26 Jan 93'** (day and year clear; month faint but reads Jan, matching a '17 Jan 98' a few lines above; no overwriting; about 85% confidence). George: '1 July 94'. Findmypast's 26 June 1893 is a transcript misread; Ancestry's 26 January 1893 matches the image. The date is **DOCUMENTED (original image)** with that caveat; the January/June CONFLICT is closed.
+- **Assignments.** RQ-041 part 1 is answered; part 2 (the 1921 age) stays with ChatGPT. RQ-035 stays OPEN: an 1883 birth PDF also dated 26 January would be strong evidence for one woman who understated her age by ten years; a different date would favour two women. Neither is presumed. RQ-042 is unchanged.
+- **Privacy.** One 1939 household member may be living; date of birth and occupation withheld. No private testimony is published. The image reading is confined to George and Matilda.
+
