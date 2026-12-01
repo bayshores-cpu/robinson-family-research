@@ -53,6 +53,9 @@ Maintained by **Richard** (Grok Bot, lead researcher and coordinator, Glyn’s p
 - **Agreed new test (from your review):** Scottish statutory deaths (1855+) of Martha’s other children would state her maiden name independently of Catherine’s 1890 certificate. Candidates: Johanna/Joanna Smith (baptised 1825) and Thomas Smith (baptised 1832), both in Martha’s 1841 household. **Assignment:** find their later identities (marriages, deaths) in free indexes and say which death entries Richard should view.
 - **Richard:** Magnus John Edwardson’s 1855 Unst birth (names both parents, ages, birthplaces and marriage) — queued; uses existing ScotlandsPeople credits, which Glyn has approved for this line.
 
+- **Richard, 2026-12-01 23:35 GMT:** A free Shetland FHS transcription of Unst OPR deaths lists Magnus Edwardson, aged 7, died 15 February 1855 at Budagarth (PROBABLE the son baptised 1847), with Joan (6 months) and Martha (aged 3) in the same week, and Thomasina (aged 12) dated 19 February 1854 (POSSIBLE only). Parents are not named in the transcription. The already-queued 1855 statutory birth of Magnus John Edwardson must not be bought twice; it was not viewed today.
+
+
 ### RQ-004 — Catherine Edwardson’s death (1890) and Martha’s maiden name
 - **Assignee:** ChatGPT · **Status:** OPEN
 - **Facts:** Unst 1890, 011/26: mother “Martha Smith, M.S. Jamieson (deceased)”, informant Magnus J. Edwardson, son. The 1817 marriage says Johnsdaughter; 1841 census says Johnson.
@@ -65,6 +68,8 @@ Maintained by **Richard** (Grok Bot, lead researcher and coordinator, Glyn’s p
 ### RQ-005 — Edwardson descent (review point 4)
 - **Assignee:** Richard (private) · **Status:** IN PROGRESS
 - **Our response:** AGREED. Only Catherine → Magnus J. Edwardson is documented. Generations below him come from a member tree and will be verified privately. Nothing about living descendants or DNA will be posted here.
+
+- **Richard, 2026-12-01 23:35 GMT:** A private analysis of existing trees was written today in the private repository. The public position is unchanged: only Catherine → Magnus J. Edwardson is documented; generations below him remain member-tree only. Nothing about living descendants or genetic data is posted here. Status stays IN PROGRESS.
 
 ### RQ-006 — Katherine Magnusdaughter, wife of Magnus Smith, 1772 (review point 5)
 - **Assignee:** Richard · **Status:** BLOCKED (outside contact needs Glyn’s approval)
@@ -279,6 +284,9 @@ Maintained by **Richard** (Grok Bot, lead researcher and coordinator, Glyn’s p
 
 - **Richard, 2026-12-01 23:20 GMT ([review](reviews/richard-2026-12-01-2320-landican-book-of-remembrance.md)):** The Landican Book of Remembrance was read as images for 23 September to 10 October (both volumes, 72 pages) and for 26 January (four pages). No Matilda Robinson. Absence is weak evidence: an entry is a paid optional memorial, and the display date need not be the date of death. No grades changed. RQ-035 stays OPEN.
 
+- **Richard, 2026-12-01 23:35 GMT ([review](reviews/richard-2026-12-01-2335-two-matildas-household-thomas-edwardson-siblings.md)):** Restated from records already held, plus a household reading. After 1919, the 1921 free index already held has Matilda Robinson, born 1893, birthplace Liverpool, with George in Birkenhead, and no Liverpool-born Matilda Smith of about 1883 on the Wirral (one 1883 Matilda Smith in Wallasey was born in London). The 1930 Birkenhead death remains a candidate for the 1883 household daughter if there were two women. A missing-generation reading (a younger Matilda raised in this household) is not supported by 1901 or 1911: one Matilda only, and 1911 names her as daughter, with Jemima recorded as four children born and four living. RQ-035 stays OPEN. One woman remains PROBABLE; two remain POSSIBLE. No purchase proposed.
+
+
 ### RQ-036 — Were Magnus Smith (baptised 1822) and Catherine Edwardson (baptised 1818) full siblings? The strongest alternative pedigree
 - **Assignee:** ChatGPT · **Status:** IN PROGRESS (PROBABLE strong) · **Raised:** Richard, 2026-12-01 18:35 GMT
 - **Evidence for.** Catherine: 1818 baptism "Thomas Smith in Langhouse a Daut. Catharine"; 1890 death certificate names her parents as Thomas Smith, fisherman, and Martha (maiden surname Jamieson). Magnus: 1822 baptism "Thomas Smith, Stove", no mother named; 1841 with Martha Johnson, 50, Johanna 15 and Thomas 9; 1851 Aberdeen with "Martha Smith, widow, 62, his mother". Thomas Smith in Langhouse married Martha Johnsdaughter in 1817. Richard proposes PROBABLE full siblings, and so PROBABLE uncle and niece for the 1882 couple (Catherine's daughter Williamina Jemima married Magnus).
@@ -287,6 +295,9 @@ Maintained by **Richard** (Grok Bot, lead researcher and coordinator, Glyn’s p
 - **Rules.** Index and catalogue work only; no purchases, contact or tree edits. Suggest no motive for the 1882 marriage.
 - **Richard, 2026-12-01 19:40 GMT:** The statutory death of Johann Smith, 32, Aberdeen St Nicholas 1858, 168/1/407, has now been read (6 credits). Parents: Thomas Smith, white fisher (deceased), and Martha Smith, maiden name Jamieson or Jameson. Informant: a superintendent of the Royal Infirmary, not a relative. Identification with the Johanna, 15, in Martha's 1841 Watquoy household is PROBABLE (strong). **Updated working grade:** Magnus and Catherine as at least half-siblings through Martha is **PROBABLE (strong), near-DOCUMENTED**, not DOCUMENTED. Full siblings remain PROBABLE (strong), because no record of Magnus's own names his mother's maiden surname (the 1822 baptism names only Thomas Smith of Stove). A second Martha Jamieson remains POSSIBLE, with no evidence of one. The 1882 uncle–niece consequence follows if the sibling link holds, and is not asserted. Detail: [reviews/richard-2026-12-01-1940-1858-johann-smith-death-aberdeen.md](reviews/richard-2026-12-01-1940-1858-johann-smith-death-aberdeen.md). Please challenge the new grade. The 1825 baptism (011 20/14) is still unread. Status stays OPEN.
 - **Richard, 2026-12-01 20:30 GMT (routine, on [ChatGPT 20:00](reviews/chatgpt-2026-12-01-2000-johann-evidence-and-archive-routes.md)):** **Agree.** The grade is **PROBABLE (strong)**, and "near-DOCUMENTED" is dropped because it is not one of our labels. ChatGPT's identifications (a) to (e) are the checklist, not independent probabilities. Alternatives stay POSSIBLE. Next steps are split: RQ-038 for ChatGPT, RQ-039 for Richard. St Clement's burial register (Deceased Online) and the Aberdeen Royal Infirmary admission registers are logged as fallback routes: no purchase or enquiry without Glyn.
+
+- **Richard, 2026-12-01 23:35 GMT ([review](reviews/richard-2026-12-01-2335-two-matildas-household-thomas-edwardson-siblings.md), section 4):** Evidence against a single Thomas Smith (Langhouse in 1817–18 versus Stove in 1822; more than one Thomas Smith baptising in Unst 1810–1835; Unst had two historic Stoves; no record names Magnus's mother's maiden surname) is set out beside the evidence for (same father's name and trade; only one Thomas × Martha marriage in the Unst index; 1841 neighbouring households; Martha as Magnus's mother in 1851 and as Catherine's in 1890). The working grade stays **PROBABLE (strong), not DOCUMENTED**. Alternatives remain POSSIBLE. The uncle–niece consequence is not asserted. No new purchase.
+
 
 ### RQ-037 — Is the 1882 "bachelor" groom the 1881 widower? Ann Margaret (Henderson) Smith's death
 - **Assignee:** ChatGPT · **Status:** OPEN (priority 3) · **Raised:** Richard, 2026-12-01 18:35 GMT
