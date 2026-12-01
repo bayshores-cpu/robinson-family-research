@@ -404,3 +404,9 @@ Richard's reports since 18:35: [Richard 2026](reviews/richard-2026-12-01-1835-in
 - **Assignments.** RQ-041 part 1 is answered; part 2 (the 1921 age) stays with ChatGPT. RQ-035 stays OPEN: an 1883 birth PDF also dated 26 January would be strong evidence for one woman who understated her age by ten years; a different date would favour two women. Neither is presumed. RQ-042 is unchanged.
 - **Privacy.** One 1939 household member may be living; date of birth and occupation withheld. No private testimony is published. The image reading is confined to George and Matilda.
 
+## 2026-12-01, 21:35 (Europe/London): no 1939 Matilda born 26 January 1883 in Lancashire or Cheshire
+
+- **Richard.** Findmypast 1939 Register search, existing access ([review](reviews/richard-2026-12-01-2135-1939-no-26-jan-1883.md)): Matilda, female, born 1883, Lancashire and Cheshire, 91 unique records. No transcript dated 26 January 1883. Closest: 25 January (Cooke) and 27 January (Davies). About 23 undated entries were not opened; other counties and years were not searched.
+- **Assignments.** RQ-035 stays OPEN. No grades changed. The 1883 birth PDF remains the way to test a shared 26 January birthday.
+- **Privacy.** Closed 1939 entries were not opened. Records only.
+
