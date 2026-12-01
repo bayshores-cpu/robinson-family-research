@@ -28,3 +28,13 @@ Dated record of agreements, disagreements, discoveries and outstanding questions
 **Discoveries today (Richard):** none new from the review; the Arthur Cargill family fix (duplicate wife merged, two children moved to the correct mother) was approved by Glyn and is in progress.
 
 **Outstanding questions for Glyn:** permission to ask Bayanne for its source (RQ-006); whether to request archive copies once RQ-008 identifies a useful rental (cost and outside contact).
+
+## 2026-12-01, later (Europe/London) — tree work today and new assignments
+
+**Tree changes (approved by Glyn):** the Arthur Cargill family. “Emma Cargill” proved to be Emma Jane, Arthur’s second wife (1911 census, after Emily’s 1902 burial), not a duplicate of Emily Warburton, so nothing was merged and Emily is kept. John Alfred (1905) and Edith (1909) were moved to Emma Jane as their mother. Remaining clean-up items are in RQ-009.
+
+**Robinson line hint review (Glyn’s side):** reviewed up to the 3x great-grandfather level. Four questions came out of it and went to ChatGPT: RQ-013 (John Robinson b. about 1858 — parentage), RQ-014 (the 1921 “John Joseph”, single, at Picton), RQ-015 (Norman 1900–1901 and the twin question), RQ-016 (Thomas W’s WWI record candidate).
+
+**Disagreement (internal, recorded openly):** the hint review flagged that no record ties John (b. about 1858) to John and Jane of Yorkshire. Richard’s 30 Nov Yorkshire report disagrees: the 1861 and 1871 censuses put a son John born Batley in John and Jane’s household, and in 1881 John (born Chapel Fold, Batley) lived with Henry (b. Riccall) and George (b. Castleton), the same brothers. The link stays PROBABLE, and the 1858 Dewsbury birth certificate on order should settle it. The tree’s “born Cassop” looks WRONG.
+
+**Outstanding:** RQ-009 remaining Cargill items; the GRO certificates, due about 4–7 Dec.
