@@ -1,28 +1,46 @@
 ---
-title: "Robinson family research, 29 November to 1 December 2026"
-summary: "Where the Robinson Family Tree stands after three days of work, what the records have proved, and what is waiting on certificates and a few decisions."
+title: "Robinson family research dashboard"
+summary: "The central record of Glyn Robinson’s family research: what the records prove, what is only probable, what is on order, and what comes next. Every fact carries a confidence label."
 author: "Research notes prepared for Glyn Robinson"
 ---
 
-# Robinson family research, 29 November to 1 December 2026
+# Robinson family research dashboard
 
-_Where the Robinson Family Tree stands after three days of work, what the records have proved, and what is waiting on certificates and a few decisions._
+_The central record of Glyn Robinson’s family research: what the records prove, what is only probable, what is on order, and what comes next. Every fact carries a confidence label._
 
-This is the public, plain-text edition of Glyn Robinson’s family research summary. “You” and “your” mean Glyn. Living people other than Glyn are shown as “Living [surname]”, without birth dates or addresses. DNA-match names, account details, order references and payment details are left out.
+This is the public, plain-text edition of Glyn Robinson’s family research. “You” and “your” mean Glyn. Living people other than Glyn are shown as “Living [surname]”, without birth dates or addresses. DNA-match names, DNA figures, account details, order references, contact details and anything else private are left out.
+
+> [!NOTE]
+> **The objective.** The aim of this research is accuracy and historical understanding, not the number of people in the tree. A person or a link goes in only when an original record supports it; anything weaker is labelled and left for review, and wrong branches are taken out even when that makes the tree smaller.
 
 ## Contents {#contents}
 
+- [How to read the labels](#labels)
 - [Where we stand](#stand)
+- [Track 1: Paternal ancestry](#paternal)
+- [Track 2: Maternal ancestry](#maternal)
+    - [The Shelley-poet question](#shelley)
+- [Track 3: Your wife’s ancestry](#wife)
+- [Track 4: Genetic genealogy](#dna)
+- [Track 5: Ancestral cultural history — Unst, Norse and Norn](#culture)
 - [What happened, day by day](#timeline)
-- [What the records have proved](#proven)
-    - [The Robinson paternal line](#robinson)
-    - [Your mother’s lines](#mother)
-    - [Unst and the Norse background](#unst)
-- [The Shelley-poet question](#shelley)
 - [What changed in the tree](#cleanup)
-- [Records on order](#orders)
+- [Certificate tracker](#certificates)
 - [Open flags that need your call](#flags)
 - [What comes next](#next)
+- [Backups and the source archive](#archive)
+- [Change log](#changelog)
+
+## How to read the labels {#labels}
+
+- **DOCUMENTED**: an original record, or a consistent official index of one, states it.
+- **PROBABLE**: independent records fit together and nothing contradicts them, but one link is still short of a record that states it.
+- **POSSIBLE**: a real record that might belong, or a candidate, not yet tied to the family.
+- **WRONG**: a claim that the records disprove.
+- **PENDING**: waiting on a record already ordered.
+- **Bayanne only**: found only in the Bayanne Shetland database, with no original record seen.
+
+Member trees and Geneanet are never used as evidence. Background about places and customs is history, not proof of kinship.
 
 ## Where we stand {#stand}
 
@@ -33,26 +51,11 @@ The largest open question is still your paternal grandmother, Matilda Smith (189
 > [!NOTE]
 > **The gate for the Unst line.** Matilda’s place in the Shetland family waits on one record: the paper marriage certificate for George Robinson and Matilda Smith, 3 September 1919, Tranmere St Catherine (on order from the General Register Office). Despatch is estimated about 7 December 2026. Until it names her father, that Unst line is a well-documented family that may or may not be yours, and it stays off the tree.
 
-## What happened, day by day {#timeline}
+## Track 1: Paternal ancestry {#paternal}
 
-All times below are Europe/London.
+Your father’s Robinson line, and the Smith family of Aberdeen, Liverpool and Unst that may connect through your grandmother Matilda.
 
-- **29 Nov: First map of both sides, and a wrong family removed.** A read-only pass through your mother’s lines and your father’s Robinson line showed that George Robinson (born 1 July 1894) had been attached to impossible parents — a father who would have been 12. With your approval, 45 people of that wrong Birkenhead family were deleted. George’s real parents were confirmed as John Robinson and Mary (probable surname Carr) of Wingate, Durham, from his baptism, the censuses, and the 1919 marriage.
-- **29 Nov: Findmypast and the newspaper archive.** Findmypast and the British Newspaper Archive were brought in, so parish registers, censuses and the Birkenhead papers could be read properly. Those searches locked in Esther Shelley as Charles Thompson’s wife, David Cargill’s adult life in England, and the Yorkshire brick-making household behind your great-grandfather.
-- **29 Nov: The Shelley-poet question, first and second pass.** The claimed link to Percy Bysshe Shelley was traced to a real Staffordshire family and to an unsourced jump in the tree from Staffordshire to the poet’s Sussex line. Esther’s Birkenhead News obituary of 14 October 1916 was found and later read in full: it calls her “a distant relative of the famous poet,” not a descendant. No document supports a blood link.
-- **30 Nov: Your side expanded, and your mother’s unproven ancestors taken off.** Verified siblings of George were added, and the line was taken back to John Robinson Sr (born about 1819, Nun Monkton) and Jane (maiden name possibly Wade). On your mother’s side, Samuel Yeats and Ann Foster, and William Batt and Hannah Gillard, were accepted from parish records. Twenty-seven unproven or wrong people above David Cargill (born 1841) were removed. Charles Cargill and Barbara Robertson were sourced and restored as his parents.
-- **30 Nov: Certificates ordered, and the Unst line documented.** Four General Register Office certificate orders were placed, and ScotlandsPeople register images were viewed as needed. Magnus Henderson Smith was proved from his 1858 Aberdeen birth through the 1888 Toxteth marriage. Behind him, a documented Unst line was worked back to Magnus Smith, living in 1784. A note to the Shetland Family History Society was drafted and not sent, pending the 1919 certificate.
-- **30 Nov, evening: Charles’s and Barbara’s Scottish deaths.** Their death register images were viewed on ScotlandsPeople. Charles, who died 15 February 1871 at Woodside of Turin, is named as the son of Alexander Cargill, weaver, and Elizabeth, maiden surname written “Lise.” That conflicts with the earlier 1796 St Vigeans baptism candidate (David Cargill and Mary Ley), which stays unattached. Barbara’s 1877 death names her parents as John Robertson and Barbara Peter; those names were added from that certificate.
-- **1 Dec, overnight: Cargill and Bowker households completed, then hints begun.** The 1861 Turin Muir census was attached. Mary Ann Bowker’s parents, George Bowker and Margaret Bowcock, were documented and accepted. Agnes and Alexander Cargill were added as David’s siblings. Charles Cooper, born 16 August 1855 at Turin Muir, was proved as Agnes’s son with William Cooper (from the 1855 Guthrie birth register image) and added to the tree. A review of about 3,513 hints then started; the first four list pages, the Cargill and Bowker people, are done.
-- **1 Dec: Your side first; your wife’s side later.** You asked that hint work stay on your side of the tree for now, with your wife’s side later, and a separate list for each. Those lists are still to be written. The next pages in the all-hints list show several American families; they will be set aside if they belong on your wife’s list, and checked one person at a time if they are yours, because some may still be living.
-
-## What the records have proved {#proven}
-
-Every fact below is labelled in the same way as the research notes: DOCUMENTED when an original record or a consistent official index states it; PROBABLE when the fit is strong but one link is still short of a certificate or register image; POSSIBLE when a real record might belong, but is not yet tied; WRONG when a tree claim has been disproved; PENDING when we are waiting on a record already ordered.
-
-### The Robinson paternal line {#robinson}
-
-This is your father’s surname line, plus the Smith family that may connect through Matilda.
+### The Robinsons {#robinson}
 
 | Person or link | What we have | Label |
 |---|---|---|
@@ -63,11 +66,31 @@ This is your father’s surname line, plus the Smith family that may connect thr
 | Their other children | Jane Ann (born 1 June 1883, later Henderson), Thomas W (1886–1953), Harry or Henry (about 1892), Arkless (10 June 1897–23 October 1962), John (about 1900), and Norman (1900–1901). | **DOCUMENTED** |
 | John Robinson Sr and Jane, the Yorkshire couple | John Sr, born about 1819, Nun Monkton, journeyman brick maker; Jane, born about 1819, York. Children in the 1861 and 1871 censuses include Henry (Riccall) and George (Castleton), which is how this couple is tied to your great-grandfather (Batley / Chapel Fold, about 1858). Jane’s maiden name may be Wade, from birth-index mother’s maiden names. The 1858 Dewsbury birth certificate (on order) should prove or break both the surname and the parentage. | **PROBABLE** |
 | The old Birkenhead Robinsons above George | The 1882 George and Mary Ann pair, and the lines above them (Debrabander, Belfast, O’Donnell, Maddock and others), cannot be George’s parents. They were removed. | **WRONG** |
-| Magnus Henderson Smith (may be Matilda’s father) | Born 2 July 1858, 110 Upper Kirkgate, Aberdeen; father Magnus Smith, ship builder’s labourer; mother Ann Margaret Smith, maiden name Henderson. In 1881 at 93 Warwick Street, Toxteth, an engine fitter, with his father the shipwright. Married Annie Edwards, 16 October 1888, St Michael in the Hamlet, Toxteth; father named as Magnus Smith, shipwright. Merchant Navy medal card, born Aberdeen 1858. Still not proved as Matilda’s father. | **DOCUMENTED** |
-| The Unst Smith line behind Magnus H. | Magnus Smith (living 1784) → Thomas, baptised 28 April 1784, married Martha Johnsdaughter, 27 January 1817 → Magnus, born 13 November 1822 at Stove, married Ann Margaret Henderson, 28 December 1843 → Magnus Henderson Smith, 1858. Ann Margaret’s parents, Peter Henderson of Houlland and Isabella Williamsdaughter of Sotland, married 30 November 1819. This chain is documented from the Unst parish registers. It attaches to you only if the 1919 certificate names Matilda’s father as Magnus Smith, marine engineer. | **DOCUMENTED** |
-| Magnus Smith and Katherine Magnusdaughter, 1772 | This marriage is given only in the Bayanne Shetland database. It is not in the ScotlandsPeople index. Unst marriage registers begin in 1797, and the kirk-session minutes online stop in 1739 and resume in 1797, so there is no surviving register in which it could appear. | **Bayanne only** |
 
-### Your mother’s lines {#mother}
+### The Smiths of Aberdeen, Liverpool and Unst {#smith}
+
+Everything in this table depends on the PENDING Matilda link. Nothing below Matilda has been added to the Ancestry tree.
+
+| Person or link | What we have | Label |
+|---|---|---|
+| Magnus Henderson Smith (may be Matilda’s father) | Born 2 July 1858, 110 Upper Kirkgate, St Nicholas, Aberdeen; father Magnus Smith, ship builder’s labourer; mother Ann Margaret Smith, maiden name Henderson (ScotlandsPeople statutory birth 168/1/834, image viewed). In 1861 aged 3 at Brunswick Place, Toxteth (RG 9/2697 f86 p42). In 1881 at 93 Warwick Street, Toxteth, an engine fitter. Married Annie Edwards, 16 October 1888, St Michael in the Hamlet, Toxteth, aged 30, marine engineer; father named as Magnus Smith, shipwright (GRO Toxteth Park Q4 1888 8B/421). Merchant Navy medal card BT 351/1/131376, born Aberdeen 1858. Died 1937, Liverpool North, aged 79 (index). Still not proved as Matilda’s father. | **DOCUMENTED** |
+| Magnus Henderson Smith at sea, 1915 | “M H Smith, born Aberdeen” on 1915 crew lists: 3rd Engineer, SS Victorian (BT 400/3518), and 1st Engineer, SS Dartmouth (BT 99/3129). A Deaths at Sea entry for an “M H Smith”, February 1916, is probably another man. | **PROBABLE** |
+| Magnus Smith, shipwright, and Ann Margaret Henderson | Magnus born 13 November 1822 and baptised 16 November 1822, Unst, son of “Thomas Smith, Stove”; mother not named (OPR Unst 011 20/9). Ann Margaret baptised 22 October 1820, Unst, daughter of Peter Henderson in Houlland (OPR 011 20/5). Banns 23 December and marriage 28 December 1843 at Hillside, Unst, by the Rev. John Ingram: Magnus residing at Stove, Ann Margaret at Burrafirth; no parents named (OPR 011 30/216). In 1851 at 4 Link Street, Aberdeen, with Martha Smith, widow, 62, “his mother”. In 1861 at Toxteth with Isabella Henderson, mother-in-law, 67. | **DOCUMENTED** |
+| Thomas Smith and Martha Johnsdaughter, married 1817 | Married 27 January 1817, Unst: Thomas Smith in Longhouse and Martha Johnsdaughter of Uyeasound (OPR 011 10/91). “Thomas Smith in Langhouse” is the father on the 1818 baptism of Catharine, and “Thomas Smith, Stove” on Magnus’s 1822 baptism. That these are one man is very strong. Thomas was dead by 1851. | **DOCUMENTED** |
+| Thomas Smith = the Thomas baptised 28 April 1784 | The register says “[17]84 Apr 28 Magnus Smith a son Thomas”, with no mother or place (OPR 011 10/14). The record is real, but no record gives our Thomas’s age or parents, and Unst had more than one Thomas Smith (Thomas Smith marriages in 1801, 1817 and 1830; other Thomas Smiths in the 1841 census). The identification is a good fit, not proof. | **PROBABLE** |
+| Catherine (Smith) Edwardson’s death certificate, 1890 | Statutory death, Unst 1890, 011/26 (image viewed): Catherine Edwardson, married to John Edwardson, fisherman; died 1 August 1890, about 7 pm, at Burrafirth, Unst, aged 73; dysentery, 2 days; father Thomas Smith, fisherman (deceased); mother Martha Smith, maiden surname Jamieson (deceased); informant Magnus J. Edwardson, son; registered 2 August 1890. Her baptism, 3 July 1818 (born 1 July), reads “Thomas Smith in Langhouse a Daut. Catharine” (OPR 011 10/71). This documents Catherine as Thomas and Martha’s daughter. That she was Magnus’s full sister is a strong fit, not yet stated by a record. | **DOCUMENTED** |
+| Martha’s maiden name: Johnsdaughter, Johnson or Jamieson? | Unresolved. The 1817 marriage, made at the time, says Johnsdaughter; the 1841 census says Johnson; the 1890 death, given by a grandson decades after Martha died, says Jamieson. “Johnsdaughter” is a patronymic (daughter of a John), while Jamieson was a fixed Unst surname by then, so both could be true if her father was a John Jameson — or the informant could be wrong. | **PENDING** |
+| Martha as one woman, 1817–1851 | “Martha Johnson”, 50, head at Watquoy, Unst, 1841, with Magnus 19, Johanna 15 and Thomas 9 (FreeCEN); “Martha Smith, widow, 62, mother” in Magnus’s 1851 Aberdeen household; the mother named in 1890. Same husband, same children, ages agree. No Scottish death 1855–1900 fits her; she is not in the 1861 Toxteth household. | **PROBABLE** |
+| Martha Joan Jameson, baptised 27 February 1791 | “Martha Joan Daughter to John Jameson [in] Greenfield(?)”, Unst (OPR 011 10/10, image viewed; the place word is clipped). It is the only Unst baptism of a Martha with a father named John between 1784 and 1795; a father John fits “Johnsdaughter”, the surname fits “Jamieson”, and the date fits age 50 in 1841. A strong candidate for Martha’s own baptism, but nothing yet ties this baby to Martha Smith. Not a confirmed ancestor. | **POSSIBLE** |
+| Other children of Thomas and Martha | Johanna (1825) and Thomas (1832) are in Martha’s 1841 household. James Ogilvy (1827) and William (1829) are “Thomas Smith” baptisms not yet tied to this couple. John (1830, “Thomas Smith, Ramnigoe”) probably belongs to a different Thomas Smith, who married Willamina Sinclair in 1830. | **PROBABLE** |
+| Peter Henderson and Isabella Williamsdaughter | Married 30 November 1819, Unst: “Peter Henderson in Houland” and “Isabela Williams-Dr. in Sotland” (OPR 011 10/98). Parents of Ann Margaret (1820 baptism). Isabel Henderson, 45, farmer, at Houlland in 1841. | **DOCUMENTED** |
+| Magnus Smith (living 1784) | Father of the Thomas baptised in 1784 (DOCUMENTED). Father of our Thomas only if that identification holds, so PROBABLE. A daughter Ursula, baptised 15 April 1784 on the same page, is a possible sister of Thomas. | **PROBABLE** |
+| Magnus Smith and Katherine Magnusdaughter, 1772 | This marriage is given only in the Bayanne Shetland database. Unst marriage registers begin in 1797 and the kirk-session minutes have a gap from 1740 to 1796, so no surviving register can contain it. | **Bayanne only** |
+
+> [!WARNING]
+> **Corrected on 1 December 2026.** An earlier version of this page labelled the whole Unst chain DOCUMENTED back to 1784. The detailed report corrects that: the 1784 step is PROBABLE, and Martha’s maiden name is unresolved.
+
+## Track 2: Maternal ancestry {#maternal}
 
 These are your mother (Living Yates) and the families behind her: Yates, Batt, Cargill, Cooper, Warlow, Bowker, Bowcock, Thompson and Shelley.
 
@@ -86,19 +109,7 @@ These are your mother (Living Yates) and the families behind her: Yates, Batt, C
 | George Bowker and Margaret Bowcock (Warlow line) | Parents of Mary Ann Bowker (born December quarter 1850, Nantwich, mother’s maiden name Bowcock), who married Joseph Warlow in 1868 at Nantwich. Margaret was baptised 18 October 1813 at Nantwich, father Bromfield Bowcock; she married George on 31 October 1847 at Nantwich. George was baptised 30 September 1814 at Nantwich, father James Bowker. Bromfield and James are now in the tree. Mary Allecock and Catherine Johnson are supported in part by the marriage records, but were left for you to confirm before being treated as settled mothers. | **DOCUMENTED** |
 | Charles Thompson and Esther Shelley | Married 7 February 1867 at Croxton, Staffordshire. Every record names her Esther, not Elizabeth (Elizabeth was her elder sister). Charles Sr’s birthplace “Harnham, Surrey” is Farnham, Surrey (1861 also gives Seale, nearby). Sarah Bateman was born at Selby, not “Tolley.” Esther’s father is Joseph Shelley of Bank House, near Eccleshall (dead by 1867). The Shelley line is a Staffordshire yeoman family back to James Shelley and Mary Furber, married 22 June 1780 at Eccleshall. James’s own baptism and parents were not found. | **DOCUMENTED** |
 
-### Unst and the Norse background {#unst}
-
-This was a parallel study of the world those Unst families lived in — Smith, Henderson, and the patronymic women Magnusdaughter, Johnsdaughter and Williamsdaughter. Nothing from this work was added to the Ancestry tree. The whole of it still depends on the PENDING Matilda link.
-
-- Martha Johnsdaughter is probably the Martha Johnson, aged 50, at Watquoy in the 1841 Unst census, with Magnus, Johanna and Thomas, next door to the Stove households.
-- Isabella Williamsdaughter is probably the Isabel Henderson heading the 1841 Houlland household, with Anne and the younger children, and no Peter in the house.
-- Longhouse was a real Unst township in the 1600s (Langhouse, in Shetland testaments of 1627 and 1630). Its exact site is still unknown.
-- Smiths were already in Unst by February 1576/77, and Walter Smyth was underfoud of Unst on 12 February 1580/81. That is about two hundred years before your Magnus Smith (living 1784). No link between those early Smiths and yours is known, and Smith was a common Unst surname. Treating yours as descendants of Walter is only speculative.
-- Patronymic naming was still in everyday use on Unst into the early 1800s, which is why the registers say Johnsdaughter and Williamsdaughter. That is the culture of the island, not evidence of a particular family link.
-- The Norse house nearest Stove is a scheduled monument about 390 metres away (Watquey, SM7661). A place-name study counts Stove, Unst as a 16-merk stofa farm. That is the landscape, not a pedigree.
-- Magnus Henderson Smith was still at sea as a ship’s engineer in 1915, aged about 56 or 57, if the M. H. Smith, born Aberdeen, on the SS Victorian and SS Dartmouth crew lists is the same man. That fits his Merchant Navy medal card.
-
-## The Shelley-poet question {#shelley}
+### The Shelley-poet question {#shelley}
 
 The question was whether your Staffordshire Shelley ancestors connect to the poet Percy Bysshe Shelley (1792–1822). The link, if it existed, would run through your mother, her mother Dorothy Esther Thompson, Dorothy’s father Albert James Shelley-Thompson (1871–1925), and Albert’s mother Esther Shelley, who married Charles Thompson at Croxton on 7 February 1867. It is not a Yates-line claim.
 
@@ -110,6 +121,65 @@ A kinship legend did circulate in the family. Esther’s obituary in the Birkenh
 On present evidence, the likelihood of a blood relationship to the poet is very low. A still-undiscovered medieval common origin of two surname clusters is possible in theory, but there is no documented Staffordshire branch of the Michelgrove, Warminghurst, Fen Place or Castle Goring family, and Shelley is also a locative surname. Online records for your line end at James Shelley, about 1780. Any earlier link would need Lichfield wills or Staffordshire Record Office papers, and should not be added to the tree without a direct record.
 
 One family lead is still untouched: your mother mentioned a grandfather clock connected with the Shelleys, and a name like Honor, which was uncertain. A photograph of the dial (maker and town) would be the place to start.
+
+## Track 3: Your wife’s ancestry {#wife}
+
+This track has not started. You asked that her side of the tree wait until your side is done, with its own separate hint list. When it starts, only historical, documented people will appear here; living people, including your wife and children, will not.
+
+## Track 4: Genetic genealogy {#dna}
+
+Method and conclusions only. No match names, no shared-DNA figures and no raw data are published here.
+
+- **Method.** DNA results are used only to suggest where to look, never as proof on their own. A match’s family tree is a lead, not evidence; a link counts only when each generation is backed by a record.
+- **Paternal side.** Your closer matches on your father’s side carry Shetland and Orkney surnames rather than Robinson-line ones. That fits a Shetland grandmother’s line (Matilda, through the Smiths), but it does not prove it, and no common ancestor has been shown on paper.
+- **Through Catherine (Smith) Edwardson.** Some paternal-side matches appear to descend from Catherine, daughter of Thomas Smith and Martha. Only the first step is documented (Catherine to her son Magnus J. Edwardson, from the 1890 death certificate); the generations below him rest on a member tree with a gap. The DNA is consistent with descent from Catherine but does not prove it.
+- **What could test it.** A Y-DNA test would follow only the direct Robinson male line, not the Smith line. Free uploads of existing autosomal results to other databases are a suggestion, not yet done.
+- **Status.** Nobody has been contacted.
+
+## Track 5: Ancestral cultural history — Unst, Norse and Norn {#culture}
+
+This is a parallel study of the world the Unst families lived in — Smith, Henderson, and the patronymic women Magnusdaughter, Johnsdaughter and Williamsdaughter. Nothing from this work was added to the Ancestry tree, and none of it is evidence of kinship. The whole track still depends on the PENDING Matilda link.
+
+- Longhouse was a real Unst township in the 1600s (Langhouse, in Shetland testaments of 1627 and 1630). Its exact site is still unknown.
+- Smiths were already in Unst by February 1576/77, and Walter Smyth was underfoud of Unst on 12 February 1580/81. That is about two hundred years before your Magnus Smith (living 1784). No link between those early Smiths and yours is known, and Smith was a common Unst surname. Treating yours as descendants of Walter is only speculative.
+- Patronymic naming was still in everyday use on Unst into the early 1800s, which is why the registers say Johnsdaughter and Williamsdaughter. That is the culture of the island, not evidence of a particular family link.
+- The Norse house nearest Stove is a scheduled monument about 390 metres away (Watquey, SM7661). A place-name study counts Stove, Unst as a 16-merk stofa farm. That is the landscape, not a pedigree.
+
+- Early records of the names: among the Unst men in the 1576/77 complaints against Laurence Bruce are “Henrie of Stoiff” (Stove), “Williame of Langkouss” (Longhouse), and Walter and Williame Smyth (*Oppressions of the Sixteenth Century in the Islands of Orkney and Zetland*, Maitland Club 1859, pp. 25–26). The 1612–1650 Shetland testaments include Marion Johnsdochter in Watquhy (1630) and Anna Williamsdochter, spouse of Mans Williamson in Langhouse (1627).
+- Johnsdochter (daughter of John) and Jameson or Jamesdochter (child of James) are separate patronymics, and a daughter could carry a true patronymic while her father had a fixed surname. In the Northern Isles fixed surnames became the norm only in the 19th century (ScotlandsPeople, “Surnames” guide).
+- The best unread archive source for who farmed where is Gifford’s 1716 scatt rental of Shetland (National Records of Scotland, RH9/15/176), which is not online.
+- Norn, the Norse-derived language once spoken in Shetland, has not yet been researched for this track.
+
+### Places on Unst {#places}
+
+Map links open OpenStreetMap at each place.
+
+| Place | Family link | Label | Map |
+|---|---|---|---|
+| Stove (north Unst) | Thomas Smith 1822; Magnus born 1822; Magnus residing there 1843 | **DOCUMENTED** | [map](https://www.openstreetmap.org/?mlat=60.7869&mlon=-0.8619#map=15/60.7869/-0.8619) |
+| Watquoy / Watquey | 1841 household of Martha Johnson with Magnus, Johanna and Thomas Smith; Norse-medieval house nearby (scheduled monument SM7661) | **PROBABLE** | [map](https://www.openstreetmap.org/?mlat=60.7903&mlon=-0.8623#map=15/60.7903/-0.8623) |
+| Houlland | Peter Henderson 1819–20; Isabel Henderson 1841 | **DOCUMENTED** | [map](https://www.openstreetmap.org/?mlat=60.7725&mlon=-0.9066#map=15/60.7725/-0.9066) |
+| Sotland (East Burrafirth) | Isabella Williamsdaughter, 1819 | **DOCUMENTED** | [map](https://www.openstreetmap.org/?mlat=60.7948&mlon=-0.8564#map=15/60.7948/-0.8564) |
+| Burrafirth | Ann Margaret Henderson residing there 1843; Catherine Edwardson died there 1890 | **DOCUMENTED** | [map](https://www.openstreetmap.org/?mlat=60.8025&mlon=-0.8798#map=15/60.8025/-0.8798) |
+| Hillside, near Baliasta | 1843 marriage at the Rev. John Ingram’s house | **DOCUMENTED** | [map](https://www.openstreetmap.org/?mlat=60.7614&mlon=-0.8917#map=15/60.7614/-0.8917) |
+| Uyeasound | Martha Johnsdaughter “of Uyeasound”, 1817 | **DOCUMENTED** | [map](https://www.openstreetmap.org/?mlat=60.6910&mlon=-0.9111#map=14/60.6910/-0.9111) |
+| Longhouse / Langhouse | Thomas Smith “in Longhouse”, 1817; township named in 1627 and 1630 | Site unknown | — |
+| Petister (abandoned township, SM13156) | William Henderson Jr of Petister, witness 1819 | **POSSIBLE** | [map](https://www.openstreetmap.org/?mlat=60.789&mlon=-0.906#map=15/60.789/-0.906) |
+
+## What happened, day by day {#timeline}
+
+All times below are Europe/London.
+
+- **29 Nov: First map of both sides, and a wrong family removed.** A read-only pass through your mother’s lines and your father’s Robinson line showed that George Robinson (born 1 July 1894) had been attached to impossible parents — a father who would have been 12. With your approval, 45 people of that wrong Birkenhead family were deleted. George’s real parents were confirmed as John Robinson and Mary (probable surname Carr) of Wingate, Durham, from his baptism, the censuses, and the 1919 marriage.
+- **29 Nov: Findmypast and the newspaper archive.** Findmypast and the British Newspaper Archive were brought in, so parish registers, censuses and the Birkenhead papers could be read properly. Those searches locked in Esther Shelley as Charles Thompson’s wife, David Cargill’s adult life in England, and the Yorkshire brick-making household behind your great-grandfather.
+- **29 Nov: The Shelley-poet question, first and second pass.** The claimed link to Percy Bysshe Shelley was traced to a real Staffordshire family and to an unsourced jump in the tree from Staffordshire to the poet’s Sussex line. Esther’s Birkenhead News obituary of 14 October 1916 was found and later read in full: it calls her “a distant relative of the famous poet,” not a descendant. No document supports a blood link.
+- **30 Nov: Your side expanded, and your mother’s unproven ancestors taken off.** Verified siblings of George were added, and the line was taken back to John Robinson Sr (born about 1819, Nun Monkton) and Jane (maiden name possibly Wade). On your mother’s side, Samuel Yeats and Ann Foster, and William Batt and Hannah Gillard, were accepted from parish records. Twenty-seven unproven or wrong people above David Cargill (born 1841) were removed. Charles Cargill and Barbara Robertson were sourced and restored as his parents.
+- **30 Nov: Certificates ordered, and the Unst line documented.** Four General Register Office certificate orders were placed, and ScotlandsPeople register images were viewed as needed. Magnus Henderson Smith was proved from his 1858 Aberdeen birth through the 1888 Toxteth marriage. Behind him, a documented Unst line was worked back to Magnus Smith, living in 1784. A note to the Shetland Family History Society was drafted and not sent, pending the 1919 certificate.
+- **30 Nov, evening: Charles’s and Barbara’s Scottish deaths.** Their death register images were viewed on ScotlandsPeople. Charles, who died 15 February 1871 at Woodside of Turin, is named as the son of Alexander Cargill, weaver, and Elizabeth, maiden surname written “Lise.” That conflicts with the earlier 1796 St Vigeans baptism candidate (David Cargill and Mary Ley), which stays unattached. Barbara’s 1877 death names her parents as John Robertson and Barbara Peter; those names were added from that certificate.
+- **30 Nov, evening: Catherine Edwardson’s death and the Jamieson question.** Catherine (Smith) Edwardson’s 1890 Unst death certificate was viewed: it names her parents as Thomas Smith and Martha, maiden surname Jamieson, against Johnsdaughter in 1817 and Johnson in 1841. The 1843 Unst marriage of Magnus Smith and Ann Margaret Henderson was read from the image (no parents named). A search for Martha’s own baptism found one strong candidate, Martha Joan, daughter of John Jameson, 1791; a Margaret Jameson death checked as a possible sister was ruled out. The identification of Thomas Smith with the 1784 baptism was corrected to PROBABLE.
+- **1 Dec, overnight: Cargill and Bowker households completed, then hints begun.** The 1861 Turin Muir census was attached. Mary Ann Bowker’s parents, George Bowker and Margaret Bowcock, were documented and accepted. Agnes and Alexander Cargill were added as David’s siblings. Charles Cooper, born 16 August 1855 at Turin Muir, was proved as Agnes’s son with William Cooper (from the 1855 Guthrie birth register image) and added to the tree. A review of about 3,513 hints then started; the first four list pages, the Cargill and Bowker people, are done.
+- **1 Dec: Your side first; your wife’s side later.** You asked that hint work stay on your side of the tree for now, with your wife’s side later, and a separate list for each. Those lists are still to be written. The next pages in the all-hints list show several American families; they will be set aside if they belong on your wife’s list, and checked one person at a time if they are yours, because some may still be living.
+- **1 Dec: The dashboard made public.** This plain-HTML edition, with Markdown and PDF exports, was published so that people and AI assistants can read it without JavaScript or a login. It was reconciled against the detailed reports first (see the change log).
 
 ## What changed in the tree {#cleanup}
 
@@ -134,18 +204,37 @@ All of these changes were in the Robinson Family Tree, and only after you had ap
 - Elizabeth Anderson, wife of Alexander Cargill; Bromfield Bowcock, father of Margaret; James Bowker, father of George. George Bowker and Margaret Bowcock were accepted as Mary Ann Bowker’s parents.
 - On the first four pages of the all-hints list (Cargill and Bowker people), about 60 hints were accepted and about 40 were skipped as weak, mismatched, or taken from other members’ trees.
 
-## Records on order {#orders}
+## Certificate tracker {#certificates}
 
-None of these certificates had arrived by the early morning of 1 December 2026. Order references and costs are kept in the private research notes, not here.
+Order references are kept in the private notes. Costs are as paid. Nothing below has changed the tree until it has been read.
 
-| Certificate | Why it matters | Expected |
-|---|---|---|
-| Five birth records (1914–1942) and three marriages (1938–1941) on the Robinson and Henderson lines | Leads towards possibly living relatives on the Robinson and Henderson lines. Fathers’ names should be read before anyone is added to the tree. | Despatch estimated 4 December 2026 |
-| Paper marriage certificate, Gray × Yates, 1927, Holywell, volume 11B page 315 | Ordered in the same research pass; it will be read before anything is added to the tree. | Despatch estimated 4 December 2026 |
-| Paper marriage certificate, George Robinson × Matilda Smith, Birkenhead, third quarter 1919, volume 8A page 1424 | The record that should name the bride’s father and her age, and so test the Magnus Henderson Smith link. | Despatch estimated about 7 December 2026 |
-| Birth certificate for John Robinson, Dewsbury, first quarter 1858, volume 9b page 409, plus the marriage of John Robinson and Mary Carr, Durham, first quarter 1882, volume 10a page 469 | Should name John’s parents and Jane’s maiden name, and settle Mary Carr. | Despatch estimated 7 December 2026 |
+### General Register Office (England and Wales)
 
-Scottish register images (births, deaths and censuses) were viewed on ScotlandsPeople as needed.
+None of these had arrived by the early morning of 1 December 2026.
+
+| Certificate | Order date | Expected arrival | Cost | Question it should answer |
+|---|---|---|---|---|
+| Five birth records (1914–1942) and three marriages (1938–1941), Robinson and Henderson lines | 30 Nov 2026 | Despatch estimated 4 Dec 2026 | £86.50 | Who the 20th-century Robinson and Henderson relatives were; fathers’ names to be read before anyone is added. |
+| Marriage, Gray × Yates, Holywell, Sep quarter 1927, 11B/315 (paper) | 30 Nov 2026 | Despatch estimated 4 Dec 2026 | £12.50 | Does Winifred Yates’s marriage to Alexander Gray name her father as Benjamin Yates, your great-grandfather? |
+| Marriage, George Robinson × Matilda Smith, Birkenhead, Sep quarter 1919, 8A/1424 (paper) | 30 Nov 2026 | Despatch estimated about 7 Dec 2026 | £12.50 | Who was Matilda’s father, and how old was she? If he is Magnus Smith, marine engineer, the Unst line can be attached. |
+| Birth, John Robinson, Dewsbury, Mar quarter 1858, 9b/409 (PDF), and marriage, John Robinson × Mary Carr, Durham, Mar quarter 1882, 10a/469 | 30 Nov 2026 | Despatch estimated 7 Dec 2026 | £20.50 (both) | Who were your great-grandfather’s parents, was Jane’s maiden name Wade, and was Mary’s surname Carr? |
+
+### ScotlandsPeople images
+
+ScotlandsPeople images are viewed straight away. Each costs 6 credits; credits were bought in packs of 30 for £7.50, so each image cost about £1.50.
+
+| Record viewed | Date viewed | Cost | Question it answered |
+|---|---|---|---|
+| Birth of Magnus Henderson Smith, Aberdeen 1858 | 30 Nov 2026 | 6 credits | His parents: Magnus Smith and Ann Margaret Henderson. |
+| Unst baptisms of Thomas (1784), Magnus (1822) and Ann Margaret Henderson (1820); Unst marriages of 1817 and 1819 | 30 Nov 2026 | 6 credits each | The Unst Smith and Henderson generations. |
+| 1851 census, Aberdeen, and 1850 Aberdeen baptism of Johanna Smith | 30 Nov 2026 | 6 credits each | Martha Smith as Magnus’s mother; the family’s move from Unst. |
+| Unst baptisms of 1818 (Catharine) and 1830 (John) | 30 Nov 2026 | 6 credits (1818); 1830 cost not recorded separately | Which “Thomas Smith” children belong to Thomas and Martha. |
+| Death of Catherine Edwardson, Unst 1890 | 30 Nov 2026 | 6 credits | Her parents: Thomas Smith and Martha, maiden name given as Jamieson. |
+| Unst marriage of Magnus Smith and Ann Margaret Henderson, 1843 | 30 Nov 2026 | 6 credits | Where each lived; witnesses. No parents named. |
+| Unst baptism of Martha Joan Jameson, 1791 | 30 Nov 2026 | 6 credits | Is she Martha Johnsdaughter? Only a candidate. |
+| Death of Margaret Bruce (née Jameson), Unst 1878 | 30 Nov 2026 | 6 credits | Was she Martha’s sister? No: her father was James Jameson. |
+| Deaths of Charles Cargill (1871) and Barbara Cargill, née Robertson (1877), Guthrie | 30 Nov 2026 | 6 credits each | The parents of each. |
+| Birth of Charles Cargill (Charles Cooper), Guthrie 1855 | 1 Dec 2026 | 6 credits | His parents: Agnes Cargill and William Cooper. |
 
 ## Open flags that need your call {#flags}
 
@@ -154,9 +243,11 @@ These were left unchanged, or only partly sourced, so that you can decide. Nothi
 | Item | Why it is flagged |
 |---|---|
 | Matilda Smith’s parents | PENDING the 1919 marriage certificate. The Unst line stays off the tree until then. |
+| Martha Smith’s maiden name | Johnsdaughter (1817), Johnson (1841) or Jamieson (1890 death)? Unresolved. Her own baptism, or a record naming her father, is the test; the 1791 Martha Joan Jameson baptism is a candidate only. |
+| Thomas Smith’s 1784 baptism | PROBABLE, not DOCUMENTED, because Unst had more than one Thomas Smith. |
 | Alexander Cargill’s birth date | His baptism record gives 30 August 1845; the tree still says about 1846. The date was not changed. |
 | Mary Allecock, Margaret Bowcock’s mother | A Nantwich marriage record for Bromfield Bowcock in 1800 names Mary Allecock, so the name now has support. She was not added or altered, pending your confirmation. The baptism itself says Mary Bowcock. |
-| Catherine Johnson, George Bowker’s mother | George’s baptism names a mother Catherine, and James Bowker married Catharine Johnson on 27 December 1803 at Nantwich. She was not added as a person. The tree still shows her as a potential mother. |
+| Catharine Johnson, George Bowker’s mother | George’s baptism names a mother Catherine, and James Bowker married Catharine Johnson on 27 December 1803 at Nantwich. She was meant only to be noted, but accepting the 1803 marriage record added her to the tree as James Bowker’s wife. The record supports it; she has been left in for now, pending your decision. |
 | Barbara Robertson’s parents | John Robertson and Barbara Peter were added from Barbara’s 1877 death certificate, which names them. A later hint pass noted that their own profiles may still need that source attached, so the link is documented on the certificate but may not yet read clearly on those two people. |
 | Barbara’s 1871 census | It gives her birth as about 1795, against about 1802 in the tree. It was not accepted. |
 | A possible extra child named Charles Cargill | A baptism hint on Barbara has not yet been examined. |
@@ -172,6 +263,7 @@ These were left unchanged, or only partly sourced, so that you can decide. Nothi
 
 This is a suggested order, not a commitment. Certificates already on order come first, because several open questions are waiting on them. Hint work, for now, is your side of the tree only.
 
+1. Before any further substantial tree change, export a complete GEDCOM backup of the tree and file it in the private archive.
 1. Watch for the GRO certificates, and read them before changing the tree.
     - The two orders due about 4 December: the living-relative leads and the Gray × Yates marriage.
     - The 1919 marriage, about 7 December: if it names Matilda’s father as Magnus Smith, marine engineer, the Unst line can be attached with sources. If it does not, that family is not hers.
@@ -180,7 +272,17 @@ This is a suggested order, not a commitment. Certificates already on order come 
 1. Tidy the flagged tree facts you are happy to settle: Alexander’s 1845 baptism date, Margaret’s possible duplicate facts, Jane Hibbert’s spare marriage fact, the twin’s name, and the 1995 marriage facts.
 1. Only after the 1919 certificate, and only if you wish: contact the Shetland Family History Society with the saved draft enquiry; decide whether to write to the paternal DNA match.
 1. Continue the open research that does not depend on those certificates: Charles Cargill’s baptism (Alexander and Elizabeth “Lise” still unfound), Jane Hibbert’s baptism, the 1837 Isle Abbotts fathers’ names, and, if you want to take it further, Staffordshire Record Office work on the Shelley line before about 1750. The grandfather clock can wait on a photograph of the dial.
+1. On the Unst line, without new purchases first: search the free indexes for Martha’s death (1851–1861) and for records naming John Jameson’s family; then, if worth it, view Magnus John Edwardson’s 1855 Unst birth, which names his parents and their marriage and would confirm the Catherine step independently.
+
+## Backups and the source archive {#archive}
+
+- A complete GEDCOM export of the Ancestry tree is to be taken before every substantial tree change. GEDCOM files contain living people, so they are kept privately and never published here.
+- Original record images and certificate PDFs are kept in a private source archive, with an index giving each file’s record and citation. They are not reproduced on this site, because ScotlandsPeople, census and newspaper images have their own reuse terms.
+
+## Change log {#changelog}
+
+- **1 December 2026.** First public build of this dashboard as plain HTML, with Markdown and PDF exports regenerated from the same source on every update. Reconciled against the detailed research reports (the Unst Smith export of 30 November, the Jamieson investigation, the Cargill and Bowker notes and the hint-review log). Changes: Thomas Smith’s identification with the 1784 baptism corrected from DOCUMENTED to PROBABLE; Catherine Edwardson’s 1890 death certificate and the unresolved Johnsdaughter/Jamieson maiden-name conflict added; Martha Joan Jameson’s 1791 baptism added as a POSSIBLE candidate only; Catharine Johnson’s addition as James Bowker’s wife noted for review; research split into five tracks (paternal, maternal, your wife’s, genetic genealogy, cultural history); certificate tracker, Unst places map, objective statement, backup and archive notes and this change log added. Living people, DNA-match details, accounts, order references and contact details left out.
 
 ---
 
-As of 1 December 2026, early morning, Europe/London. This summary uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive.
+As of 1 December 2026, early morning, Europe/London. This dashboard uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive.

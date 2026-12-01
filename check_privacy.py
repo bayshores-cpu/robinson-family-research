@@ -13,11 +13,14 @@ if os.path.exists(pdf):
     texts["family-research.pdf"] = subprocess.run(["pdftotext", pdf, "-"], capture_output=True, text=True).stdout
 BAD = [r"@", r"(?i)password", r"(?i)passcode", r"COL77\d", r"\b8789\b", r"\b\d+(\.\d+)?\s?cM\b",
        r"(?i)glynr45", r"73996324", r"\bDawn\b", r"\bHolly\b", r"\bAlan\b", r"\bAlun\b", r"\bCole\b",
-       r"(?i)ratter", r"£\s?\d", r"\$\s?\d", r"(?i)\bvault\b", r"(?i)credit card", r"(?i)\btoken\b",
-       r"\b3227457\b", r"(?i)coeur d", r"\+?\d[\d\s().-]{9,}\d"]
+       r"(?i)ratter", r"\$\s?\d", r"(?i)visa|mastercard|worldpay|subscription", r"(?i)\bvault\b", r"(?i)credit card", r"(?i)\btoken\b",
+       r"\b3227457\b", r"(?i)coeur d"]
 bad = 0
+# Certificate costs in GBP are published on purpose (Glyn, t562u); phone-number
+# check runs on md/html only (PDF table layout puts numbers side by side).
+PHONE = r"\+?\d[\d\s().-]{9,}\d"
 for name, t in texts.items():
-    for pat in BAD:
+    for pat in BAD + ([PHONE] if not name.endswith(".pdf") else []):
         for mt in re.finditer(pat, t):
             s = t[max(0, mt.start()-40):mt.end()+40].replace("\n", " ")
             print(f"PRIVACY HIT {name}: /{pat}/ …{s}…"); bad += 1
