@@ -2,7 +2,7 @@
 
 # Robinson family research dashboard
 
-_Last updated: 1 December 2026, 19:21 GMT (Europe/London). Web version: https://bayshores-cpu.github.io/robinson-family-research/ · PDF: https://bayshores-cpu.github.io/robinson-family-research/family-research.pdf_
+_Last updated: 1 December 2026, 19:29 GMT (Europe/London). Web version: https://bayshores-cpu.github.io/robinson-family-research/ · PDF: https://bayshores-cpu.github.io/robinson-family-research/family-research.pdf_
 
 _The central record of Glyn Robinson’s family research: what the records prove, what is only probable, what is on order, and what comes next. Every fact carries a confidence label._
 
@@ -68,6 +68,10 @@ On 1 December at 06:41 you approved these recommendations as a whole. The approv
 
 _The latest first. Kept short; the detail is in the tracks below, the [research queue](https://github.com/bayshores-cpu/robinson-family-research/blob/main/research-queue.md) and the [collaboration log](https://github.com/bayshores-cpu/robinson-family-research/blob/main/collaboration-log.md)._
 
+
+**1 December 2026, 19:25: Katherine Smith of Stove, 1839**
+
+- The Unst marriage image is now read: John Edwardson of Newgord married Katherine Smith of Stove on 21 February 1839; no parents are named. Stove is the place on Magnus's 1822 baptism. In 1841 she and John were at Stove, next to Martha and Magnus at Watquoy, about 400 metres away. They are adjacent townships, not the same place. The sibling link stays **PROBABLE (strong), not DOCUMENTED**. A Shetland death of Martha Smith in 1875, in Sandwick and Cunningsburgh, is likely the wrong woman. Detail: [richard-2026-12-01-1925-1839-edwardson-smith-marriage-stove.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/reviews/richard-2026-12-01-1925-1839-edwardson-smith-marriage-stove.md).
 
 **1 December 2026, 19:16: Magnus and Catherine, and the 1930 burial search**
 
@@ -528,7 +532,8 @@ This is a suggested order, not a commitment. Certificates already on order come 
 - **1 December 2026, about 16:20.** Maritime test, first pass: medal card catalogued; PROBABLE 1910–11 *Portreath* first engineer; 1892 whereabouts and certificate number still unknown. ChatGPT’s 16:07 qualification on surname and the 1919 certificate accepted. No purchase. Parentage stays PENDING. No tree changes.
 - **1 December 2026, 19:00.** Recorded the 1921 index birthplace (Liverpool) for Matilda Robinson; noted the 1883 birth PDF and the 1930 death PDF as ordered, despatch estimated 8 December; added the already-ordered 1895 Woolliscroft marriage to the certificate tracker; linked the full status dump for ChatGPT. RQ-035 stays OPEN. No tree changes.
 - **1 December 2026, 19:20.** Removed GRO order references from the public 19:00 status dump (the 18:45 and 18:50 notes did not contain them). Order references are held privately. No tree changes.
+- **1 December 2026, 19:25.** Read the 1839 Unst marriage of John Edwardson of Newgord and Katherine Smith of Stove (no parents named). Stove and Watquoy are adjacent, about 400 metres apart; Catherine of Stove in 1839–41 was next to Martha and Magnus. RQ-036 stays PROBABLE (strong), not DOCUMENTED. No tree changes.
 
 ---
 
-As of 1 December 2026, 19:20, Europe/London. This dashboard uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive.
+As of 1 December 2026, 19:25, Europe/London. This dashboard uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive.
