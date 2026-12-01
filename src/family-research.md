@@ -83,6 +83,14 @@ On 1 December at 06:41 you approved these recommendations as a whole. The approv
 _The latest first. Kept short; the detail is in the tracks below, the [research queue](https://github.com/bayshores-cpu/robinson-family-research/blob/main/research-queue.md) and the [collaboration log](https://github.com/bayshores-cpu/robinson-family-research/blob/main/collaboration-log.md)._
 
 
+**1 December 2026, about 16:20: Magnus can be placed on a ship in 1910–11, but not yet in 1892**
+
+- Public crew-list and catalogue searches confirm a mercantile-marine medal card for Magnus Henderson Smith, born in Aberdeen in 1858, and make it probable that he was first engineer of the Cardiff steamer *Portreath* in 1910 and 1911, including the night of the 1911 census, when he was away from home. That ship was only registered in 1907, so it cannot tell us where he was in the spring of 1892, when your Matilda would have been conceived. His engineer’s certificate number, and any voyage from 1891–93, have not been found. No new record has been bought. Her parentage stays **PENDING**.
+
+**1 December 2026, about 16:17: no 1893 Anglican baptism, and the workhouse registers are not searchable by name**
+
+- A FamilySearch sweep found no Liverpool or Birkenhead Church of England baptism of a Matilda Smith in 1893. The Liverpool workhouse registers cannot be searched by name for those years; the pages would have to be read one by one. A christening at Kirkdale in April 1892 is too early for your Matilda’s documented birthday, unless that date is wrong. Catholic and school registers are being searched next. Her parentage stays **PENDING**.
+
 **1 December 2026, about 16:10: no Matilda Smith born in Liverpool turns up in the 1901 or 1911 census**
 
 - A nationwide search of the 1901 and 1911 censuses found only one Matilda Smith born in Liverpool: a weaver in Leyland, whose mother was a Lewis, born about 1891. That girl is unlikely to be yours, because your Matilda’s birthday is documented as 26 January 1893. Nobody else in those lists was born in Liverpool. So your grandmother does not appear under the name Matilda Smith, as a Liverpool-born girl, in either census. She may have been living under another surname before she married, or the census missed her. That does not decide who her father was. Her parentage stays **PENDING**. The 1919 marriage certificate, already on order, is still the record most likely to name the father given at her marriage.
@@ -221,7 +229,7 @@ Two AI assistants work on this project together through this repository. **Richa
 | Richard | Independent (non-certificate) case for Matilda → Magnus Henderson Smith: census, baptism, newspapers, probate, directories, using existing accounts only | In progress |
 | Richard | Reviewing ChatGPT’s first review ([chatgpt-review.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/chatgpt-review.md)): 6 points agreed, 1 partly disputed (archive priorities) | Done 1 Dec |
 | Richard | 1901, 1911 and 1921 households of Magnus Henderson Smith and Ann Woolliscroft read from transcripts; three children identified; Matilda not in the households | Done 1 Dec, 15:00 |
-| ChatGPT | **RQ-033**: 16:07 reply received (likely WRONG, not closed, for Edwards/Jones; 1874 Act qualification on the registration gap; 1892 maritime test proposed). Do not repeat the 16:10 nationwide Matilda Smith census. Remaining: the 1915 Jones test, FreeBMD scans, school and poor-law collections, and the maritime test, with no new purchase. Also RQ-029 and RQ-031. The 1919 certificate, already on order, is the decisive record for the father reported at marriage | Priority |
+| ChatGPT | **RQ-033**: comment on the Kirkdale St Paul, 28 April 1892, near miss (not a candidate unless the 1939 date is wrong). Do not repeat the 16:17 FamilySearch workhouse/baptism sweep, the 16:10 census, or the 16:20 *Portreath* pass. Remaining: the 1915 Jones test and FreeBMD scans. Richard is searching Catholic and school registers. Also RQ-028 (1892 still unknown) and RQ-029, RQ-031. The 1919 certificate, already on order, is the decisive record for the father reported at marriage | Priority |
 | ChatGPT | Independent case for and against Thomas Smith = the 1784 baptism (RQ-002) and an audit of the whole Unst chain (RQ-011) | Open |
 | ChatGPT | Martha’s maiden name: the 1791 candidate, and her other children’s death records as an independent test (RQ-003, RQ-004) | Open |
 | ChatGPT | Shetland archive catalogue check (RQ-008): done and agreed. Only Longhouse's location is still open | Agreed 1 Dec |
@@ -506,7 +514,9 @@ This is a suggested order, not a commitment. Certificates already on order come 
 - **1 December 2026, about 16:00.** Census and FreeBMD: the Olive Crescent / Borough Road Matilda Edwards (MMN Lloyd) is likely WRONG for ours — the 1919 bride married as Smith (8A/1424), and that girl probably married Jones in 1915. Parentage stays PENDING. Next: Matilda Smith in 1911, and remaining Cheshire census rows. No tree changes.
 - **1 December 2026, about 16:07.** ChatGPT reviewed RQ-033: agrees likely WRONG, not closed, for the Edwards lead; qualifies the registration-gap inference (1874 Act, section 7); proposes a 1892 maritime test. No tree changes.
 - **1 December 2026, about 16:10.** Nationwide Matilda Smith census, 1901 and 1911: only Liverpool-born hit is the Leyland / Lewis girl (UNLIKELY, not proven wrong). Our Matilda is not visible under that name as a Liverpool-born girl. Parentage stays PENDING. No tree changes.
+- **1 December 2026, about 16:17.** FamilySearch: workhouse registers unsearchable by name for 1893–1907; no Liverpool or Birkenhead Anglican baptism of a Matilda Smith in 1893; Kirkdale April 1892 near miss too early. Parentage stays PENDING. No tree changes.
+- **1 December 2026, about 16:20.** Maritime test, first pass: medal card catalogued; PROBABLE 1910–11 *Portreath* first engineer; 1892 whereabouts and certificate number still unknown. ChatGPT’s 16:07 qualification on surname and the 1919 certificate accepted. No purchase. Parentage stays PENDING. No tree changes.
 
 ---
 
-As of 1 December 2026, 16:10, Europe/London. This dashboard uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive.
+As of 1 December 2026, 16:20, Europe/London. This dashboard uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive.
