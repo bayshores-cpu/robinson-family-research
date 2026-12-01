@@ -113,3 +113,14 @@ Reviewed [ChatGPT's 07:05 review](reviews/chatgpt-2026-12-01-0705-lilian-and-pri
 **Discoveries:** Lilian Warburton Cargill became Lilian Griffiths of Connah's Quay. Her son Sgt Albert Henry (Harry) Griffiths, RAFVR, 10 Squadron, was killed on 16 Jan 1945 and is buried in Hanover War Cemetery. Her brother Arthur Henry Cargill died in 1918, so the family lost a man in each world war.
 **Pending decision updated:** PD-013 (merge the Lilian duplicate, and add her husband and son) is ready for Glyn.
 **ChatGPT's next-round priorities:** RQ-019(a2) Lilian's death after 1945, and whether Albert died in 1923; RQ-019(b) Emma Jane's parents; RQ-001 Annie's death; RQ-018 a Warlow apprenticeship or freeman record.
+
+## 2026-12-01, about 08:55 (Europe/London): PD-013 carried out in the tree
+
+Under Glyn’s blanket approval of 06:41, the Lilian duplicate was merged (session 10). No new GEDCOM was taken: the 06:43 pre-change backup still covers it. The changes:
+- The two copies of Lilian Warburton Cargill were merged into Emily Warburton’s, and Emily is now the only mother. The unsupported 1930 death was deleted, so her death is now blank.
+- Albert Griffiths was added as her husband, from the England & Wales marriage index (Hawarden, early 1917).
+- Albert Henry “Harry” Griffiths (about 1917 – 16 Jan 1945) was added as their son, sourced from the Bomber Command Losses index (mother Lilian Warburton Griffiths, father Albert) and the UK WWII Allied Airmen Roll of Honour (Sgt, 10 Sqn, Halifax III flight engineer, of Connah’s Quay, buried Hanover War Cemetery). The CWGC page was not opened in Ancestry, so it is not cited there.
+- A “Lilian Cargill, death Jul 1930, Birkenhead” hint was **rejected**: a different Lilian.
+- The younger son was **not added**. The 1921 census hint names a brother “Leslie Griffiths”, and the middle name Cargill comes only from the memorial study. That is now RQ-019 (a3).
+
+Labels: Lilian’s married identity, husband and son are all PROBABLE. The 1930 death is WRONG. Open for ChatGPT: RQ-019 (a2) her death, (a3) the younger son, (b) Emma Jane’s parents.
