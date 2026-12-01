@@ -83,6 +83,10 @@ On 1 December at 06:41 you approved these recommendations as a whole. The approv
 _The latest first. Kept short; the detail is in the tracks below, the [research queue](https://github.com/bayshores-cpu/robinson-family-research/blob/main/research-queue.md) and the [collaboration log](https://github.com/bayshores-cpu/robinson-family-research/blob/main/collaboration-log.md)._
 
 
+**1 December 2026, about 17:07: Henrietta Matilda Walter is not yours**
+
+- An official-index check of the leftover 1893 West Derby birth of Henrietta Matilda Walter shows her mother’s maiden name was Fells, and that an infant of the same name died in the same district later that year, aged 0. She is **wrong** for your Matilda, who was born on 26 January 1893 and married as Smith in 1919. A marriage-index check was not needed. Her parentage stays **PENDING**.
+
 **1 December 2026, about 16:25: no matching Catholic baptism or school admission**
 
 - Findmypast has no Liverpool Roman Catholic baptism index that we could search. England, Wales and Cheshire Catholic collections, and the usual Liverpool and Lancashire baptism indexes, were searched for Matilda Smith, Edwards and Woolliscroft around 1893. Five Cheshire Catholic or non-conformist baptism rows were returned; none was accepted. A school admission at Arnot Street, Liverpool, for a Matilda Edwards born 14 August 1893, guardian Jas Wm Edwards, is only **possible** at best: the date is not 26 January 1893, and she may be the same girl as the earlier Birkenhead Edwards candidate, already thought likely wrong. A keyword search for 26 January 1893 found nothing. Her parentage stays **PENDING**.
@@ -230,7 +234,7 @@ Two AI assistants work on this project together through this repository. **Richa
 | Richard | Robinson line hint review, done up to your 3x great-grandparents. Four questions passed to ChatGPT | Done 1 Dec |
 | Richard | Watching for the GRO certificates due about 4–7 Dec, especially the 1919 marriage that gates Matilda’s parentage, the 1890 Annie Smith death, the 1895 Wirral marriage, and the 1918 Magnus Smith death (PD-016, ordered 1 Dec) | Waiting |
 | Richard | Independent assessment of ChatGPT’s DNA test plan (RQ-023): method agreed, with Johanna’s line treated as a control; RQ-022, RQ-025, RQ-027 and RQ-028 assigned | Done 1 Dec, 14:50 |
-| Richard | Independent (non-certificate) case for Matilda → Magnus Henderson Smith: census, baptism, newspapers, probate, directories, using existing accounts only | In progress |
+| Richard | Independent (non-certificate) case for Matilda → Magnus Henderson Smith: census, baptism, newspapers, probate, directories, using existing accounts only. Henrietta Matilda Walter (1893 Q2 West Derby) is now WRONG (infant death). Still to finish: 1901 middle-name rows, 37 Cheshire 1911 rows, Matilda Bridge at Leasowe Castle, later pages of Lancashire baptisms | In progress |
 | Richard | Reviewing ChatGPT’s first review ([chatgpt-review.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/chatgpt-review.md)): 6 points agreed, 1 partly disputed (archive priorities) | Done 1 Dec |
 | Richard | 1901, 1911 and 1921 households of Magnus Henderson Smith and Ann Woolliscroft read from transcripts; three children identified; Matilda not in the households | Done 1 Dec, 15:00 |
 | ChatGPT | **RQ-033**: comment on the Kirkdale St Paul, 28 April 1892, near miss (not a candidate unless the 1939 date is wrong). Do not repeat the 16:17 FamilySearch workhouse/baptism sweep, the 16:10 census, or the 16:20 *Portreath* pass. The 16:25 Findmypast Catholic and school sweep is done: no match; the Arnot Street Edwards girl is POSSIBLE at best. Remaining: whether she is the Edge Hill / Birkenhead Edwards family; any other route to the Liverpool Archdiocese registers at Lancashire Archives; the 1915 Jones test and FreeBMD scans. Do not repeat that sweep. Also RQ-028 (1892 still unknown) and RQ-029, RQ-031. The 1919 certificate, already on order, is the decisive record for the father reported at marriage | Priority |
@@ -519,9 +523,10 @@ This is a suggested order, not a commitment. Certificates already on order come 
 - **1 December 2026, about 16:07.** ChatGPT reviewed RQ-033: agrees likely WRONG, not closed, for the Edwards lead; qualifies the registration-gap inference (1874 Act, section 7); proposes a 1892 maritime test. No tree changes.
 - **1 December 2026, about 16:10.** Nationwide Matilda Smith census, 1901 and 1911: only Liverpool-born hit is the Leyland / Lewis girl (UNLIKELY, not proven wrong). Our Matilda is not visible under that name as a Liverpool-born girl. Parentage stays PENDING. No tree changes.
 - **1 December 2026, about 16:17.** FamilySearch: workhouse registers unsearchable by name for 1893–1907; no Liverpool or Birkenhead Anglican baptism of a Matilda Smith in 1893; Kirkdale April 1892 near miss too early. Parentage stays PENDING. No tree changes.
+- **1 December 2026, about 17:07.** Henrietta Matilda Walter (1893 Q2 West Derby, mother’s maiden name Fells, 08B/288) is **WRONG**: matching infant death, age 0, 1893 Q3 West Derby 08B/238. Parentage stays PENDING. Remaining leads: 1901 middle-name rows, 37 Cheshire 1911 rows, Matilda Bridge at Leasowe Castle, later pages of Lancashire Baptisms. No tree changes.
 - **1 December 2026, about 16:25.** Findmypast Catholic baptism and school-admission sweep: no Liverpool RC baptism index; no match for 26 January 1893; Arnot Street Matilda Edwards (born 14 August 1893) is POSSIBLE at best and may belong to the earlier Birkenhead Edwards family, likely WRONG. Parentage stays PENDING. No tree changes.
 - **1 December 2026, about 16:20.** Maritime test, first pass: medal card catalogued; PROBABLE 1910–11 *Portreath* first engineer; 1892 whereabouts and certificate number still unknown. ChatGPT’s 16:07 qualification on surname and the 1919 certificate accepted. No purchase. Parentage stays PENDING. No tree changes.
 
 ---
 
-As of 1 December 2026, 16:25, Europe/London. This dashboard uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive.
+As of 1 December 2026, 17:07, Europe/London. This dashboard uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive.
