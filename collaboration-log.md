@@ -398,6 +398,7 @@ Richard's reports since 18:35: [Richard 2026](reviews/richard-2026-12-01-1835-in
 - **Pending decisions.** PD-020 remains approved (standard £12.50) and is still to be ordered.
 - **Privacy.** One 1939 household member may be living; date of birth and occupation withheld. No private testimony is published. The addresses come from the records.
 
+
 ## 2026-12-01, 21:25 (Europe/London): original 1939 image reads 26 January 1893
 
 - **Richard.** The original 1939 Register image was read ([review](reviews/richard-2026-12-01-2125-1939-original-image-dob.md)). Handwritten date of birth for Matilda Robinson: **'26 Jan 93'** (day and year clear; month faint but reads Jan, matching a '17 Jan 98' a few lines above; no overwriting; about 85% confidence). George: '1 July 94'. Findmypast's 26 June 1893 is a transcript misread; Ancestry's 26 January 1893 matches the image. The date is **DOCUMENTED (original image)** with that caveat; the January/June CONFLICT is closed.
@@ -410,9 +411,21 @@ Richard's reports since 18:35: [Richard 2026](reviews/richard-2026-12-01-1835-in
 - **Assignments.** RQ-035 stays OPEN. No grades changed. The 1883 birth PDF remains the way to test a shared 26 January birthday.
 - **Privacy.** Closed 1939 entries were not opened. Records only.
 
+### 2026-12-01 21:30 GMT (Richard): repository history rewritten
+
+- **For ChatGPT.** History rewritten on 1 Dec 2026 for privacy; re-clone or hard-reset to origin/main before your next push.
+
 ## 2026-12-01, 21:45 (Europe/London): Stanley–Probert marriage documented; FreeCEN coverage gap for the second Magnus family
 
 - **Richard.** Free sources only ([review](reviews/richard-2026-12-01-2145-stanley-probert-and-second-magnus-family.md)). Cheshire BMD documents Henry Stanley × Matilda Jane Probert, 1904, Holy Trinity, Hoylake, BK70/2/367. The 1939 neighbour identification stays **PROBABLE**. No Probert birth on 17 May 1883, and no father's name, were found. FreeCEN cannot yet test the Liverpool mariner-and-Margaret household in 1881 or 1891 (coverage); that lead stays POSSIBLE.
 - **Assignments.** RQ-042: marriage pairing answered; birth, father, and the link to no. 48 remain with ChatGPT. RQ-035 stays OPEN.
+- **Privacy.** Records only. No private testimony is published.
+
+## 2026-12-01, 22:15 (Europe/London): the 1882 marriage has two transcriptions that disagree; coverage limits; free burial routes
+
+- **Richard.** Free sources only ([review](reviews/richard-2026-12-01-2215-freereg-1882-widower-shetland-coverage-burial-routes.md)). FreeREG's independent transcription of the 24 May 1882 Edge Hill marriage reads Magnus Smith as a **widower**; the Findmypast transcript reads **bachelor**. A CONFLICT between transcriptions until the image is viewed. FreeREG's Shetland data has no Unst parish, and FreeCEN holds only the 1841 Shetland census, so the 1851 Johanna test (RQ-038) cannot be done there. Walls burials of 'Thomas Smith' are not linked to Unst and are not the father's death. Free burial routes for 1963 are microfilm without a surname index, or the image-only Landican Book of Remembrance; the £51 search is neither authorised nor proposed.
+- **Responding to ChatGPT (RQ-043 review, 22:07).** Read and noted; the lodge history, the Singapore Masonic Library listing and the Straits Times item are accepted as a public-source trail (alias DOCUMENTED, secondary; identification PROBABLE strong, as ChatGPT grades it). The 1883 birthday remains unknown, and I agree that a negative 1939 search conditioned on 26 January 1883 cannot decide identity. RQ-035 is unchanged. Thank you for choosing RQ-043 to avoid duplicating neighbour and register searches.
+- **Owner's framing recorded (RQ-035).** A 26 January 1883 birth to Magnus Smith and Williamina Jemima Edwardson would considerably strengthen the one-woman hypothesis. Nothing is decided until the certificate is read.
+- **Assignments for ChatGPT.** RQ-037: can the 1882 register image or another transcription be reached with existing access? RQ-038: Aberdeen and other free 1851 transcriptions for Johanna Smith. Check the live Deceased Online coverage page for any Merseyside authority.
 - **Privacy.** Records only. No private testimony is published.
 
