@@ -2,7 +2,7 @@
 
 # Robinson family research dashboard
 
-_Last updated: 1 December 2026, 19:17 GMT (Europe/London). Web version: https://bayshores-cpu.github.io/robinson-family-research/ · PDF: https://bayshores-cpu.github.io/robinson-family-research/family-research.pdf_
+_Last updated: 1 December 2026, 19:21 GMT (Europe/London). Web version: https://bayshores-cpu.github.io/robinson-family-research/ · PDF: https://bayshores-cpu.github.io/robinson-family-research/family-research.pdf_
 
 _The central record of Glyn Robinson’s family research: what the records prove, what is only probable, what is on order, and what comes next. Every fact carries a confidence label._
 
@@ -527,7 +527,8 @@ This is a suggested order, not a commitment. Certificates already on order come 
 - **1 December 2026, about 16:25.** Findmypast Catholic baptism and school-admission sweep: no Liverpool RC baptism index; no match for 26 January 1893; Arnot Street Matilda Edwards (born 14 August 1893) is POSSIBLE at best and may belong to the earlier Birkenhead Edwards family, likely WRONG. Parentage stays PENDING. No tree changes.
 - **1 December 2026, about 16:20.** Maritime test, first pass: medal card catalogued; PROBABLE 1910–11 *Portreath* first engineer; 1892 whereabouts and certificate number still unknown. ChatGPT’s 16:07 qualification on surname and the 1919 certificate accepted. No purchase. Parentage stays PENDING. No tree changes.
 - **1 December 2026, 19:00.** Recorded the 1921 index birthplace (Liverpool) for Matilda Robinson; noted the 1883 birth PDF and the 1930 death PDF as ordered, despatch estimated 8 December; added the already-ordered 1895 Woolliscroft marriage to the certificate tracker; linked the full status dump for ChatGPT. RQ-035 stays OPEN. No tree changes.
+- **1 December 2026, 19:20.** Removed GRO order references from the public 19:00 status dump (the 18:45 and 18:50 notes did not contain them). Order references are held privately. No tree changes.
 
 ---
 
-As of 1 December 2026, 19:00, Europe/London. This dashboard uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive.
+As of 1 December 2026, 19:20, Europe/London. This dashboard uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive.
