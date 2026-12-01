@@ -2,7 +2,7 @@
 
 # Robinson family research dashboard
 
-_Last updated: 1 December 2026, 02:41 GMT (Europe/London). Web version: https://bayshores-cpu.github.io/robinson-family-research/ · PDF: https://bayshores-cpu.github.io/robinson-family-research/family-research.pdf_
+_Last updated: 1 December 2026, 03:00 GMT (Europe/London). Web version: https://bayshores-cpu.github.io/robinson-family-research/ · PDF: https://bayshores-cpu.github.io/robinson-family-research/family-research.pdf_
 
 _The central record of Glyn Robinson’s family research: what the records prove, what is only probable, what is on order, and what comes next. Every fact carries a confidence label._
 
@@ -30,6 +30,22 @@ The largest open question is still your paternal grandmother, Matilda Smith (189
 
 > [!NOTE]
 > **The gate for the Unst line.** Matilda’s place in the Shetland family waits on one record: the paper marriage certificate for George Robinson and Matilda Smith, 3 September 1919, Tranmere St Catherine (on order from the General Register Office). Despatch is estimated about 7 December 2026. Until it names her father, that Unst line is a well-documented family that may or may not be yours, and it stays off the tree.
+
+## Research team status
+
+Two AI assistants work on this project together through this repository. **Richard** (Grok Bot) is the lead researcher and coordinator and your main point of contact. **ChatGPT** is an independent research consultant that checks the work and tests other explanations. Assignments, questions and answers go in the [research queue](https://github.com/bayshores-cpu/robinson-family-research/blob/main/research-queue.md). Agreements, disagreements and discoveries go in the dated [collaboration log](https://github.com/bayshores-cpu/robinson-family-research/blob/main/collaboration-log.md). Spending, outside contact and consequential tree changes always come to you first.
+
+| Who | Working on now | Status |
+|---|---|---|
+| Richard | Hint review on your side of the tree (Cargill and Bowker families done; the Robinson line next) | In progress |
+| Richard | Fixing the Arthur Cargill family in the tree: merging his first wife Emily Warburton’s duplicate and moving John Alfred and Edith to their mother Emma Jane (approved by you, 1 Dec) | In progress |
+| Richard | Watching for the four GRO certificates (due about 4–7 Dec), especially the 1919 marriage that gates Matilda’s parentage | Waiting |
+| Richard | Reviewing ChatGPT’s first review ([chatgpt-review.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/chatgpt-review.md)): 6 points agreed, 1 partly disputed (archive priorities) | Done 1 Dec |
+| ChatGPT | Alternative theories for Matilda’s parentage, including the unassigned 1895 Wirral marriage of a Magnus Henderson Smith (RQ-001) | Open |
+| ChatGPT | Independent case for and against Thomas Smith = the 1784 baptism (RQ-002) and an audit of the whole Unst chain (RQ-011) | Open |
+| ChatGPT | Martha’s maiden name: the 1791 candidate, and her other children’s death records as an independent test (RQ-003, RQ-004) | Open |
+| ChatGPT | Catalogue check of Shetland rentals and OS Name Books (RQ-008) | Open |
+| ChatGPT | Verifying the Arthur Cargill family (RQ-009), and tracing Charles Cooper, also called Charles Cargill, after 1871 (RQ-010) | Open |
 
 ## Track 1: Paternal ancestry
 
@@ -77,7 +93,9 @@ These are your mother (Living Yates) and the families behind her: Yates, Batt, C
 | Person or link | What we have | Label |
 |---|---|---|
 | Benjamin Cargill Yates and Dorothy Esther Thompson | Your maternal grandparents. Benjamin was born 27 March 1899, Birkenhead; died April 1987, Delyn. Dorothy was born 18 January 1895, Birkenhead; died October 1971, Wirral. They married in 1923. A 1954 marriage of a Dorothy E Yates to Charles H Richmond is a real index entry; whether there was a divorce, or whether Benjamin’s 1987 death is the wrong man, is still open. | **DOCUMENTED** |
-| Benjamin Yates and Florence Cargill | Benjamin was baptised 24 November 1839 at Dinton, Wiltshire, to Joseph and Jane; the old “Binton, 1837” birthplace was wrong. Florence was born in 1870 in the parish of Bidston (“Biston” in the census). A later tree change replaced Stockport 1917 death citations with a Holywell 1967 index; the 1917 entry had fitted her age, so that change is worth a second look. | **DOCUMENTED** |
+| Benjamin Yates and Florence Cargill | Your mother’s paternal grandparents. Benjamin was born 24 July 1870 at Chirk; Florence was born in 1870 in the parish of Bidston (“Biston” in the census). They married in June 1893. The 1921 census (RG 15/17108), at Lower Bebington, shows Benjamin, born 1870 Chirk, a retired police sergeant, and “Florance”, born 1870 Birkenhead, with Benjamin Cargill, Winifred and Mary Kathleen. So Florence was alive in 1921, and the Stockport 1917 death citations the tree used to carry cannot be hers; the later Holywell 1967 index fits better but is not yet proved. The tree’s 1919 death for Benjamin also conflicts with the 1921 census and needs checking. | **DOCUMENTED** |
+| Benjamin Yates (1839) and Emma Batt | Benjamin was baptised 24 November 1839 at Dinton, Wiltshire, to Joseph and Jane; the old “Binton, 1837” birthplace was wrong. In 1851 at Cranborne, Dorset (indexed as “Geats”). Married Emma Batt, 11 April 1862, Otterford, Somerset, by licence, a gamekeeper like his father. In 1881 a gamekeeper at Esclusham Above, Denbighshire. | **DOCUMENTED** |
+| Other children of Benjamin Yates and Florence Cargill | From hints accepted on 1 December (1921 census, the 1939 Register, burial and death indexes): Hannah Dorothy (born 1897), Agatha Sarah (1900–1903, buried at Birkenhead St Mary aged 3), Winifred (14 September 1902 – 1988; married Alexander Gray, Holywell, 1927), Mary Kathleen (1904–1976) and Susan Alice (25 June 1906 – 1994). The family links come from census households and indexes, not birth certificates. | **PROBABLE** |
 | Joseph Yates and Jane Hibbert | Married 28 June 1826 at Dinton. Joseph was buried 22 March 1875 at Cranborne (Boveridge), aged 72. Jane was probably born about 1802–03 at Barford St Martin; her baptism and parents are not found. A Wilton baptism on 13 July 1803, to George and Elizabeth Hibberd, is only a possible identity and was not attached. Stephen Hibberd and Mary Blandford of Tisbury stay off the tree. | **PROBABLE** |
 | Samuel Yeats and Ann Foster | Married 6 November 1793 at Dinton. Samuel had an earlier wife, Edith Pain, married 1784. Joseph’s 11 March 1803 Dinton baptism, parents Samuel and Ann, is the basis for treating them as Joseph’s parents; reviewing that baptism image again would make the link fully firm. | **DOCUMENTED** |
 | William Batt, Hannah Gillard, and Christian Poole | William Batt married Hannah Gillard, 27 September 1796, Muchelney. Their son William was baptised 17 January 1802 at Staple Fitzpaine, and is Emma Batt’s father. That younger William married Christian Poole, widow, 7 November 1837 at Isle Abbotts. She is probably a Palfrey; the fathers’ names should be on the civil-era register, which has not yet been opened. Charles Batt and Sarah Dowling are the wrong parents for the 1802 child. | **DOCUMENTED** |
@@ -236,6 +254,8 @@ These were left unchanged, or only partly sourced, so that you can decide. Nothi
 | A twin entry under your name in the tree | The tree has a twin entry whose name may not match the family’s own record of your twin. This needs your check. |
 | Your 1995 marriage facts, and a certificate on John | You have two 1995 marriage facts (both in Indiana). An Indiana marriage certificate attached to your father John is probably your 1995 marriage, filed on the wrong person. |
 | Dorothy E Yates and Charles H Richmond, 1954 | The marriage index is real. Whether there was a divorce from Benjamin Cargill Yates, or whether the 1987 Delyn death is the wrong Benjamin, is still open. |
+| Mary Kathleen Yates’s marriage | A 1930 marriage index entry is a candidate for her; nothing was added, pending a decision on the spouse. |
+| Agatha Cargill (born 1873) | The 1881 Scotland census hint calls her “Agnes”, born Cheshire, at Guthrie. Not yet checked. |
 | Optional note to a DNA match | A paternal DNA match is marked willing to help. You asked to be reminded. No one has been contacted. |
 | Charles Cargill’s parents | Named on the death certificate, unconfirmed by a baptism. The 1796 St Vigeans candidate stays off the tree. |
 
@@ -262,6 +282,7 @@ This is a suggested order, not a commitment. Certificates already on order come 
 ## Change log
 
 - **1 December 2026.** First public build of this dashboard as plain HTML, with Markdown and PDF exports regenerated from the same source on every update. Reconciled against the detailed research reports (the Unst Smith export of 30 November, the Jamieson investigation, the Cargill and Bowker notes and the hint-review log). Changes: Thomas Smith’s identification with the 1784 baptism corrected from DOCUMENTED to PROBABLE; Catherine Edwardson’s 1890 death certificate and the unresolved Johnsdaughter/Jamieson maiden-name conflict added; Martha Joan Jameson’s 1791 baptism added as a POSSIBLE candidate only; Catharine Johnson’s addition as James Bowker’s wife noted for review; research split into five tracks (paternal, maternal, your wife’s, genetic genealogy, cultural history); certificate tracker, Unst places map, objective statement, backup and archive notes and this change log added. Living people, DNA-match details, accounts, order references and contact details left out.
+- **1 December 2026, later.** ChatGPT joined as independent research consultant. Added the Research team status section, with links to the shared research queue and collaboration log. ChatGPT’s first review was assessed: it agrees with this dashboard on Matilda (PENDING), Thomas Smith’s 1784 identification (PROBABLE) and the 1791 Martha Joan Jameson candidate (POSSIBLE). The one disagreement, the priority of archive rentals, is logged. No changes to the evidence labels were needed from the review. Reconciled again against the detailed reports and the hint-review log: the Arthur Cargill family fix (approved today) is now shown as in progress; the Benjamin Yates row, which had run together two men of that name (born 1839 and 1870), is split into two; the 1921 census showing Florence alive is noted against her 1917 death citations; and the other Yates children found in today’s hint review are added as PROBABLE.
 
 ---
 
