@@ -1,0 +1,25 @@
+#!/usr/bin/env python3
+"""Fail (exit 1) if a built site contains anything that must not be published.
+Usage: python3 check_privacy.py <site-dir>"""
+import os, re, subprocess, sys
+d = sys.argv[1] if len(sys.argv) > 1 else "site"
+texts = {}
+for f in ("family-research.md", "llms.txt", "robots.txt"):
+    texts[f] = open(os.path.join(d, f), encoding="utf-8").read()
+h = open(os.path.join(d, "index.html"), encoding="utf-8").read()
+texts["index.html"] = re.sub(r"<style>.*?</style>", "", h, flags=re.S)  # CSS has @media/@page
+pdf = os.path.join(d, "family-research.pdf")
+if os.path.exists(pdf):
+    texts["family-research.pdf"] = subprocess.run(["pdftotext", pdf, "-"], capture_output=True, text=True).stdout
+BAD = [r"@", r"(?i)password", r"(?i)passcode", r"COL77\d", r"\b8789\b", r"\b\d+(\.\d+)?\s?cM\b",
+       r"(?i)glynr45", r"73996324", r"\bDawn\b", r"\bHolly\b", r"\bAlan\b", r"\bAlun\b", r"\bCole\b",
+       r"(?i)ratter", r"£\s?\d", r"\$\s?\d", r"(?i)\bvault\b", r"(?i)credit card", r"(?i)\btoken\b",
+       r"\b3227457\b", r"(?i)coeur d", r"\+?\d[\d\s().-]{9,}\d"]
+bad = 0
+for name, t in texts.items():
+    for pat in BAD:
+        for mt in re.finditer(pat, t):
+            s = t[max(0, mt.start()-40):mt.end()+40].replace("\n", " ")
+            print(f"PRIVACY HIT {name}: /{pat}/ …{s}…"); bad += 1
+print("privacy check:", "FAILED" if bad else "clean", f"({len(texts)} files)")
+sys.exit(1 if bad else 0)
