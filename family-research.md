@@ -2,7 +2,7 @@
 
 # Robinson family research dashboard
 
-_Last updated: 1 December 2026, 21:38 GMT (Europe/London). Web version: https://bayshores-cpu.github.io/robinson-family-research/ · PDF: https://bayshores-cpu.github.io/robinson-family-research/family-research.pdf_
+_Last updated: 1 December 2026, 22:17 GMT (Europe/London). Web version: https://bayshores-cpu.github.io/robinson-family-research/ · PDF: https://bayshores-cpu.github.io/robinson-family-research/family-research.pdf_
 
 _The central record of Glyn Robinson’s family research: what the records prove, what is only probable, what is on order, and what comes next. Every fact carries a confidence label._
 
@@ -46,6 +46,8 @@ Between 29 November and the early morning of 1 December 2026 (Europe/London), we
 > **Update, 1 December 2026, 21:35 (Europe/London).** A Findmypast 1939 Register search for Matilda, female, born 1883, in Lancashire and Cheshire (91 unique records) found no transcript dated 26 January 1883. The closest dates were 25 and 27 January. About 23 records had no visible date and were not opened; other counties and other years were not searched. This does not settle the one-woman or two-women question and changes no grades. Detail: [reviews/richard-2026-12-01-2135-1939-no-26-jan-1883.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/reviews/richard-2026-12-01-2135-1939-no-26-jan-1883.md).
 
 > **Update, 1 December 2026, 21:45 (Europe/London).** Cheshire BMD documents that Henry Stanley married Matilda Jane Probert in 1904 at Holy Trinity, Hoylake (BK70/2/367). Identifying the 1939 neighbour Matilda J Stanley of 48 Prenton Dell Road as that bride remains **PROBABLE**, not DOCUMENTED. No Probert birth on 17 May 1883, and no father's name, were found in free sources. FreeCEN does not yet cover the Liverpool 1881 or 1891 pieces needed to test whether Magnus Smith, mariner, and Margaret had a Matilda; that lead stays POSSIBLE. RQ-035 is unchanged. Detail: [reviews/richard-2026-12-01-2145-stanley-probert-and-second-magnus-family.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/reviews/richard-2026-12-01-2145-stanley-probert-and-second-magnus-family.md).
+
+> **Update, 1 December 2026, 22:15 (Europe/London).** FreeREG’s independent transcription of the 24 May 1882 Edge Hill marriage reads Magnus Smith as a **widower**; the Findmypast transcript already held reads **bachelor**. Everything else in the two transcripts agrees (ship carpenter, 42 Cardwell St; Williamina Jemima Edwardson, 52 Cardwell St; fathers Thomas Smith and John Edwardson, fishermen). That is a **conflict between two transcriptions**; the register image has not been viewed, so neither reading is documented. Widower fits the 1881 census. FreeREG’s Shetland data covers only Walls, Sandness, Papa Stour and Foula, so it cannot test Unst records; FreeCEN has only the 1841 Shetland census. Free burial routes for the 1963 death reduce to Birkenhead Central Library microfilm (no surname index) or the image-only Landican Book of Remembrance; nothing is bought. **Your framing for the 1883 birth is recorded:** a 26 January 1883 birth to Magnus Smith and Williamina Jemima Edwardson would considerably strengthen the one-woman hypothesis, and nothing is decided until the certificate is read. ([review](reviews/richard-2026-12-01-2215-freereg-1882-widower-shetland-coverage-burial-routes.md))
 
 
 
