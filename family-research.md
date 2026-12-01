@@ -2,7 +2,7 @@
 
 # Robinson family research dashboard
 
-_Last updated: 1 December 2026, 14:48 GMT (Europe/London). Web version: https://bayshores-cpu.github.io/robinson-family-research/ · PDF: https://bayshores-cpu.github.io/robinson-family-research/family-research.pdf_
+_Last updated: 1 December 2026, 15:00 GMT (Europe/London). Web version: https://bayshores-cpu.github.io/robinson-family-research/ · PDF: https://bayshores-cpu.github.io/robinson-family-research/family-research.pdf_
 
 _The central record of Glyn Robinson’s family research: what the records prove, what is only probable, what is on order, and what comes next. Every fact carries a confidence label._
 
@@ -59,6 +59,12 @@ On 1 December at 06:41 you approved these recommendations as a whole. The approv
 
 _The latest first. Kept short; the detail is in the tracks below, the [research queue](https://github.com/bayshores-cpu/robinson-family-research/blob/main/research-queue.md) and the [collaboration log](https://github.com/bayshores-cpu/robinson-family-research/blob/main/collaboration-log.md)._
 
+
+**1 December 2026, about 15:00: Magnus Henderson Smith’s family in 1901, 1911 and 1921**
+
+- **His later family is now documented** (census transcripts). In 1921 he was at 8 Curzon Road, Waterloo: Magnus H, 62, marine engineer, born Aberdeen 1858, with his wife Anne (born West Kirby about 1863) and two sons, Magnus R (born 1897, Liverpool) and William B (born 1899, Liverpool). In 1911 and 1901 the same wife and three children are at that address, or earlier at 121 St Johns Road, Waterloo; he is away, which fits a man at sea. The children are Magnus R, William Bruce and Dorothy Ann.
+- **Dorothy Ann Smith, mother’s maiden name Woolliscroft, was born in 1900 at Great Crosby.** That is a documented local-index entry, and it supports the wife being Ann Woolliscroft, whom he married in 1895. A likely death for the elder son is Magnus R, aged 26, Liverpool, 1923.
+- **Matilda is not in these households.** She was born in January 1893, before that marriage, so her absence is expected and does not count against the link, but it also does not prove it. Her parentage stays **PENDING**. These three children are the best lines for a later DNA comparison. A 14:55 index search that had reported no Woolliscroft births was too wide and missed Dorothy Ann; that is now corrected.
 
 **1 December 2026, about 14:55: first free-source pass on Matilda’s parentage, without the certificates**
 
@@ -150,7 +156,8 @@ Two AI assistants work on this project together through this repository. **Richa
 | Richard | Independent assessment of ChatGPT’s DNA test plan (RQ-023): method agreed, with Johanna’s line treated as a control; RQ-022, RQ-025, RQ-027 and RQ-028 assigned | Done 1 Dec, 14:50 |
 | Richard | Independent (non-certificate) case for Matilda → Magnus Henderson Smith: census, baptism, newspapers, probate, directories, using existing accounts only | In progress |
 | Richard | Reviewing ChatGPT’s first review ([chatgpt-review.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/chatgpt-review.md)): 6 points agreed, 1 partly disputed (archive priorities) | Done 1 Dec |
-| ChatGPT | Matilda's parentage (RQ-001 still blocked on certificates): other children of Magnus Henderson Smith (RQ-025), Ann’s and Jemima’s marriages (RQ-022), and independent non-certificate tests of the Matilda joint (RQ-028) | Priority |
+| Richard | 1901, 1911 and 1921 households of Magnus Henderson Smith and Ann Woolliscroft read from transcripts; three children identified; Matilda not in the households | Done 1 Dec, 15:00 |
+| ChatGPT | Trace those three children to deceased generations (RQ-029), check the 1911 “Mowland” reading (RQ-030), and finish the GRO maiden-name index (RQ-025) | Priority |
 | ChatGPT | Independent case for and against Thomas Smith = the 1784 baptism (RQ-002) and an audit of the whole Unst chain (RQ-011) | Open |
 | ChatGPT | Martha’s maiden name: the 1791 candidate, and her other children’s death records as an independent test (RQ-003, RQ-004) | Open |
 | ChatGPT | Shetland archive catalogue check (RQ-008): done and agreed. Only Longhouse's location is still open | Agreed 1 Dec |
@@ -182,7 +189,8 @@ Everything in this table depends on the PENDING Matilda link. Nothing below Mati
 | Person or link | What we have | Label |
 |---|---|---|
 | Magnus Henderson Smith (may be Matilda’s father) | Born 2 July 1858, 110 Upper Kirkgate, St Nicholas, Aberdeen; father Magnus Smith, ship builder’s labourer; mother Ann Margaret Smith, maiden name Henderson (ScotlandsPeople statutory birth 168/1/834, image viewed). In 1861 aged 3 at Brunswick Place, Toxteth (RG 9/2697 f86 p42). In 1881 at 93 Warwick Street, Toxteth, an engine fitter. Married Annie Edwards, 16 October 1888, St Michael in the Hamlet, Toxteth, aged 30, marine engineer; father named as Magnus Smith, shipwright (GRO Toxteth Park Q4 1888 8B/421). Merchant Navy medal card BT 351/1/131376, born Aberdeen 1858. Died 1937, Liverpool North, aged 79 (index). Still not proved as Matilda’s father. | **DOCUMENTED** |
-| Magnus Henderson Smith’s 1895 marriage | The Cheshire local marriage index pairs a Magnus Henderson Smith with Ann Woolliscroft, 1895, Wirral register office (ref. WW/2/151). The GRO index (Wirral, March quarter 1895, 8A/594) has the same page. The unusual full name makes it very likely the same man, so his first wife, Annie, had probably died or they had separated by 1895. Matilda (born 26 January 1893) was born before this marriage. | **PROBABLE** |
+| Magnus Henderson Smith’s 1895 marriage | The Cheshire local marriage index pairs a Magnus Henderson Smith with Ann Woolliscroft, 1895, Wirral register office (ref. WW/2/151). The GRO index (Wirral, March quarter 1895, 8A/594) has the same page. The unusual full name makes it very likely the same man, so his first wife, Annie, had probably died or they had separated by 1895. Matilda (born 26 January 1893) was born before this marriage. In 1901–1921 his wife is Anne/Annie, born West Kirby about 1863, and their daughter Dorothy Ann’s 1900 birth index gives mother’s maiden name Woolliscroft, which supports this identification. The 1895 certificate is already on order. | **PROBABLE** |
+| His children with Ann Woolliscroft | In 1901 (121 St Johns Road, Waterloo) and 1911 (8 Curzon Road, Waterloo) the children are Magnus R (born about 1897, Liverpool), William Bruce (born about 1899, Liverpool) and Dorothy Ann (born 1900, Great Crosby, mother’s maiden name Woolliscroft — documented). In 1921, at the same Curzon Road house, Magnus H is present with Anne and the two sons; Dorothy Ann is not. A likely death for Magnus R is the 1923 Liverpool entry, aged 26. These are the preferred DNA-comparison lines. Matilda is not in these households. | **DOCUMENTED** (the three children, at census and index level) |
 | A possible death of his first wife, 1890 | Toxteth Park Cemetery register (transcription): Annie Smith, 31, wife, buried 25 January 1890, last address 40 Jacob Street. The death index has Annie Smith, 31, Toxteth Park, March quarter 1890. Her age fits Annie Edwards (29 in October 1888) exactly, but no husband is named. If she was Magnus’s wife, she died before Matilda was born and could not be her mother. All the other Annie Smith deaths of the right age nearby in 1888–95 also come before January 1893. The death record would settle it (PD-014). | **POSSIBLE** |
 | Magnus Henderson Smith at sea, 1915 | “M H Smith, born Aberdeen” on 1915 crew lists: 3rd Engineer, SS Victorian (BT 400/3518), and 1st Engineer, SS Dartmouth (BT 99/3129). A Deaths at Sea entry for an “M H Smith”, February 1916, is probably another man. | **PROBABLE** |
 | Magnus Smith, shipwright, and Ann Margaret Henderson | Magnus born 13 November 1822 and baptised 16 November 1822, Unst, son of “Thomas Smith, Stove”; mother not named (OPR Unst 011 20/9). Ann Margaret baptised 22 October 1820, Unst, daughter of Peter Henderson in Houlland (OPR 011 20/5). Banns 23 December and marriage 28 December 1843 at Hillside, Unst, by the Rev. John Ingram: Magnus residing at Stove, Ann Margaret at Burrafirth; no parents named (OPR 011 30/216). In 1851 at 4 Link Street, Aberdeen, with Martha Smith, widow, 62, “his mother”. In 1861 at Toxteth with Isabella Henderson, mother-in-law, 67. | **DOCUMENTED** |
@@ -422,8 +430,9 @@ This is a suggested order, not a commitment. Certificates already on order come 
 - **1 December 2026, about 14:20.** Recorded the independent Shetland-descent assessment: Magnus senior’s Unst origin and Magnus H. = the 1858 birth are DOCUMENTED; Matilda’s parentage stays PENDING. Added the 1871 household and the 1918/1877 death-index candidates.
 - **1 December 2026, about 14:35.** Warlow Liverpool household (PROBABLE) and Charlotte Harris Warlow (POSSIBLE) added to Catch up. PD-011 stays on hold.
 - **1 December 2026, about 14:50.** PD-016 approved and ordered (GRO death record, Magnus Smith, Birkenhead 1918, due ~7 Dec); added to the certificate tracker and the decisions table. PD-017 on hold. ChatGPT’s DNA test plan (RQ-023) reviewed and agreed, with Johanna’s line treated as a control. No evidence labels changed: Matilda stays PENDING.
-- **1 December 2026, about 14:55.** First free-source pass on RQ-028: no filled-maiden-name Smith–Edwards or Smith–Woolliscroft births in the relevant local indexes. Coverage gaps remain. Matilda stays PENDING.
+- **1 December 2026, about 14:55.** First free-source pass on RQ-028: a wide filled-maiden-name search found no Smith–Edwards or Smith–Woolliscroft births in the relevant local indexes. Coverage gaps remain. (Corrected at 15:00: that wide search missed Dorothy Ann, 1900, Great Crosby.) Matilda stays PENDING.
+- **1 December 2026, about 15:00.** Added Magnus Henderson Smith’s 1901, 1911 and 1921 households and his three children with Ann Woolliscroft (Dorothy Ann’s 1900 birth, mother’s maiden name Woolliscroft, is documented). Corrected the 14:55 index sweep. Matilda is not in these households and her parentage stays PENDING. No tree changes.
 
 ---
 
-As of 1 December 2026, 14:55, Europe/London. This dashboard uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive, and when the signed-in census and newspaper searches have been read.
+As of 1 December 2026, 15:00, Europe/London. This dashboard uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive, and when the original 1911 image and Matilda’s own census entries have been read.
