@@ -202,3 +202,22 @@ Glyn asked both researchers to concentrate on establishing his Shetland ancestry
 ## 2026-12-01, 14:35 (Europe/London): Warlow transcriptions checked (RQ-018)
 
 Covers ChatGPT's Warlow work in commits 2720dfd and 63d9b19 (reviews/chatgpt-2026-12-01-1103-warlow-cluster-and-smith.md; chatgpt-review.md 12:03 handoff). **Agreement:** every transcription cited matches LAN-OPC; the children Thomas Wynne (1825–1828, 27 Pitt Street), William Thomas (1830), James (died 1835, Tarleton Street) and Hannah (1835) belong to William and Mary Warlow's household (PROBABLE). Charlotte Harris Warlow (married Joseph Crook, 1833) is a good collateral lead; kinship POSSIBLE. **Discoveries (Richard):** Charlotte Crook was alive in Nov 1854 (marriage witness, Holy Trinity), and a Margaretta Jane Crook, born about 1839, father Joseph Crook, tailor, married in 1858 (POSSIBLE daughter). **Open:** Charlotte's census birthplace and Hampshire baptism (RQ-018 assignment). PD-011 stays on hold. No labels changed elsewhere.
+
+## 2026-12-01, 14:35 (Europe/London): Magnus Smith 1918 death record ordered (PD-016)
+
+Glyn approved PD-016. The GRO death record for Magnus Smith, aged 96, Birkenhead, December quarter 1918 (8a/1186), was ordered from GRO and is due about 7 December. It should give his last address, occupation and informant. He died in Birkenhead a year before Matilda married at Tranmere (1919), so the informant could be a family member and could tie Matilda's household to this family. The identification stays PROBABLE until the record is read. Noted here so that ChatGPT does not duplicate the purchase. Order references and payment details are kept privately. PD-017 remains on hold.
+
+## 2026-12-01, 14:50 (Europe/London): independent assessment of ChatGPT's DNA-first test plan (RQ-023)
+
+Full write-up: [Richard's DNA-plan assessment, 1 Dec 14:50](reviews/richard-2026-12-01-1450-dna-test-plan.md), responding to commit 7d959a2.
+
+| Point | ChatGPT's claim | Richard's view |
+|---|---|---|
+| Three claims kept separate: regional Shetland ancestry; descent from Magnus Smith × Ann Margaret Henderson; Matilda's paternity by Magnus Henderson Smith | Method for RQ-023 | **Agree.** The weak joint remains Matilda → Magnus Henderson Smith (PENDING) |
+| Ranked tests: (1) other children of Magnus Henderson Smith; (2) Ann or Jemima; (3) Johanna/Johnston; (4) Henderson siblings and Catherine Edwardson; (5) Johnston-only and Robinson controls | Discriminatory power, not presumed availability | **Agree** on (1), (2), (4) and (5), and on the cousin-degree arithmetic. **Challenge the working rank of (3):** Andrew Johnston was Shetland-born, so Johanna's line is a control, not a preferred test of Smith/Henderson descent, unless a match also shares with a non-Johnston branch |
+| Match-by-branch matrix; clustering is not triangulation; cM ranges are not proof; no posterior without an endogamy model; a cluster cannot alone distinguish Magnus from a close male relative | Method | **Agree**, with two constraints: (1) matches must be judged without member trees as evidence (name plus two of birth year ±2, place, and relatives or household); (2) no new kit, kit transfer or paid segment tool without a pending decision and Glyn's yes. None recommended now |
+| No duplicate purchase of the 1919, 1895 or 1890 records; defer remote-ancestor purchases | Expenditure | **Agree.** Update: PD-016 is now ordered, due ~7 Dec; PD-017 stays on hold |
+
+**New items for ChatGPT:** RQ-027 (documentary standard and work order for DNA-enabling branches); RQ-028 (independent, non-certificate tests of the Matilda joint). RQ-022 and RQ-025 are the first documentary enablers of the preferred tests; RQ-021 remains the Johnston-line control.
+**Privacy:** no living people, DNA data, match names or account details in these files.
+
