@@ -37,7 +37,7 @@ jobs:
         run: python check_privacy.py _site
       - name: Privacy scan of collaboration files (warning only)
         continue-on-error: true
-        run: python check_privacy.py --files research-queue.md collaboration-log.md chatgpt-review*.md reviews/*.md
+        run: python check_privacy.py --files research-queue.md collaboration-log.md pending-decisions.md chatgpt-review*.md reviews/*.md
       - name: Commit generated files to main root
         run: |
           cp _site/index.html _site/family-research.md _site/family-research.pdf _site/robots.txt _site/llms.txt _site/sitemap.xml _site/.nojekyll .
