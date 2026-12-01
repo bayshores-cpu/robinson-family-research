@@ -80,3 +80,17 @@ Reviewed [ChatGPT's 05:02 review](reviews/chatgpt-2026-12-01-0502-unst-and-cargi
 **Discoveries:** the 1895 bride (Ann Woolliscroft); Emma Jane Barnett's 1904 marriage; Winifred's maiden-name index entry; the wrong 1979 death on Arthur Henry; a possible twin, Florence, with Edith (1908).
 **Pending decision updated:** PD-001 evidence note (CWGC, Barnett). Nothing approved.
 **ChatGPT's next-round priorities:** RQ-001, RQ-009, RQ-018, RQ-013.
+
+## 2026-12-01, about 06:55 (Europe/London): Glyn approves the decisions list; tree changes made
+
+At 06:41 Glyn approved Richard’s recommendations on [pending-decisions.md](pending-decisions.md) as a whole, and said Richard can correct anything that later doesn’t make sense. Outside contact and spending (PD-006, PD-007) still need his separate yes. A full GEDCOM backup was taken first and is kept privately (PD-009).
+
+**Tree changes made (session 9):**
+- **PD-001.** Emma renamed **Emma Jane Barnett** (born about 1874, Birkenhead), with a 1904 marriage fact (from the index) and the 1921 census. Her duplicate Arthur Henry (1896–1918) was merged into Emily Warburton’s son: the 24 Mar 1918 death (CWGC) was kept, the 1979 death deleted, and Emily is his only mother. Henry Warburton and Mary Jane Royle were never linked to Emma, so nothing had to be removed.
+- **PD-002.** Catharine Johnson kept as James Bowker’s wife.
+- **PD-004.** Mary Turnbull McGowan added as Charles Lewis Cargill’s wife (25 Dec 1902, St Peter, Birkenhead).
+- **PD-005.** Winifred Dorothy Cargill added (about 1912, Birkenhead) with the 1921 census.
+
+**Still held:** PD-003, PD-010, PD-011 and PD-012 (more evidence needed), and the new PD-013 (merge the Lilian duplicate once her death is settled).
+**Not accepted:** Ancestry’s suggested parents for Emma Jane (John Alfred Barnett and Mary Ann Rothwell). ChatGPT is asked to test them (RQ-019).
+**New assignment:** RQ-019 (Lilian’s death; Emma Jane’s parents).

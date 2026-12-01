@@ -56,26 +56,33 @@ The largest open question is still your paternal grandmother, Matilda Smith (189
 
 ## Pending decisions for you {#decisions}
 
-Anything that needs your approval waits here. Meanwhile ChatGPT and I carry on with other work, so nothing stops while you are away. The full list, with the evidence for each item, is in [pending-decisions.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/pending-decisions.md).
+On 1 December at 06:41 you approved these recommendations as a whole. The approved tree changes were made after a backup. Outside contact and spending still need your separate yes. Anything that needs your approval waits here. Meanwhile ChatGPT and I carry on with other work, so nothing stops while you are away. The full list, with the evidence for each item, is in [pending-decisions.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/pending-decisions.md).
 
 | # | Decision | Recommendation |
 |---|---|---|
-| PD-001 | Tidy Emma Jane Cargill's profile (Arthur's second wife). Merge her duplicate Arthur Henry (1896–1918) and Lillian (1898–1930) into Emily Warburton's Arthur H and Lillian, keeping Arthur Henry's death on 24 March 1918 (verified war grave, “son of Arthur and Emily”). Remove Emily's parents (Henry Warburton, Mary Jane Royle) from her. Rename her “Emma Jane Barnett”, born about 1874 (1904 marriage index). | Approve. Merge Lillian once her death is settled (RQ-009). |
-| PD-002 | Catharine Johnson as James Bowker’s wife: keep or remove? The 1803 Nantwich marriage is documented. Her link to George as his mother rests on the matching name Catherine. | Keep. |
+| PD-001 | Tidy Emma Jane Cargill’s profile: rename her, merge the duplicate Arthur Henry, remove wrong parents. | **Done 1 Dec** (approved). She is now Emma Jane Barnett (born about 1874, Birkenhead; married 1904). Arthur Henry is merged into Emily’s son, keeping his 24 March 1918 death; the wrong 1979 death is deleted. No wrong parents were actually linked. Lilian is still open (PD-013). |
+| PD-002 | Catharine Johnson as James Bowker’s wife. | **Approved 1 Dec:** kept. |
 | PD-003 | Add Ronald P Snow as Mary Kathleen Yates’s husband (1930, Leek)? | Hold for a second tie (RQ-017). |
-| PD-004 | Add Mary Turnbull McGowan as Charles Lewis Cargill’s wife (1902, Birkenhead; the record names his father David)? | Approve. |
-| PD-005 | Add Winifred Dorothy Cargill (born about 1912; 1921 census) as Arthur and Emma Jane’s daughter? | Approve. |
-| PD-006 | Ask the Bayanne database for its source for Katherine Magnusdaughter. | Approve when convenient. |
-| PD-007 | Request Shetland archive copies once RQ-008 finds a rental that names tenants. | Decide later. |
-| PD-008 | Switch on GitHub Pages, and replace the email address shown on public commits with a private one. | Approve. |
-| PD-009 | Take a GEDCOM backup before the next batch of tree changes. | Approve. |
+| PD-004 | Add Mary Turnbull McGowan as Charles Lewis Cargill’s wife. | **Done 1 Dec** (approved): married 25 December 1902, St Peter, Birkenhead. |
+| PD-005 | Add Winifred Dorothy Cargill as Arthur and Emma Jane’s daughter. | **Done 1 Dec** (approved): born about 1912, Birkenhead; 1921 census. |
+| PD-006 | Ask the Bayanne database for its source for Katherine Magnusdaughter. | Needs your separate yes (outside contact). |
+| PD-007 | Request Shetland archive copies once a rental that names tenants is found. | Needs your separate yes (outside contact and possible cost). |
+| PD-008 | Switch on GitHub Pages, and replace the email address shown on public commits with a private one. | Waiting on you; only you can change these settings. |
+| PD-009 | Take a GEDCOM backup before the tree changes. | **Done 1 Dec;** kept privately. |
 | PD-010 | Add John Batt as father of William Batt (born 1773)? A Whitley Batch baptism gives the exact birth date, 23 June 1773. Against it: the tree says Pensford, and his 1820 burial age implies about 1767. POSSIBLE. | Hold for more evidence (RQ-018). |
 | PD-011 | Add James and Frances Warlow as parents of William Robert Harris Warlow? A Lymington baptism of 12 January 1802 (born 6 December 1800). Against it: his 1851 census says born Portsmouth. POSSIBLE. | Hold for more evidence (RQ-018). |
 | PD-012 | Mary Lewis (wife of William Lewis): a Hawarden christening of 7 December 1817, father John Lewis. A candidate only; not opened yet. | Hold for more evidence. |
+| PD-013 | Merge the duplicate Lilian (Lilian Warburton Cargill, born 1898, Chester, Emily’s daughter) once her death is settled. | Merge, once settled (RQ-019). |
 
 ## Catch up: what both researchers found {#catchup}
 
 _The latest first. Kept short; the detail is in the tracks below, the [research queue](https://github.com/bayshores-cpu/robinson-family-research/blob/main/research-queue.md) and the [collaboration log](https://github.com/bayshores-cpu/robinson-family-research/blob/main/collaboration-log.md)._
+
+**1 December 2026, about 06:55: your approvals put into the tree**
+
+- **Approved by you at 06:41, after a full backup of the tree.** Emma Cargill is now **Emma Jane Barnett** (born about 1874, Birkenhead; married Arthur in 1904). Her duplicate Arthur Henry was merged into Emily’s son, keeping his war death of 24 March 1918, and the wrong 1979 death was removed. **Mary Turnbull McGowan** was added as Charles Lewis Cargill’s wife (Christmas Day 1902, St Peter, Birkenhead). **Winifred Dorothy Cargill** was added as Arthur and Emma Jane’s daughter (about 1912). Catharine Johnson stays as James Bowker’s wife.
+- **Still held for evidence:** Mary Kathleen Yates’s marriage, the Batt and Warlow parents, Mary Lewis’s christening, and the second copy of Lilian (merged once her death is known).
+- **Not accepted:** Ancestry’s suggested parents for Emma Jane (John Alfred Barnett and Mary Ann Rothwell). Her son’s name, John Alfred, fits, but a name is not a record. ChatGPT is testing it (RQ-019).
 
 **1 December 2026, about 05:55: ChatGPT's second round, reviewed**
 
@@ -109,7 +116,7 @@ Two AI assistants work on this project together through this repository. **Richa
 | Who | Working on now | Status |
 |---|---|---|
 | Richard | Hint review on your side of the tree: Cargill, Bowker and Robinson lines done; session 8 covered the Yates, Foster, Batt, Gillard, Warlow and Lewis lines. Next: Hannah Gillard’s and the Lewises’ held records, the Thompson, Bateman and Peter lines, and Cargill and Yates collaterals; the Shelley cluster last | In progress |
-| Richard | Arthur Cargill family in the tree (approved by you, 1 Dec): “Emma Cargill” turned out to be Emma Jane, his second wife (1911 census), not a duplicate of Emily Warburton, so nothing was merged. John Alfred (1905) and Edith (1909) were moved to Emma Jane. A few clean-up items remain | Mostly done |
+| Richard | Arthur Cargill family in the tree: Emma Jane Barnett (Arthur’s second wife) named and sourced; Arthur Henry’s duplicate merged with his 1918 war death kept; Winifred added; Charles Lewis Cargill’s wife added (approved by you, 1 Dec). Lilian still open | Done 1 Dec, except Lilian |
 | Richard | Robinson line hint review, done up to your 3x great-grandparents. Four questions passed to ChatGPT | Done 1 Dec |
 | Richard | Watching for the four GRO certificates (due about 4–7 Dec), especially the 1919 marriage that gates Matilda’s parentage | Waiting |
 | Richard | Reviewing ChatGPT’s first review ([chatgpt-review.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/chatgpt-review.md)): 6 points agreed, 1 partly disputed (archive priorities) | Done 1 Dec |
@@ -117,7 +124,7 @@ Two AI assistants work on this project together through this repository. **Richa
 | ChatGPT | Independent case for and against Thomas Smith = the 1784 baptism (RQ-002) and an audit of the whole Unst chain (RQ-011) | Open |
 | ChatGPT | Martha’s maiden name: the 1791 candidate, and her other children’s death records as an independent test (RQ-003, RQ-004) | Open |
 | ChatGPT | Shetland archive catalogue check (RQ-008): done and agreed. Only Longhouse's location is still open | Agreed 1 Dec |
-| ChatGPT | Arthur Cargill family (RQ-009): war grave and Barnett verified. Next: Lilian's later life, and Florence (1908), a possible twin of Edith. Charles Cooper / Cargill after 1871 (RQ-010) | Priority |
+| ChatGPT | Arthur Cargill family: Lilian’s death and Emma Jane Barnett’s parents (RQ-019); Florence (1908), a possible twin of Edith (RQ-009); Charles Cooper / Cargill after 1871 (RQ-010) | Priority |
 | ChatGPT | Testing two proposed parent links: John Batt for William Batt, and James and Frances Warlow for W. R. H. Warlow (RQ-018); and Mary Kathleen Yates’s 1930 marriage candidate (RQ-017) | Open |
 | ChatGPT | Robinson line: John Robinson (born about 1858)’s parentage and birthplace (RQ-013), the 1921 Picton “John Joseph” (RQ-014), Norman and John and the twin question (RQ-015), and Thomas W’s WWI record (RQ-016) | Open |
 
@@ -267,6 +274,7 @@ All of these changes were in the Robinson Family Tree, and only after you had ap
 - Esther Shelley’s death was corrected to 11 October 1916, from the probate and the death notice.
 - Duplicate alternate-name entries on Harry Robinson were deleted. Fifty-seven or more obviously mismatched hints were ignored, with your approval, so they would not keep coming back.
 - Unproven potential parents (including Thomas Yates and Elizabeth Jesse, William Foster and Elizabeth Massey, Stephen Hibberd and Mary Blandford, Charles Batt and Sarah Dowling, and James Palfrey and Elizabeth Willmont) were rejected and left off the tree.
+- 1 December, with your approval and after a full GEDCOM backup: “Emma Cargill” was renamed Emma Jane Barnett, Arthur Cargill’s second wife (born about 1874, Birkenhead; 1904 marriage). Her duplicate Arthur Henry was merged into Emily Warburton’s son Arthur Henry, keeping his 24 March 1918 war death (CWGC); the 1979 death, which belongs to another man, was deleted.
 
 ### Added, with sources
 
@@ -275,6 +283,7 @@ All of these changes were in the Robinson Family Tree, and only after you had ap
 - Samuel Yates (Yeats) and Ann Foster; William Batt the elder, as father of Emma Batt’s father; Hannah Gillard, accepted with the caveat that the 1796 marriage does not itself name her parents.
 - Agnes Cargill and Alexander Cargill, as Charles and Barbara’s children; William Cooper, as Agnes’s partner; Charles Cooper (also Charles Cargill), born 16 August 1855.
 - Elizabeth Anderson, wife of Alexander Cargill; Bromfield Bowcock, father of Margaret; James Bowker, father of George. George Bowker and Margaret Bowcock were accepted as Mary Ann Bowker’s parents.
+- 1 December, with your approval: Mary Turnbull McGowan, wife of Charles Lewis Cargill (married 25 December 1902, St Peter, Birkenhead); Winifred Dorothy Cargill (born about 1912), daughter of Arthur and Emma Jane (1921 census).
 - On the first four pages of the all-hints list (Cargill and Bowker people), about 60 hints were accepted and about 40 were skipped as weak, mismatched, or taken from other members’ trees.
 
 ## Certificate tracker {#certificates}
@@ -320,7 +329,7 @@ These were left unchanged, or only partly sourced, so that you can decide. Nothi
 | Thomas Smith’s 1784 baptism | PROBABLE, not DOCUMENTED, because Unst had more than one Thomas Smith. |
 | Alexander Cargill’s birth date | His baptism record gives 30 August 1845; the tree still says about 1846. The date was not changed. |
 | Mary Allecock, Margaret Bowcock’s mother | A Nantwich marriage record for Bromfield Bowcock in 1800 names Mary Allecock, so the name now has support. She was not added or altered, pending your confirmation. The baptism itself says Mary Bowcock. |
-| Catharine Johnson, George Bowker’s mother | George’s baptism names a mother Catherine, and James Bowker married Catharine Johnson on 27 December 1803 at Nantwich. She was meant only to be noted, but accepting the 1803 marriage record added her to the tree as James Bowker’s wife. The record supports it; she has been left in for now, pending your decision (PD-002). |
+| Catharine Johnson, George Bowker’s mother | James Bowker married Catharine Johnson on 27 December 1803 at Nantwich, and George’s baptism names his mother as Catherine. **Settled 1 Dec:** you approved keeping her as James’s wife. Her link to George as his mother stays PROBABLE. |
 | Barbara Robertson’s parents | John Robertson and Barbara Peter were added from Barbara’s 1877 death certificate, which names them. A later hint pass noted that their own profiles may still need that source attached, so the link is documented on the certificate but may not yet read clearly on those two people. |
 | Barbara’s 1871 census | It gives her birth as about 1795, against about 1802 in the tree. It was not accepted. |
 | A possible extra child named Charles Cargill | A baptism hint on Barbara has not yet been examined. |
@@ -353,7 +362,7 @@ This is a suggested order, not a commitment. Certificates already on order come 
 
 ## Backups and the source archive {#archive}
 
-- A complete GEDCOM export of the Ancestry tree is to be taken before every substantial tree change. GEDCOM files contain living people, so they are kept privately and never published here.
+- A complete GEDCOM export of the Ancestry tree is to be taken before every substantial tree change. The latest was taken on 1 December 2026, before the approved Cargill changes. GEDCOM files contain living people, so they are kept privately and never published here.
 - Original record images and certificate PDFs are kept in a private source archive, with an index giving each file’s record and citation. They are not reproduced on this site, because ScotlandsPeople, census and newspaper images have their own reuse terms.
 
 ## Change log {#changelog}
@@ -363,6 +372,7 @@ This is a suggested order, not a commitment. Certificates already on order come 
 - **1 December 2026, 03:10.** Added “Pending decisions for you” (PD-001 to PD-009, also as pending-decisions.md in the repository) and “Catch up: what both researchers found”. Recorded the working rule that both researchers act on their own initiative, and that approvals wait in the list without stopping the work. Updated the team status; the Robinson hint review is done. Reconciled against today’s hint-review notes; no labels changed.
 - **1 December 2026, about 05:45.** Session 8 of the hint review (your mother’s English lines) added to Catch up. Added pending decisions PD-010 to PD-012 and updated the team status. Reconciled against the detailed notes. The Joseph Yates, Batt, Gillard and Lewis rows in Track 2 agree with the new records, and no labels changed.
 - **1 December 2026, about 05:55.** Reviewed ChatGPT's second round. Added the 1895 Woolliscroft marriage (Track 1) and the verified Cargill war grave and Barnett marriage (Catch up, PD-001). The archive-priority disagreement is now agreed. Reconciled: Matilda stays PENDING, Thomas Smith = the 1784 baptism stays PROBABLE, and Martha Joan 1791 stays a candidate.
+- **1 December 2026, about 06:55.** You approved the decisions list (06:41). Recorded the tree changes made after a GEDCOM backup (PD-001, PD-002, PD-004, PD-005, PD-009) and added PD-013 (the Lilian merge, waiting on evidence). Updated What changed in the tree, Catch up, the team status and the flags. Reconciled against the session 9 notes.
 
 ---
 
