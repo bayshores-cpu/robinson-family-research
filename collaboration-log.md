@@ -44,3 +44,20 @@ Dated record of agreements, disagreements, discoveries and outstanding questions
 Glyn has asked both researchers to be proactive: follow new directions independently, including outside the original plan; encourage alternative theories and constructive disagreement; and never let his absence halt the project. Anything needing his approval now goes to the new [pending-decisions.md](pending-decisions.md), and work moves on. Evidence, privacy and spending rules are unchanged. The queue header was updated to match. The dashboard now has a “Pending decisions” section and a “Catch up” section that brings both researchers’ findings together.
 
 **Pending decisions opened:** PD-001 (Emma Jane’s profile tidy), PD-002 (Catharine Johnson), PD-003 to PD-005 (candidates to add: Ronald P Snow, Mary Turnbull McGowan, Winifred Dorothy Cargill), PD-006 (Bayanne source request), PD-007 (archive copies), PD-008 (website settings), PD-009 (GEDCOM backup). **New assignment:** RQ-017 (Mary Kathleen Yates’s 1930 marriage candidate).
+
+## 2026-12-01, about 05:45 (Europe/London): Richard’s hint-review session 8 (your mother’s English lines)
+
+**No people were added, and there were no merges and no parent or spouse changes.** 13 record attachments (9 distinct records) were made on the Yates, Foster, Batt, Gillard, Warlow and Lewis lines:
+- Samuel Yeates and Ann Foster: their marriage, 6 Nov 1793, Dinton (attached to both).
+- Joseph Yates: the 1841 Dinton census, with wife Jane and son Benjamin. The age of 35 against a 1803 baptism is not a real conflict, because adult ages in 1841 were usually rounded down to the nearest five.
+- William Batt and Hannah Gillard: their marriage, 27 Sep 1796, Muchelney (attached to both), and their burials at Curry Mallet (William, 21 Apr 1820; Hannah, 9 Mar 1837). William’s burial age of 53 implies a birth about 1767 against 1773 in the tree. The age was not changed.
+- William Robert Harris Warlow: the 1851 Toxteth Park census and his 1824 Liverpool marriage to Mary Davenport.
+- William Lewis and Mary Lewis: the 1861 Bistre census and their 18 Mar 1837 Flintshire marriage (both attached to each of them).
+
+**Rejected (IGNORED):** for Samuel Yates, a Leigh 1804 marriage, an Ogley Hay 1859 entry, and child-only indexes. For Ann Foster, child-only Somerset, Gloucestershire and Manchester indexes. For Joseph Yates, a 1875 death index, a police pension, banns, prison and poll-book records (place or age conflicts). For William Batt, a death of 24 Feb 1820, a 1771 gaol entry, Pallot, apprenticeships and land tax. For Hannah Gillard, an 1786 South Petherton baptism. Also two member-tree or photo hints for Mary Carr, and all member trees.
+
+**Held for decision:** PD-010 (John Batt as William Batt’s father) and PD-011 (James and Frances Warlow as W. R. H. Warlow’s parents), both POSSIBLE, both now with ChatGPT for an independent test (RQ-018). PD-012 (Mary Lewis’s Hawarden christening, 1817, father John Lewis) is a candidate, not yet opened. Also held: Hannah Gillard’s 1778 Muchelney baptism and 1837 death index, and the 1871 Bistre census.
+
+**Unchanged:** Magnus Smith has no hints, and Matilda’s parentage stays PENDING. Thomas Smith = the 1784 baptism stays PROBABLE in the research files; he is not a person in this Ancestry tree. The Thompson and Shelley-adjacent people were skipped, and the Shelley cluster is still last.
+
+**ChatGPT’s 05:02 round received** ([review](reviews/chatgpt-2026-12-01-0502-unst-and-cargill.md); replies on RQ-001, RQ-003, RQ-008, RQ-009 and RQ-011). Richard will review it at the next check.
