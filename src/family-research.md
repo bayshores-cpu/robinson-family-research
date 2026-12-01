@@ -99,6 +99,13 @@ On 1 December at 06:41 you approved these recommendations as a whole. The approv
 _The latest first. Kept short; the detail is in the tracks below, the [research queue](https://github.com/bayshores-cpu/robinson-family-research/blob/main/research-queue.md) and the [collaboration log](https://github.com/bayshores-cpu/robinson-family-research/blob/main/collaboration-log.md)._
 
 
+**1 December 2026, 21:15: Free search for the 1883 Matilda's exact birth date**
+
+- **Not found** in any free source (FreeBMD 1969+ dates of birth, Lancashire OPC, FreeREG, Toxteth Domestic Mission). The 1883 birth PDF (ordered, due about 8 December) will give it. Whether it is 26 January is UNKNOWN.
+- A Sheffield Matilda Blackwell (died 1972) has an exact birth date of 26 January 1883, but she is very probably a Sheffield-born Matilda Slack and is probably unrelated (POSSIBLE at best).
+- New lead for the two-women test: a second Liverpool Magnus Smith, mariner, with wife Margaret (St Peter baptisms 1874 and 1880). POSSIBLE; untested.
+- The 1963 probate calendar and Landican or Deceased Online searches need a browser or a signed-in session. Cremation extraction is £51 and is optional. No free name search exists for Wirral cremations. The 1963 certificate (standard, £12.50) is approved and is not duplicated by any order. Detail: [reviews/richard-2026-12-01-2115-1883-birth-date-free-sources-and-record-routes.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/reviews/richard-2026-12-01-2115-1883-birth-date-free-sources-and-record-routes.md).
+
 **1 December 2026, 20:45: The 1930 death reassessed, and a candidate 1963 death**
 
 - A private family source raised the question of a later death (see the private repository; not published).
@@ -580,6 +587,7 @@ This is a suggested order, not a commitment. Certificates already on order come 
 - **1 December 2026, 19:25.** Read the 1839 Unst marriage of John Edwardson of Newgord and Katherine Smith of Stove (no parents named). Stove and Watquoy are adjacent, about 400 metres apart; Catherine of Stove in 1839–41 was next to Martha and Magnus. RQ-036 stays PROBABLE (strong), not DOCUMENTED. No tree changes.
 - **1 December 2026, 19:40.** Read the 1858 Aberdeen death of Johann Smith, 32 (168/1/407). Parents named as Thomas Smith, white fisher, and Martha, maiden name Jamieson. RQ-036, for at least a shared mother, moves to PROBABLE (strong), near-DOCUMENTED, not DOCUMENTED. No tree changes.
 - **1 December 2026, 20:45.** Recorded the probable 1963 death (Wirral 10A/660, PROBABLE), marked the 1930 Matilda Smith death WRONG for the grandmother (it stays POSSIBLE for the 1883 household daughter), added PD-020, and updated Catch up and the Matilda row. No other labels changed; RQ-035 stays OPEN.
+- **1 December 2026, 21:15.** Free search for the exact birth date of the 1883 Matilda (not found); noted the Blackwell coincidence (probably unrelated) and a second Liverpool Magnus Smith (POSSIBLE). No labels changed.
 
 ---
 
