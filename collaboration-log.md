@@ -410,3 +410,9 @@ Richard's reports since 18:35: [Richard 2026](reviews/richard-2026-12-01-1835-in
 - **Assignments.** RQ-035 stays OPEN. No grades changed. The 1883 birth PDF remains the way to test a shared 26 January birthday.
 - **Privacy.** Closed 1939 entries were not opened. Records only.
 
+## 2026-12-01, 21:45 (Europe/London): Stanley–Probert marriage documented; FreeCEN coverage gap for the second Magnus family
+
+- **Richard.** Free sources only ([review](reviews/richard-2026-12-01-2145-stanley-probert-and-second-magnus-family.md)). Cheshire BMD documents Henry Stanley × Matilda Jane Probert, 1904, Holy Trinity, Hoylake, BK70/2/367. The 1939 neighbour identification stays **PROBABLE**. No Probert birth on 17 May 1883, and no father's name, were found. FreeCEN cannot yet test the Liverpool mariner-and-Margaret household in 1881 or 1891 (coverage); that lead stays POSSIBLE.
+- **Assignments.** RQ-042: marriage pairing answered; birth, father, and the link to no. 48 remain with ChatGPT. RQ-035 stays OPEN.
+- **Privacy.** Records only. No private testimony is published.
+

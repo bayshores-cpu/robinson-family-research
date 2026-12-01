@@ -68,6 +68,9 @@ Between 29 November and the early morning of 1 December 2026 (Europe/London), we
 
 > **Update, 1 December 2026, 21:35 (Europe/London).** A Findmypast 1939 Register search for Matilda, female, born 1883, in Lancashire and Cheshire (91 unique records) found no transcript dated 26 January 1883. The closest dates were 25 and 27 January. About 23 records had no visible date and were not opened; other counties and other years were not searched. This does not settle the one-woman or two-women question and changes no grades. Detail: [reviews/richard-2026-12-01-2135-1939-no-26-jan-1883.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/reviews/richard-2026-12-01-2135-1939-no-26-jan-1883.md).
 
+> **Update, 1 December 2026, 21:45 (Europe/London).** Cheshire BMD documents that Henry Stanley married Matilda Jane Probert in 1904 at Holy Trinity, Hoylake (BK70/2/367). Identifying the 1939 neighbour Matilda J Stanley of 48 Prenton Dell Road as that bride remains **PROBABLE**, not DOCUMENTED. No Probert birth on 17 May 1883, and no father's name, were found in free sources. FreeCEN does not yet cover the Liverpool 1881 or 1891 pieces needed to test whether Magnus Smith, mariner, and Margaret had a Matilda; that lead stays POSSIBLE. RQ-035 is unchanged. Detail: [reviews/richard-2026-12-01-2145-stanley-probert-and-second-magnus-family.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/reviews/richard-2026-12-01-2145-stanley-probert-and-second-magnus-family.md).
+
+
 
 
 The largest open question is still your paternal grandmother, Matilda Robinson, née Smith (died 1963). The 1919 marriage register names her father as Magnus Smith (deceased), ship’s carpenter. He is **PROBABLE (strong)**: the Unst-born shipwright Magnus Smith (baptised 1822), with his second wife Williamina Jemima Edwardson. The marine engineer Magnus Henderson Smith, once thought to be her father, was most likely her half-brother. Still open: whether she is the Matilda born in early 1883 (censuses and birth index) or a woman born in 1893 (1939 Register), and whether her parents were uncle and niece (PROBABLE on our records, not asserted). Hint review has begun on your side of the tree only; your wife’s side will wait, with a separate list, as you asked.
@@ -106,6 +109,12 @@ On 1 December at 06:41 you approved these recommendations as a whole. The approv
 
 _The latest first. Kept short; the detail is in the tracks below, the [research queue](https://github.com/bayshores-cpu/robinson-family-research/blob/main/research-queue.md) and the [collaboration log](https://github.com/bayshores-cpu/robinson-family-research/blob/main/collaboration-log.md)._
 
+
+**1 December 2026, 21:45: the neighbour's 1904 marriage, and a FreeCEN gap for the second Magnus family**
+
+- **RQ-042.** Cheshire BMD names both parties: Henry Stanley married **Matilda Jane Probert**, 1904, Holy Trinity, Hoylake, Wirral, BK70/2/367 (**DOCUMENTED** as a marriage pairing; it confirms FreeBMD Wirral 8a/869). That this is the Matilda J Stanley at 48 Prenton Dell Road in 1939 is **PROBABLE**, not DOCUMENTED (names and area fit; no address chain yet; no birth found on 17 May 1883 under Probert). Her father is UNKNOWN from today's free sources. Other local Henry Stanley marriages exist (1901 Davies, 1911 Higgins, and others); the Hoylake marriage is the only one whose bride is a Matilda.
+- **FreeCEN.** A nationwide search for Magnus Smith found no one in 1881 and only an unrelated Cardiff child in 1891. The already-documented Unst-born shipwright is also missing from those years, so this is a coverage gap, not a completed census test of the Liverpool mariner-and-Margaret household. That lead stays POSSIBLE. An earlier Lancashire OPC search of children of Magnus Smith, 1873–1893, found only Janet (1874) and Annie Maria (1879) for that couple, and no Matilda.
+- RQ-035 stays OPEN. No grades for Matilda Robinson are changed. Detail: [reviews/richard-2026-12-01-2145-stanley-probert-and-second-magnus-family.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/reviews/richard-2026-12-01-2145-stanley-probert-and-second-magnus-family.md).
 
 **1 December 2026, 21:35: 1939 Register search — no Matilda born 26 January 1883 in Lancashire or Cheshire**
 
@@ -620,7 +629,8 @@ This is a suggested order, not a commitment. Certificates already on order come 
 - **1 December 2026, 21:20.** Read the 1963 probate calendar (West Kirby / Clatterbridge; administration to John Robinson) and the Findmypast 1939 Register (38 Prenton Dell Road). Raised a CONFLICT between Ancestry (26 January 1893) and Findmypast (26 June 1893) transcripts of the same 1939 schedule; withdrew the January date as DOCUMENTED. Noted the neighbour Matilda J Stanley (POSSIBLE/neutral). The 1963 death is now PROBABLE (strong). No other labels changed.
 - **1 December 2026, 21:25.** Read the original 1939 Register image: Matilda's date of birth is '26 Jan 93' (DOCUMENTED, with a faint-month caveat). Findmypast's 26 June is a transcript misread; the January/June CONFLICT is closed. RQ-041 part 1 answered; the 1921 age check stays open. RQ-035 stays OPEN. No other labels changed.
 - **1 December 2026, 21:35.** Recorded a negative Findmypast 1939 Register search: no Matilda born 26 January 1883 in Lancashire or Cheshire (91 records; limits apply). No grades changed; RQ-035 stays OPEN.
+- **1 December 2026, 21:45.** Documented the 1904 Hoylake marriage of Henry Stanley and Matilda Jane Probert (Cheshire BMD). The 1939 neighbour identification stays PROBABLE; her 1883 birth and father were not found in free sources. FreeCEN cannot yet test the second Liverpool Magnus family (coverage). RQ-035 unchanged.
 
 ---
 
-As of 1 December 2026, 21:35, Europe/London. This dashboard uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive.
+As of 1 December 2026, 21:45, Europe/London. This dashboard uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive.
