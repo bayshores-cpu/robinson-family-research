@@ -1,6 +1,6 @@
-# Robinson family research
+# Robinson family research dashboard
 
-Plain, JavaScript-free edition of Glyn Robinson’s family research, readable by people, search engines and AI assistants.
+Plain, JavaScript-free edition of Glyn Robinson’s family research dashboard (paternal, maternal, his wife’s side, genetic genealogy and cultural-history tracks, certificate tracker and change log), readable by people, search engines and AI assistants.
 
 - Web: https://bayshores-cpu.github.io/robinson-family-research/
 - Markdown export: https://bayshores-cpu.github.io/robinson-family-research/family-research.md
