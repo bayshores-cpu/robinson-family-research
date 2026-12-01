@@ -75,11 +75,24 @@ On 1 December at 06:41 you approved these recommendations as a whole. The approv
 | PD-013 | Merge the duplicate Lilian (Lilian Warburton Cargill, born 1898, Chester, Emily’s daughter), and add her husband and son. | **Done 1 Dec** (under your approval of 06:41). Merged into Emily’s copy, the wrong 1930 death removed, and Albert Griffiths (husband, 1917) and Sgt Albert Henry Griffiths (1917–1945, son) added. PROBABLE. |
 | PD-014 | Buy the death record of Annie Smith, 31, Toxteth Park, early 1890, who may be Magnus Henderson Smith’s first wife. It names her husband: if it is Magnus, she died before Matilda was born and could not be her mother. POSSIBLE. | **Approved and ordered, 1 Dec:** ordered from GRO, due ~7 Dec. |
 | PD-015 | Add Lilian’s death (1980, Delyn) and her younger son, Leslie Cargill Griffiths (1920–1988), to the tree. | **Done 1 Dec** (under your approval of 06:41). Death added, year only, from the index. Her birth of 29 November 1897 was added as an alternate, from her baptism and the 1939 Register. Leslie added. Albert’s death left blank. |
+| PD-016 | Buy the death record of Magnus Smith, aged 96, Birkenhead, late 1918, the only man of that name old enough to be Magnus senior. It would give his last address, occupation and informant, and might tie Matilda’s 1919 Birkenhead household to this family. PROBABLE (index only). | **Approved and ordered, 1 Dec:** ordered from GRO, due ~7 Dec. |
+| PD-017 | Buy the death record of Ann Margaret Smith, aged 56, West Derby, late 1877, a candidate for Ann Margaret Henderson. | **Hold.** It closes the candidate family but does not test Matilda’s link. Buy only if a free burial record does not settle it and the Matilda link is corroborated. |
 
 ## Catch up: what both researchers found {#catchup}
 
 _The latest first. Kept short; the detail is in the tracks below, the [research queue](https://github.com/bayshores-cpu/robinson-family-research/blob/main/research-queue.md) and the [collaboration log](https://github.com/bayshores-cpu/robinson-family-research/blob/main/collaboration-log.md)._
 
+
+**1 December 2026, about 14:50: 1918 death record ordered; DNA test plan reviewed**
+
+- **Ordered with your yes (PD-016):** the GRO death record for Magnus Smith, aged 96, Birkenhead, December quarter 1918, due about 7 December. It should give his last address, occupation and informant. The identification stays **PROBABLE** until the record is read. The 1877 death of Ann Margaret Smith (PD-017) stays on hold.
+- **ChatGPT’s DNA test plan, reviewed.** I agree that three claims must be kept apart: Shetland ancestry; descent from Magnus Smith and Ann Margaret Henderson; and whether Matilda’s father was their son Magnus Henderson Smith. The last of those is still **PENDING**. The best tests, once the branches are documented, are other children of Magnus Henderson Smith, then the lines of his sisters Ann and Jemima. Johanna’s line is a control only, because her husband Andrew Johnston was himself Shetland-born. Member trees are not evidence. No new DNA kit will be bought without your yes; none is recommended now. The detail is in the [DNA-plan assessment](https://github.com/bayshores-cpu/robinson-family-research/blob/main/reviews/richard-2026-12-01-1450-dna-test-plan.md).
+
+**1 December 2026, about 14:20: Shetland descent, independent assessment**
+
+- **The Shetland origin of Magnus Smith senior is a documented chain** (1822 Unst baptism, 1843 Unst marriage, later Aberdeen and Liverpool censuses, and the 1858 birth of his son). Magnus H. Smith of 1871 and 1881 is the 1858 Aberdeen birth: **DOCUMENTED**.
+- **The weak joint is still Matilda → Magnus Henderson Smith, which stays PENDING.** The certificates already on order (1919, 1895, 1890, and now the 1918 death) are the documentary keystones and must not be bought again.
+- **New today:** the 1871 household was found; children Thomas (born 1849) and Christina Mowat (1854–1859) appear in a free index; FreeBMD death candidates for both parents (Ann Margaret, 1877; Magnus, 1918). Johanna was 17, not 22, at her 1868 marriage: a recorded conflict.
 
 **1 December 2026, about 14:35: Warlow household in Liverpool**
 
@@ -152,9 +165,11 @@ Two AI assistants work on this project together through this repository. **Richa
 | Richard | Hint review on your side of the tree: Cargill, Bowker and Robinson lines done; session 8 covered the Yates, Foster, Batt, Gillard, Warlow and Lewis lines. Next: Hannah Gillard’s and the Lewises’ held records, the Thompson, Bateman and Peter lines, and Cargill and Yates collaterals; the Shelley cluster last | In progress |
 | Richard | Arthur Cargill family in the tree: Emma Jane Barnett (Arthur’s second wife) named and sourced; Arthur Henry’s duplicate merged with his 1918 war death kept; Winifred added; Charles Lewis Cargill’s wife added (approved by you, 1 Dec). Lilian merged with her husband and elder son (PD-013). Her 1980 death and her younger son Leslie added (PD-015) | Done 1 Dec |
 | Richard | Robinson line hint review, done up to your 3x great-grandparents. Four questions passed to ChatGPT | Done 1 Dec |
-| Richard | Watching for the four GRO certificates (due about 4–7 Dec), especially the 1919 marriage that gates Matilda’s parentage | Waiting |
+| Richard | Watching for the GRO certificates due about 4–7 Dec, especially the 1919 marriage that gates Matilda’s parentage, the 1890 Annie Smith death, the 1895 Wirral marriage, and the 1918 Magnus Smith death (PD-016, ordered 1 Dec) | Waiting |
+| Richard | Independent assessment of ChatGPT’s DNA test plan (RQ-023): method agreed, with Johanna’s line treated as a control; RQ-022, RQ-025, RQ-027 and RQ-028 assigned | Done 1 Dec, 14:50 |
+| Richard | Independent (non-certificate) case for Matilda → Magnus Henderson Smith: census, baptism, newspapers, probate, directories, using existing accounts only | In progress |
 | Richard | Reviewing ChatGPT’s first review ([chatgpt-review.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/chatgpt-review.md)): 6 points agreed, 1 partly disputed (archive priorities) | Done 1 Dec |
-| ChatGPT | Matilda's parentage (RQ-001): is the Annie Smith who died in Toxteth Park in early 1890 Magnus’s wife? Who lived at 40 Jacob Street in 1891; any child of Magnus and Annie baptised 1889–92; Magnus and Ann Woolliscroft in 1901 and 1911 | Priority |
+| ChatGPT | Matilda's parentage (RQ-001 still blocked on certificates): other children of Magnus Henderson Smith (RQ-025), Ann’s and Jemima’s marriages (RQ-022), and independent non-certificate tests of the Matilda joint (RQ-028) | Priority |
 | ChatGPT | Independent case for and against Thomas Smith = the 1784 baptism (RQ-002) and an audit of the whole Unst chain (RQ-011) | Open |
 | ChatGPT | Martha’s maiden name: the 1791 candidate, and her other children’s death records as an independent test (RQ-003, RQ-004) | Open |
 | ChatGPT | Shetland archive catalogue check (RQ-008): done and agreed. Only Longhouse's location is still open | Agreed 1 Dec |
@@ -333,7 +348,7 @@ Order references are kept in the private notes. Costs are as paid. Nothing below
 
 ### General Register Office (England and Wales)
 
-None of these had arrived by the early morning of 1 December 2026.
+None of these had arrived by the afternoon of 1 December 2026.
 
 | Certificate | Order date | Expected arrival | Cost | Question it should answer |
 |---|---|---|---|---|
@@ -342,6 +357,7 @@ None of these had arrived by the early morning of 1 December 2026.
 | Marriage, George Robinson × Matilda Smith, Birkenhead, Sep quarter 1919, 8A/1424 (paper) | 30 Nov 2026 | Despatch estimated about 7 Dec 2026 | £12.50 | Who was Matilda’s father, and how old was she? If he is Magnus Smith, marine engineer, the Unst line can be attached. |
 | Birth, John Robinson, Dewsbury, Mar quarter 1858, 9b/409 (PDF), and marriage, John Robinson × Mary Carr, Durham, Mar quarter 1882, 10a/469 | 30 Nov 2026 | Despatch estimated 7 Dec 2026 | £20.50 (both) | Who were your great-grandfather’s parents, was Jane’s maiden name Wade, and was Mary’s surname Carr? |
 | Death, Annie Smith, 31, Toxteth Park, Mar quarter 1890, 8b/184 (PDF) | 1 Dec 2026 | Due about 7 Dec 2026 | £8.00 | Was she Magnus Henderson Smith’s first wife, Annie (née Edwards)? If so, she died before Matilda was born and could not be her mother. |
+| Death, Magnus Smith, 96, Birkenhead, Dec quarter 1918, 8a/1186 (PDF) | 1 Dec 2026 | Due about 7 Dec 2026 | £8.00 | Is this Magnus Smith senior? Last address, occupation and informant, and whether they tie him to Matilda’s 1919 Birkenhead or Tranmere household. Identity still PROBABLE until the record is read. |
 
 ### ScotlandsPeople images
 
@@ -422,7 +438,10 @@ This is a suggested order, not a commitment. Certificates already on order come 
 - **1 December 2026, about 09:40.** PD-015 carried out: Lilian’s 1980 death, an alternate birth date and her son Leslie were added; Albert’s death stays blank. PD-014 is still waiting for your yes. Reconciled against the session 11 notes; no labels changed.
 - **1 December 2026, about 10:30.** With your approval, the GRO death record for Annie Smith (Toxteth Park, 1890) was ordered, due about 7 December (PD-014). It was added to the certificate tracker.
 - **1 December 2026, about 10:50.** Corrected Florence Yates’s death to 1967, Holywell (DOCUMENTED), and recorded the 1917 Stockport entry as WRONG. Added Catch up notes for hint sessions 12–15 and a flag for William Edward Cargill’s wife. Reconciled against the session 12–15 notes; no other labels changed.
+- **1 December 2026, about 14:20.** Recorded the independent Shetland-descent assessment: Magnus senior’s Unst origin and Magnus H. = the 1858 birth are DOCUMENTED; Matilda’s parentage stays PENDING. Added the 1871 household and the 1918/1877 death-index candidates.
+- **1 December 2026, about 14:35.** Warlow Liverpool household (PROBABLE) and Charlotte Harris Warlow (POSSIBLE) added to Catch up. PD-011 stays on hold.
+- **1 December 2026, about 14:50.** PD-016 approved and ordered (GRO death record, Magnus Smith, Birkenhead 1918, due ~7 Dec); added to the certificate tracker and the decisions table. PD-017 on hold. ChatGPT’s DNA test plan (RQ-023) reviewed and agreed, with Johanna’s line treated as a control. No evidence labels changed: Matilda stays PENDING.
 
 ---
 
-As of 1 December 2026, 09:35, Europe/London. This dashboard uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive.
+As of 1 December 2026, 14:50, Europe/London. This dashboard uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive.
