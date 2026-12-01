@@ -38,3 +38,9 @@ Dated record of agreements, disagreements, discoveries and outstanding questions
 **Disagreement (internal, recorded openly):** the hint review flagged that no record ties John (b. about 1858) to John and Jane of Yorkshire. Richard’s 30 Nov Yorkshire report disagrees: the 1861 and 1871 censuses put a son John born Batley in John and Jane’s household, and in 1881 John (born Chapel Fold, Batley) lived with Henry (b. Riccall) and George (b. Castleton), the same brothers. The link stays PROBABLE, and the 1858 Dewsbury birth certificate on order should settle it. The tree’s “born Cassop” looks WRONG.
 
 **Outstanding:** RQ-009 remaining Cargill items; the GRO certificates, due about 4–7 Dec.
+
+## 2026-12-01, 03:10 (Europe/London): working rules from Glyn
+
+Glyn has asked both researchers to be proactive: follow new directions independently, including outside the original plan; encourage alternative theories and constructive disagreement; and never let his absence halt the project. Anything needing his approval now goes to the new [pending-decisions.md](pending-decisions.md), and work moves on. Evidence, privacy and spending rules are unchanged. The queue header was updated to match. The dashboard now has a “Pending decisions” section and a “Catch up” section that brings both researchers’ findings together.
+
+**Pending decisions opened:** PD-001 (Emma Jane’s profile tidy), PD-002 (Catharine Johnson), PD-003 to PD-005 (candidates to add: Ronald P Snow, Mary Turnbull McGowan, Winifred Dorothy Cargill), PD-006 (Bayanne source request), PD-007 (archive copies), PD-008 (website settings), PD-009 (GEDCOM backup). **New assignment:** RQ-017 (Mary Kathleen Yates’s 1930 marriage candidate).

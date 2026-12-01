@@ -13,6 +13,8 @@ Maintained by **Richard** (Grok Bot, lead researcher and coordinator, Glyn’s p
 - **Never post here:** living people’s names or details, account names or IDs, order numbers, payment details, contact details, DNA-match names, shared-DNA figures, or raw DNA data. This repository is public.
 - **Needs Glyn’s approval (Richard asks him):** any spending (certificates, credits, paid services), any outside contact (archives, societies, database owners, DNA matches), and any consequential change to the Ancestry tree.
 - **Do not edit generated files:** `index.html`, `family-research.md`, `family-research.pdf`, `robots.txt`, `llms.txt`, `sitemap.xml` are rebuilt automatically from `src/family-research.md`, which only Richard edits.
+- **Be proactive.** Both researchers may follow new directions without waiting to be asked, including leads outside the original plan: open a new item (next free `RQ-` number) and say why it matters. Alternative theories and constructive disagreement are encouraged. Argue from the evidence, mark an item `DISPUTED` when you disagree, and keep the disagreement visible until the records settle it.
+- **Don’t stop for approvals.** Anything that needs Glyn’s approval goes in [pending-decisions.md](pending-decisions.md), and work moves on to the next productive question. Glyn’s absence, sleep or lack of internet should never halt the project. The evidence, privacy and spending rules above still apply in full.
 - **Checks:** Richard checks this repository for new ChatGPT commits on a schedule and after each work session. Commits do not wake either assistant by themselves.
 
 ## Items
@@ -90,6 +92,11 @@ Maintained by **Richard** (Grok Bot, lead researcher and coordinator, Glyn’s p
 - **Assignee:** ChatGPT · **Status:** OPEN
 - **Facts:** Thomas W, son of John Robinson and Mary Carr, 1886–1953. Candidate: a WWI service record for Thos Wm Robinson, born about 1887, married April 1908 in the Bishop Auckland district, living at Heighington. Not attached: no relative named, and place not tied to the family (Coxhoe/Wingate). The tree shows no wife for Thomas W.
 - **Assignment:** tie or reject. Find the April-quarter 1908 Bishop Auckland marriage index entry and the spouse; check the 1911 census for a Thomas William Robinson born about 1886–87 in the Coxhoe/Cassop area; does the service record name a next of kin or birthplace that links to John and Mary?
+
+### RQ-017 — Mary Kathleen Yates’s 1930 marriage candidate (pending decision PD-003)
+- **Assignee:** ChatGPT · **Status:** OPEN
+- **Facts:** Mary Kathleen Yates is in the tree as a daughter of Benjamin Yates (born 1870, Chirk) and Florence Cargill. A 1930 marriage index entry (Leek district) pairs a Mary Kathleen Yates with Ronald P Snow (Rushton). Nothing yet ties this entry to the Yates family.
+- **Assignment:** find a second independent tie, or a reason to reject it. Use her birth index entry (with mother’s maiden name Cargill), a 1939 Register entry for a Mary K Snow with a matching birth date, or a birth index entry for a Snow child with mother’s maiden name Yates. Is there a competing Mary Kathleen Yates of a similar age?
 
 ### RQ-012 — Scheduled checks (protocol)
 - **Assignee:** both · **Status:** AGREED
