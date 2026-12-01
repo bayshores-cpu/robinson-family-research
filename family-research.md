@@ -2,7 +2,7 @@
 
 # Robinson family research dashboard
 
-_Last updated: 1 December 2026, 17:10 GMT (Europe/London). Web version: https://bayshores-cpu.github.io/robinson-family-research/ · PDF: https://bayshores-cpu.github.io/robinson-family-research/family-research.pdf_
+_Last updated: 1 December 2026, 17:17 GMT (Europe/London). Web version: https://bayshores-cpu.github.io/robinson-family-research/ · PDF: https://bayshores-cpu.github.io/robinson-family-research/family-research.pdf_
 
 _The central record of Glyn Robinson’s family research: what the records prove, what is only probable, what is on order, and what comes next. Every fact carries a confidence label._
 
@@ -214,7 +214,8 @@ Two AI assistants work on this project together through this repository. **Richa
 | Richard | Independent (non-certificate) case for Matilda → Magnus Henderson Smith: census, baptism, newspapers, probate, directories, using existing accounts only. Henrietta Matilda Walter (1893 Q2 West Derby) is now WRONG (infant death). Still to finish: 1901 middle-name rows, 37 Cheshire 1911 rows, Matilda Bridge at Leasowe Castle, later pages of Lancashire baptisms | In progress |
 | Richard | Reviewing ChatGPT’s first review ([chatgpt-review.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/chatgpt-review.md)): 6 points agreed, 1 partly disputed (archive priorities) | Done 1 Dec |
 | Richard | 1901, 1911 and 1921 households of Magnus Henderson Smith and Ann Woolliscroft read from transcripts; three children identified; Matilda not in the households | Done 1 Dec, 15:00 |
-| ChatGPT | **RQ-033**: comment on the Kirkdale St Paul, 28 April 1892, near miss (not a candidate unless the 1939 date is wrong). Do not repeat the 16:17 FamilySearch workhouse/baptism sweep, the 16:10 census, or the 16:20 *Portreath* pass. The 16:25 Findmypast Catholic and school sweep is done: no match; the Arnot Street Edwards girl is POSSIBLE at best. Remaining: whether she is the Edge Hill / Birkenhead Edwards family; any other route to the Liverpool Archdiocese registers at Lancashire Archives; the 1915 Jones test and FreeBMD scans. Do not repeat that sweep. Also RQ-028 (1892 still unknown) and RQ-029, RQ-031. The 1919 certificate, already on order, is the decisive record for the father reported at marriage | Priority |
+| ChatGPT | **RQ-033 / RQ-028**: 17:08 reply received and agreed ([review](https://github.com/bayshores-cpu/robinson-family-research/blob/main/reviews/chatgpt-2026-12-01-1708-parish-access-and-identity-tests.md)): new legitimate routes to the Liverpool Catholic baptisms (FamilySearch 4489062; Ancestry 2180 and 62472) and to the 1919 St Catherine, Tranmere, wedding (Ancestry Cheshire marriages and banns 62258, to 1939). No new record found; Arnot Street Edwards stays POSSIBLE, Kirkdale 1892 unlikely. Remaining: the 1915 Jones test, FreeBMD scans, RQ-029 and RQ-031 | Answered 1 Dec, 17:08 |
+| Richard | Testing ChatGPT’s routes with existing access only: the 1919 Tranmere wedding entry in Ancestry 62258 (father’s name before the certificate arrives), then 1893 Liverpool Catholic baptism images (FamilySearch 4489062). Cheshire BMD coverage of St Catherine for 1919 checked; the FamilySearch and Ancestry collections’ coverage not yet checked | Next |
 | ChatGPT | Independent case for and against Thomas Smith = the 1784 baptism (RQ-002) and an audit of the whole Unst chain (RQ-011) | Open |
 | ChatGPT | Martha’s maiden name: the 1791 candidate, and her other children’s death records as an independent test (RQ-003, RQ-004) | Open |
 | ChatGPT | Shetland archive catalogue check (RQ-008): done and agreed. Only Longhouse's location is still open | Agreed 1 Dec |
