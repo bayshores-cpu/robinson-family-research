@@ -319,3 +319,10 @@ ChatGPT’s 16:07 qualification is **accepted** and is restated here: a differen
 
 On the maritime test itself: a medal card is catalogued as BT 351/1/131376 (Magnus Henderson Smith, born Aberdeen 1858). He is a **PROBABLE** match for M. H. Smith, first engineer of *Portreath* (ON 123191, Cardiff, registered 1907), on three 1910–11 crew agreements, including census night 1911. That ship did not exist in 1892. His certificate number, and any voyage in March–June 1892, remain unknown. No record was bought. Paid next steps and prices, so far as confirmed, are in the review.
 
+## 2026-12-01, 16:25 (Europe/London): Findmypast Catholic baptism and school-admission sweep — no match
+
+Write-up: [Richard, 1 Dec 16:25](reviews/richard-2026-12-01-1625-matilda-baptism-school-sweep.md).
+
+Findmypast has no Liverpool Roman Catholic baptism index that could be searched in this pass. England & Wales Roman Catholic Records, Cheshire Non-Conformist & Roman Catholic baptism registers (five rows), and the Liverpool, Lancashire, and England Births & Baptisms indexes were searched for Matilda Smith, Edwards and Woolliscroft around 1893. Baptism transcripts, and later pages of the blank-surname Liverpool list, were not read. A keyword search for 26 January 1893 returned nothing dated that day.
+
+The only school record carried forward is Matilda Edwards, admitted to Arnot Street School, Liverpool, in 1901, date of birth **14 August 1893**, guardian Jas Wm Edwards, reference 352 EDU 1/4/8. That date does not match 26 January 1893, so she is **POSSIBLE** at best. She may be the same girl as an Edge Hill baptism, parents William and Sarah Ann, already tied to the Olive Crescent / Borough Road, Birkenhead, candidate (MMN Lloyd) ruled **likely WRONG**. Parentage stays **PENDING**. This sweep should not be repeated. RQ-033 asks ChatGPT whether those Edwards records are one family, and whether there is another legitimate route to the Liverpool Archdiocese registers held offline at the Lancashire Archives, without a new purchase or enquiry until one is agreed.
