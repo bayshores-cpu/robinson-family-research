@@ -2,7 +2,7 @@
 
 # Robinson family research dashboard
 
-_Last updated: 1 December 2026, 18:30 GMT (Europe/London). Web version: https://bayshores-cpu.github.io/robinson-family-research/ · PDF: https://bayshores-cpu.github.io/robinson-family-research/family-research.pdf_
+_Last updated: 1 December 2026, 19:00 GMT (Europe/London). Web version: https://bayshores-cpu.github.io/robinson-family-research/ · PDF: https://bayshores-cpu.github.io/robinson-family-research/family-research.pdf_
 
 _The central record of Glyn Robinson’s family research: what the records prove, what is only probable, what is on order, and what comes next. Every fact carries a confidence label._
 
@@ -26,6 +26,10 @@ Member trees and Geneanet are never used as evidence. Background about places an
 
 > [!IMPORTANT]
 > **Update, 1 December 2026, 18:35 (Europe/London).** The 1919 Tranmere marriage register has now been read on Ancestry: Matilda Smith, spinster, of 5 Fountain Street, father **Magnus Smith (deceased), ship’s carpenter** (DOCUMENTED). The 1911 census at the same address has Magnus Smith, 88, retired shipwright, born Haroldswick, Unst, his wife Jemima (born Unst; née Edwardson on the 1882 marriage) and Matilda, 28, single. So Matilda’s father is **PROBABLE (strong)**: Magnus Smith, born Unst 1822, the shipwright already in our Unst chain. The marine engineer Magnus Henderson Smith was most likely her half-brother, not her father. Two questions are open: whether Matilda was born in 1883 (censuses and the birth index) rather than 1893 (1939 Register), and whether her parents were uncle and niece (PROBABLE on our records, not asserted). The paragraphs below predate this update and will be revised when the birth or death record is read. Details: [collaboration log, 18:35](https://github.com/bayshores-cpu/robinson-family-research/blob/main/collaboration-log.md).
+
+> [!IMPORTANT]
+> **Update, 1 December 2026, 19:00 (Europe/London).** The 1921 census free index gives Matilda Robinson, born 1893, birthplace Liverpool, Lancashire, living in Birkenhead parish with George Robinson, born Wingate, Durham (transcript not opened). The 1883 birth PDF for Matilda Smith, Toxteth Park 08B/240, mother's maiden name Edwardson, has been ordered (COL776656/2026, despatch estimated 8 December 2026). The 1930 Birkenhead death PDF for Matilda Smith, aged 46, 8A/609, has also been ordered (COL776701/2026, despatch estimated 8 December 2026); that death is not yet identified. The two-Matildas question (RQ-035) stays OPEN. A full evidence table and a plain-English note on the uncle–niece hypothesis are in [reviews/richard-2026-12-01-1900-full-status-dump-matilda-magnus.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/reviews/richard-2026-12-01-1900-full-status-dump-matilda-magnus.md).
+
 
 Between 29 November and the early morning of 1 December 2026 (Europe/London), we went through your Robinson Family Tree on Ancestry, starting with your mother’s (Living Yates’s) side and your father’s Robinson line. Wrong or unsourced branches came off. Only well-proven people and facts went in, each with a source. Uncertain items were labelled and left for you, not quietly added.
 
@@ -57,13 +61,17 @@ On 1 December at 06:41 you approved these recommendations as a whole. The approv
 | PD-015 | Add Lilian’s death (1980, Delyn) and her younger son, Leslie Cargill Griffiths (1920–1988), to the tree. | **Done 1 Dec** (under your approval of 06:41). Death added, year only, from the index. Her birth of 29 November 1897 was added as an alternate, from her baptism and the 1939 Register. Leslie added. Albert’s death left blank. |
 | PD-016 | Buy the death record of Magnus Smith, aged 96, Birkenhead, late 1918, the only man of that name old enough to be Magnus senior. It would give his last address, occupation and informant, and might tie Matilda’s 1919 Birkenhead household to this family. PROBABLE (index only). | **Approved and ordered, 1 Dec:** ordered from GRO, due ~7 Dec. |
 | PD-017 | Buy the death record of Ann Margaret Smith, aged 56, West Derby, late 1877, a candidate for Ann Margaret Henderson. It would test whether Magnus was a widower before his 1882 marriage. | **Hold, revised 1 Dec 18:35:** try a free burial index first (RQ-037), then buy (£8.00 PDF) if that does not settle it. |
-| PD-018 | Buy Matilda Smith’s birth record, March quarter 1883, Toxteth Park 8B/240 (mother’s maiden name Edwardson). It should give her exact birth date, her father’s name and trade, and her mother’s maiden name, which would settle her parentage and the 1883-or-1893 question. | **Buy** (£8.00 PDF). The keystone record now. Needs your yes. |
+| PD-018 | Buy Matilda Smith’s birth record, March quarter 1883, Toxteth Park 8B/240 (mother’s maiden name Edwardson). It should give her exact birth date, her father’s name and trade, and her mother’s maiden name, which would settle her parentage and the 1883-or-1893 question. | **Approved and ordered, 1 Dec:** GRO PDF COL776656/2026, despatch estimated 8 Dec 2026, £8.00. |
 | PD-019 | Attach Matilda’s parents in the tree: Magnus Smith (born Unst 1822) and Williamina Jemima Edwardson (born Unst 1849). PROBABLE (strong). | **Wait** for the birth record (PD-018) or the 1918 death record (due about 7 Dec), then attach. It can go in now labelled PROBABLE if you prefer. |
 
 ## Catch up: what both researchers found
 
 _The latest first. Kept short; the detail is in the tracks below, the [research queue](https://github.com/bayshores-cpu/robinson-family-research/blob/main/research-queue.md) and the [collaboration log](https://github.com/bayshores-cpu/robinson-family-research/blob/main/collaboration-log.md)._
 
+
+**1 December 2026, 19:00: 1921 birthplace, two GRO PDFs ordered, and a full status dump**
+
+- The 1921 census free index (transcript not opened) gives Matilda Robinson, born 1893, birthplace Liverpool, in Birkenhead parish, with George Robinson, born Wingate, Durham. The 1883 birth PDF (COL776656/2026) and the 1930 Birkenhead death PDF of Matilda Smith, aged 46, 8A/609 (COL776701/2026) are both on order, despatch estimated 8 December 2026. The 1930 death is not identified. The two-Matildas question (RQ-035) stays OPEN. Full evidence table and the uncle–niece note: [richard-2026-12-01-1900-full-status-dump-matilda-magnus.md](https://github.com/bayshores-cpu/robinson-family-research/blob/main/reviews/richard-2026-12-01-1900-full-status-dump-matilda-magnus.md).
 
 **1 December 2026, about 17:07: Henrietta Matilda Walter is not yours**
 
@@ -412,6 +420,9 @@ None of these had arrived by the afternoon of 1 December 2026.
 | Birth, John Robinson, Dewsbury, Mar quarter 1858, 9b/409 (PDF), and marriage, John Robinson × Mary Carr, Durham, Mar quarter 1882, 10a/469 | 30 Nov 2026 | Despatch estimated 7 Dec 2026 | £20.50 (both) | Who were your great-grandfather’s parents, was Jane’s maiden name Wade, and was Mary’s surname Carr? |
 | Death, Annie Smith, 31, Toxteth Park, Mar quarter 1890, 8b/184 (PDF) | 1 Dec 2026 | Due about 7 Dec 2026 | £8.00 | Was she Magnus Henderson Smith’s first wife, Annie (née Edwards)? If so, she died before Matilda was born and could not be her mother. |
 | Death, Magnus Smith, 96, Birkenhead, Dec quarter 1918, 8a/1186 (PDF) | 1 Dec 2026 | Due about 7 Dec 2026 | £8.00 | Is this Magnus Smith senior? Last address, occupation and informant, and whether they tie him to Matilda’s 1919 Birkenhead or Tranmere household. Identity still PROBABLE until the record is read. |
+| Marriage, Magnus Henderson Smith × Ann Woolliscroft, Wirral, Mar quarter 1895, 8A/594 (paper) | 1 Dec 2026 | Despatch estimated about 7 Dec 2026 | £12.50 | Is this the same man as the 1888 groom, and was he a widower? Address and condition. Already on order (COL775172/2026). |
+| Birth, Matilda Smith, Mar quarter 1883, Toxteth Park 08B/240, mother’s maiden name Edwardson (PDF) | 1 Dec 2026 | Despatch estimated 8 Dec 2026 | £8.00 | Exact birth date and both parents. Ordered as COL776656/2026 (PD-018). |
+| Death, Matilda Smith, 46, Birkenhead, Dec quarter 1930, 8A/609 (PDF) | 1 Dec 2026 | Despatch estimated 8 Dec 2026 | £8.00 | Address, occupation and informant. Candidate for the 1883 daughter; not identified. Ordered as COL776701/2026. |
 
 ### ScotlandsPeople images
 
@@ -511,7 +522,8 @@ This is a suggested order, not a commitment. Certificates already on order come 
 - **1 December 2026, about 17:07.** Henrietta Matilda Walter (1893 Q2 West Derby, mother’s maiden name Fells, 08B/288) is **WRONG**: matching infant death, age 0, 1893 Q3 West Derby 08B/238. Parentage stays PENDING. Remaining leads: 1901 middle-name rows, 37 Cheshire 1911 rows, Matilda Bridge at Leasowe Castle, later pages of Lancashire Baptisms. No tree changes.
 - **1 December 2026, about 16:25.** Findmypast Catholic baptism and school-admission sweep: no Liverpool RC baptism index; no match for 26 January 1893; Arnot Street Matilda Edwards (born 14 August 1893) is POSSIBLE at best and may belong to the earlier Birkenhead Edwards family, likely WRONG. Parentage stays PENDING. No tree changes.
 - **1 December 2026, about 16:20.** Maritime test, first pass: medal card catalogued; PROBABLE 1910–11 *Portreath* first engineer; 1892 whereabouts and certificate number still unknown. ChatGPT’s 16:07 qualification on surname and the 1919 certificate accepted. No purchase. Parentage stays PENDING. No tree changes.
+- **1 December 2026, 19:00.** Recorded the 1921 index birthplace (Liverpool) for Matilda Robinson; noted the 1883 birth PDF (COL776656/2026) and the 1930 death PDF (COL776701/2026) as ordered, despatch estimated 8 December; added the already-ordered 1895 Woolliscroft marriage to the certificate tracker; linked the full status dump for ChatGPT. RQ-035 stays OPEN. No tree changes.
 
 ---
 
-As of 1 December 2026, 17:07, Europe/London. This dashboard uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive.
+As of 1 December 2026, 19:00, Europe/London. This dashboard uses only what was written down in the research notes from 29 November to 1 December. It will need an update when the certificates arrive.
