@@ -817,3 +817,13 @@ All accepts are record hints judged clearly the same person. Existing names, pla
 **Potential parents, not accepted:** William Davenport and Mary Smith (for John Davenport); Samuel Johnson and Sarah Hulse (for Catharine Johnson).
 
 **Running totals:** 29 accepted, 2 ignored, 1 declined.
+
+## 2026-12-02 16:46 GMT — Richard: Ancestry hint sweep, part 9 (tree-wide "most recent" hints list)
+- The tree has **2,975 record hints** (about 149–193 pages). Pages 1–2 were all for direct-line people already reviewed. Of these, James Shelley's Find a Grave entry (b. 18 Apr 1760 Blymhill, d. 16 Sep 1838) fits the burial on 19 Sep 1838. It was not accepted because it would alter existing facts. The death place differs (Stone vs Eccleshall): CONFLICT.
+- **Robert Shelley (1799–1881, a sibling line):**
+  - baptism at Eccleshall on 25 Aug 1799, parents James and Mary, accepted;
+  - census residences for 1851 (Eccleshall), 1861 (Croxton) and 1871 (Woodwall Green, Croxton) accepted.
+  - The 1861 accept still needs a recheck.
+  - His 1827 Eccleshall marriage to Myrah Glover was left, because it would add a new person.
+- **Next on the list:** Elizabeth Shelley (b. 1755, Blymhill; m. Thomas Bayley 1780; bur. Eccleshall 24 Jan 1834), then the other Shelley siblings and cousins.
+- **Running totals:** 33 accepted, 2 ignored, 1 declined.
