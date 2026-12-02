@@ -45,3 +45,39 @@ Richard (lead). Findmypast (paid plan already held). Nothing bought, no contact,
 - **Next free checks:**
   - The GRO search again, with phonetic and derivative names turned on.
   - The ScotlandsPeople statutory deaths index for 1921–1939. Searching the index is free; viewing an image costs credits and needs Glyn's yes.
+
+## Addendum, 04:20: GRO variant spellings and the ScotlandsPeople death index (free; no images viewed; no credits spent)
+
+**GRO, England and Wales, 1921–39, Smith, female, age 71–91**
+- **Options run:** phonetic, similar-sounding and derivative names for Jemima and Williamina; Mina (derivative, and the first page of phonetic results).
+- **Result:** no fitting forename in Birkenhead, Wirral, Wallasey or Liverpool.
+- **Merseyside hits that don't fit:**
+  - Helena, 73, West Derby 1926.
+  - Lavinia Polsen, 82, Liverpool North 1936.
+  - Several women named Ann.
+- **Not yet run:** Mina with exact and similar-sounding matching.
+
+**ScotlandsPeople statutory deaths, 1921–39, age 70–92 (index only)**
+
+| Search | Results |
+|---|---|
+| SMITH / WILLIAMINA | 10 results |
+| SMITH / JEMIMA | 31 results; one in Shetland (Unst 1936, aged 73, so born about 1863: does not fit) |
+| EDWARDSON / WILLIAMINA | none |
+
+- **The one tempting hit is Williamina Smith, Lerwick 1931 (005/1/19), aged 82.**
+  - Her age fits a birth in mid-1849.
+  - But the index gives her **mother's maiden name as Nelson**. Williamina Jemima Edwardson's mother was **Catherine Smith** (OPR Unst 011 20/57, DOCUMENTED).
+  - **Grade: CONFLICT. Unlikely to be her, but not WRONG.** The index could be wrong, or this is another Williamina born about 1849.
+  - Not bought. Opening the image would cost ScotlandsPeople credits and needs Glyn's yes.
+- **No death in Scotland was found under her maiden name.** Scottish death indexes normally also list a married woman under her maiden surname, which makes a death in Scotland in 1921–39 less likely. Edwardson with Jemima has not been searched yet.
+
+**Where this leaves Jemima**
+- **No death found 1921–39 in England, Wales or Scotland.**
+- **Live possibilities:**
+  - (a) She is indexed under a form not yet tried.
+  - (b) She was missed by the 1939 Register, or was in an institution, and died after 1939.
+  - (c) She died outside Britain.
+- **Next free checks:**
+  - GRO and FreeBMD for 1940–57, Merseyside, age 90 and over.
+  - ScotlandsPeople for 1940–55, plus EDWARDSON / JEMIMA.
