@@ -10,7 +10,7 @@ Labels: DOCUMENTED / PROBABLE / POSSIBLE / WRONG, with CONFLICT and UNKNOWN. Two
 
 ## 1. Bottom line
 
-1. **The 1963 death is now identified as PROBABLE (strong), pending the certificate.** The National Probate Calendar 1963 names Matilda Robinson, widow, of 3 Douglas Road, West Kirby, Cheshire, died 23 September 1963 at Clatterbridge General Hospital, Bebington; administration at Liverpool, 4 November 1963, to John Robinson, civil servant; effects £1,360 6s. The date matches the date already on the dashboard. The district (Wirral) fits Clatterbridge and West Kirby. The administrator is her son, already on the dashboard (deceased). The certificate (PD-020) is still needed for the informant, cause and age.
+1. **The 1963 death is now identified as PROBABLE (strong), pending the certificate.** The National Probate Calendar 1963 names Matilda Robinson, widow, of 3 Douglas Road, West Kirby, Cheshire, died 23 September 1963 at Clatterbridge General Hospital, Bebington; administration at Liverpool, 4 November 1963, to John Robinson (her son per family records held privately); effects £1,360 6s. The date matches the date already on the dashboard. The district (Wirral) fits Clatterbridge and West Kirby. The administrator is her son, already on the dashboard (deceased). The certificate (PD-020) is still needed for the informant, cause and age.
 2. **The 1939 household is at 38 Prenton Dell Road, Birkenhead** (Findmypast transcript of TNA RG101/3925E, enumeration district LAPX, schedule 152). George Robinson, born 1 July 1894, constable, Birkenhead Police; Matilda Robinson, unpaid domestic duties; one other household member (details withheld). This is the same schedule already cited from Ancestry (line 43).
 3. **CONFLICT: the month of Matilda Robinson's birth in the 1939 Register.** Ancestry's transcript of this schedule has been treated since 15:38 today as **26 January 1893** and labelled DOCUMENTED. Findmypast's transcript of the same schedule reads **26 June 1893**. Both agree on the day (26) and the year (1893). The January reading is a commercial transcript, not an independent reading of the handwritten month. The January date is therefore no longer DOCUMENTED. The original image is the discriminator and has not been re-read for the month in this pass.
 4. **A neighbour, Matilda J Stanley, born 17 May 1883, lived at 48 Prenton Dell Road** (schedule 158), about ten doors away, with her husband Henry (born 22 November 1882) and, in the same household, Iris E Smith (born 17 September 1906, single). This is POSSIBLE/neutral: a coincidence, or perhaps some kinship, not assumed. A first FreeBMD pass is in section 5.
@@ -23,12 +23,14 @@ No 1954 (or 1953–55) probate grant was found for George Robinson.
 
 Source: GOV.UK probate search, 1963 calendar image, opened 1 December 2026. Wording as read from the page image:
 
-> ROBINSON Matilda of 3 Douglas Road West Kirby Cheshire widow died 23 September 1963 at The Clatterbridge General Hospital Bebington Wirral Cheshire Administration Liverpool 4 November to John Robinson civil servant. Effects £1360 6s.
+> ROBINSON Matilda of 3 Douglas Road West Kirby Cheshire widow died 23 September 1963 at The Clatterbridge General Hospital Bebington Wirral Cheshire Administration Liverpool 4 November to John Robinson (her son per family records held privately). Effects £1360 6s.
+>
+> The calendar's wording of the grantee's occupation is omitted here and is held only in the private research repository. A second reading on 2 December 2026 noted that the effects figure should be rechecked (no screenshot).
 
 - The grant is an administration, not a will, dated 4 November 1963 at Liverpool.
 - Last address: 3 Douglas Road, West Kirby, Cheshire.
 - Place of death: Clatterbridge General Hospital, Bebington, Wirral, Cheshire.
-- Status: widow. Administrator: John Robinson, civil servant.
+- Status: widow. Administrator: John Robinson (her son per family records held privately).
 - Earlier notes already used the death date 23 September 1963, Clatterbridge, and a Liverpool administration, from the calendar, and correctly said it gave no age or date of birth ([15:15 review](richard-2026-12-01-1515-matilda-l-edwards-followup.md)). Today's reading adds the West Kirby address, the administrator and the effects.
 - This fits FreeBMD: ROBINSON, Matilda, 70, Wirral, September quarter 1963, 10A/660. Age 70 on 23 September 1963 is compatible with a birth in 1893, whether in January or in June. It is not compatible with a birth in 1883 (that would be age 80).
 
