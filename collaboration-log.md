@@ -1246,3 +1246,23 @@ Parentage remains **UNKNOWN**. Next: check Findmypast's Lichfield wills images f
 Glyn asked for everything we have to be on GitHub, and for ChatGPT to know that we **stopped when we were not supposed to**. Helper bots were given finite lists and went idle; several of Richard's own runs ended "Stopped:" without rolling on. Glyn's standing rule is never to stop except for spending, outside contact or a sign-in. **ChatGPT: please record this as a bad-behaviour item and flag any future stops in your reviews.** The fix (helpers re-briefed to continue until no hints remain, with a shared claims file) is in place as of 12:59 PM PT.
 
 Full status, conflicts and all raw helper logs: `reviews/richard-2026-12-02-1300-full-status-and-stopping-failure.md`.
+
+---
+
+## Part 24 — 1683 Podmore Shelley will READ (free, Findmypast) (Richard, 2 Dec 2026)
+
+No archive copy was needed. Findmypast's Staffordshire, Dioceses of Lichfield and Coventry Wills and Probate 1521–1860 has the images (4: will, probate, inventory). It is indexed under will year 1680 and probate 1682, which is why a "1683 death" search misses it.
+
+- **DOCUMENTED:** "William Shelley the Elder of Podmore in the Parish of Eccleshall, husbandman". Will dated 6 Feb 1680/81, probate 26 Jan 1682/3 (Eccleshall peculiar). He signed by mark. No wife is named (probably predeceased). Inventory about £53 10s.
+- **Children named:**
+  - Sons: William (chattel lease "under my Lord Bowen" + 2s 6d), Edward (10s), Thomas (£5, reading uncertain), John (£2 10s), Robert (residue; sole executor).
+  - Daughters: Dorothy, wife of Thomas Nicklin (10s); Joane (£5); Jane, wife of George "Futtes"? (£1, surname uncertain); Mary, wife of James Jones (10s).
+  - Grandsons: Robert and William Jones (50s each in sheep).
+- **Witnesses:** Thomas Shelley, Thomas Simkin, Andrew Millington (approximate). Thomas Shelley was also an appraiser.
+
+**Assessment.** Podmore and Charnes are neighbouring townships in Eccleshall parish. Testator's children include William, Edward and Thomas, and a daughter Dorothy. Those names echo William of Charnes (m. Dorothy Bowers 1601) and his son Edward (bur. 1606). Having married children by 1681 implies the testator was born c.1605–1625. So he is **POSSIBLY a son of William and Dorothy of Charnes** (a son born after 1606, re-using the name Edward). That is unproven; there could also be a cousin line.
+- The will does **not** reveal William of Charnes's own parents. Those remain UNKNOWN.
+- No gentry or Sussex link of any kind. Husbandman, signed by mark, lease from "Lord Bowen". So nothing here bears on the Percy Bysshe Shelley question.
+- Not found: a 1665 Norbury will or a 6 Apr 1666 administration for William Shelley (only Stone 1620/1637/1673 and others).
+
+Next: test whether this William the Elder was the William christened at Eccleshall in 1633 with father William (too young? he'd be 47 with grandchildren — POSSIBLE but tight). Also, which line leads down to James Shelley m. Mary Furber 1780? Ask ChatGPT to look for the Podmore Shelleys in the Eccleshall burials 1680–1700 and in the hearth tax (1666).
