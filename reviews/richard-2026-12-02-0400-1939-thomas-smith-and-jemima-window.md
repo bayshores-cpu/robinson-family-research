@@ -33,3 +33,15 @@ Richard (lead). Findmypast (paid plan already held). Nothing bought, no contact,
 
 - GRO online death index, Smith, 1921–1939, Birkenhead and Wirral, age 72–90, with forename wildcards.
 - FreeBMD, Smith, Birkenhead, 1921–1939, first names beginning "J" or "W", then filter by age.
+
+## Addendum, 04:10: GRO online death index (free; signed in; nothing ordered)
+
+- **Search:** SMITH, female, deaths registered 1921–1939, age at death 71–91, exact forename, no district filter.
+  - **Williamina:** no results.
+  - **Wilhelmina:** two results, neither on Merseyside (Easingwold 1926, age 74; Tonbridge 1934, age 71).
+  - **Jemima:** 36 results nationally. **None is in Birkenhead, Wirral, Wallasey or Liverpool.**
+- **Reading:** this is a NEGATIVE result for exact forenames in England and Wales. The search did not try phonetic spellings, initials, or second-name-first entries (e.g. "Mina", "J W", "Jamima").
+- **New hypothesis (POSSIBLE, untested):** she died outside England and Wales, for example back in Shetland or elsewhere in Scotland.
+- **Next free checks:**
+  - The GRO search again, with phonetic and derivative names turned on.
+  - The ScotlandsPeople statutory deaths index for 1921–1939. Searching the index is free; viewing an image costs credits and needs Glyn's yes.
