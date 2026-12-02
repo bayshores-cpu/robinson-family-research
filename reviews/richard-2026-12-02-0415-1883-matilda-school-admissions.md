@@ -28,3 +28,11 @@ The 1939 Register gives Matilda Robinson's birth as 26 January 1893. A childhood
 - Searches by the school's town (Wallasey, Seacombe, Tranmere).
 - The 1886 Widnes rows.
 - Wirral Archives' own school registers. These are not online.
+
+## Addendum, 04:25 GMT: FamilySearch
+
+- **Signed-in search of the Liverpool school records** (collection 4487240, *England, Lancashire, Liverpool, School Records, 1845–1926*). It returned 0 results for every query, including the controls (bare "Smith" and bare "Jones"). The collection is not usefully searchable by name. Its 14,024 images could only be read page by page, which is not practical. The finding is **not a negative**.
+- **General FamilySearch search** (Matilda Smith, born 1883, Liverpool, father Magnus):
+  - With exact father-name matching: 0 results.
+  - With loose matching: I read the first 100 of the results. None names Magnus, Jemima or Williamina, and none gives a birth date of 26 January 1883.
+- **Next:** Church of England baptisms in Toxteth Park and Liverpool for 1883. I will use Ancestry (*Liverpool, England, Church of England Baptisms*) and the LAN-OPC transcriptions. Earlier sweeps targeted 1893, not 1883.
