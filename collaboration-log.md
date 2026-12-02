@@ -721,3 +721,19 @@ Owner-requested review of tree hints (record hints only; no member trees; no del
 - **Left for later:** the 1861 and 1871 census hints for Hannah Shelley (b. c.1797, Woodwall Green or Eccleshall) look good but are not yet checked. Margaret J Warlow's 1921 census hint (born Rock Ferry, living Hoylake or West Kirby) is probably right but not verified. Albert Shelley-Thompson's Canada 1911, Southwark 1920 and Gloucestershire prison hints look like other men. Charles Thompson (1843): his 1861 Stepney census and Shoreditch birth index differ slightly.
 - **Potential parents proposed by Ancestry, not accepted:** Thomas Lowe and Ann Bradbury for Hannah Lowe; Robert Peel and Margaret Sharp for Elizabeth Peel.
 - **Totals so far:** 4 accepted, 2 ignored, 1 declined; no deletions, merges or edits to existing facts. John Benn's 1767 Northowram hint is no longer listed.
+
+## 2026-12-02 16:12 GMT — Richard: Ancestry hint sweep, part 3 (Shelley, Warlow, Davenport, Yates, Thompson)
+All accepts are record hints judged clearly the same person. Existing names, places and dates were kept. No deletions or merges, and no potential parents accepted.
+- **Joseph Shelley:** the Eccleshall 11 May 1820 marriage to Hannah Lowe was attached (source only).
+- **Hannah Lowe:** 1861 and 1871 census residences at Croxton (1871 gives her birthplace as Woodwall Green). DOCUMENTED as index and census entries.
+- **Joseph Warlow (b. 1844):** 1891 census residence at Oxton, head of a household of Warlow children.
+- **William R H Warlow:**
+  - Marriage to Mary Davenport, St Peter Liverpool, 31 Aug 1824 (source only).
+  - **Baptism, Lymington, Hampshire, 12 Jan 1802, born 6 Dec 1800, parents James and Frances Warlow.** PROBABLE: the three-part name is distinctive. The tree says 16 Dec, which is left unchanged.
+  - Death, Mar quarter 1862, West Derby (new Death fact).
+- **Mary Davenport:** baptism, Acton by Nantwich, Cheshire, 5 Apr 1801, parents George and Hannah, which match the tree. 1851 census residence at Toxteth Park, wife of William.
+- **Margaret J Warlow:** the 1921 census, born 1875 Rock Ferry, living at Meols, Hoylake cum West Kirby, attached as a source only.
+- **No usable record hints, only member trees:** Esther Shelley, Mary Ann Bowker, Dorothy E Thompson. Benjamin C Yates's hints (a 1921 electoral register with no place, a vague 1936 phone book) were left.
+- **New CONFLICT:** Ancestry's DNA-based 'potential mother' for William R H Warlow is *Frances Batt*, while the Lymington baptism says only "Frances". This is POSSIBLE (Batt could be her maiden name), and the parents were not added.
+- **Pallot's Marriage Index:** *Chas Thompson × Sarah Bateman, 1831, St Marylebone* (no day or month). With the Shoreditch birth of their son Charles in 1843, this points to a **London** couple. It weakens the tree's link from Sarah Bateman to the Halifax Bateman/Benn family, which is now graded **POSSIBLE at best**, and it makes the tree's c.1819 birth for Sarah doubtful. Next step: the St Marylebone register image, and Sarah's age and birthplace in the 1841 and 1851 censuses.
+- **Running totals:** 14 accepted, 2 ignored, 1 declined.
