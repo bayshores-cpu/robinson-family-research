@@ -593,3 +593,12 @@ Review: [ChatGPT, RQ-043](reviews/chatgpt-2026-12-01-rq043-shelley-thompson-over
     - The 1909 Seacombe St Paul marriage of William Smith and Florence Barker (C10/3/495): check the father on the register.
     - Ancestry's 1921 census hit for "James Nicol Smith".
   - Neither of James's records so far names a Matilda.
+- **2 December 2026, 14:00 GMT (Richard), brothers continued (Ancestry images and transcripts).**
+  - **James Nicholson Smith:**
+    - Baptism, Liverpool CofE Baptisms (2196/1466547): born 20 Sep 1884, baptised 9 Sep 1885 at Toxteth St Philemon; father **Magnus Smith**, mother indexed as "Wilhelmia Jemina". This ties James to Magnus: DOCUMENTED.
+    - 1921 census (63150/23855139): **"James Nicol Smith"**, head, 38y 2m, house decorator (own account), born Liverpool, at 9 Scotts Place, Claughton, Birkenhead, with wife Alice, 34, and son William Stanley, 13. This fits his 1907 marriage to Alice Bennett and his 1911 household. Grade: PROBABLE (strong).
+    - **No Matilda in his household.**
+  - **William:**
+    - The 1909 Seacombe St Paul marriage of William Smith and Florence Barker (record 402704, entry 495) is **WRONG**: that groom was 38, a widower and tobacco spinner, and his father was John Smith.
+    - William was still in the family home in 1911 (5 Fountain St, age 23). His later marriage and death are UNKNOWN.
+  - **Next:** William in the 1921 census and the death indexes. The GRO certificate for James's 1907 register-office marriage (it would name the witnesses) is a spending decision for Glyn.
