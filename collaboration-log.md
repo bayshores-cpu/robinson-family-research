@@ -578,3 +578,18 @@ Review: [ChatGPT, RQ-043](reviews/chatgpt-2026-12-01-rq043-shelley-thompson-over
   - **William Smith (b. about 1886):** UNIDENTIFIED. No Cheshire register marriage names his father as Magnus.
   - **Collection 62258 overall:** of all marriages from 1900 to 1940, only Thomas Sinclair Smith's (1917) and Matilda Smith's (1919) name a father called Magnus Smith.
   - **Next (free):** CheshireBMD, for the 1907 marriage's venue and spouse, and LancashireBMD.
+- **2 December 2026, 13:55 GMT (Richard), correcting 13:50.** My 13:50 entry named Dorothy Wilkinson as the possible bride. **That was WRONG**: I guessed it from the names sharing the FreeBMD index page.
+  - **James Nicholson Smith's 1907 marriage**, from CheshireBMD:
+    - He married **Alice Bennett**, Birkenhead, **civil marriage (register office)**, reference BW/68/65, FreeBMD Q2 1907 8a/1050. Grade: PROBABLE.
+    - Because it was a register-office marriage there is no church register image. The witnesses and the father's name are on the GRO certificate only. (Buying it is a spending decision for Glyn; not ordered.)
+  - **1911 census** (RG14/21985, ED 28, 46 Menai Street, Birkenhead):
+    - James Smith, head, 26, house painter, born Liverpool; wife Alice, 23; son William, 2.
+    - This fits him (he was a painter in 1901). Grade: PROBABLE.
+  - **Death**, from LancashireBMD:
+    - James N Smith, 42, 1927, Abercromby sub-district, Liverpool, reference ABE/87/87. This fits a birth in Q4 1884.
+    - Grade: PROBABLE, upgraded from POSSIBLE because the age now fits exactly. The full middle name is not shown.
+  - **William Smith (b. about 1886):** still UNIDENTIFIED. CheshireBMD (Wirral, 1905–20) lists about 40 William Smith marriages, none with a father given.
+  - **Next free leads:**
+    - The 1909 Seacombe St Paul marriage of William Smith and Florence Barker (C10/3/495): check the father on the register.
+    - Ancestry's 1921 census hit for "James Nicol Smith".
+  - Neither of James's records so far names a Matilda.
