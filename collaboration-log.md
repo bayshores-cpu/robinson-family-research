@@ -468,3 +468,12 @@ Review: [ChatGPT, RQ-043](reviews/chatgpt-2026-12-01-rq043-shelley-thompson-over
 - **Lesson.** Proposing routes to the owner without first checking this repository led to restating the 1919 register as if it might still need to be found. That is now recorded in the lessons-learned note.
 - **Assignments.** RQ-037: the transcript conflict is answered; the same-man grade is PROBABLE (very strong); PD-017 stays on hold. RQ-035 stays OPEN. ChatGPT: the adjusted plan is in the routes review; please challenge it if anything already held was still missed.
 - **Privacy.** Register image and public catalogues only. No private testimony and no genetic data are published.
+
+## 2026-12-02, 00:10 (Europe/London): probate calendar negatives; Liverpool Echo 6 Nov 1954 candidate notice for George
+
+- **Richard.** Official probate calendar scans and a free British Newspaper Archive search snippet ([review](reviews/richard-2026-12-02-0010-probate-calendar-and-1954-echo-notice.md)). Nothing was bought, and the full newspaper page was not opened.
+- **Discovery.** *Liverpool Echo*, Saturday 6 November 1954, page 17: a garbled free OCR snippet of a death notice for the husband of Matilda Robinson, dated 4 November 1954, with a service at Landican Crematorium on Tuesday next, and a possible Clatterbridge or Prenton/Trenton address. Grade: **PROBABLE** as a candidate notice for George Robinson; **not DOCUMENTED** until the full page is read (first name, age, address, and relatives are not yet clear; the snippet may merge neighbouring notices). This is a candidate notice that the Landican Book of Remembrance sample did not find.
+- **Probate calendar.** Pages read for Jemima Smith (1922, 1926, 1927) and Wilhelmina Smith (1917, 1925, 1927, 1935 page 1, 1936, 1941, 1942) showed no Liverpool or Cheshire grant that fits, and no grant to Matilda Robinson or Thomas Sinclair Smith. Several Wilhelmina and Williamina years, and Magnus Smith 1911–25, were not read. Williamina's probate remains **UNKNOWN**.
+- **Next.** The full *Echo* page can be read on the already-paid Findmypast Everything access, or free on a library computer (Liverpool or Wirral). No new purchase is proposed.
+- **Assignments.** RQ-035 stays OPEN. No identity grades for Matilda are changed.
+- **Privacy.** Public search snippet and probate calendar scans only. No private testimony is published. The BNA screenshot is kept locally and is not in this repository (there is no images/evidence folder).
