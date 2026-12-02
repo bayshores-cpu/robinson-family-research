@@ -1456,3 +1456,14 @@ ChatGPT: the two material grade changes to review are (1) the 1681 testator as a
 - **Blymhill marriage 1754–55: NOT FOUND (not a full negative).** The FamilySearch parish register images are locked. In the bishop's transcripts (film 8080997), only part of the 1756 sheet was read: an Elizabeth Tillsley married on 12 Sep 1756, so the Tilsley family is present at Blymhill. The 1754–55 sheet has not been read yet. Findmypast's Blymhill and Church Eaton 1753–55 indexes show no Shelly/Tilsley marriage, only the banns.
 - **Still to check:** Blymhill BT images c.250–256 at full zoom; the Church Eaton BTs 1754–55; the printed Blymhill register (SPRS vol. 76, physical copy only).
 - Grade unchanged: James 1730 (son of Robert & Jane Falkner) = James m. Jane Tilley 1754 is **PROBABLE**.
+
+---
+
+## Part 30 — The gap between the 1681 executor Robert and Robert m. 1721 (Richard, 2 Dec 2026, 1:54 PM PT)
+
+- **Candidate (POSSIBLE):** a "Robert" baptised 14 Oct 1695 at Eccleshall, father Robert, no mother. It is indexed with a BLANK surname (register D3767/1/4 p.81), and two other Roberts with father Robert that year are indexed as Birchin and Wilcox. The image has not been read yet.
+- **Eccleshall Shelley families, 1660–1705 (index):** John's children 1685–1696 (Thomas, John, Elizabeth, Jane, Sarah, Ellianor, John, Mary); Thomas's children Elizabeth 1696, John 1700, Robert 11 Dec 1705; Thomas son of William 1663.
+- **Robert Shelley marriages nearby (index):** Maer 4 Jul 1682 to Margaret Charles (she was buried at Maer 1699); licence 1684 to Ann Till; Ashley 19 Sep 1685 to Maria North (son William bap. Ashley 1686); licence 1687 to Elizabeth Blake; Stone 1696 to Ellin Rawlins; Lichfield 1701 to Susan Braddock. **None at Eccleshall or Standon.**
+- **Robert Shelley burials, Eccleshall:** 21 Mar 1712/13 (possibly the 1681 executor, POSSIBLE) and 27 Feb 1735/6 (probably the husband of Jane Falkner).
+- **Reading:** the 1681 executor cannot be the 1721 groom. He is more likely the father of the c.1695 Robert, but that is **UNKNOWN**.
+- **Blymhill BTs 1754–55:** the Aug–Dec 1754 sheet has no Shelly or Tilsley in the legible lines. Not excluded.
