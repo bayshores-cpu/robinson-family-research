@@ -827,3 +827,43 @@ All accepts are record hints judged clearly the same person. Existing names, pla
   - His 1827 Eccleshall marriage to Myrah Glover was left, because it would add a new person.
 - **Next on the list:** Elizabeth Shelley (b. 1755, Blymhill; m. Thomas Bayley 1780; bur. Eccleshall 24 Jan 1834), then the other Shelley siblings and cousins.
 - **Running totals:** 33 accepted, 2 ignored, 1 declined.
+
+## 2026-12-02 — Richard: Ancestry hint sweep, part 10 (Shelley lines; close collateral relatives)
+
+Grading: DOCUMENTED / PROBABLE / POSSIBLE / WRONG. Only individual record hints were accepted, with existing facts kept and no new persons, merges or deletions. Living or possibly-living people are withheld.
+
+**Accepted, remaining part-9 page items**
+- Elizabeth Shelley: baptism, Blymhill, 2 Mar 1755 (DOCUMENTED).
+- James Shelley (b. 1785): baptism Eccleshall 6 Feb 1785; 1841 census Fenton Vivian; 1851 census Stoke (DOCUMENTED).
+- Mary Shelley: baptism Eccleshall, 2 Aug 1722 (DOCUMENTED).
+
+**Ignored**
+- Hannah Shelley: 1736 burial (it predates her baptism).
+- John Shelley (1663–1671): hints dated 1868 and 1834.
+- John Shelley: 1750 Stone burial.
+
+**CONFLICT**
+- James Shelley: two marriages, to Mary Pool (1809) and Betsy Tatler (1821). Is this one man, or two James Shelleys? Unresolved.
+- Robert Shelley (b. 1826): his census ages and birthplaces are inconsistent.
+
+**Close collateral relatives: children of Charles Thompson (1843–1903) and Esther Shelley, all Birkenhead**
+- Frances Claretta: GRO birth index Q3 1869 and death index Q1 1874 (DOCUMENTED). Burial index 22 Jun 1876 ignored, since it is after her death.
+- Frederick Charles: GRO birth index Q2 1879; death index Jun 1884, age 5; burial Birkenhead St Mary, 29 May 1884 (DOCUMENTED). St James Cemetery 1883 "Charles Thompson" left (name and birth differ).
+- Lizzie (Lily) Mary (1872–1961): Find a Grave names parents Charles and Esther (burial accepted). Probate, Ipswich, 1961, "Lily Thompson", d. 15 Aug 1961 (PROBABLE, as it matches the Find a Grave month). Oklahoma 1896 census ignored.
+- Annie Maria (1874–1965): marriage Oct 1897 to Robert Nicol; 1921 census; 1939 Register; 1965 probate; Find a Grave; GRO birth and death index (DOCUMENTED).
+- Joseph Bateman (1875–1943): GRO birth and death index; 1917 marriage, Aston, to Annie Barratt; 1921 census; 1939 Register; 1944 probate (DOCUMENTED). 1899 Liverpool crew list left for review. His death index gives birth c.1877 against 1875 in the tree (CONFLICT, minor).
+- Esther "Ethie" (1877–1916): GRO birth and death index; 1916 probate; Find a Grave (DOCUMENTED). Staffordshire 1916 death left as a different person.
+- Hugh Owen (1883–1953): GRO birth and death index; 1920 marriage; 1921 census; 1939 Register (own entry only); 1953 probate; Find a Grave (DOCUMENTED).
+
+**Grandchildren of Charles and Esther**
+- Charles Albert J Shelley-Thompson (b. 14 Feb 1896): 1921 census, Southend, "nephew" of the head; RAF officer record 1918–19, born Park Way, Meols, Hoylake, mother "M. J. Thompson" (DOCUMENTED).
+- Irene Bateman Shelley-Thompson (1902–1970): Find a Grave names father Albert James Shelley Thompson; death 1 May 1970, Birkenhead; GRO death index Q2 1970, age 67; probate, Liverpool, 18 Sep 1970 (DOCUMENTED).
+
+**Yates line**
+- Benjamin Donald Bates Cargill Yates (1924–79): 1939 Register, Holywell; 1951 marriage, St Asaph; 1979 probate (DOCUMENTED). Find a Grave gives birth 1926 against 1924 in the tree (CONFLICT; birth not changed).
+
+**Robinson line**
+- Norman Robinson (1900–01): 1930 marriage and 1939 Register hints ignored, since both are after his death.
+- Member-tree hints for Thomas W, Arkless and Norman Robinson name the mother as "Mary Jane Thurlaway", where our tree has Mary Carr. These are member trees only, so they were skipped as evidence. Flagged as an open question for ChatGPT: can a GRO birth index with mother's maiden name settle it?
+
+Running totals for this sweep: about 72 accepted, 12 ignored, 1 declined.
