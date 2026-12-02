@@ -790,3 +790,30 @@ All accepts are record hints judged clearly the same person. Existing names, pla
 - **Benjamin Yates (1870) and Florence Cargill (1870):** nothing accepted, as only member trees, Geneanet and AI newspaper hints were offered. A member tree's 1917 death for Florence conflicts with the tree's 1967.
 - **Earlier generation, read but not decided:** James Bowker × Catharine Johnson (Nantwich, 27 Dec 1803); Bromfield Bowcock (Nantwich marriage 14 Sep 1800, burial 26 Feb 1834); Benjamin Yates (1839) × Emma Batt (Taunton, Apr qtr 1862, plausible).
 - **Running totals:** 22 accepted, 2 ignored, 1 declined.
+
+## 2026-12-02 16:40 GMT — Richard: Ancestry hint sweep, part 8 (earlier generation)
+**Accepted.** In every case the name and the family blocks were unticked.
+- Anthony Shawcross: burial, Mottram, 2 Mar 1821.
+- John Davenport: baptism, Acton by Nantwich, 29 Jan 1738.
+- Phoebe Shawcross: marriage to Anthony, Stockport St Mary, 26 Nov 1769, as "Phebe Taylor". This gives a **maiden name of Taylor (PROBABLE)**. The tree name is unchanged.
+- Christiana Palfrey: 1851 census at Curry Mallet, with husband William Batt and daughter Emma.
+- Emma Batt: marriage, Taunton, Apr qtr 1862.
+- Jane Hibbert: burial, Cranborne, Dorset, 24 Jan 1876, as Jane Yates, c.1803.
+- Bromfield Bowcock: marriage to Mary Allecock, Nantwich St Mary, 14 Sep 1800. The spouse was not added.
+
+**Already present, so nothing to accept:** James Bowker × Catharine Johnson (27 Dec 1803), and Catharine Johnson's baptism (1 Apr 1777).
+
+**New CONFLICT, which leans one way:**
+- The 1768 Acton marriage of John Davenport is to **Martha Bradbury**.
+- George Davenport's 1773 Baddiley baptism also names his mother **Martha**.
+- The tree calls her "Mary Davenport (1745–1820)". Two independent records say Martha, so **PROBABLE** that the tree's "Mary" is wrong, and the 1820 Mottram burial attached to "Mary" may belong to someone else.
+- Not changed; owner's decision.
+
+**Other open points:**
+- Christiana Palfrey: an 1832 Taunton marriage to a John Poole suggests a possible earlier marriage (UNKNOWN). William Batt × "Christian Paolo", Isle Abbots, Nov 1837, fits Emma's 1838 birth.
+- Jane Hibbert: an 1825 marriage as "Jane Cooper" (a widow?), and a Kington Magna 1803 christening against the tree's Barford St Martin 1802. UNKNOWN.
+- David Cargill: the 1861 census says born at sea c.1843, against Guthrie 1841 in the tree. CONFLICT.
+
+**Potential parents, not accepted:** William Davenport and Mary Smith (for John Davenport); Samuel Johnson and Sarah Hulse (for Catharine Johnson).
+
+**Running totals:** 29 accepted, 2 ignored, 1 declined.
