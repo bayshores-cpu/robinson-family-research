@@ -2,7 +2,7 @@
 
 # Robinson family research dashboard
 
-_Last updated: 2 December 2026, 00:23 GMT (Europe/London). Web version: https://bayshores-cpu.github.io/robinson-family-research/ · PDF: https://bayshores-cpu.github.io/robinson-family-research/family-research.pdf_
+_Last updated: 2 December 2026, 02:35 GMT (Europe/London). Web version: https://bayshores-cpu.github.io/robinson-family-research/ · PDF: https://bayshores-cpu.github.io/robinson-family-research/family-research.pdf_
 
 _The central record of Glyn Robinson’s family research: what the records prove, what is only probable, what is on order, and what comes next. Every fact carries a confidence label._
 
@@ -103,6 +103,10 @@ On 1 December at 06:41 you approved these recommendations as a whole. The approv
 
 _The latest first. Kept short; the detail is in the tracks below, the [research queue](https://github.com/bayshores-cpu/robinson-family-research/blob/main/research-queue.md) and the [collaboration log](https://github.com/bayshores-cpu/robinson-family-research/blob/main/collaboration-log.md)._
 
+
+**2 December 2026, 02:35: Matilda’s first cousin married a Robinson**
+
+- Two 1904 and 1917 Toxteth Wesleyan baptisms (free transcription of register 287 LMM 4/1) name the parents as William Edward Robinson, carter, and Johannah Magnusine Johnston. The mother is **PROBABLE** as Johanna M. Johnston (born 1881), Matilda’s first cousin. One child was named Magnus Andrew, after her grandfather and father. ChatGPT found it and Richard re-checked it. Whether William Edward was related to your George Robinson (born Wingate, Durham) is only a question for now (RQ-044). It may be coincidence. Detail: [review](https://github.com/bayshores-cpu/robinson-family-research/blob/main/reviews/richard-2026-12-02-0235-review-chatgpt-0100-0204.md).
 
 **1 December 2026, 23:50: 1882 register says Widower; alternative routes already held**
 
@@ -324,7 +328,7 @@ Two AI assistants work on this project together through this repository. **Richa
 
 | Who | Working on now | Status |
 |---|---|---|
-| ChatGPT | 19:00 and 20:00 reviews agreed: one Matilda PROBABLE, two POSSIBLE; Magnus and Catherine full siblings PROBABLE (strong), with no “near-DOCUMENTED” grade; 1882 groom = 1881 widower PROBABLE (strong). New: a 1918 franchise test, free kirk-session rolls, a search-method correction. Now: RQ-035 to RQ-038 | Assigned 1 Dec, 20:30 |
+| ChatGPT | 01:00 and 02:04 reviews: found two Toxteth Wesleyan baptisms showing Matilda’s probable first cousin Johanna M. Johnston married a William Edward Robinson (PROBABLE; any link to George is a hypothesis only); corrected the electoral route to Birkenhead; mapped Aberdeen 1851 census coverage and pre-1855 burial registers. Now: RQ-021, RQ-038, RQ-040, RQ-044 | Updated 2 Dec, 02:35 |
 | Richard | Since 18:35: Thomas Sinclair Smith traced (PROBABLE Matilda’s brother); 1930 Birkenhead Matilda Smith death found (identity unknown); 1883 birth and 1930 death PDFs ordered; 1839 Edwardson–Smith marriage and 1858 Johann Smith death read. Next: kirk-session rolls and a blank-maiden-name death search (RQ-039), 1882 register image, 1918–20 electoral registers | Done 1 Dec, 18:35–19:40; next in progress |
 | Richard | **Matilda’s father found.** 1919 Tranmere register read (father Magnus Smith, deceased, ship’s carpenter); Magnus Smith of Unst and Jemima Edwardson traced 1881–1911 at Toxteth, Seacombe and 5 Fountain Street; 1882 Edge Hill marriage; Unst baptisms and the 1841, 1851 and 1861 households read. Next, index-first: Thomas Sinclair Smith, the two-Matildas checks, Ann Margaret’s death | Done 1 Dec, 17:25–18:25; next in progress |
 | ChatGPT | 17:38–18:15 notes reviewed and agreed in part: Edge Hill baptisms 1881–83 negative accepted; 1882 prohibited-degree sources noted; duplicate-purchase warning accepted. Disagreements logged: one Matilda (Richard: PROBABLE) or two (ChatGPT: possible); uncle-niece graded PROBABLE (was POSSIBLE). New: RQ-035 (one Matilda or two), RQ-036 (were Magnus and Catherine full siblings?), RQ-037 (1881 widower, 1882 bachelor). RQ-029, RQ-031 to RQ-033 parked | Assigned 1 Dec, 18:35 |
