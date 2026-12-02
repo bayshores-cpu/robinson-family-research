@@ -899,3 +899,27 @@ Same rules as part 10.
 - Request for ChatGPT: does the post-1911 GRO index, or any 1886–1900 Durham birth, give the mother's maiden name?
 
 Running totals: about 150 accepted, 14 ignored, 1 declined.
+
+## 2026-12-02 — Richard: Ancestry hint sweep, part 12 (tree-wide list, Shelley ancestors, Staffordshire)
+
+**Accepted**
+- James Shelley (1760–1838): baptism, Blymhill, 4 May 1760, parents James and Jane (DOCUMENTED, fits the tree's James Shelley and Jane Tyldesley); probate, Lichfield, 1838; death index 1838 and Find a Grave (sources only). The 1780 Eccleshall marriage to Mary Furber was already in the tree and is now sourced.
+- James Shelley (b. 1785): burial, Stoke, 27 Jan 1855 (DOCUMENTED).
+- Joseph Shelley (1793–1854): banns, 23 Apr 1820, with Hannah Lowe (source; this confirms the part 2 Lowe × Shelley marriage); 1839 Croxton tithe map residence; burial 8 Nov 1854 (DOCUMENTED).
+- Robert Shelley (b. 1799): baptism, 25 Aug 1799 (second source); marriage, Eccleshall, 27 Dec 1827, to Myrah/Mira Glover (three sources; spouse not added as a person); 1837 Eccleshall poll book; 1839 Eccleshall/Croxton tithe map; burial 29 Mar 1881; GRO death index Q1 1881 Stone (DOCUMENTED).
+- Elizabeth Shelley (b. 1755): second source for the Blymhill baptism, 2 Mar 1755, parents James and Jane.
+- Eleanor Shelley (b. 1771): Eccleshall baptism, parents James and Jane (second source); marriage, Colwich, 1788, to William Bentley (two sources; spouse not added); probate as Ellen Bentley, Stafford, 5 Feb 1851, with death accepted (PROBABLE, since it is linked through the Bentley marriage).
+- John Shelley (b. 1732): baptism, Stone, 10 May 1732, parents George and Anna (DOCUMENTED, two sources).
+- Robert Shelley (b. 1733): baptism, Eccleshall, 13 Jul 1733, father Robert (source).
+
+**Ignored**
+- Robert Shelley (1733): 1849 Stone marriage and 1841 poll book (he would have been 116 and 108).
+
+**Left, CONFLICT or UNKNOWN**
+- Joseph Shelley (1793): the Staffordshire BMD index gives death 19 Feb 1852, against Oct 1854 in the tree and a burial on 8 Nov 1854. The burial was accepted; the index was not.
+- Robert Shelley (1799): death Jan 1881 in the tree against Q1/Mar 1881 on the index. These are consistent; the exact day is UNKNOWN.
+- John Shelley (1732): the tree has death 1805 against a 1762 probate hint. Two possible marriages (Wrockwardine 1761, Meriden 1771) are unresolved; the tree's spouse is Frances Saber.
+- Eleanor (Bentley): her 1841 Stafford census age gives born c.1766, against 1771 (the 1841 census rounded adult ages down, so it is POSSIBLE).
+- Elizabeth Shelley (1755): a 1780 marriage to Thomas Bayley and a 1834 Elizabeth Bailey burial are left unlinked (POSSIBLE).
+- Jane Hibbert (b. 1802): baptism hints give conflicting parents (Stephen and Mary at Kington Magna, 1803, against John and Jane at Wylye, 1806). Neither was accepted.
+- John Davenport (b. 1738): conflicting mothers (Martha at Pott Shrigley, Mary at Acton). This matches the part 8 Martha Bradbury question.
