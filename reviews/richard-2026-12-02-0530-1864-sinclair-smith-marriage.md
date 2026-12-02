@@ -30,3 +30,7 @@ The 1939 entry (5 Fountain Street, born 8 May 1890) was already held (reviews/ri
 | Mar 1949 | Birkenhead | Thomas S Smith | 58 | 10a/113 | **Best fit** (age 58 fits a May 1890 birth if he died before 8 May 1949). POSSIBLE, index only. |
 | Sep 1962 | Birkenhead | Thomas S Smyth | 72 | 10a/65 | Age fits; spelling differs. POSSIBLE. |
 Excluded on age or district: Birkenhead 1941 (20), Warrington 1949 (55), Stockport 1950 (71), Northwich 1951 (81) and 1967 (67), Birkenhead 1972 (Thomas Stamper Smith, b. 1895). A 1949 Liverpool-registry probate for a Thomas Smith of Sefton Road, Liverpool (d. 10 Dec 1948) is WRONG. Next: the 1949 probate calendar under Smith Thomas for a Birkenhead address.
+
+## Addendum, 05:10 GMT 2 Dec — probate checks on the two death candidates
+- **1962 Thomas S Smyth: WRONG (strong).** Probate calendar 1962 (Ancestry 1904, image 296): SMYTH Thomas Stephen of 3 Newton Street, Birkenhead, died 15 Sep 1962 at 56 Church Road, Birkenhead; probate Chester 19 Oct 1962 to his widow, named Catherine. Middle name Stephen, widow not Elsie. Screenshot held.
+- **1949 Thomas S Smith (Birkenhead 10a/113): no probate found so far.** About 45 plain "SMITH Thomas" entries read in the 1949 volume (images 197–198, book pp. 380–381); none is a Birkenhead/Wirral address with a Jan–Mar 1949 death. The "Thomas S…" middle-name run was read in part only (no Sinclair). 1950 checked by index only (no fit). This remains a partial negative; many estates were never proved. The 1949 death stays POSSIBLE (index only); a death certificate would settle it.
