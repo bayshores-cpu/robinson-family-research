@@ -555,3 +555,4 @@ Review: [ChatGPT, RQ-043](reviews/chatgpt-2026-12-01-rq043-shelley-thompson-over
 - 2026-12-02 05:10 GMT — Richard: 1962 Thomas S Smyth probate = Thomas Stephen Smyth, widow Catherine: WRONG. 1949 probate calendar partial read: no Birkenhead Thomas Smith; 1949 death stays POSSIBLE.
 - 2026-12-02 05:15 GMT — Richard: William Smith (1886) baptism: St Philemon negative Dec 1886–Feb 1889; St James JAM/2/5 negative Sep 1886–Mar 1887; continuing JAM/2/5 from Mar 1887.
 - 2026-12-02 05:20 GMT — Richard: William Smith (1886): St James Toxteth negative Sep 1886–Dec 1888; both sibling churches now negative through 1888. Next: nonconformist/Presbyterian routes.
+- 2026-12-02 05:25 GMT — Richard: William Smith (1886) baptism not found in any indexed Liverpool source (FMP Lancashire Baptisms parent fields; Ancestry 62471 exact). New: Andrew Smith b.1878, father Magnus, mother Margaret, St Peter (POSSIBLE sibling of Annie Maria; identity of that Magnus UNKNOWN).
