@@ -767,3 +767,12 @@ All accepts are record hints judged clearly the same person. Existing names, pla
 - **Parents read, not yet decided:** James Shelley and Mary Furber; George Bowker and Margaret Bowcock; Benjamin Yates and Florence Cargill; George Davenport and Hannah Shawcross.
 - **New CONFLICT:** George Davenport has marriage hints to both *Hannah Bate*, Marbury 1794, and *Hannah Shawcross*, Mottram 1790. Either there are two men, or one link is wrong. Unchanged.
 - **Potential parent not accepted:** Catherine Johnson (DNA-based) for George Bowker.
+
+## 2026-12-02 16:26 GMT — Richard: Ancestry hint sweep, part 6 (Shelley/Furber)
+- **Mary Furber:**
+  - Marriage to James Shelley, Eccleshall, 22 Jun 1780 (Staffordshire C of E Marriages). Attached; the existing text was kept.
+  - Baptism, Adbaston, 23 Jan 1760, parents John and Elizabeth Furber, which match the tree. Added as a Baptism fact.
+  - **Left:** a second index gives 28 Jan 1760. It may be a duplicate index entry or a transcription difference. UNKNOWN.
+- **James Shelley:** burial at Standon All Saints, 19 Sep 1838, aged 78. Added as a Burial fact. It is consistent with c.1760.
+- **Not yet done:** Bowker/Bowcock, Yates/Cargill, Davenport/Shawcross.
+- **Running totals:** 18 accepted, 2 ignored, 1 declined. No deletions, merges, edits to existing facts, or potential parents accepted.
