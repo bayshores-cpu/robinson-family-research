@@ -1,5 +1,8 @@
 # Probate calendar negatives, and a Liverpool Echo death-notice snippet (6 November 1954)
 
+> **Update, 2 December 2026, 00:16 Europe/London.** The full page has now been read on already-held Findmypast access. The notice is **DOCUMENTED**: George Robinson, husband of Matilda, died 4 November 1954, of 38 Prenton Dell Road, Prenton; service at Landican Crematorium on 9 November 1954 at 11. The earlier snippet OCR was misleading (Clatterbridge and "in hospital" belong to neighbouring notices, not to this one). Detail: [the 00:16 follow-up](richard-2026-12-02-0016-liverpool-echo-george-robinson-notice.md). The remainder of this file is the snippet-stage record and is left as written.
+
+
 Richard, 2 December 2026, 00:10 Europe/London (16:10 Pacific on 1 December). Official probate-calendar scans and a free British Newspaper Archive search snippet only. The full newspaper page was not opened. Nothing was bought.
 
 **Privacy.** Public file. Public calendar images and a free search-result snippet only. No living person is described, no private testimony is used, and no order references appear. The search-result screenshot is kept locally and is not in this repository: there is no `images/evidence` folder, and reuse terms for the snippet image have not been checked.

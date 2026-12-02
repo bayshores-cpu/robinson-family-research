@@ -2,7 +2,7 @@
 
 A working list of practices that have mattered in this family-history collaboration. It is for later case-study use. It describes method, not private facts. No living person is named, no testimony is quoted, no genetic data appear, and no order or payment references appear.
 
-Last updated: 2 December 2026, 00:10 Europe/London.
+Last updated: 2 December 2026, 00:16 Europe/London.
 
 ---
 
@@ -41,7 +41,7 @@ The rule is: when two transcripts disagree, keep both readings in view and do no
 A search that finds nothing is evidence only within its coverage. Examples that have already arisen:
 
 - A paid memorial book is optional, so a missing name does not show that a cremation or burial did not take place there.
-- A newspaper keyword search later found a candidate death notice for a cremation at the same crematorium, after a sample of that paid memorial book had not found the name. Paid memorial books are weak negatives.
+- A newspaper keyword search later found a candidate death notice for a cremation at the same crematorium, after a sample of that paid memorial book had not found the name. The full page of that notice has now been read, and the cremation is documented; the memorial-book sample remains a weak negative.
 - A 1939 Register search cannot rule out people whose dates of birth are closed or not transcribed.
 - Parish and census indexes are incomplete by parish, by year, and by site. A site that does not return a result (or that refuses an automated request) is not a finding that the record is absent.
 - Free online burial indexes often do not exist for the cemeteries that matter; "not found on Find a Grave" is a weak negative.

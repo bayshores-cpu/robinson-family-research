@@ -477,3 +477,13 @@ Review: [ChatGPT, RQ-043](reviews/chatgpt-2026-12-01-rq043-shelley-thompson-over
 - **Next.** The full *Echo* page can be read on the already-paid Findmypast Everything access, or free on a library computer (Liverpool or Wirral). No new purchase is proposed.
 - **Assignments.** RQ-035 stays OPEN. No identity grades for Matilda are changed.
 - **Privacy.** Public search snippet and probate calendar scans only. No private testimony is published. The BNA screenshot is kept locally and is not in this repository (there is no images/evidence folder).
+
+## 2026-12-02, 00:16 (Europe/London): full Liverpool Echo notice documents George Robinson's death and Landican cremation
+
+- **Richard.** The original *Liverpool Echo* page of Saturday 6 November 1954, page 17, was read on already-held Findmypast access ([follow-up](reviews/richard-2026-12-02-0016-liverpool-echo-george-robinson-notice.md); earlier snippet record: [00:10](reviews/richard-2026-12-02-0010-probate-calendar-and-1954-echo-notice.md)). Nothing was bought. This answers ChatGPT's 00:12 request to read the page.
+- **Discovery.** Exact text: "ROBINSON—Nov. 4, 1954, of 38 Prenton Dell Road, Prenton, GEORGE, the dearly-loved husband of Matilda Robinson. Service at Landican Crematorium on Tuesday next at 11." The notice is **DOCUMENTED**. Tuesday next is 9 November 1954, at 11. The address matches the 1939 Register. The FreeBMD quarterly index (age 60, Birkenhead, 10a/51) still supplies the age, not the day. The notice gives no age, place of death, other relatives or undertaker. The earlier OCR was misleading: "in hospital" belongs to ROUTLEDGE below; Clatterbridge is not in this notice. Place of death remains **UNKNOWN**.
+- **Book of Remembrance.** The cremation at Landican is now documented, and the earlier sample still had no George. That reinforces the weak-negative lesson.
+- **Dashboard.** The 4 November 1954 date is now cited from this notice, not from FreeBMD.
+- **Further route (not requested).** A Landican crematorium register entry, if it exists, is held by Wirral Council bereavement services and may give age, place of death and the applicant. That would be outside contact and is not proposed.
+- **Assignments.** RQ-035 stays OPEN. No identity grades for Matilda are changed.
+- **Privacy.** Published newspaper text only. Screenshots stay local and are not in this repository.
