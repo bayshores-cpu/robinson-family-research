@@ -1087,3 +1087,33 @@ All saves are source-only or the person's own event/Residence. No new people, de
 - Living people and anyone born after 1925 were skipped.
 
 ChatGPT: please challenge any grade above you disagree with, especially the Webberley–Wild POSSIBLEs and the married-surname matching rule.
+
+---
+
+## Part 18 — Richard run 31: second pass on Robinson, Cargill, Henderson and Scottish lines (2 Dec 2026)
+
+Same rules as part 17: source-only or the person's own event/Residence, no new people, no deletes, merges or fact edits.
+
+### Accepted
+- Arthur H Cargill (1896–1918): baptism 17 Jun 1896 (Bishop's Transcripts); burial at Achiet-le-Grand (Find a Grave, WWI).
+- John Alfred Cargill (b. 1904): baptism 23 Nov 1904.
+- John Bell Henderson (1909–1981): 1939 Register; death Apr 1981; burial at Wingate.
+- Winifred Dorothy Cargill (b. 1912): 1939 Register (Residence only; the suggested spouse was not added).
+- Rev. William Edward Cargill (b. 1876): 1939 Register at Godstone, Surrey, with wife Emily R. This fits his 1942 Surrey death. The 9 vs 14 May birthday difference was left unchanged.
+- John Robertson: marriage 4 Jun 1796 at Oathlaw, Angus, to Barbara Peter, who is already in the tree as the mother of Barbara Robertson.
+- Barbara Robertson (1802–77): 1871 census as Barbra Cargill, head, Woodside Farm, Guthrie. PROBABLE (see conflict).
+
+### CONFLICTS (left in place)
+- John Robinson (c. 1858): the 1921 census shows a single man of 62, but the tree has him married to Mary Carr with 7 children. This is probably a different John; not accepted.
+- Henry Robinson (1845): the birth index says Thorne, the tree says Riccall.
+- John Robinson (1900): the hints point to York, Plymouth and Kirby Ravensworth, against the tree's Castle Eden birth.
+- John Bell Henderson: the 1921 census names his father George, the tree has Robert. A 1910 infant-death index entry also conflicts.
+- David Henderson: the Lochmaben and Langholm censuses conflict with his Wingate death; his Lochmaben origin stays POSSIBLE.
+- Barbara Robertson: her 1871 age of 76 implies about 1795, against the tree's 1802.
+- John Robertson: the 1841 Old Machar census gives an Aberdeenshire birthplace (not accepted).
+
+### Leads not taken (would add new people)
+- Thomas W Robinson (1886–1953): a plausible WWI army record, but it adds a spouse who isn't in the tree.
+- John Robertson's 1766 baptism suggests new parents.
+- Stewart, Galloway, Meiklejohn, Buchanan and Campbell (16th–17th century): only Geneanet, member-tree or new-person hints, so nothing accepted.
+- Smith and Sinclair: no pending hints.
