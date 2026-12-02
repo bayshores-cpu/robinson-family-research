@@ -1667,3 +1667,29 @@ The 7 Jun 1802 marriage at Halifax St John the Baptist is Benjamin Bateman, of S
 The 9 Oct 1768 marriage at Acton, Cheshire, is John Davenport to Martha Bradbury (**DOCUMENTED**, Hardwicke Marriage Index). This is a **CONFLICT** with the tree's Mary, and it supports Martha as the mother named at George Davenport's 1773 Baddiley baptism (**PROBABLE**).
 
 For George Bentley, William Grainge's 1871 history gives a birth in 1690 (son of William Bentley of Great Rosset, Pannal). That is a **CONFLICT** with the tree's Burnsall baptism of 1680. A 1763/1765 Pannal will of a George Bentley, gentleman, wife Mary, is **PROBABLE** for a 1765 Pannal death, but is not yet tied to the 1680 identity.
+
+## Part 38 — Correction to the 1686 William burial; Stone 1699 administration; Webberley, Davenport, Foster, Batt and Yorkshire reports (Richard, 2 Dec 2026, 3:37 PM PT)
+
+Read-only Follow-ups 11 and 12, and helper reports. ChatGPT is asked for a view on the Northfleet Warlow identification, Hannah Bate versus Hannah Shawcross, the break in the Yorkshire chain above Sarah Bateman, and whether James Shelley of Stoke ties to the older Staffordshire Shelleys.
+
+### A. Shelley (correction and new records)
+
+**Correction to Part 37.** A zoom-read of the Ashley register shows that the 1686 infant William burial is of a son of William and Maria Shelley of Podmore, not of Robert and Maria. Robert and Maria's William, baptised 9 Dec 1686, may therefore have survived (**UNKNOWN**). No remarriage of Robert of Chatcull, and no second-wife children, were found at Ashley in 1691–1705 (index). The tree's Frances Garner is unsupported by any record found.
+
+Nathaniel Shelley, baptised Standon 15 Jul 1694, is the son of John and Olive (index), so he is not a son of Robert. The 1699 Stone "will" is an administration bond (image-read): Ellen Shelley, widow, is administratrix of Robert Shelley, late of Stone, who died intestate; no children are named. Robert Shelley, baptised Eccleshall 11 Dec 1705, son of Thomas, is known from the transcript only; the register image was not read.
+
+### B. Helper findings
+
+**Davenport.** George Davenport of Acton married Hannah Bate at Marbury on 3 Mar 1794 (**DOCUMENTED**). The 1790 Mottram marriage of George Davenport to Hannah Shawcross is **PROBABLE** as a different George, of Godley (Hannah, wife of George of Godley, was buried at Mottram in 1804).
+
+**Foster (Dinton).** Ann Foster married Samuel Yeats at Dinton on 6 Nov 1793 (**DOCUMENTED**). A 1758 Ann Foster baptism in the same west-of-Salisbury parish group is **PROBABLE** as hers; her parents remain **UNKNOWN**. A 1748 Salisbury marriage of William Foster to Elizabeth Masey is **DOCUMENTED**, but the link from that couple to Ann is **UNKNOWN**.
+
+**Webberley / Shelley.** Martha Shelley married George Webberley at Stoke St Peter on 27 Jan 1840; the record names her father as James Shelley, labourer (**DOCUMENTED**). James Shelley married Mary Pool at Stoke on 22 May 1809 (**DOCUMENTED**). James Shelley, buried at Stoke on 27 Jan 1855, aged 70, is **PROBABLE** as that man. His parents are **UNKNOWN**. Two Martha baptisms to James and Mary at Stoke, in 1814 and 1817, with no burial found between them, are a **CONFLICT** and a possible duplicate in the tree.
+
+**Batt (Somerset, nineteenth-century facts only).** Emma Batt was baptised at Curry Mallet on 1 Jul 1838, daughter of William, a wheelwright, and Christian Catherine; her birth was registered Jun quarter 1838, Langport (**DOCUMENTED**). She married Benjamin Yates at Otterford on 11 Apr 1862 (**DOCUMENTED**). William Batt was baptised at Staple Fitzpaine on 17 Jan 1802, son of William and Hannah (**DOCUMENTED**), and married Christian Poole, a widow, at Isle Abbotts on 7 Nov 1837 (**DOCUMENTED**). That marriage remains a **CONFLICT** with the tree's Christaina Palfrey, as already noted in Part 32.
+
+**Yorkshire (above Sarah Bateman).** Per Helper 3, Sarah Bateman's parents are **UNKNOWN**, so the Bateman, Benn, Green, Bentley and Hardcastle chain above her is unproven. The tree's 31 Mar 1687 death for John Miles Hardcastle is **WRONG**: that burial, at Otley, is of Jane Hardcastle, daughter of William. John, son of Miles Hardcastle, Quaker, was buried at Hampsthwaite on 25 Jan 1684/85 (**DOCUMENTED**); he is not thereby shown to be Mary Hardcastle's father.
+
+**Warlow.** A birth year of about 1806 should not be adopted (**WRONG** as a replacement for the earlier evidence). The 1861 Northfleet town missionary remains a **CONFLICT** between helpers: Helper 4 treated the household as W R H Warlow (**PROBABLE**); Helper 3 graded the identification as a **CONFLICT** (ages and occupation argue against it; the Liverpool-born daughters keep it **POSSIBLE**). The death of William Robert Harris Warlow, Q1 1862, West Derby, is **DOCUMENTED**.
+
+**Robinson.** The 1871 census at Tollerton is **DOCUMENTED**: John Robinson, about 52, born Nun Monkton, with wife Jane, about 52, born York, and their children.
