@@ -1195,3 +1195,31 @@ flowchart LR
 
 ### Decision for Glyn, not taken here
 The tree link of William b. 1576 to Henry and Barbara should be unlinked and kept as a note (no deletes without Glyn's say-so). Nothing was changed in the tree.
+
+## Part 21: William Shelley of Charnes, deep investigation (2 Dec 2026)
+
+**Context:** Glyn put the tree unlink on hold ("That line needs deeper investigation"). The tree was not touched. Full write-up with sources and a proven-versus-assumed diagram: `shared/richard/shelley-poet-link-research-2026-12-02.md`, section 10.
+
+**Verdict:** William Shelley of Podmore/Charnes has **UNKNOWN parents**. The Sussex parentage (Henry Shelley of Warminghurst and Barbara Cromer) is **WRONG**. No route to a gentry Shelley family was found.
+
+**Documented about William and his household**
+- Married Dorothy Bowers of Charnes, 14 Sep 1601, Eccleshall (register extract, DOCUMENTED). Son Edward buried 15 Mar 1606 (CONFLICT with the tree's Edward b. 1606). A child Ellena, 1613.
+- Hearth tax 1666: William Shelley at Podmore (1 hearth plus a converted barn) and another William Shelley at Charnes (1 hearth), beside Widow Yonge (8 hearths). So there are two Williams in 1666 and they should not be merged.
+- Name Index: administration of William Shelly of Podmore, 6 Apr 1666 (id 32394); will and inventory of William Shelley, husbandman, Podmore, 26 Jan 1683 (id 32579). The identity with the tree's William is PROBABLE, not proven.
+
+**Why the Sussex link is WRONG:** Henry married Fridswide (s.p.) in 1575 and Barbara in 1578, so there is no wife for a birth in 1576. Barbara's children are baptised at Warminghurst from c.1579. The only Sussex William was baptised 1 Jan 1585/86 and died young. The tree also has the marriage as 1579 in Kent, which conflicts with 1578.
+
+**Where he probably fits:** Staffordshire yeoman and husbandman Shelleys, in many separate clusters. The best documented is Stone, Aston, Walton, Oulton and Beryhill:
+- Plea rolls 36–37 Hen. VI (Thomas of Beryhulle, John of Walton).
+- Chancery 1553–55 (Humphrey, John and Robert, Aston by Stone).
+- Hugh Shelley, yeoman of Stone, PCC will 1605.
+- Star Chamber 1610 (Thomas, yeoman, Oulton).
+- Wills 1569–1699.
+- 1664: Thomas Shelley of Oulton disclaimed arms at the Visitation.
+A link from William to that family is only POSSIBLE; no document says so.
+
+**Gentry routes checked, none found:** the Skrymshire of Norbury entry (p. 268) says only "Margaret, da. of John Shelley" with no place or arms (John Shelley, yeoman of Norbury, will 1665, may be him, POSSIBLE). The Staunford entry names a Mapledurham Shelley daughter, so it is a marriage and not a Staffordshire Shelley. The Charnes estate was the Yonge family's. No lease naming a Shelley was found, so tenancy is POSSIBLE only.
+
+**Not read:** Eccleshall PR vol. I in full (only the sample is readable), FamilySearch (login-gated), and the wills themselves.
+
+**Cost of next steps (nothing spent):** copies of the 1683 will, the 1666 administration and the Norbury 1665 will are about £9.50 each at the county archive. Eccleshall PR vols. II–III are about £7 each. Y-DNA varies.
