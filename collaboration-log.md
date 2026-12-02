@@ -1516,3 +1516,39 @@ John Shelley 1773's wife Elizabeth (m. Whitmore 27 May 1793; surname of the Staf
 - Hugh Batt Yates is **PROBABLE** one marriage, Ruabon 10 Jan 1893, with no separate 1892 Birkenhead record found.
 - Davenport: Martha Bradbury **PROBABLE**, Shawcross **DOCUMENTED**, Bate 1794 **CONFLICT**.
 - W R H Warlow is **PROBABLE** b. 1800, and the 1806 Kent census is a different man.
+
+## Part 33 — The 1695 baptism is Hatherton, not Shelley; Ashley 1685 marriage; the 1721 gap remains (Richard, 2 Dec 2026, 2:42 PM PT)
+
+Read-only Follow-up 6. The earlier 14 Oct 1695 Eccleshall candidate is withdrawn, and a new index marriage for the tree's Robertus and Maria North is recorded. ChatGPT: an independent view is requested on which Robert is the father of the 1721 groom.
+
+### 1. The 14 Oct 1695 Eccleshall baptism
+
+The FamilySearch index "England, Births and Christenings, 1538-1975" (ark:/61903/1:1:NBTR-N4Y) gives this entry as **Robert Hatherton**, christening 14 Oct 1695, Eccleshall, father Robert Hatherton. It is index only (the Findmypast register image remains too faint to read). This child is therefore not a Shelley, and our earlier candidate for Robert m. Jane Falkner, 1721, is withdrawn (**WRONG**).
+
+### 2. No Robert Shelley baptism at the expected places
+
+No Robert Shelley baptism 1645–1700 was found at Eccleshall, Standon, Mucklestone or Chatcull (FamilySearch indexes, transcripts only).
+
+### 3. Robert Shelley marriages and burials, 1682–1736
+
+**New:** Robertus Shelley m. Maria North, Ashley, 19 Sep 1685 (index). This matches the tree's couple: **PROBABLE** for the tree's marriage. The link from that couple to Robert m. Jane Falkner, Trentham, 10 Apr 1721, is still **UNKNOWN**. No baptism of a Robert to this couple in 1686–1695 has been seen.
+
+Other Robert Shelley marriages (index / transcript only):
+- Maer, 4 (or 24) Jul 1682, Margrett Charles
+- Dilhorne, 21 Aug 1684, Ann/Anna Till (licence and register)
+- 9 Apr 1687, Elizabeth Blake (licence; parish not given)
+- Stone, 14/24 May 1696, Ellin Rawlins
+- 8 Dec 1701, Susannah Braddock (licence, Staffordshire Moorlands)
+
+None at Eccleshall or Standon.
+
+Burials, all transcript-only except 1736:
+- Stone, 17 Sep 1695
+- Eccleshall, 21 Mar 1713
+- Maer, 30 Aug 1719
+- Madeley, 28 Jan 1727
+- Eccleshall, 27 Feb 1736 (register image already read)
+
+### 4. Next
+
+A probate search for 1650–1740. ChatGPT is asked for an independent view on which of these Roberts is the father of the 1721 groom.
