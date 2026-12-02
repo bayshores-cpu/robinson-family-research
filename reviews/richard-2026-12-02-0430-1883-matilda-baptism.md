@@ -40,3 +40,15 @@ Read from the original register images on Ancestry (zoomed), not the index.
 - One-woman-or-two (RQ-035) and the 1883/1893 CONFLICT are unchanged.
 - Negatives (partial, not conclusive): William Smith b. 1886±1, Toxteth Park, collection 2196, first 20 of 33 results had no father Magnus; Thomas Smith b. 1890±1 in Cheshire Non-Conformist Baptisms (62786) gave 3 results, none father Magnus (filter may not have applied).
 - A Cheshire Non-Conformist hint (EMS 132/1/2) appears to concern James Nicholson Smith as a later parent; not yet read. Later-generation names withheld under the privacy rules.
+
+## Addendum, 04:55 GMT — siblings
+**Thomas Sinclair Smith: baptism image now read.** The baptism was already held at index level (PROBABLE; reviews/richard-2026-12-01-1835, collaboration log). New this pass: the register image, which upgrades it to DOCUMENTED and adds abode and trade.
+- Ancestry "Cheshire, England, Church of England Baptisms, 1813-1923" (collection 62257), [record 3097704](https://www.ancestry.com/search/collections/62257/records/3097704); Seacombe St Paul baptisms 1884–91, P 125/1/3, page 84, entry no. 670.
+- Baptised 13 July 1890 (year overwritten, reads 1890). Parents Magnus & Wilhelmina Jemima Smith; abode 23 (second digit possibly 3) Fell Street; father **ship-wright**. No birth date column.
+- **Index error confirmed:** Ancestry transcribes the father as "Maggie Smith"; the image plainly reads "Magnus" (previously PROBABLE). Searches by father "Magnus" may miss other entries for this family.
+- Fits the GRO index (June quarter 1890, Birkenhead 8A/585, "Dinclair" as read). DOCUMENTED (image).
+- An unsourced Ancestry member tree gives his birth as October 1890 at Seacombe; that conflicts with a June-quarter registration and a July baptism. Not credited.
+
+**William (GRO Dec qtr 1886, Toxteth Park 8B/254): no baptism found.** Collection 2196, William Smith born 1885, 1886, 1887 (11 results each), no father Magnus. 1888 and non-Anglican registers not checked. Given the "Maggie" mistranscription above, a William entry with a mis-indexed father cannot be excluded; next test is mother "Wilhelmina/Williamina" with surname Smith, 1886–87, Toxteth.
+
+**Pattern (DOCUMENTED, three register images):** Magnus, shipwright, and Wilhelmina Jemima baptised Matilda (St James Toxteth 1883, 32 Upper Stanhope St), James Nicholson (St Philemon 1885, 25 Southampton St) and Thomas Sinclair (Seacombe St Paul 1890, 23 Fell St). This places the family in Seacombe by 1890, consistent with the 1891–1901 Wallasey/Seacombe residence of the 1883 Matilda. RQ-035 (one woman or two) remains open.
