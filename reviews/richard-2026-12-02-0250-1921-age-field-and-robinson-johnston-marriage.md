@@ -48,3 +48,19 @@ No purchase was proposed. The children's names from the baptisms are not publish
 - **LAN-OPC:** searched county-wide around 1904 for William Edward Robinson, Johnston with Johanna, Joanna, Johannah or Magnusina, and Johnston with spouse Robinson. **No match.** The only William Edward Robinson was a different man, who married Catherine Gunning at St Mark, Worsley, on 22 Dec 1906 (his father Josiah, a labourer). It has not been checked whether Toxteth Park marriage registers are transcribed on LAN-OPC, so this is **not a negative**. The FreeBMD 1904 index match stands at PROBABLE (strong). Next route: the Liverpool Anglican marriage registers on Ancestry (access held), or a Nonconformist or register-office marriage.
 - **1921, Matilda Smith born 1882–84:** narrowed by Lancashire and Cheshire residence and by the keyword "Liverpool". The only Liverpool-born woman found is **Blanche Matilda Smith**, born 1882, 51 Shamrock Road, Birkenhead, wife of Cecil Herbert Smith (born Westmorland). Smith is her married name, so she is very unlikely to be the 1883 Toxteth daughter of Magnus and Jemima: **POSSIBLE (weak)**, recorded so it is not re-found. All the other Lancashire and Cheshire Matildas were born in Salford, Preston, Audlem or London. About 30 of the 52 national results are still unopened, so there is no negative yet.
 - **1921, Thomas Sinclair Smith:** Findmypast ignores the middle name, and the transcripts give only "Thomas S". Eight or more "Thomas S Smith" candidates were born outside Liverpool, and none is linked. Not resolved. A 1921 search is a poor tool for this man; the 1911 and 1939 records or a directory search are better.
+
+## Addendum, 03:20 Europe/London: Ancestry Liverpool Anglican marriages
+
+- **Source:** Ancestry collection 2197, "Liverpool, England, Church of England Marriages and Banns, 1754-1935".
+- **Searches:**
+  - William Edward Robinson with spouse Johnston, 1904 (the matching is loose, so 1903–1905 results came back too).
+  - Johnst* with spouse Robinson; all 32 results were read.
+  - Johanna and Joanna with spouse Robinson.
+  - Magnusina.
+- **No Robinson × Johnston entry.** The nearest results are other couples: William Edward Robinson × Margaret McDonald, St Silas, Toxteth, 12 Apr 1903; and Catherine Johnston × Walter George Robinson, St Peter, 16 Jan 1905. These are recorded so they are not mistaken for ours.
+- **Limits:** the place filter failed, so the searches covered the whole collection. Johnson and other misspellings were not tried.
+- **Reading:** the family baptised its children at a Toxteth Methodist chapel (02:35 review). A Nonconformist chapel or a register-office wedding would explain why the marriage is missing from the Anglican registers. This is a reasonable reading, not a finding.
+- **Grade:** the FreeBMD index match stays **PROBABLE (strong)**.
+- **Remaining routes:**
+  - A GRO marriage certificate (Toxteth Park 8b 400, Jun quarter 1904), which would give both fathers. It is paid (about £12.50 for paper; marriages are not sold as GRO PDFs), so it needs the owner's approval and is not ordered.
+  - Liverpool Methodist marriage registers at Liverpool Record Office, which would mean outside contact, so they are parked.
