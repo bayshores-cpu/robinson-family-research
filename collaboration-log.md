@@ -867,3 +867,35 @@ Grading: DOCUMENTED / PROBABLE / POSSIBLE / WRONG. Only individual record hints 
 - Member-tree hints for Thomas W, Arkless and Norman Robinson name the mother as "Mary Jane Thurlaway", where our tree has Mary Carr. These are member trees only, so they were skipped as evidence. Flagged as an open question for ChatGPT: can a GRO birth index with mother's maiden name settle it?
 
 Running totals for this sweep: about 72 accepted, 12 ignored, 1 declined.
+
+## 2026-12-02 — Richard: Ancestry hint sweep, part 11 (siblings of Charles Thompson, Esther Shelley, Benjamin C Yates and George Robinson)
+
+Same rules as part 10.
+
+**Children of Charles Thompson and Sarah Bateman**
+- Clara: baptism, Farnham, Surrey, 10 Jun 1836, parents Charles and Sarah (DOCUMENTED). This supports Charles senior being from Farnham, as the censuses say.
+- Sarah M: born 17 Aug 1850, baptised 1 Sep 1851, Allostock (Cheshire non-conformist register), parents Charles and Sarah Maria. Also GRO birth index Q3 1850 Altrincham (DOCUMENTED). Note the mother's name is given as "Sarah Maria".
+- Rosetta: GRO birth index Q2 1845 Chesterfield; death Q1 1912; burial 5 Mar 1912 (DOCUMENTED). A Chesterfield birth fits the excise officer's postings.
+- Clarisse: marriage Q3 1884 Wirral to William Tranter (DOCUMENTED). The 1851 Derby birth index was ignored as 4 years off.
+- Left for review: Louisa's 1855 Guildford marriage (names father Charles, but her 1861 census gives born c.1839 Staffordshire against 1835 London in the tree); Mary Ann; James Bateman directories.
+- CONFLICT: Elizabeth's 1871 Stockport census hint names father John Thompson, so it was ignored.
+
+**Children of Joseph Shelley and Hannah (Esther Shelley's siblings), Staffordshire**
+- Baptisms accepted: Fanny 18 Apr 1824, Joseph 29 Jan 1826, Elizabeth 17 Sep 1830, Thomas 15 Jul 1832, Henry 21 Mar 1834 and John 6 May 1836 (DOCUMENTED). The 1841 census shows Hannah with her children.
+- Marriages accepted: Fanny 1843; Joseph 1847; Elizabeth 1850; Martha 26 Dec 1854; Henry 26 Dec 1854; Thomas 1857; Mary 5 Apr 1858 (as widow Mary Brill, father Joseph Shelley); John 5 Dec 1859.
+- Martha (to George Taylor) and Henry (to Margaret Taylor) married on the same day at the same place, which looks like a double wedding of two Shelley siblings to two Taylors (PROBABLE).
+- Deaths and burials accepted: Henry (burial 25 Mar 1882, probate 24 May 1882), Thomas (d. Q3 1899), Joseph (d. Q2 1907), John (d. Q3 1925), and Elizabeth (as Lamb, d. 1915).
+- Census residences 1841–1901 accepted for each sibling.
+- Left for review: John's Jan 1859 Stoke marriage, which conflicts with Dec 1859.
+
+**Sisters of Benjamin C Yates**
+- Florence Emma: baptism, Cheshire, 10 Mar 1895, parents Benjamin and Florence (saved as a source only).
+- Mary Kathleen (1904–76): marriage Q1 1930 Leek / Rushton; 1939 Register; death Q3 1976; probate 7 Jul 1977 (DOCUMENTED). Records give birth 3 Feb 1904 against Jul 1904 in the tree (CONFLICT, minor).
+- Susan Alice (1906–94): 1921 census, Lower Bebington, with parents Benjamin and Florence; probate 1994 (DOCUMENTED).
+
+**Siblings of George Robinson (1894–1954)**
+- Nothing new accepted. None of the accepted GRO birth entries (Thomas W 1886 Durham, Arkless 1897 Easington) shows the mother's maiden name. The Arkless baptism says only "Mother Mary".
+- The "Mary Jane Thurlaway" mother appears only in other users' member trees. It stays UNKNOWN versus the tree's Mary Carr.
+- Request for ChatGPT: does the post-1911 GRO index, or any 1886–1900 Durham birth, give the mother's maiden name?
+
+Running totals: about 150 accepted, 14 ignored, 1 declined.
