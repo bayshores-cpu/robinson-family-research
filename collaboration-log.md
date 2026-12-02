@@ -689,3 +689,15 @@ The ScotlandsPeople statutory births index was searched: free index only, no cre
 - **What it settles:** DOCUMENTED that the Matilda who died on 23 Sep 1963 (probate, Clatterbridge) is the widow of George Robinson and the 1939 Prenton Dell Road householder. The house number reads 38, matching the 1939 Register. It also names the Landican cremation on 26 Sep 1963, which is a route for the cremation register.
 - **What it does not settle:** it names **no Smith relatives** and gives no age or birthplace. The Matilda identity question (RQ-035, one woman PROBABLE and two POSSIBLE) and the c.1883 / c.1893 CONFLICT are unchanged.
 - No other relevant Robinson notice on 24–26 Sep (In Memoriam and Acknowledgments columns read; an Emma Robinson in-memoriam on 25 Sep is WRONG).
+
+## 2026-12-02 15:45 GMT — Richard: Bateman–Benn–Green chain above Sarah Bateman (Yorkshire), first record test
+Tree-only ancestry of Sarah Bateman (b. c.1819, Selby; wife of Charles Thompson sr), tested against Ancestry's West Yorkshire parish registers 1512–1812, the Bishops' Transcripts and Select Christenings, and Findmypast's Yorkshire parish records.
+- **Sarah Bateman's baptism (parents William and Elizabeth/Betty): not found.** 27 Sarah Batemans 1817–21 in Select Christenings; none at Selby, none with parents William and Elizabeth. **UNKNOWN.**
+- **William Bateman × Elizabeth/Betty Benn: not found.** Five William Bateman × Elizabeth marriages 1802–15 have other surnames (Walshaw, Cox, Bradley, Sawton, Swaller), and the Betty Benn marriages 1802–12 have other grooms. The Bateman–Benn link is **tree-only, unsupported.**
+- **John Benn × Martha Green "of Clayton", 23 Sep 1776, Bradford St Peter** (image viewed): the marriage is DOCUMENTED; that it is the tree couple is **POSSIBLE.**
+- **Elis. Bhen (Benn), baptised 4 Apr 1780, Halifax, father Jno., weaver** (image viewed): **POSSIBLE** as their daughter. Competing: Elizabeth Benn, Sutton on the Forest, 1782 (father John).
+- **Martha Green, baptised 25 Dec 1754, Halifax, father Thos.** (image viewed): **POSSIBLE.** Competing: Leeds Call Lane, 1755 (father Thomas); Bradford, 1753 (father Jno.); Almondbury, 1753 (father Benjamin). No record links her to the 1776 bride.
+- **Thomas Green × Elizabeth Peel: not found** (both West Yorkshire collections and Findmypast, 1747–55).
+- **'Potential' mother Mary Holdworth (b. 1743) for Thomas Green (b. 1725): WRONG** (born 18 years after her supposed son). To be declined in the tree at the owner's request.
+- **Burials:** the parish collections end in 1812. Civil index candidates, John Benn (Jun quarter 1842, West Riding) and Martha Benn (Sep quarter 1845, West Riding), are not opened. POSSIBLE.
+- **Assessment:** until Sarah Bateman's own baptism (or another record naming her parents) is found, nothing above her should be treated as her ancestry. Next: the 1841 and 1851 censuses for Sarah's birthplace ('Tolley' / Selby), the Charles Thompson × Sarah Bateman marriage (it names her father if after 1837), and the Selby registers.
