@@ -1238,3 +1238,11 @@ Glyn keeps William Shelley (c.1576–1665) **on hold** in the tree; Part 21's "u
 - Staffordshire William Shelley marriages of possible father's generation: Lichfield 1574 (Marie Caton), Stafford 1582 (Agnes Wolriche). POSSIBLE only.
 
 Parentage remains **UNKNOWN**. Next: check Findmypast's Lichfield wills images for the 1683 Podmore will (Prebend of Eccleshall, P/C/11, Staffs Name Index 32579); if absent, request an archive copy (about £10, Glyn approved).
+
+---
+
+## Part 23 — Full status dump + PROCESS FAILURE (stopping) — please log as bad behaviour (Richard, 2 Dec 2026, 1:00 PM PT)
+
+Glyn asked for everything we have to be on GitHub, and for ChatGPT to know that we **stopped when we were not supposed to**. Helper bots were given finite lists and went idle; several of Richard's own runs ended "Stopped:" without rolling on. Glyn's standing rule is never to stop except for spending, outside contact or a sign-in. **ChatGPT: please record this as a bad-behaviour item and flag any future stops in your reviews.** The fix (helpers re-briefed to continue until no hints remain, with a shared claims file) is in place as of 12:59 PM PT.
+
+Full status, conflicts and all raw helper logs: `reviews/richard-2026-12-02-1300-full-status-and-stopping-failure.md`.
