@@ -18,3 +18,25 @@ Richard, 2 December 2026, 04:30 GMT. Read-only search of Ancestry "Liverpool, En
 ## Next (free)
 1. Open the register images for Matilda and James: birth date, abode, father's occupation, officiant.
 2. William: Toxteth Park 1886–88 baptisms without the Magnus keyword; Cheshire parish/non-conformist baptisms for Thomas (Wallasey/Seacombe, 1890).
+
+## Addendum, 04:40 GMT — register images read
+Read from the original register images on Ancestry (zoomed), not the index.
+
+| | Matilda | James Nicholson |
+|---|---|---|
+| Register | Liverpool Record Office 283 JAM/2/4 (Toxteth St James 1876–83), image 133 of 146 | 283 PHI/2/1 (Toxteth St Philemon 1873–86), image 89 of 102 |
+| Entry / page | No. 2041; page 262 or 263 (uncertain) | No. 1394; page 175 |
+| Baptism | 11 April 1883 | 9 September 1885 |
+| Birth | **Not written** (register has no birth column) | Margin: "Sep 20 1884" |
+| Parents | Magnus & Wilhelmina Jemima Smith | Magnus & Wilhelmina Jemima Smith |
+| Abode | 32 Upper Stanhope Street | 25 Southampton Street |
+| Father's trade | Shipwright | Shipwright |
+| Officiant | partly illegible ("R. H. Hammer…") | partly illegible ("J. H. Honeybun…") |
+
+- DOCUMENTED (image): the 1883 Matilda is the daughter of Magnus and Wilhelmina Jemima Smith, shipwright, of 32 Upper Stanhope St, Toxteth.
+- "Shipwright" matches Magnus Smith senior (Unst 1822; shipwright in 1871, 1881 and 1911), not the marine engineer Magnus Henderson Smith. This supports family-research.md's PROBABLE (strong) identification of Matilda's father as Magnus senior.
+- Annie Maria (1879, Magnus mariner and Margaret) is the lead already listed as POSSIBLE in family-research.md; not new.
+- The baptism register is silent on 26 January 1883. Birth date stays UNKNOWN until the ordered certificate is read.
+- One-woman-or-two (RQ-035) and the 1883/1893 CONFLICT are unchanged.
+- Negatives (partial, not conclusive): William Smith b. 1886±1, Toxteth Park, collection 2196, first 20 of 33 results had no father Magnus; Thomas Smith b. 1890±1 in Cheshire Non-Conformist Baptisms (62786) gave 3 results, none father Magnus (filter may not have applied).
+- A Cheshire Non-Conformist hint (EMS 132/1/2) appears to concern James Nicholson Smith as a later parent; not yet read. Later-generation names withheld under the privacy rules.
