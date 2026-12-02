@@ -776,3 +776,17 @@ All accepts are record hints judged clearly the same person. Existing names, pla
 - **James Shelley:** burial at Standon All Saints, 19 Sep 1838, aged 78. Added as a Burial fact. It is consistent with c.1760.
 - **Not yet done:** Bowker/Bowcock, Yates/Cargill, Davenport/Shawcross.
 - **Running totals:** 18 accepted, 2 ignored, 1 declined. No deletions, merges, edits to existing facts, or potential parents accepted.
+
+## 2026-12-02 16:32 GMT — Richard: Ancestry hint sweep, part 7 (Bowker, Bowcock, Yates, Cargill, Davenport, Shawcross)
+- **George Bowker (1815–1883):** accepted the probate (27 Nov 1883, Cheshire) and the burial (19 Aug 1883, Cheshire). The probate gives his death as **15 Aug 1883**, while the tree shows the Sep quarter of 1883, which is consistent with registration. The tree date was left alone.
+- **Margaret Bowcock (1814–1890):** burial on 7 Feb 1890, Cheshire, accepted.
+- **Hannah Shawcross:** baptism on 13 May 1770 at Gee Cross Unitarian Chapel, Hyde, father Anthony, accepted. Her death and burial hints for 1862–63 conflict with the tree's 1864 and were left.
+- **George Davenport, CONFLICT, nothing accepted:**
+  - m. Hannah **Shawcross**, Mottram in Longdendale, 17 Oct 1790 (three index entries, one spelled "Shawcroft").
+  - m. Hannah **Bate**, Marbury, 3 Mar 1794 (Bishop's Transcripts).
+  - A baptism at Baddiley on 3 Jan 1773 gives the mother as **Martha**, while the tree has Mary.
+  - The 1841 Wybunbury census and an 1843 Mottram burial clash with the tree's death "before 1841".
+  - Mottram is in north-east Cheshire and Marbury/Baddiley in the south-west, so this may be **two different men**. Which George is Mary Davenport's (b. 1801, Acton by Nantwich) father is **UNKNOWN**. Acton is in the south-west, near Marbury, which leans towards Hannah *Bate*, but this is only a geography hint (POSSIBLE).
+- **Benjamin Yates (1870) and Florence Cargill (1870):** nothing accepted, as only member trees, Geneanet and AI newspaper hints were offered. A member tree's 1917 death for Florence conflicts with the tree's 1967.
+- **Earlier generation, read but not decided:** James Bowker × Catharine Johnson (Nantwich, 27 Dec 1803); Bromfield Bowcock (Nantwich marriage 14 Sep 1800, burial 26 Feb 1834); Benjamin Yates (1839) × Emma Batt (Taunton, Apr qtr 1862, plausible).
+- **Running totals:** 22 accepted, 2 ignored, 1 declined.
