@@ -602,3 +602,11 @@ Review: [ChatGPT, RQ-043](reviews/chatgpt-2026-12-01-rq043-shelley-thompson-over
     - The 1909 Seacombe St Paul marriage of William Smith and Florence Barker (record 402704, entry 495) is **WRONG**: that groom was 38, a widower and tobacco spinner, and his father was John Smith.
     - William was still in the family home in 1911 (5 Fountain St, age 23). His later marriage and death are UNKNOWN.
   - **Next:** William in the 1921 census and the death indexes. The GRO certificate for James's 1907 register-office marriage (it would name the witnesses) is a spending decision for Glyn.
+
+## 2026-12-02 14:05 GMT — Richard: William Smith (b. c.1887) search, negatives
+
+- 1921 census (Findmypast), William/W*/Wilfred Smith b.1887±2 in Birkenhead (incl. Tranmere, Rock Ferry), Wallasey and Bebington: **no painter or decorator born in Liverpool**. The Liverpool-born Williams in Wallasey (a boatman, and a steam-pipe and boiler coverer) and in Bebington (a Lever Bros engraver, son of William) do not fit. **UNKNOWN**: he may be mis-indexed, away from home or in the forces.
+- Cheshire CofE marriages (Ancestry 62258), William Smith b.1887±2, married 1911–35: 37 records, **none with father Magnus**. CheshireBMD (Wirral) lists 133 William Smith marriages 1911–35, which cannot be narrowed without the wife's surname.
+- 1939 Register, William Smith b.1886–88 in Birkenhead and Wallasey: **no painter or decorator**. The Liverpool hits (21) are not yet reviewed.
+- Death index: not yet searched.
+- Status: William's life after 1911 remains **UNKNOWN**. Next: the FreeBMD death index, the 1939 Liverpool hits, and the 1921 Robinson household at 1 King St, Rock Ferry.
