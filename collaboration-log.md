@@ -964,3 +964,17 @@ Scope rule from Glyn (2 Dec): hint work stays strictly on his own side (the Robi
 - Elizabeth Masey and William Foster: a 1748 Salisbury marriage, but the tree has no dates or place to check it against.
 - Clara Thompson: her birthplace is Liscard in the 1841 census and Farnham in the 1861 census.
 - Clarisse Thompson: the tree has 1847, but a birth index entry for Clara gives Derby, Jan 1851. These may be two different girls.
+
+## 2026-12-02 — Richard: Ancestry hint sweep, part 15 (Warlow, Bowker, Batt, Cargill)
+
+**Accepted**
+- William Robert Harris Warlow (b. 1800): burial, Necropolis, Liverpool, 10 Jan 1862 (cemetery register). CONFLICT: the register gives death 5 Jan 1862, but the tree has March 1862. The death was left unchanged.
+- Joseph Warlow (1844–1937): 1911 census, Birkenhead, residence only. His wife in 1911 is Isabella. The tree's wife Mary Ann Bowker died in 1901, so Isabella is probably a second wife (PROBABLE). She was not added.
+
+**Left or CONFLICT**
+- William Batt (1801–1879): the 1837 Langport marriage index gives his spouse as Christian Poole, but the tree has Christaina Palfrey (CONFLICT).
+- James Bowker (5th great-grandfather): the 1851 census gives born c.1786 in Dunham, but a hint offers a 1785 Nantwich baptism. Unresolved.
+- Alexander Cargill (c.1846): probate and Find a Grave give 1918 Inverness, but a burial index gives 1919 Angus (CONFLICT).
+- Sarah Gibson: Find a Grave gives 1844–1926, against 1843 in the tree.
+- Emma Jane Barnett: the 1901 census gives born c.1878, against 1874 in the tree.
+- George Bowker (1815–1883): 1838 Cheshire criminal register, age 24. POSSIBLE, but nothing identifies him further.
