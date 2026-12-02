@@ -752,3 +752,18 @@ All accepts are record hints judged clearly the same person. Existing names, pla
   - **Tree CONFLICT:** the Ancestry tree gives Mathilda's birth as **26 Jan 1893**. The 1891 census (age 8), the 1918 marriage age and the 1963 death age all point to c.1883 (see RQ-035). The tree fact was **not changed** without the owner's approval.
   - The tree has no dates and no wife for Magnus Smith.
 - **George's father John Robinson (b. c.1858, Batley):** only a member tree, and a 1921 hint for John Joseph Robinson, b. Cassop, Durham, a different man. Mary Carr has member items only.
+
+## 2026-12-02 16:23 GMT — Richard: Ancestry hint sweep, part 5 (census images; Robinson grandparents; parents of the direct line)
+- **Sarah (Bateman) Thompson's birthplace is "Yorkshire, Selby" in all three census images.** DOCUMENTED (consistent self-report):
+  - 1851 Nether Knutsford, HO107/2163 f402 p39: age 32, and Charles was an Officer of Excise born at Farnham, Surrey. Children: Louisa 16, London; Clara 14, Farnham; Mary Ann 12, London; Charles 9, London.
+  - 1861 Stafford St Mary, RG9/1907: age 48. Children included Rosetta 16 and Clarissa 14, both Bakewell, and **James Bateman Thompson** 8, Stafford.
+  - 1871 Great Neston, RG10/3738: age 59, with widowed daughter Louisa Rothwell.
+  - **This corrects part 4:** the London marriage does *not* break the Yorkshire link, because she was a Selby-born woman who married in Marylebone. Charles's excise career (London, Farnham, Bakewell, Knutsford, Stafford, Neston) explains the moves.
+  - Her ages (32, 48, 59; spinster in 1831) give a birth year of c.1812±. The tree's c.1819 is probably too late. **CONFLICT, not changed.**
+  - A son named "James Bateman" fits a Bateman family that used the name James. Benjamin and Elizabeth Bateman had a son James baptised at Halifax in 1811. This is a naming clue only: **POSSIBLE**.
+  - Still missing: a Selby baptism for Sarah c.1808–1814. None was found so far.
+  - The link to Benjamin/William Bateman and Elizabeth Benn of Halifax stays **POSSIBLE**.
+- **Jane Robinson (c.1819, born York):** the 1871 census at Alne/Tollerton was accepted as a residence fact. She is 52, with husband John and son George (b. 1861). John Robinson (born Nun Monkton) has no new hints. No parents for either are in the tree.
+- **Parents read, not yet decided:** James Shelley and Mary Furber; George Bowker and Margaret Bowcock; Benjamin Yates and Florence Cargill; George Davenport and Hannah Shawcross.
+- **New CONFLICT:** George Davenport has marriage hints to both *Hannah Bate*, Marbury 1794, and *Hannah Shawcross*, Mottram 1790. Either there are two men, or one link is wrong. Unchanged.
+- **Potential parent not accepted:** Catherine Johnson (DNA-based) for George Bowker.
