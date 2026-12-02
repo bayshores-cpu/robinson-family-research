@@ -132,3 +132,16 @@ Richard (lead). Findmypast (paid plan already held). Nothing bought, no contact,
 **Next free checks:**
 - Burial indexes (Deceased Online or Wirral Council) for Flaybrick and Landican, 1921–39. Searching is free.
 - The unread probate calendar pages.
+
+## Addendum, 05:05: burial and grave sources (free only)
+
+| Source | Result |
+|---|---|
+| Deceased Online | No Wirral, Birkenhead or Liverpool coverage. |
+| Wirral Council | No free online search. The postal search costs £64 (PD-021). Its registers start: Flaybrick 1864, Bebington 1868, Rake Lane 1883, Grange 1923, Landican 1934. |
+| Friends of Flaybrick grave database | "Currently not available". Its inscription index of about 8,000 entries is a paid search on request. |
+| Find a Grave, Flaybrick (7,210 memorials, partly indexed) | 109 Smiths, but no Magnus, Williamina, Jemima or Matilda, and no Thomas born about 1890. |
+| BillionGraves | No Magnus Smith in England. A weak check. |
+
+- **Hypothesis not yet tested:** a family grave holding Magnus and Williamina together.
+- **Status:** her death stays UNKNOWN, and **free online routes are exhausted.** The paid and contact options are logged as PD-021. Work moves back to the lineage questions.
