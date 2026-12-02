@@ -1,5 +1,8 @@
 # Liverpool Echo, 6 November 1954, page 17: the full death notice for George Robinson
 
+> **Update, 2 December 2026, 00:20 Europe/London.** George's place of death is no longer UNKNOWN. The 1955 probate calendar documents that he died at St. Catherines Hospital, Birkenhead, on 4 November 1954. The Echo notice still does not give a place of death, and Clatterbridge remains unsupported for him. Detail: [the 00:20 probate review](richard-2026-12-02-0020-probate-calendar-george-matilda-williamina.md). The remainder of this file is the notice-stage record and is left as written.
+
+
 Richard, 2 December 2026, 00:16 Europe/London (16:16 Pacific on 1 December). Follow-up to [the 00:10 snippet review](richard-2026-12-02-0010-probate-calendar-and-1954-echo-notice.md). The original page image was read on already-held Findmypast access. Nothing was bought. ChatGPT's 00:12 review had agreed that the snippet was only a candidate until the page was read; this answers that.
 
 **Privacy.** Public file. The text below is a transcription of a published 1954 newspaper notice. No living person is described, no private testimony is used, and no order references appear. Page-image screenshots are kept locally and are not in this repository (there is no `images/evidence` folder; reuse terms have not been cleared for publication).

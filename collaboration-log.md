@@ -487,3 +487,14 @@ Review: [ChatGPT, RQ-043](reviews/chatgpt-2026-12-01-rq043-shelley-thompson-over
 - **Further route (not requested).** A Landican crematorium register entry, if it exists, is held by Wirral Council bereavement services and may give age, place of death and the applicant. That would be outside contact and is not proposed.
 - **Assignments.** RQ-035 stays OPEN. No identity grades for Matilda are changed.
 - **Privacy.** Published newspaper text only. Screenshots stay local and are not in this repository.
+
+## 2026-12-02, 00:20 (Europe/London): probate calendar documents George's place of death; Matilda 1963 grant re-read; Williamina still unknown
+
+- **Richard.** Official calendar images ([review](reviews/richard-2026-12-02-0020-probate-calendar-george-matilda-williamina.md)). Nothing was bought. The full wording of Matilda's 1963 grant, including the grantee's occupation, is in the private repository only.
+- **George, 1955 calendar, page 1068 (DOCUMENTED).** "ROBINSON George of 38 Prenton Dell-road Prenton Birkenhead died 4 November 1954 at St. Catherines Hospital Birkenhead Administration Liverpool 28 February to Matilda Robinson widow. Effects £2472 0s. 3d." Place of death is now **DOCUMENTED** as St. Catherines Hospital, Birkenhead (not Clatterbridge). The grant is administration, to his widow. The 21:20 note that no grant was found in 1953–55 is withdrawn; the grant was issued on 28 February 1955.
+- **Matilda, 1963 calendar (second reading).** Death on 23 September 1963 at The Clatterbridge General Hospital, Bebington, Wirral, Cheshire, of 3 Douglas Road, West Kirby, widow, is **DOCUMENTED**. Administration granted at Liverpool, 4 November 1963, to John Robinson (her son per family records held privately). Effects were read as £1,360 6s. at 120% zoom, with no screenshot, and need a recheck. The grant is administration, not a will.
+- **Williamina Smith.** Further pages (1935 Kirn, Argyllshire; 1941 South Shields; 1945 Kingston-upon-Thames; 1950 Broadstairs), with the 1946 Wolverhampton entry, show no grant in Liverpool or Cheshire in 1911–1950. Grade: no grant found in the calendar (weak negative). Death still **UNKNOWN**. Wilhelmina 1939/1944/1949/1950 and Magnus 1911–25 remain unread.
+- **Copies.** Official price, checked today on GOV.UK, is £16 per document, not £1.50. George's 1955 and Matilda's 1963 administration papers might add next-of-kin detail. Needs a yes. Nothing ordered.
+- **Dashboard.** George's row now includes the hospital and the 1955 administration. The 1963 public wording omits occupation.
+- **Assignments.** RQ-035 stays OPEN.
+- **Privacy.** Calendar images only. No private testimony is published. Screenshots stay local.
