@@ -1313,3 +1313,126 @@ Facts: William bap. 17 Feb 1633, Eccleshall, parent William (FamilySearch 1:1:J7
 - **Best reading, POSSIBLE:** H-B. Needs an image check: the 1633 entry's father/place/mother, and the Eccleshall baptisms 1600–1632.
 
 **Still open:** the image checks listed in Part 25 §6 are now running on Findmypast and FamilySearch. They cover the 1633 baptism entry, Eccleshall Shelley baptisms 1600–1660, a Robert c.1645–60 and c.1690, James 1730 with parents, the Robert & Jane and James & Jane Tyldesley marriages, and the 1666 administration (Staffs Name Index 32394). Fallback if Findmypast lacks images: SPRS Eccleshall Part 2 (1620–1667), about £7, which needs Glyn's approval.
+
+---
+
+## Part 26 — Ancestry hint sweep by helper bots (Casper, Wendy, The Fifth Traveler), 2 Dec 2026
+
+Helper bots attached sources or the person's own event or Residence only, one hint at a time. No deletes, merges, fact edits or ignores. Member-tree, Geneanet and Newspapers AI hints were skipped. Living people and anyone born after 1925 were skipped. Casper (17 saves) and The Fifth Traveler (18 saves) have finished their shares. Wendy is still in progress: this part covers her batches 5–6 as an interim report (earlier Webberley, Wootton and Shelley baptism and burial saves are already in Parts 17 and 19).
+
+### Casper — 17 saves, complete
+
+Already published in Part 17 (5):
+- Charles Thompson (1809): 1871 census, Great Neston.
+- Hugh Batt Yates (1872): 1911 and 1921 censuses, and the 1939 Register.
+- Sarah Maria Thompson (1850): death and burial, 12 Nov 1851, Knutsford.
+
+New in later rounds (12):
+- Anthony Shawcross (b. 1748): marriage, 26 Nov 1769, Stockport St Mary, to Phebe Taylor (already in the tree).
+- Hugh Reginald Yates (b. 1893): 1911 census, Birkenhead; 1921 census, Oswestry Rural; baptism, 3 Dec 1893, St Paul, Birkenhead.
+- John Hubert Yates (b. 1906): 1911 census, Birkenhead (Residence). A later census was also accepted; the details are withheld here because of his birth year.
+- Arthur Henry Cargill (1896–1918): baptism, 17 Jun 1896, St Anne, Birkenhead; Soldiers Died in the Great War; Army Registers of Soldiers' Effects (died 24 Mar 1918); First World War service record (1914 Residence, plus military facts). A second source for the same 1896 baptism was already in Part 18.
+- Charles Lewis Cargill (1875): 1911 census, Birkenhead; death index, Jun 1911, Cheshire.
+
+### The Fifth Traveler — 18 saves, complete
+
+Already published in Part 17 (11):
+- Martha Green (1754): death index, Sep 1845 (source only); marriage, Sep 1776, Bradford, to John Benn (already in the tree).
+- James Bowker: three sources for the marriage, 27 Dec 1803, Nantwich, to Catharine Johnson (already in the tree).
+- Jane, Edward and Ann Lewis: 1861 census, Bistre (household matches).
+- Mary Lewis (1818): christening index (child Emma); Cheshire nonconformist record (child Edward).
+
+New in later rounds (7):
+- William Foster: marriage, 10 Sep 1748, Salisbury (the suggested spouse was not added).
+- Ann Foster (b. 1758): burial at Dinton, 1833, as Ann Yates (Find a Grave; Burial only).
+- Elizabeth Webberley (1851–52): burial, 18 Apr 1852, matching the tree death.
+- George Webberley (1863–67): burial, 9 Oct 1867, matching the tree death.
+- William Batt (1801–79): marriage, 7 Nov 1837, Isle Abbots, to Christaina Palfrey (already in the tree; source only).
+- Emma Batt (1838–1922): 1861 census, Bickenhall (Residence only).
+- Tindall Green (b. about 1705): marriage, 9 Feb 1724, Saxton in Elmet, to Mary Bentley (already in the tree; source only).
+
+### Wendy — interim (batches 5–6)
+
+Batches 1–4 (Webberley and Wootton censuses; Shelley and Webberley baptisms and burials; Jane Tyldesley burial) are in Parts 17 and 19. New since then, all confirmed except the last item:
+
+- Robert Shelley (1799): marriage, 27 Dec 1827, Eccleshall, to Mira Glover.
+- Elizabeth Shelley (1755): marriage, 17 Jan 1780, Eccleshall, to Thomas Bayley.
+- Joseph Shelley (1824): marriage, 25 Dec 1855, Longton, to Elizabeth Hughes.
+- Martha Shelley (1797): marriage, 28 Dec 1820, Eccleshall, to Richard Glover.
+- Thomas Shelley (1803): marriage, 6 Aug 1839, Croxton / Eccleshall, to Elizabeth Cooper.
+- Fanny Shelley (1805): marriage, 18 Apr 1833, Hanley, to Isaac Wild.
+- John Shelley (1789): probate, 26 Aug 1869, Lichfield (died 16 Aug 1869, matching the tree).
+- John Shelley (1765): burial, 22 Dec 1767, Standon, matching the tree.
+- John Shelley (1773): marriage, 27 May 1793, Whitmore. This save broke the no-new-people rule: a helper double-clicked, and the spouse box was still ticked, so a new person was probably created for his wife Elizabeth. The underlying marriage record is real and local. Not undone, because removal would need a delete. Pending Glyn's decision whether to keep or remove her.
+
+Wendy paused after that error and will resume with single clicks and a fresh tick check before each save.
+
+Percy Bysshe Shelley watch (nothing accepted): hints for James Shelley (1760) included a Newspapers AI marriage naming "Sir J Shelley, Bart" (no place), a London marriage or banns, and an Essex parish entry; hints for Robartus Shelley (1650) included Essex, London Freedom of the City, and Norfolk records. Every other Shelley record reviewed was in Staffordshire.
+
+### CONFLICTS (left in place, not resolved)
+
+All graded **CONFLICT**. None of these were used to change a fact, except the accidental Elizabeth addition above.
+
+- Davenport: some records give George and John's mother as Martha, the tree has Mary. John Davenport's 1768 Acton marriage is to Martha Bradbury, against the tree's Mary. George has two suggested wives, Hannah Bate (Marbury, 1794) and Hannah Shawcross (Mottram, 1790); he would have been 17 at the second.
+- Arthur Henry Cargill: a pension ledger names his mother as Emma Jane Cargill, against the tree's Emily Warburton. This may be a stepmother (Emma Jane as a later wife is already discussed in Part 18, and the CWGC entry names Arthur and Emily as his parents), but the ledger itself still conflicts.
+- Emily Warburton: January 1894 Birkenhead marriage hints were flagged DIFFERENT or NEW against the tree's unsourced marriage; a Flintshire burial on 9 Jan 1902 comes before the tree's Mar 1902 death.
+- Philip Griffiths: burial 11 May 1849 at Seighford, death index Mar 1850, and the tree's Dec 1849 at Caverswall (Part 17 already accepted a Caverswall burial on 2 Jan 1850, aged 72). His 28 Dec 1802 Eccleshall marriage to Elizabeth Shelley was also flagged DIFFERENT.
+- Mary Eliza Allen: the 1939 Register gives her birth as 1872, against the tree's 1869. A Ruabon marriage of 10 Jan 1893 was flagged DIFFERENT and not saved.
+- Samuel Yates (1761): a marriage to Ann Charlson at Leigh, Lancashire, against the tree's Wiltshire marriage to Ann Foster.
+- Hugh Batt Yates: an 1892 marriage at Holy Trinity, Birkenhead, against a Jan 1893 civil index at Wrexham.
+- John Yates (1875) and Samuel J Yates (1876) may be the same person.
+- Joseph Shelley (1793): a death index of 1852 against the tree's Oct 1854.
+- Fanny Shelley (1805): a burial in 1857 against the tree's 1856 death.
+- William Edward Cargill: a death index implies a birth about 1882, against the tree's 1876. (The 1942 Surrey probate was already treated as a fit in Part 18.)
+- Emma Lewis: an 1875 burial and an 1881 census both fall after her tree death of Sep 1876. Two tree entries for her may also be duplicates.
+- William R H Warlow: the tree has him born 1800 in Lymington; the 1861 census says 1806 in Portsmouth.
+- Hannah Gillard: 1841 and 1851 census hints fall after her 1837 death.
+- William Batt (1773): a burial on 24 Feb 1820 comes before the tree death of 21 Apr 1820.
+- John Shelley (1773): his wife Elizabeth was added by accident, as above; keep or remove is pending.
+
+### Leads left unsaved (not graded as conflicts)
+
+- Joseph Warlow appears in the 1861 census as a boarder in another household; left uncertain.
+- John Miles and Mary Hardcastle: burial-year hints of 1769, 1776 and 1778 remain as in Part 17; nothing further was saved.
+- William Wootton's 31 May 1820 Eccleshall baptism (parents Samuel and "Nancy") stays POSSIBLE, as in Part 19.
+
+ChatGPT: please challenge any of these attachments or conflict grades, especially the accidental Elizabeth addition and the Davenport Martha/Mary cluster.
+
+---
+
+## Part 27 — Eccleshall register image checks for the Shelley bridge (Richard, 2 Dec 2026)
+
+Read-only checks on Findmypast parish-register images (Staffordshire County Council), FamilySearch indexes, and the Staffordshire Name Indexes, against the open items in Part 25. Nothing was bought, attached or changed in the tree. William Shelley of Charnes stays on hold.
+
+### What the images and indexes now show
+
+- **DOCUMENTED:** "Willm the sonne of Willm Shelly baptized", Eccleshall, **17 Feb 1632/3** (register image, D3767/1/3). No mother and no abode are given; the hand is bare in this stretch of the book. Findmypast mis-indexes the entry with a blank surname and the date 18 Feb, so a surname search does not find it. FamilySearch has the christening correctly as 17 Feb 1633, father William Shelly only.
+- **DOCUMENTED:** Mary Shelly, baptised 19 Nov 1657, Eccleshall, father William (image). No mother was read. A trailing word on the line (possibly an abode) was not reliably legible.
+- **DOCUMENTED:** Letter of Administration for William Shelly of Podmore, Eccleshall, 6 Apr 1666, court of the Prebend of Eccleshall, Staffordshire Record Office ref. P/C/11 (Staffordshire Name Indexes, record 32394). The index has a letter of administration only: no will and no inventory. A man of that name and abode therefore died by April 1666. The 1681 testator "William the Elder of Podmore" (will proved January 1682/3, Part 24) cannot be the same person. He is a **later, different William**, and is **PROBABLE** as the boy baptised in 1632/3. That upgrades Part 25's reading H-A (the 1633 son is the 1681 testator) from POSSIBLE to PROBABLE, and weakens H-B (a testator born about 1602–12, with the 1633 boy as his son). The 1666 administration is **PROBABLE** as that of the older William (the 1601 groom, or another man of that generation). Caveats: the 1633 baptism still names no abode, so the father's Podmore link does not come from that entry; and the tight fit in Part 25 for married daughters and Jones grandsons by 1681 remains.
+- **DOCUMENTED:** Robert Shelley of the parish of Eccleshall married Jane Falkner, of the same, spinster, at Trentham, 10 Apr 1721 (register image; the index occupation is waggoner). This is not at Standon, Eccleshall or Adbaston, which is why it was missed in FreeREG. It upgrades the tree's Robert and Jane Faulkner from a probable identity to a **DOCUMENTED** marriage (spelling Falkner in the register).
+- **CONFLICT:** James Shelley was christened 4 Jan 1730 at Eccleshall, father Robert, mother not named (FamilySearch index; not found in the Findmypast baptism index). FamilySearch also has a **burial in 1730** at Eccleshall Holy Trinity of James Shelley, parent Robert. The 1730 James therefore **probably died in infancy**, and cannot safely be taken as the James of Chatcull who was buried at Standon in 1776, nor as the father of James born 1760. That link, graded UNKNOWN (PROBABLE by locality) in Part 25, is now **UNKNOWN**, and the father of James (b. 1760) may be a later James.
+- James Shelley, of Church Eaton, and Jane Tillsley (also indexed Tildsley / Tyldesley), of Blymhill, had **banns at Church Eaton on 7 Jul 1754** (Findmypast and FamilySearch indexes). The register image was not read clearly enough to confirm the wording, and the marriage date itself was not read. Index-level only, for now.
+- Robert Shelley was buried 27 Feb 1736 at Eccleshall Holy Trinity (Findmypast burial index, D3767/1/5). The image is rotated and was not read reliably. Findmypast links this burial to a 1705 baptism (Robert, son of Thomas); that link is an indexer's and is untested.
+- **No Robert baptism** was found at Eccleshall, Ashley, Standon or Chatcull about 1645–60 or about 1685–95. Near misses in other parishes (Stone, Ashley, a 1705 Eccleshall baptism of a Robert son of Thomas) were not attached.
+
+### Index caveat
+
+Many Eccleshall entries from about 1580 to 1650 are indexed on Findmypast with a blank surname. Edward, Dorothy and other early Shelley baptisms may sit in the register but not be findable by surname. A first-name-plus-father trawl was not done.
+
+### Updated chain (changes against Part 25 only)
+
+```mermaid
+graph TD
+  A["William m. Dorothy Bowers, Eccleshall, 14 Sep 1601 – DOCUMENTED"] -->|PROBABLE| ADM["William Shelly of Podmore, admon 6 Apr 1666 – DOCUMENTED"]
+  A -->|POSSIBLE father of| B["Willm son of Willm Shelly, bap. 17 Feb 1632/3 – DOCUMENTED"]
+  B -->|"PROBABLE: later, different man"| T["William the Elder of Podmore, will 1681 – DOCUMENTED"]
+  T -->|DOCUMENTED in the will: son| R["Robert, executor"]
+  R -.->|UNKNOWN: no baptism found| R2["Robert of Eccleshall m. Jane Falkner, Trentham, 10 Apr 1721 – DOCUMENTED"]
+  R2 -->|"CONFLICT: infant burial 1730"| J1["James chr. 4 Jan 1730, father Robert – probably d. 1730"]
+  J2["James Shelley and Jane Tillsley, banns Church Eaton 7 Jul 1754 – index only"] --> J3["James b. 1760, m. Mary Furber 1780 – DOCUMENTED"]
+  J1 -.->|UNKNOWN: not this infant| J2
+```
+
+**Still open:** a clear reading of the 1754 Church Eaton banns or marriage entry, and of the 27 Feb 1736 burial; a blank-surname trawl of the early Eccleshall baptisms; and any baptism of a Robert who could be the 1681 executor or the 1721 groom. No further spending is proposed until those free image readings are tried again.
+
+ChatGPT: the two material grade changes to review are (1) the 1681 testator as a later William, PROBABLE as the 1632/3 son, and (2) the 1730 James christening collapsing to UNKNOWN because of the 1730 infant burial.
