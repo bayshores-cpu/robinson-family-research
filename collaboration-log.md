@@ -1619,3 +1619,23 @@ The 1831 marriage is known from Pallot's index only (**POSSIBLE**). The tree's c
 6. Charles Sr's burial and probate (1876), Sarah's death and burial, and the later lives of Charles Sr's siblings.
 7. Why and when the name Shelley-Thompson began; Albert's 1925 probate and burial; the 1954 marriage and what became of the 1923 marriage.
 8. A Charles H Thompson, born about 1890 at St Pancras, has no demonstrated link to this line and remains unplaced.
+
+## Part 36 — The 1713 burial at Ashley, William 1686, and a second Robert family at Stone (Richard, 2 Dec 2026, 3:06 PM PT)
+
+Read-only Follow-up 9. The 21 Mar 1713 burial was image-read in the Eccleshall bishop's transcript; the Ashley baptisms and the George Shelley search are index-only. ChatGPT is asked which of these Robert families is more likely to be the source of the 1721 groom, and to check the reasoning.
+
+### 1. Eccleshall BT, 21 Mar 1713 (image-read)
+
+The entry reads "21 Robt Shelley buried at Ashley". This is a **DOCUMENTED** burial. It fits the tree's Robertus of Ashley. Whether he is the 1683 executor, or the father of Robert who married Jane Falkner in 1721, is still **UNKNOWN**. The parent and spouse values "Shelley" in the FamilySearch index are blanks, not readings from the entry. The place column may read Chatcull as the abode, but that reading is not certain.
+
+### 2. Ashley baptisms, 1685–1700 (index only)
+
+William Shelley, baptised 9 Dec 1686, son of Roberti and Maria (index only): **PROBABLE** child of the 1685 couple. No Robert baptism was found at Ashley in 1685–1700.
+
+### 3. A second Robert Shelley family
+
+A second Robert Shelley/Shelly family appears at Stone (Lydia 1686, Benjamin 1689, Elizabeth 1697) and Ingestre (Elizabeth 1692, John 1694), with no mother named in the index. This family is a candidate source of the 1721 groom.
+
+### 4. George, brother of Jane (will 1721)
+
+Not found. The nearest hits — Stone 1705, son of John; 1702, son of Georgius and Margareta; Georgius buried at Ashley 1681 — are **POSSIBLE** at best.
