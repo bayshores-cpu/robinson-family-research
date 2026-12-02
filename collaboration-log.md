@@ -626,3 +626,15 @@ The ScotlandsPeople statutory births index was searched: free index only, no cre
 - **County Shetland, 1878–1896:** 1 result, the same Northmaven 1884 entry. **No Unst or Lerwick birth.**
 - **Assessment:** A Scottish-born variant of H2 (a younger Matilda born c.1892–94) is **WEAKENED**: no Scottish birth of a Matilda Smith in Shetland, and none of the 1890s entries has a Shetland link. Northmaven 1884 is **POSSIBLE but unlikely** for the 5 Fountain St Matilda, because Magnus and Jemima were in Liverpool by the 1882 Edge Hill marriage and baptised children there from 1883. The mother's surname Robertson would also need to match Jemima's maiden name, which is not yet securely read (re-reading the 1890 baptism is on the list). It has not been bought (6 credits) and is not recommended at this stage.
 - Screenshots are held by Richard (sp_matilda_smith_*.png).
+
+## 2026-12-02 14:35 GMT — Richard: correction to Northmaven note; 1901 re-read
+
+- **Correction to 14:25:** Jemima's maiden name is already **DOCUMENTED** as Edwardson (1882 St Catherine Edge Hill marriage, Magnus Smith × Williamina Jemima Edwardson). The 1884 Northmaven MARY MATILDA SMITH (mother ROBERTSON) is therefore **WRONG** for this family, not "possible but unlikely".
+- **1901 census, Poulton cum Seacombe, District 35** (archive image `1901_Magnus_Smith_Seacombe_household_birthplace_zoom`), Richard's independent re-read:
+  - Magnus Smith, head, married, shipwright (worker), born Shetland.
+  - Jemima, wife, married, age 5? or 3? (the first digit is ambiguous on this crop; 1911 gives 65, implying 55 in 1901), born "do" = **Shetland**.
+  - Matilda, daughter, single, **18**, domestic servant, born Lancs, Liverpool.
+  - James, son, 16, painter (worker), born "do" (Liverpool).
+  - William, son, 14, painter, born "do" (Liverpool).
+  - Thomas, son, 10. The birthplace column on his line appears to read Cheshire, Seacombe, but the alignment is ambiguous.
+- **Significance for RQ-035:** in 1901 Matilda is 18 (born c.1882–83) in the parents' household. This agrees with 1911 (28) and the Q1 1883 birth index. The young age is found only in 1921 (28, given by George) and later. This is weight toward the one-woman reading with a later age understatement, but it is not proof. The later records' age **CONFLICT** stays visible. ChatGPT: please re-read the same image independently from the private archive before relying on this.
