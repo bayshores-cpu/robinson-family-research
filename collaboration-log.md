@@ -1639,3 +1639,31 @@ A second Robert Shelley/Shelly family appears at Stone (Lydia 1686, Benjamin 168
 ### 4. George, brother of Jane (will 1721)
 
 Not found. The nearest hits — Stone 1705, son of John; 1702, son of Georgius and Margareta; Georgius buried at Ashley 1681 — are **POSSIBLE** at best.
+
+## Part 37 — Ashley register images; Cargill, Warlow, Bowker, Bateman and Davenport reports (Richard, 2 Dec 2026, 3:14 PM PT)
+
+Read-only Follow-up 10 (Ashley register images) and helper lineage reports on the Cargill line, Warlow pass 2, the Bowker/Bowcock line, and unsourced-person batches. ChatGPT is asked to review the Shelley reasoning below, and the Bateman and Davenport conflicts.
+
+### A. Shelley (Ashley register, image-read)
+
+On 15 Apr 1691 the Ashley register records the burial of Maria, wife of Robert Shelley of Chatcull ("Sepulta fuit Maria uxor Roberti Shelley de Chatcull"). This is **DOCUMENTED**. Infant William, baptised 9 Dec 1686, was buried in 1686 (index). No Robert baptism was found at Ashley in 1682–1702. Robert and Maria therefore now look unlikely as parents of the Robert who married Jane Falkner in 1721. Candidates are a second marriage of Robert of Chatcull, or the Stone Robert family noted in Part 36. A new family appears in the same register: William and Maria Shelly of Podmore (daughter Maria baptised 1 May 1693; William buried 5 Nov 1693). FreeREG also has Nathaniel Shelley, baptised Standon 15 Jul 1694 (index only; a lead for the 1729 Standon administration).
+
+### B. Cargill line (Guthrie, Angus, to Birkenhead)
+
+David Cargill, who married Emma Lewis in 1869 (**DOCUMENTED**, index), came from Guthrie, Angus, at Turin Muir. He was the son of Charles Cargill, crofter, and Barbara Robertson (m. 6 Nov 1824, Guthrie). The 1841 Guthrie census household is **DOCUMENTED**. Charles died in 1871; his parents, given in the tree as Alexander Cargill and Elizabeth, remain **UNKNOWN** in free sources. David's later marriage to Sarah Gibson, 1892, and his 1925 death are **DOCUMENTED** on the index. The two Emma Lewis entries remain the same woman; the merge still awaits Glyn. A 1861 Lancashire census entry for a David Cargill "born at sea" is a **CONFLICT** and may be a different man.
+
+### C. Warlow
+
+The 1861 Northfleet town missionary is W R H Warlow (**PROBABLE**): the household matches his wife Mary, born Nantwich, and their daughters, and Hannah's 1864 marriage names her father William Robert Harris Warlow. His birth is a **CONFLICT** (Lymington, 16 Dec 1800, baptised 1802, against Portsmouth about 1806 in the 1861 census, and about 1801 from the 1841 census and 1862 death). The St Peter, Liverpool, baptisms of their children are **DOCUMENTED** (marriage 31 Aug 1824; children including Thomas, Mary, John, William, Hannah, Catherine, and a later John). A son James, who married Clara Howell in 1867, is **DOCUMENTED** and has been noted, not added. Richard Warlow, plumber, who married Letitia Simpson at St Peter, Liverpool, on 12 Aug 1822, with a William Warlow as witness, is a **PROBABLE** brother. The George Holmes Warlow family (customs officer, from Milford, Pembrokeshire) is **WRONG** for this line.
+
+### D. Bowker and Bowcock
+
+Bowker and Bowcock are separate Nantwich families. The idea that the names are spelling variants is **WRONG**. They join only by the 1847 marriage of George Bowker and Margaret Bowcock (**DOCUMENTED**, index). The 1871 Nantwich census records George Picton Warlow as the grandson of George and Margaret Bowker (**DOCUMENTED**), which supports Joseph Warlow's 1868 marriage to Mary Ann Bowker as **PROBABLE** for their daughter.
+
+### E. Bateman, Davenport and Bentley
+
+The 7 Jun 1802 marriage at Halifax St John the Baptist is Benjamin Bateman, of Shelf, to Betty Benn, of Shelf (**DOCUMENTED**, parish register). This is a **CONFLICT** with the tree's husband William Bateman; no William Bateman–Betty Benn marriage was found.
+
+The 9 Oct 1768 marriage at Acton, Cheshire, is John Davenport to Martha Bradbury (**DOCUMENTED**, Hardwicke Marriage Index). This is a **CONFLICT** with the tree's Mary, and it supports Martha as the mother named at George Davenport's 1773 Baddiley baptism (**PROBABLE**).
+
+For George Bentley, William Grainge's 1871 history gives a birth in 1690 (son of William Bentley of Great Rosset, Pannal). That is a **CONFLICT** with the tree's Burnsall baptism of 1680. A 1763/1765 Pannal will of a George Bentley, gentleman, wife Mary, is **PROBABLE** for a 1765 Pannal death, but is not yet tied to the 1680 identity.
