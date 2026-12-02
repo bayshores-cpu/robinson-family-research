@@ -61,3 +61,10 @@ Read from the original register images on Ancestry (zoomed), not the index.
 ## Addendum, 05:20 GMT — probate pages
 - **Matilda Robinson, 1963 calendar (recheck, screenshot now held):** effects **£1,360 6s.** confirmed from the page image. Death 23 Sep 1963 at The Clatterbridge General Hospital, Bebington; of 3 Douglas Road, West Kirby; administration Liverpool, 4 Nov 1963. DOCUMENTED. Matches the earlier readings; no change.
 - **Jemima / Wilhelmina / Williamina Smith calendar pages read:** 1930 (pp. 380–385, 400–416), 1939 (pp. 480–500, 515–528), 1940 (pp. 261, 285–288). No entry with a Birkenhead, Wallasey, Seacombe, Tranmere or Liverpool address; no 5 Fountain Street. Consistent with the 00:20 negative (no Williamina grant in Liverpool or Cheshire 1911–50), which this pass partly duplicated. Her death remains UNKNOWN; a grant may never have been made.
+
+## Addendum, 05:15 GMT 2 Dec — William (Dec qtr 1886) baptism, extended negative
+- **St Philemon, Toxteth, 283 PHI/2/2:** images 9–21 (pp. 16–41, entries ~121–328, 14 Aug 1887 to Feb 1889) scanned: no child of Magnus/Wilhelmina. Combined with the earlier pass, St Philemon is now negative Dec 1886 to Feb 1889. (One unrelated William Smith, parents William John & Ada, ~Nov 1888.)
+- **St James, Toxteth, 283 JAM/2/5 (1884–93):** images 55–63 (pp. 109–126, entries 865–~1008, 24 Sep 1886 to 13 Mar 1887) read: no fit. Images 64 onward not yet read.
+- **Index (2196):** father Magnus/Mag*, mother Wil*, William Smith b. 1886/87: only James Nicholson (1885) and Matilda (1883) return. The father filter is unreliable (cf. "Maggie"), so this is weak.
+- Unrelated-probably: Jessie Lang Smith, bap. 11 May 1891, Liverpool St Peter, mother indexed "Wilhelmina", no father. Not pursued.
+Status: William's baptism UNKNOWN; screen-resolution scan, so not conclusive.
