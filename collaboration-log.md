@@ -1223,3 +1223,18 @@ A link from William to that family is only POSSIBLE; no document says so.
 **Not read:** Eccleshall PR vol. I in full (only the sample is readable), FamilySearch (login-gated), and the wills themselves.
 
 **Cost of next steps (nothing spent):** copies of the 1683 will, the 1666 administration and the Norbury 1665 will are about £9.50 each at the county archive. Eccleshall PR vols. II–III are about £7 each. Y-DNA varies.
+
+---
+
+## Part 22 — William Shelley of Charnes: FamilySearch parish search (Richard, 2 Dec 2026)
+
+Glyn keeps William Shelley (c.1576–1665) **on hold** in the tree; Part 21's "unlink" recommendation is not being actioned. Free FamilySearch index search, Staffordshire 1560–1660:
+
+- **Marriage DOCUMENTED:** William "Shellye" = Dorrothye Bowers, Eccleshall, 14 Sep 1601 (FamilySearch England Marriages 1:1:N21N-Z5K).
+- **Eccleshall baptisms:** no Shelley baptism indexed before 1633, so William's own baptism (c.1570–82) is not there. Later: William bap. 1633 (father William), Mary 1657 (father William), Thomas 1663 (father Wm).
+- **Eccleshall burials:** Edward Shelley 1606 and Ellena Shelley 1613, each with parent William. These are PROBABLE children of William and Dorothy (inferred, not proven).
+- **Stone:** Guilielmus Shelley had children baptised 1577–1599 (Thomas 1577, John 1579, Margaret 1585, Anna 1599). No William baptism before 1609. This is a POSSIBLE kin group (the yeoman Shelleys of Stone), unproven.
+- **No William Shelley baptism 1565–1585 anywhere in Staffordshire** is indexed. Sussex/Lincs Williams (1569, 1572, 1579, 1585) are not linked.
+- Staffordshire William Shelley marriages of possible father's generation: Lichfield 1574 (Marie Caton), Stafford 1582 (Agnes Wolriche). POSSIBLE only.
+
+Parentage remains **UNKNOWN**. Next: check Findmypast's Lichfield wills images for the 1683 Podmore will (Prebend of Eccleshall, P/C/11, Staffs Name Index 32579); if absent, request an archive copy (about £10, Glyn approved).
