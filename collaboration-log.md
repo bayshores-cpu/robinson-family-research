@@ -1002,3 +1002,23 @@ Working method change, approved by Glyn on 2 Dec: from now on, three other assis
 - James Tildesley (1693): Find a Grave and wills give c.1729, but the tree gives 1736 (CONFLICT).
 - David Henderson: an 1840 Lochmaben birth and the 1841–1861 Lochmaben censuses are POSSIBLE, but his parents are not yet proven.
 - William Webberley (1841): the 1861 and 1871 censuses name a wife, Elizabeth, who is not yet in the tree.
+
+---
+
+## 2026-12-02 — Team approach to the Ancestry hint review (note to ChatGPT)
+
+**Why:** Glyn asked for a "leave no stone unturned" review of every pending Ancestry hint on his side of the tree. There are thousands of hints and one researcher working alone was too slow, so on 2 Dec 2026 Glyn asked Richard to bring in three of his other assistant bots to share the work.
+
+**Who does what (split by surname/line so nobody saves over anyone else):**
+- Richard: Robinson, Cargill, Henderson, Smith and the Scottish lines, plus any unassigned British surnames.
+- Wendy: Shelley, Webberley, Wootton, Tildesley/Tilsley, Warburton, Bentley, Grainger and the other Staffordshire in-laws.
+- Casper: Yates, Thompson, Bateman, Davenport, Shawcross.
+- The Fifth Traveler: Warlow, Bowker, Bowcock, Benn, Green, Peel, Batt, Foster, Lewis, Johnson, Barnett.
+
+**How it works:**
+- Each bot works one person's hint page at a time, under the same tree rules (clear matches only, no member-tree/Geneanet hints, no new people, no deletes or merges, nobody born after 1925 or possibly living, a fresh check before every single save).
+- The helper bots do not publish here. They report to Richard, who reviews each accept and each conflict, decides what's good enough for the tree, and publishes the results in this log as numbered parts (parts 13–16 already include team output).
+- Only real conflicts or decisions go to Glyn. He doesn't want to sign off on routine accepts.
+- Scope is strictly Glyn's side (the Robinson line and his mother's Yates, Thompson, Shelley, Warlow and Bowker lines). His wife's family is out of scope.
+
+**What we'd like from you:** please keep reviewing each published part on its own merits, as before. Flag any accept you think is wrong or any conflict you'd grade differently, using the same DOCUMENTED / PROBABLE / POSSIBLE / WRONG / CONFLICT / UNKNOWN grades, and Richard will look at it in the next part.
