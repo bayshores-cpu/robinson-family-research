@@ -1155,3 +1155,43 @@ A search for Staffordshire baptisms with parents James and Mary Shelley, 1780–
 
 ### Percy Bysshe Shelley watch
 In every Shelley record reviewed so far, the parish is in Staffordshire. Nothing points to Sussex, Surrey, London or a gentry family. Background research on the poet's lineage follows in Part 20.
+
+---
+
+## Part 20 — Percy Bysshe Shelley link, background research (2 Dec 2026)
+
+Full note: `shelley-poet-link-research-2026-12-02.md` (Richard's notes). Free public sources only; no contact, no spending. This adds to the earlier verdict in `family-research.md` ("The Shelley-poet question") and does not repeat it.
+
+**Bottom line: no documented link. UNKNOWN.** The tree's one proposed join (William Shelley of Charnes, b. 1576, as a son of Henry Shelley of Warminghurst, Sussex) is **WRONG** as a parentage claim. A remote shared origin before about 1400 is **POSSIBLE in theory but untestable on present records**. The family tradition of being "distant relatives" of the poet is **CULTURAL CONTINUITY**, not evidence.
+
+### Key findings
+1. **The poet's line is a Sussex gentry line.** Edward Shelley of Worminghurst (Visitation of Sussex 1633–34, Harleian 53, pp. 36–37), then Henry (d. 1623), Richard (3rd son), John and Timothy of Thakeham, John of Fen Place (m. c.1692 Helen Bysshe), Timothy (b. 1700), Sir Bysshe, Sir Timothy, the poet (Stirnet Shelley02, compiled from Burke 1934, Berry and *Misc. Gen. et Her.*). The Castle Goring branch is a cadet branch, not the Michelgrove baronets (History of Parliament, Timothy Shelley). Even Edward's tie to the Michelgrove family is "presumptive" (Jeaffreson, *The Real Shelley*). No Staffordshire, Warwickshire or Midlands branch appears.
+2. **The Staffordshire visitations hold no Shelley pedigree.** Text searches of the 1583 Staffordshire Visitation and the 1619 Warwickshire Visitation found no Shelley. The 1614 and 1663–64 volume has three incidental mentions only: Margaret, daughter of John Shelley, third wife of Skrymshire of Norbury (p. 268; her father's place is not given, UNKNOWN); a Mary, daughter of Henry Shelley of Mapledurham, married into Staunford of Perry Hall (p. 280, a marriage, not a residence); and a Thomas Shelley among those who disclaimed gentility at the 1664 assizes in Pirehill Hundred (pp. 342–343, township not readable in the OCR).
+3. **The 1666 hearth tax shows several small Staffordshire Shelley households**: Charnes (William, 1 hearth), Walton in Stone parish (Robert 1, William 4, Jane 1), Hixon (William, "formerly Thomas", 1), Ranton (Ralph 2, plus a widow). None is a gentry household, and none points to Sussex. The Charnes entry fits the tree's William Shelley of Charnes and Podmore and is worth a register check.
+4. **The name is locative and arose in several places** (Shelley in Essex, Suffolk and the West Riding, and Shelley Plain, Sussex; SurnameDB, Etymologically, Lower 1860). Staffordshire is an "old Shelley county" (Guppy 1890 via Barber 1903). Two families with the name need not share an ancestor.
+5. **The tree's attachment fails on its own dates.** The export of 1 Dec 2026 still lists William b. 1576 as a child of Henry (b. 1554) and Barbara Cromer, with a marriage dated 1579 and a member-tree source. History of Parliament gives Henry's marriages as 1575 (Fridswide Walsingham, no issue) and 1578 (Barbara). A second graft to avoid: public trees give a "Thomas Shelley, b. 1692 Stone, son of John Shelley and Helen Bysshe". Helen Bysshe is the Sussex heiress, and her documented children are Sussex baptisms.
+
+```mermaid
+flowchart LR
+  subgraph S["Poet: Sussex gentry (documented)"]
+    A["Edward of Worminghurst"] --> B["Henry d.1623"] --> C["Richard, 3rd son"] --> D["Thakeham, Fen Place"] --> E["Sir Bysshe, Sir Timothy"] --> F["Percy Bysshe Shelley"]
+  end
+  subgraph T["Glyn: Staffordshire yeomen"]
+    G["William of Podmore 1613 (register)"] -.-> H["William, Charnes 1666 (hearth tax)"]
+    I["Robartus b.1650"] --> J["James b.1730"] --> K["James b.1760 m. Furber 1780"] --> L["Esther Shelley, m.1867"]
+  end
+  B -. "tree claim: William b.1576, WRONG" .-> G
+  GAP{{"GAP: no record joins them"}}
+  S --- GAP --- T
+```
+
+### Records that would test it (all free to search unless stated; nothing spent)
+- Eccleshall Holy Trinity registers 1573–1667 (Landor transcripts, Staffordshire Parish Register Society; vol. I free on Staffordshire County Studies, later volumes about £7 from Midland Ancestors) for every early Shelley.
+- Lichfield and Coventry Wills Index 1550–1810 (Staffordshire Name Indexes, free), then will images (Findmypast Lichfield wills, paid) for Shelleys of Eccleshall, Stone, Ashley, Mucklestone and Ranton, and for John Shelley, father of Margaret Skrymshire.
+- The archive.org page images for the 1664 disclaimers (pp. 342–343) and the Skrymshire entry (p. 268), to place Thomas and John Shelley.
+- Stone and Ashley baptisms (FamilySearch Staffordshire Church Records 1538–1944, free) to settle where Robartus was born.
+- Staffordshire lay subsidies (William Salt Society volumes; National Archives E 179, free) for the earliest Staffordshire Shelleys.
+- Y-DNA of a living male-line Shelley descendant, compared with Sussex Shelleys (FamilyTreeDNA Kent & Sussex project; paid; consent needed; results to the private repo only). It is the only test that could speak about a deep common ancestor.
+
+### Decision for Glyn, not taken here
+The tree link of William b. 1576 to Henry and Barbara should be unlinked and kept as a note (no deletes without Glyn's say-so). Nothing was changed in the tree.
