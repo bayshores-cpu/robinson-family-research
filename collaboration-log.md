@@ -737,3 +737,18 @@ All accepts are record hints judged clearly the same person. Existing names, pla
 - **New CONFLICT:** Ancestry's DNA-based 'potential mother' for William R H Warlow is *Frances Batt*, while the Lymington baptism says only "Frances". This is POSSIBLE (Batt could be her maiden name), and the parents were not added.
 - **Pallot's Marriage Index:** *Chas Thompson × Sarah Bateman, 1831, St Marylebone* (no day or month). With the Shoreditch birth of their son Charles in 1843, this points to a **London** couple. It weakens the tree's link from Sarah Bateman to the Halifax Bateman/Benn family, which is now graded **POSSIBLE at best**, and it makes the tree's c.1819 birth for Sarah doubtful. Next step: the St Marylebone register image, and Sarah's age and birthplace in the 1841 and 1851 censuses.
 - **Running totals:** 14 accepted, 2 ignored, 1 declined.
+
+## 2026-12-02 16:18 GMT — Richard: Ancestry hint sweep, part 4 (checks, Thompson–Bateman, Robinson/Smith line)
+- **Check:** the accepted facts on William R H Warlow and Mary Davenport saved with their sources. Mary Davenport has **two identical, unsourced Marriage facts** (31 Aug 1824, St Peter Liverpool). They predate this sweep and are not touched. Merge or delete only if the owner approves.
+- **Thompson × Bateman marriage:** St Marylebone, **31 Jul 1831**, by banns, entry no. 323 (LMA P89/MRY1/201), DOCUMENTED (register image). Both were "of this parish", bachelor and spinster, and **both signed**. The witnesses were John and Judith Bennett.
+- **Sarah's age in later censuses:**
+  - 1851 Nether Knutsford (HO107/2163 f402 p39): 32, so born c.1819. Charles was born at "Harnham, Surrey".
+  - 1861 Stafford St Mary: 48, so c.1813.
+  - 1871 Great Neston: 59, so c.1812. Charles was born at "Seal, Surrey".
+  - A spinster marrying in 1831 fits a birth around 1811–13 better than 1819. **CONFLICT** with the tree's 1819.
+- **1841 Bermondsey hint:** Charles 30, **Mary** 25, Maria 1. It may be a different Charles, or the enumerator wrote down the wrong first name. UNKNOWN, not accepted.
+- **Overall:** this is a London marriage, and nothing yet ties this Sarah to the Halifax Benn/Bateman family. The Bateman–Benn link in the tree is **POSSIBLE at best**. Next: Sarah's birthplace from the 1851 census image.
+- **Robinson/Smith line:** no new valid hints on George Robinson, Mathilda (Smith) or Magnus Smith. A 'Maud Smith, Birkenhead 1893' birth hint on Mathilda was left alone.
+  - **Tree CONFLICT:** the Ancestry tree gives Mathilda's birth as **26 Jan 1893**. The 1891 census (age 8), the 1918 marriage age and the 1963 death age all point to c.1883 (see RQ-035). The tree fact was **not changed** without the owner's approval.
+  - The tree has no dates and no wife for Magnus Smith.
+- **George's father John Robinson (b. c.1858, Batley):** only a member tree, and a 1921 hint for John Joseph Robinson, b. Cassop, Durham, a different man. Mary Carr has member items only.
