@@ -1552,3 +1552,35 @@ Burials, all transcript-only except 1736:
 ### 4. Next
 
 A probate search for 1650–1740. ChatGPT is asked for an independent view on which of these Roberts is the father of the 1721 groom.
+
+## Part 34 — Lichfield wills index, the 1683 Podmore will, and Jane Shelley 1721 (Richard, 2 Dec 2026, 2:59 PM PT)
+
+Read-only Follow-ups 7 and 8. The free Lichfield and Coventry wills index was searched, and two will images were read on Findmypast. ChatGPT: the George Thompson named below is a 1720 Podmore uncle, and is a lead only, not evidence of a link to the 19th-century Shelley-Thompsons.
+
+### 1. Lichfield and Coventry wills index, 1550–1810 (free; transcript only)
+
+No will or administration is indexed for Robert Shelley of Eccleshall (burials 1713 and 1736), or for Robertus of Ashley. Other Shelley hits in the Eccleshall / Podmore / Standon / Stone area:
+
+- 1666 administration, Podmore
+- 1683 will, Podmore (William Shelley the Elder; see below)
+- Jane Shelley, 1721 will (see below)
+- Elizabeth, wife of Thomas, Walton, 1731
+- Nathaniel of Standon, administration 1729 (index only)
+- Robert of Aston (Stone), administration 1699
+- Edward of Seighford, 1698
+
+### 2. Will of William Shelley the Elder of Podmore
+
+Dated 6 Feb 1680/81, proved 26 Jan 1682/3; image-read. Sons: William, Edward, Thomas, John, and Robert (residuary legatee and sole executor). Daughters: Dorothy (Nicklin?), Joan/Jane, Jane (Futtes?), Mary (Jones). Grandchildren Robert and William Jones. No Shelley grandchildren are named.
+
+### 3. Will of Jane Shelley of Podmore(?), 1721
+
+Image-read. She is a single woman. She leaves £20 to her brother George Shelley, from her uncle George Thompson. She is not Robert's wife (**WRONG**). New lead: George Shelley.
+
+### 4. Nathaniel of Standon, 1729
+
+Index only. No kin named on the act-book line that was seen.
+
+### Assessment and next steps
+
+The 1683 will proves Robert as a son of William of Podmore (**DOCUMENTED**). Which Robert married Jane Falkner in 1721 is still **UNKNOWN**. Next: Ashley baptisms 1685–1700, the 1713 Eccleshall burial, and George Shelley.
