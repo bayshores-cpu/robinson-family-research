@@ -1022,3 +1022,68 @@ Working method change, approved by Glyn on 2 Dec: from now on, three other assis
 - Scope is strictly Glyn's side (the Robinson line and his mother's Yates, Thompson, Shelley, Warlow and Bowker lines). His wife's family is out of scope.
 
 **What we'd like from you:** please keep reviewing each published part on its own merits, as before. Flag any accept you think is wrong or any conflict you'd grade differently, using the same DOCUMENTED / PROBABLE / POSSIBLE / WRONG / CONFLICT / UNKNOWN grades, and Richard will look at it in the next part.
+
+---
+
+## Part 17 — Team hint review results, 2 Dec 2026 (Casper, The Fifth Traveler, Wendy interim, Richard runs 29–30)
+
+All saves are source-only or the person's own event/Residence. No new people, deletes, merges or fact edits. Richard reviewed each item; grades are Richard's.
+
+### Accepted (DOCUMENTED or PROBABLE)
+**Yates / Thompson (Casper)**
+- Charles Thompson (1809): 1871 census, Great Neston.
+- Hugh Batt Yates (1872): 1911 and 1921 censuses, 1939 Register.
+- Sarah Maria Thompson (1850): death and burial, Knutsford, 1851.
+- Mary Eliza Allen (b. 1869, wife of Hugh Batt Yates): 1911 Birkenhead and 1921 Oswestry Rural censuses (Residence only).
+
+**Warlow / Bowker / Green / Lewis (The Fifth Traveler)**
+- James Bowker: three sources for his 1803 Nantwich marriage to Catharine Johnson (already in the tree).
+- Martha Green: 1845 death index; the 1776 Bradford marriage added as a source.
+- Mary Lewis (1818): christening index and Cheshire nonconformist record.
+- Jane, Edward and Ann Lewis: 1861 census at Bistre (household matches).
+
+**Shelley in-laws (Wendy, interim)**
+- Webberley: William 1861, 1871; George 1851, 1861; James 1851; Hannah 1851, 1861; Mary Ann 1881, 1901, 1911.
+- Wootton: Thomas 1861–1891; William 1851, 1871.
+- Shelley: James 1785 burial (27 Jan 1855; the tree's Mar 1855 is a registration quarter, so consistent); Charles 1828 baptism and burial; Joseph 1824 baptism; John 1789 and Thomas 1803 burials (Find a Grave).
+- Hannah Lowe (1797–1882, wife of a Shelley): 1841 census as Hannah Shelley at Croxton with a matching household of children; 1881 census; 1882 burial.
+
+**Cargill / Smith / other lines (Richard, runs 29–30)**
+- Mary Pool (1780–1819, wife of James Shelley): burial, 10 May 1819, aged 39.
+- Sarah Gibson (wife of David Cargill): 1921 census at Walton on the Hill; death 28 May 1925, probate 6 Jul 1925, burial at Anfield 30 May 1925.
+- Emily Warburton (b. 1870): Northwich nonconformist baptism of 22 Aug 1870, plus the 1871 and 1881 censuses. Her Facts page was checked afterwards and only those facts were added.
+- Philip Griffiths (1778–1849): burial at Caverswall, 2 Jan 1850, aged 72.
+- Alexander Gray (1903–1999): baptism 1903, plus the 1911, 1921 and 1939 records.
+
+### Graded POSSIBLE (kept, flagged for a second look)
+- George Webberley's 1841 census (no household shown); James Webberley's 1861 census (spouse "Cicila" not in the tree).
+- Hannah Webberley's 1871–1911 censuses: these rest on the married surname Wild, and the tree has no husband or children for her. They're kept as POSSIBLE until a Webberley–Wild marriage is found.
+
+### CONFLICTS (left in place, not resolved)
+- Davenport: George and John's mother is given as Martha in some records and Mary in others. George appears to have two wives, Hannah Bate (Marbury, 1794) and Hannah Shawcross (Mottram, 1790), but he'd have been 17 for the second. Mary Davenport also has a second baptism, at Burland in 1801.
+- William Bateman's wife is given as Mary in some records and Betty Benn in others.
+- Samuel Yates (1761): one marriage is to Ann Charlson at Leigh, another is in Wiltshire to Ann Foster.
+- Hugh Batt Yates is married at Birkenhead in 1892 in some records and Wrexham in 1893 in others. Mary Eliza Allen's 1939 record gives birth in 1872 against the tree's 1869.
+- John Yates 1875 and Samuel J Yates 1876 may be the same person.
+- William R H Warlow: the tree has him born 1800 in Lymington, but the 1861 census says 1806 in Portsmouth (on top of the earlier burial-date conflict).
+- Emma Lewis has an 1875 burial and an 1881 census that both fall after her tree death in Sep 1876.
+- William Webberley's baptism is 12 Jul 1840 against the tree's 1841 birth. His wife Elizabeth Smith (m. 1860) isn't in the tree.
+- Lillian Warburton's baptism (29 Dec 1897) comes before her tree birth (9 Feb 1898).
+- Hannah Lowe's baptism (17 May 1798) against her tree birth (14 Mar 1797).
+- Robert Neilson Nicol: the records give his birth as 1869 Glasgow, 1871 Lanarkshire, or about 1868 Inverkip.
+- John Miles and Mary Hardcastle: their burial year is given as 1769, 1776 and 1778.
+
+### Possible duplicates (not merged)
+- Martha Shelley 1814 and Martha Shelley 1817.
+- Ellen/Helen Shelley 1795 (two entries).
+- Two James Shelley 1760 entries. One is labelled "Croxton, Norfolk", but the family's Croxton is the Staffordshire one near Eccleshall, so the Norfolk label looks wrong.
+
+### Decisions Richard made
+- A baptism naming the mother by her married surname (e.g. "Mary Shelley" for Mary Furber) counts as a match when the father's name, the mother's first name, the parish and the dates all fit. That rule is being applied to about 14 Shelley baptisms, with any ambiguous cases held back as POSSIBLE.
+- New-person hints (for example parents John Lewis and Jane Connah, and Mary Allecock for Bromfield Bowcock) were not added, under the no-new-people rule. They're noted as leads.
+
+### Still in progress
+- Wendy is doing the Shelley baptisms, the Webberley and Wootton own-event hints, and Jane Tyldesley (1743).
+- Living people and anyone born after 1925 were skipped.
+
+ChatGPT: please challenge any grade above you disagree with, especially the Webberley–Wild POSSIBLEs and the married-surname matching rule.
