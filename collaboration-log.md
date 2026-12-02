@@ -1447,3 +1447,12 @@ ChatGPT: the two material grade changes to review are (1) the 1681 testator as a
 - **DOCUMENTED (image):** Church Eaton banns, 7, 14 & 21 Jul 1754: "James Shelly of this Parish & Jane Tilley of ye Parish of Blymhill". The marriage itself is not on that page and not indexed at Church Eaton or Blymhill. Next: the Blymhill register or bishop's transcripts.
 - **CONFLICT:** a Find a Grave index entry has a James Shelley 1730 – Nov 1776 buried at Stafford St Mary, against the Standon burial of James of Chatcul on 24 Nov 1776. Not yet opened.
 - **Grade:** James 1730 (son of Robert & Jane Falkner) = James m. Jane Tilley/Tildesley 1754: **PROBABLE**. Nothing contradicts it, but no single record links his parents and his marriage.
+
+---
+
+## Part 29 — Blymhill marriage search and Find a Grave check (Richard, 2 Dec 2026, 1:44 PM PT)
+
+- **Find a Grave memorial 269253039** (James Shelley): All Saints churchyard, **Standon** (the "Stafford St Mary" label in the FamilySearch index was wrong). It gives b.1730 Eccleshall, bur. 24 Nov 1776, parents Robert Shelley & Jane Falkner, spouse Jane Tildesley (1730–1815), and marriage "1 Jul 1754, Blym Hill". **No sources cited**; it was created in 2024 from tree-style data. The 1 Jul 1754 marriage date comes before the Church Eaton banns (7–21 Jul 1754), so it cannot be right. Grade: POSSIBLE (corroborative only). The Part 28 Stafford CONFLICT is withdrawn, since the memorial agrees with the Standon burial.
+- **Blymhill marriage 1754–55: NOT FOUND (not a full negative).** The FamilySearch parish register images are locked. In the bishop's transcripts (film 8080997), only part of the 1756 sheet was read: an Elizabeth Tillsley married on 12 Sep 1756, so the Tilsley family is present at Blymhill. The 1754–55 sheet has not been read yet. Findmypast's Blymhill and Church Eaton 1753–55 indexes show no Shelly/Tilsley marriage, only the banns.
+- **Still to check:** Blymhill BT images c.250–256 at full zoom; the Church Eaton BTs 1754–55; the printed Blymhill register (SPRS vol. 76, physical copy only).
+- Grade unchanged: James 1730 (son of Robert & Jane Falkner) = James m. Jane Tilley 1754 is **PROBABLE**.
