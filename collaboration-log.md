@@ -662,3 +662,10 @@ The ScotlandsPeople statutory births index was searched: free index only, no cre
 - Findmypast newspapers, 1 Mar–31 Jul 1923: "fountain street" smith (73 hits, 2 Liverpool, both other people at 16 Fountain St), "fountain-street" smith (75), jemima smith tranmere (0), jemina smith (4, irrelevant), smith tranmere widow magnus (0), "Magnus Smith" (3, irrelevant). **No notice found.**
 - **Coverage gap:** Findmypast's Birkenhead News runs only 1919–1920 (1921–24 issues return errors, with 0 search counts), so a 1923 Birkenhead News notice cannot be checked there. Liverpool Echo, Evening Express and Daily Post are indexed for 1923 but the OCR is poor; a page-by-page browse of their death columns remains possible.
 - Findmypast Birkenhead News, Dec 1919–Dec 1920: no in-memoriam for Magnus Smith.
+
+## 2026-12-02 15:25 GMT — Richard: William Smith, third sweep (negative)
+
+- Ancestry 1939 Register (61596), William Smith b.1887±1, Cheshire: all 28 records opened; **no painter or decorator** (includes a retired policeman b.18 Apr 1887 and a plumber b.10 Jun 1888, neither linked). Lancashire, exact keyword painter/decorator: one hit, William Augustus Smith, b.10 Apr 1888, Warrington, journeyman house painter, wife Elizabeth. **POSSIBLE but weak**: different locality and a middle name not seen in our William's records.
+- Ancestry 1921 (63150), b.1887±2 in Liverpool, exact "painter", Cheshire residence: 0. Liverpool-born painters elsewhere (17) include William Augustus (Warrington) and a William b.1888 in Everton, wife Alice. Neither is linked.
+- WWI service records (8861), keyword Fountain/Birkenhead: 0.
+- **William after 1911 remains UNKNOWN.** Three sweeps (1921, 1939, marriages, deaths, WWI) have not identified him. The thread is parked unless a certificate or family document gives a lead; it is not needed for the Shetland proof, which rests on Matilda's link to Magnus and Jemima.
