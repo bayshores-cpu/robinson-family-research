@@ -42,3 +42,9 @@ Richard (lead). Findmypast (paid plan already held) and FreeBMD (free). Nothing 
 - RQ-035 stays OPEN.
 
 No purchase was proposed. The children's names from the baptisms are not published.
+
+## Addendum, 03:10 Europe/London
+
+- **LAN-OPC:** searched county-wide around 1904 for William Edward Robinson, Johnston with Johanna, Joanna, Johannah or Magnusina, and Johnston with spouse Robinson. **No match.** The only William Edward Robinson was a different man, who married Catherine Gunning at St Mark, Worsley, on 22 Dec 1906 (his father Josiah, a labourer). It has not been checked whether Toxteth Park marriage registers are transcribed on LAN-OPC, so this is **not a negative**. The FreeBMD 1904 index match stands at PROBABLE (strong). Next route: the Liverpool Anglican marriage registers on Ancestry (access held), or a Nonconformist or register-office marriage.
+- **1921, Matilda Smith born 1882–84:** narrowed by Lancashire and Cheshire residence and by the keyword "Liverpool". The only Liverpool-born woman found is **Blanche Matilda Smith**, born 1882, 51 Shamrock Road, Birkenhead, wife of Cecil Herbert Smith (born Westmorland). Smith is her married name, so she is very unlikely to be the 1883 Toxteth daughter of Magnus and Jemima: **POSSIBLE (weak)**, recorded so it is not re-found. All the other Lancashire and Cheshire Matildas were born in Salford, Preston, Audlem or London. About 30 of the 52 national results are still unopened, so there is no negative yet.
+- **1921, Thomas Sinclair Smith:** Findmypast ignores the middle name, and the transcripts give only "Thomas S". Eight or more "Thomas S Smith" candidates were born outside Liverpool, and none is linked. Not resolved. A 1921 search is a poor tool for this man; the 1911 and 1939 records or a directory search are better.
