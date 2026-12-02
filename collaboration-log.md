@@ -1266,3 +1266,50 @@ No archive copy was needed. Findmypast's Staffordshire, Dioceses of Lichfield an
 - Not found: a 1665 Norbury will or a 6 Apr 1666 administration for William Shelley (only Stone 1620/1637/1673 and others).
 
 Next: test whether this William the Elder was the William christened at Eccleshall in 1633 with father William (too young? he'd be 47 with grandchildren — POSSIBLE but tight). Also, which line leads down to James Shelley m. Mary Furber 1780? Ask ChatGPT to look for the Podmore Shelleys in the Eccleshall burials 1680–1700 and in the hearth tax (1666).
+
+---
+
+## Part 25 — Bridging the Podmore Shelleys (1681 will) to James Shelley m. Mary Furber 1780 (Richard, 2 Dec 2026)
+
+Free sources: the 1666 Hearth Tax (Pirehill), printed in *Collections for a History of Staffordshire* 1921 (https://archive.org/details/collectionsfor1921stafuoft), plus FreeREG, WikiTree/FamilySearch, and Salt's *History of Standon*.
+
+- **DOCUMENTED, 1666 hearth tax:** a William Shelley at Podmore (1 hearth "and one converted into a Barne") and a William Shelley at Charnes (1 hearth). No Shelley at Broughton or Croxton. The township assignment comes from OCR headings, so it is partly inferred.
+- **DOCUMENTED:** Thomas bap. 12 Nov 1663 Eccleshall, father Wm. Shelley **of Charnes** (FreeREG).
+- **DOCUMENTED, Chatcull (Standon register):** Robert & Jane Shelley of Chatcull bap. Elizabeth 21 Sep 1724. James & Jane of Chatcull bap. John 1765 (bur. 1767), Ann 1767, Mary 1769. **James Shelley of Chatcul bur. Standon 24 Nov 1776**, so the tree's "buried Church Eaton" looks WRONG.
+- **DOCUMENTED:** James b.1760 m. Mary Furber, Eccleshall, 22 Jun 1780.
+
+## 4. Candidate chain and grades (goal 3)
+```mermaid
+graph TD
+ A["William m. Dorothy Bowers 1601 (Eccleshall) – DOCUMENTED marriage"] -->|POSSIBLE| B["William 'the Elder' of Podmore, will 1681, d. by Jan 1682/3 – DOCUMENTED"]
+ B -->|DOCUMENTED in will: son| C["William (son) – bap 1633? at Charnes by 1663 – POSSIBLE"]
+ B -->|DOCUMENTED in will: son| D["Robert, executor – DOCUMENTED"]
+ C -->|DOCUMENTED| T["Thomas bap 12 Nov 1663, father Wm of Charnes"]
+ D -.->|UNKNOWN| E["Robert of Chatcull, wife Jane, dau Elizabeth bap 1724 – DOCUMENTED"]
+ E -->|PROBABLE| F["James of Chatcull, bur 1776 – DOCUMENTED"]
+ F -->|DOCUMENTED| G["children John 1765, Ann 1767, Mary 1769 + James b.1760 at Blymhill?"]
+ G --> H["James m. Mary Furber, Eccleshall 22 Jun 1780 – DOCUMENTED (via WikiTree/FamilySearch)"]
+```
+| # | Link | Grade | Basis / gap |
+|---|---|---|---|
+| 1 | William + Dorothy Bowers m. 1601 (Eccleshall) | DOCUMENTED | SPRS Part 1 extract / FamilySearch; entry says "of Bromlye" not Podmore |
+| 2 | That William is father of testator William the Elder | POSSIBLE | Naming echoes (testator has Dorothy and Edward among children; groom's wife Dorothy; Edward Shelley buried Eccleshall 1606). No baptism seen. |
+| 3 | Testator → sons William, Edward, Thomas, John, Robert | DOCUMENTED | Will, per parent's transcription |
+| 4 | William bap. 1633 is the testator's SON (not the testator) | POSSIBLE (best-supported, see §5) | Thomas 1663 father Wm of Charnes; hearth tax William at Charnes 1666 |
+| 5 | Robert (executor) → tree's Robertus b. 22 Sep 1650 Ashley, m. Maria North, d. 1712 Ashley | POSSIBLE → treat as UNKNOWN | Tree attachment is an index entry (AGBI) with no father. Ashley is a different parish from Eccleshall; the family were at Eccleshall (Podmore/Charnes) in 1633 and 1663 and Robert would be ~33 in 1683. Needs Ashley/Eccleshall baptism. |
+| 6 | Robertus (1650) → Robert b. 1690 Chatcull | UNKNOWN | No record seen |
+| 7 | Robert and Jane of Chatcull exist in 1724; tree's Robert (b.1690 Chatcull, d.1736 Eccleshall, wife Jane Faulkner) is the same man | DOCUMENTED existence; identity PROBABLE | Same hamlet; no marriage record for Robert and Jane Faulkner found in FreeREG. |
+| 8 | Robert → James bap. 4 Jan 1730 Eccleshall | UNKNOWN (PROBABLE by locality) | Tree index only, no named parents seen; Robert and Jane then at Chatcull. Robert (d.1736) is the only Chatcull Shelley adult male seen in the 1730s. |
+| 9 | James (bap. 1730) = James of Chatcull, buried Standon 24 Nov 1776, husband of Jane (Tyldesley, tree) | DOCUMENTED burial/abode; identity with 1730 baptism PROBABLE | 1776 burial: James of Chatcul. Tree says "buried Church Eaton", which looks wrong (FreeREG shows Standon). |
+| 10 | James and Jane have a son James b. 1760 (bap. Blymhill) | DOCUMENTED (WikiTree, FamilySearch) | https://www.wikitree.com/wiki/Shelley-1108; Standon children 1765–69 are the same couple's later children (PROBABLE, no abode link for Blymhill). |
+| 11 | James m. Mary Furber 22 Jun 1780 Holy Trinity Eccleshall | DOCUMENTED | WikiTree cites FamilySearch. |
+
+Tree flaws found : William "b. 1602 d. 1682, BURI 13 Dec 1683" is inconsistent with probate 26 Jan 1682/3 (burial would predate probate). His source attachments include Essex and Isle of Man records, a sign of conflation with other Williams. William b.1576 d.1665 is unsourced.
+
+## 5. 1633 William: testator, or testator's son? (goal 4)
+Facts: William bap. 17 Feb 1633, Eccleshall, parent William (FamilySearch 1:1:J7WC-G35; parent's file). Thomas bap. 1663, father Wm. of Charnes (FreeREG). Hearth tax 1666: William at Charnes (1 hearth) and William at Podmore (1 hearth plus barn). Will 1681: "William the Elder" with a son William; appraiser Thomas Shelley.
+- **H-A: the 1633 William is the testator.** He would be ~48 at the will. Fits Mary 1657 and Thomas 1663 as his children, and the appraiser Thomas as a son. Against: the will itself says abode Podmore, and the 1663 baptism says Charnes; married daughters plus Jones grandsons by 1681 need children born by c.1655 (his daughters b. ≤1655 when he was ≤22 or less), a tight fit. "The Elder" implies another William already adult. POSSIBLE only.
+- **H-B: testator is a son of William (m.1601), b. c.1602–1612; the 1633 William is the testator's eldest son, living at Charnes by 1663 (Thomas 1663 = grandson).** Fits "the Elder" and an older man in 1681 (age ~70–79), the elder William's 1666 administration, children by c.1630–1655 (the daughters, Jones grandsons), the Dorothy name from the mother, and two Williams in the 1666 hearth tax. Against: no baptism of a William c.1602–1611 yet seen (the baptisms 1612–1619 are in no free transcript); but the 1633 baptism itself shows a father William already having children in 1633, which also fits the testator being that father.
+- **Best reading, POSSIBLE:** H-B. Needs an image check: the 1633 entry's father/place/mother, and the Eccleshall baptisms 1600–1632.
+
+**Still open:** the image checks listed in Part 25 §6 are now running on Findmypast and FamilySearch. They cover the 1633 baptism entry, Eccleshall Shelley baptisms 1600–1660, a Robert c.1645–60 and c.1690, James 1730 with parents, the Robert & Jane and James & Jane Tyldesley marriages, and the 1666 administration (Staffs Name Index 32394). Fallback if Findmypast lacks images: SPRS Eccleshall Part 2 (1620–1667), about £7, which needs Glyn's approval.
