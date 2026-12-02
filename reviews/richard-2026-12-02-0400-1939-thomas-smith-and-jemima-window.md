@@ -112,3 +112,23 @@ Richard (lead). Findmypast (paid plan already held). Nothing bought, no contact,
 - **Next free routes (record types that do not depend on the death index):**
   - BNA/Findmypast newspaper notices for Smith at Fountain Street, Birkenhead, 1921–39.
   - The National Probate Calendar.
+
+## Addendum, 04:55: newspapers and the probate calendar (free or existing plan; nothing bought)
+
+**Findmypast/BNA newspapers, 1921–39, Cheshire and Lancashire**
+- **Coverage gap:** Birkenhead News and the Birkenhead & Cheshire Advertiser have **no coverage for 1921 to about 1945** in the archive. Searching within those titles gives zero hits for "Smith" in 1921–25 and 1940–45. A local death notice, if one was printed, cannot be searched there.
+- **Liverpool titles searched:**
+  - "Jemima Smith" with Birkenhead: four hits, none ours. One is an Old Swan widow (1938). Another is a Jemima Smith, "youngest daughter of the late James Smith", of Great Crosby, died 29 Nov 1921: WRONG, a different woman.
+  - "Fountain-street, Tranmere": 14 Liverpool Daily Post family or court notices (1924–39) for other households (Ryder no. 9, Kellick and Mulcoy no. 20, Platt no. 23, Jackson, Williams). None names Smith.
+- **"Magnus Smith":** no Cheshire or Lancashire hits. The national hits are living Shetland men.
+
+**National Probate Calendar, Smith, Williamina and Jemima, deaths 1921–45**
+- **Williamina:** calendar pages only for 1940 and 1941, not yet read.
+- **Jemima:** pages for 1925, 1926, 1929, 1930, 1939, 1940, 1942, 1944 and 1945. Only 1925 and a 1926 keyword page were read, with no Birkenhead, Tranmere or Fountain Street entry. The rest are unread.
+- **Reading:** this is weak negative evidence. A widow of modest means quite often left no grant.
+
+**Status:** Jemima's death is still UNKNOWN. **This does not affect the Shetland lineage**, which runs Matilda, then Magnus and Williamina, then Thomas Smith and Martha. That chain rests on the 1883 birth record, due about 8 Dec.
+
+**Next free checks:**
+- Burial indexes (Deceased Online or Wirral Council) for Flaybrick and Landican, 1921–39. Searching is free.
+- The unread probate calendar pages.
