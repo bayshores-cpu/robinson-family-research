@@ -81,3 +81,34 @@ Richard (lead). Findmypast (paid plan already held). Nothing bought, no contact,
 - **Next free checks:**
   - GRO and FreeBMD for 1940–57, Merseyside, age 90 and over.
   - ScotlandsPeople for 1940–55, plus EDWARDSON / JEMIMA.
+
+## Addendum, 04:35: deaths after 1939 (free; no images viewed; no credits spent)
+
+**GRO, England and Wales, 1940–57, Smith, female, age 87–107, Jemima and Williamina (exact and derivative)**
+- **Jemima, five results, none on Merseyside:**
+  - Downham 1943, aged 90.
+  - Fulham 1941, Jemima Harriett, aged 87.
+  - Frome 1947, aged 88.
+  - Chatham 1948, aged 98.
+  - Edmonton 1947, Jemima Emily, aged 96.
+- **Williamina:** none.
+
+**ScotlandsPeople, 1940–60, age 88–110**
+- **Smith / Williamina:** three results, none in Shetland and none from the right family:
+  - Aberdeen 1955, Williamina Vale, aged 88.
+  - Dundee 1947, Williamina Arno, aged 91.
+  - Liff 1957, aged 89.
+- **Smith / Jemima:** one result, Sandwick and Cunningsburgh (Shetland) 1950, aged 89. That means a birth around 1861, so it does not fit.
+- **Edwardson with Williamina or Jemima:** none, for 1940–60 or for 1921–39.
+
+**Summary**
+- No death index entry consistent with a June 1849 birth has been found in England, Wales or Scotland, 1921–57.
+- Her death is still UNKNOWN. The 1921–39 window stays the most likely, because of her age and her absence in 1939, but it is not proven.
+- **Untried forms:**
+  - Index errors in age or forename, e.g. "Jane" or a second name only.
+  - "Mina" exact.
+  - Scottish variants such as Wilhelmina, Williamena or Edmondson.
+  - Deaths outside Britain.
+- **Next free routes (record types that do not depend on the death index):**
+  - BNA/Findmypast newspaper notices for Smith at Fountain Street, Birkenhead, 1921–39.
+  - The National Probate Calendar.
