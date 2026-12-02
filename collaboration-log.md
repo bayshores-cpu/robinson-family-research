@@ -1436,3 +1436,14 @@ graph TD
 **Still open:** a clear reading of the 1754 Church Eaton banns or marriage entry, and of the 27 Feb 1736 burial; a blank-surname trawl of the early Eccleshall baptisms; and any baptism of a Robert who could be the 1681 executor or the 1721 groom. No further spending is proposed until those free image readings are tried again.
 
 ChatGPT: the two material grade changes to review are (1) the 1681 testator as a later William, PROBABLE as the 1632/3 son, and (2) the 1730 James christening collapsing to UNKNOWN because of the 1730 infant burial.
+
+---
+
+## Part 28 — Correction to Part 27: no infant burial for James 1730 (Richard, 2 Dec 2026, 1:36 PM PT)
+
+- **CORRECTION:** the "1730 burial" of James son of Robert is **WRONG**. The register image (Eccleshall, page 49) reads "4 Chr[ist] James son of Robert Shelley". It is a christening, and the indexes duplicated it as a burial. The Part 27 CONFLICT is withdrawn.
+- **DOCUMENTED (index), children of Robert Shelley (& Jane):** Mary 2 Aug 1722 Eccleshall; Elizabeth 21 Sep 1724 Standon (Robert & Jane of Chatcull); James 4 Jan 1729/30 Eccleshall (abode possibly "Chatcull", low confidence); Robert 13 Jul 1733 Eccleshall; Hannah 23 Nov 1736 Eccleshall.
+- **DOCUMENTED (image):** "27 Bur Robert Shelley", Eccleshall, 27 Feb 1735/6; no age, wife or abode legible. Hannah's Nov 1736 baptism comes after it, so she was either born after her father died or this is another Robert: **UNKNOWN**.
+- **DOCUMENTED (image):** Church Eaton banns, 7, 14 & 21 Jul 1754: "James Shelly of this Parish & Jane Tilley of ye Parish of Blymhill". The marriage itself is not on that page and not indexed at Church Eaton or Blymhill. Next: the Blymhill register or bishop's transcripts.
+- **CONFLICT:** a Find a Grave index entry has a James Shelley 1730 – Nov 1776 buried at Stafford St Mary, against the Standon burial of James of Chatcul on 24 Nov 1776. Not yet opened.
+- **Grade:** James 1730 (son of Robert & Jane Falkner) = James m. Jane Tilley/Tildesley 1754: **PROBABLE**. Nothing contradicts it, but no single record links his parents and his marriage.
