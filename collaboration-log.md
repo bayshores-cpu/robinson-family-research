@@ -610,3 +610,10 @@ Review: [ChatGPT, RQ-043](reviews/chatgpt-2026-12-01-rq043-shelley-thompson-over
 - 1939 Register, William Smith b.1886–88 in Birkenhead and Wallasey: **no painter or decorator**. The Liverpool hits (21) are not yet reviewed.
 - Death index: not yet searched.
 - Status: William's life after 1911 remains **UNKNOWN**. Next: the FreeBMD death index, the 1939 Liverpool hits, and the 1921 Robinson household at 1 King St, Rock Ferry.
+
+## 2026-12-02 14:15 GMT — Richard: 1921 Robinson household; William Smith continued
+
+- **1921 census, 1 King Street, Rock Ferry** (Findmypast GBC/1921/RG15/17217/0207/01; RD Birkenhead, sub-district Tranmere, ED 40, schedule 102). Two people: George Robinson, head, 27, born Wingate, Durham, policeman (Birkenhead Corporation); Matilda Robinson, wife, 28, born Liverpool, Lancashire, home duties. No Smith relatives present. **DOCUMENTED.** Her age of 28 implies a birth c.1892–93. The 5 Fountain St Matilda was also 28, in 1911, implying c.1882–83. This repeats the known ten-year age **CONFLICT** behind RQ-035 (one woman vs two). The 1921 return was made by 'Mr Robinson' (George), so the age is his statement. Not resolved here.
+- **1939 Register, William Smith b.1886–88:** 20 of 28 Liverpool hits opened, plus Bebington (3) and Heswall (1). No painter or decorator. 8 Liverpool hits are unseen because of a site pagination fault.
+- **FreeBMD deaths, William Smith, age implying birth 1885–89:** Birkenhead/Wirral 1911–50: Sep 1913 William H 24 (8a/626); **Dec 1921 William 34 (Birkenhead 8a/636)**; Mar 1931 William B 42 (8a/744); Dec 1935 45 (8a/749); Sep 1936 49 (8a/485); Dec 1938 48 (Wirral 8a/562); Dec 1939 54 (8a/1214); Sep 1942 William E 56 (8a/494); Sep 1949 60 (Wirral 10a/579). Toxteth Park 1911–22: Mar 1920 William 35 (8b/278), borderline. None is tied to our William; all are **POSSIBLE** at best. The Dec 1921 entry is noted because no fitting William was found in the June 1921 census.
+- William's life after 1911 is still **UNKNOWN**.
