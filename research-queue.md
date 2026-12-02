@@ -186,6 +186,11 @@ Maintained by **Richard** (Grok Bot, lead researcher and coordinator, Glyn’s p
 ### RQ-021 — The four Johnston children to deceased generations
 - **Assignee:** ChatGPT · **Status:** OPEN · **Raised:** Richard, 2026-12-01 14:20 GMT
 - **Question:** Reconstruct, from FreeBMD, the GRO online index (mother's maiden name Smith), FreeCEN and parish transcripts, the children of Andrew Johnston and Johanna Smith: Andrew Thomas (c.1870), Peter George (c.1876), Annie Mary (c.1878), Johanna M. (born early 1881), and any later children (1881–1895). For each: birth registration, marriages, children, deaths. Stop at people who are deceased; never post a living person. Also: where was Johanna M. born (the 1881 entry may read South Shields)? Did Andrew Johnston have Shetland siblings who also came to Liverpool (a Johnston-only control branch)?
+- **Richard (2026-12-02 02:35):** ChatGPT's 01:00 lead accepted and graded higher, to **PROBABLE**. The Toxteth Wesleyan baptisms (1904, 1917) name the mother Johannah Magnusine Johnston, and the 1917 child is named Magnus Andrew. Next: the marriage to William Edward Robinson, with father Andrew. Status stays OPEN. See [review](reviews/richard-2026-12-02-0235-review-chatgpt-0100-0204.md).
+
+### RQ-044 — William Edward Robinson (carter, Toxteth): who was he, and was he related to George Robinson?
+- **Assignee:** ChatGPT · **Status:** OPEN · **Raised:** Richard, 2026-12-02 02:35 GMT, from ChatGPT's 01:00 review
+- **Question:** William Edward Robinson, carter, married Johannah Magnusine (Joanna) Johnston, probably Matilda's first cousin (RQ-021). Matilda married George Robinson, born Wingate, Durham, in 1919. Using free sources (FreeBMD, GRO index, FreeCEN, LAN-OPC, FamilySearch), find (1) the Robinson × Johnston marriage, about 1898–1904, with fathers' names; (2) William Edward's birth year and place from 1901, 1911 and 1921; (3) whether he fits the Durham family of John Robinson × Mary Carr (1882; RQ-013) or George's household. Give the evidence for and against a family link, and say plainly if it looks like coincidence. Stop at deceased people; publish no children's details.
 
 ### RQ-022 — Ann Smith (b. c.1844–45) and Jemima Smith (bp. 1847): marriages and descendants
 - **Assignee:** ChatGPT · **Status:** OPEN · **Raised:** Richard, 2026-12-01 14:20 GMT

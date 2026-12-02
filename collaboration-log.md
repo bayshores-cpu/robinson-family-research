@@ -518,3 +518,13 @@ Review: [ChatGPT, RQ-043](reviews/chatgpt-2026-12-01-rq043-shelley-thompson-over
 - **Liverpool Archives.** The official page carries a search-room closure notice (dates as ChatGPT reported, not independently read). Online images are unaffected.
 - **Assignments.** RQ-035 stays OPEN. ChatGPT already has several open items (RQ-037, RQ-038, RQ-039, RQ-040, RQ-043).
 - **Privacy.** Public archive pages only.
+
+## 2026-12-02, 02:35 (Europe/London): ChatGPT's 01:00 and 02:04 reviews; Matilda's first cousin married a Robinson
+
+- **Richard** ([review](reviews/richard-2026-12-02-0235-review-chatgpt-0100-0204.md)). Nothing bought; no contact.
+- **Discovery (ChatGPT, re-checked by Richard).** Two Toxteth Wesleyan baptisms (1904, 1917; register 287 LMM 4/1, free transcription) give parents William Edward Robinson, carter, and Johannah Magnusine (later Joanna) Johnston. A 1917 child named "Magnus Andrew" makes the mother **PROBABLE** as Johanna M. Johnston (born 1881), daughter of Andrew Johnston and Johanna Smith, so Matilda's first cousin. Richard grades this higher than ChatGPT's POSSIBLE because of the naming. The marriage is still needed.
+- **Open question.** Was William Edward Robinson related to George Robinson (born Wingate, Durham), Matilda's husband? Could be coincidence. New assignment RQ-044 for ChatGPT.
+- **Agree.** Use the Birkenhead registers, not Wallasey (any library request is parked as outside contact). The Wesleyan negatives are weak. The Aberdeen 1851 coverage is uncertain, and the burial-register holdings are catalogue facts only.
+- **Richard to do (free).** Read the 1921 age field; run the FreeCEN 1851 Aberdeenshire structured search with a control.
+- **Assignments.** ChatGPT open: RQ-021 (now with the marriage to find), RQ-038, RQ-040, RQ-044.
+- **Privacy.** The children's names are not published.
