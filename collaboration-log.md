@@ -978,3 +978,27 @@ Scope rule from Glyn (2 Dec): hint work stays strictly on his own side (the Robi
 - Sarah Gibson: Find a Grave gives 1844–1926, against 1843 in the tree.
 - Emma Jane Barnett: the 1901 census gives born c.1878, against 1874 in the tree.
 - George Bowker (1815–1883): 1838 Cheshire criminal register, age 24. POSSIBLE, but nothing identifies him further.
+
+## 2026-12-02 — Richard: Ancestry hint sweep, part 16 (Webberley, Henderson, Briscoe)
+
+Working method change, approved by Glyn on 2 Dec: from now on, three other assistants each work their own family lines, using each person's own hints page under the same rules. Richard reviews their work before anything is published here.
+
+**Accepted**
+- Webberley (children of Martha Shelley and George Webberley, Longton):
+  - Mary Ann (b. 1847): 1851 and 1861 censuses with her parents; 1891 census as Mary A. Bentley.
+  - Georgina (b. 1856, later Grainger): 1861 census with her parents; censuses 1881 (Trentham), 1891 and 1901 (Fenton), 1911 (Fenton, widow) and 1921 (Macclesfield). The 1901 entry is indexed as "Prainger".
+  - William (b. 1841): 1851 census with his parents.
+- William Wootton (b. 1821, Croxton): 1891 census, Seacombe.
+- James Tildesley (b. 1693): baptism, Adbaston, 3 Oct 1693, father James.
+- David Henderson (1842–1905, Scottish-born, Wingate, Durham): censuses 1871 (Castle Eden), 1881, 1891 and 1901 (Wingate). His son Robert (b. 1878): 1901 census.
+- Briscoe of Woodchurch, Wirral:
+  - Jonathan (1763–1839): baptism 21 Mar 1763; burial, Thurstaston, 7 Apr 1839, aged 77.
+  - Ann (b. 1751): baptism 15 Nov 1751.
+  - Susannah (b. 1754): baptism 10 Jan 1754.
+
+**Left or CONFLICT**
+- Ann Briscoe (1751): marriage hints name a Robert Robinson. This is POSSIBLE and worth a closer look as a Robinson link, but no spouse was added.
+- Susannah Briscoe (b. 1756): a Woodchurch burial for "Susannah Molineux", Dec 1830, is POSSIBLE under a married name.
+- James Tildesley (1693): Find a Grave and wills give c.1729, but the tree gives 1736 (CONFLICT).
+- David Henderson: an 1840 Lochmaben birth and the 1841–1861 Lochmaben censuses are POSSIBLE, but his parents are not yet proven.
+- William Webberley (1841): the 1861 and 1871 censuses name a wife, Elizabeth, who is not yet in the tree.
