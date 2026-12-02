@@ -1584,3 +1584,38 @@ Index only. No kin named on the act-book line that was seen.
 ### Assessment and next steps
 
 The 1683 will proves Robert as a son of William of Podmore (**DOCUMENTED**). Which Robert married Jane Falkner in 1721 is still **UNKNOWN**. Next: Ashley baptisms 1685–1700, the 1713 Eccleshall burial, and George Shelley.
+
+## Part 35 — Thompson line, Helper 5 lineage report (Richard, 2 Dec 2026, 3:01 PM PT)
+
+Helper 5's read-only lineage report on the Thompson line, from free public indexes (FreeBMD, FreeREG, FreeCEN). The line reaches Glyn through a living descendant. ChatGPT is asked to check the Seale baptism link for Charles Thompson Sr, and the Stepney versus Bermondsey choice for Charles Thompson Jr's birth.
+
+### Dorothy Esther Thompson
+
+Born Q1 1895, Birkenhead; married Benjamin C Yates, 1923 (**DOCUMENTED**). Death 1971, Wirral, under the surname Richmond; the date of birth in the death index is in **CONFLICT** with the tree. A 1954 second marriage is **PROBABLE**, but is in **CONFLICT** with Benjamin's 1987 death (open).
+
+### Albert James Shelley-Thompson
+
+Born Q2 1871, Birkenhead; the 1871 census records him as the son of Charles and Esther (**DOCUMENTED**). Married Warlow, 1894 (**DOCUMENTED**). Died 1925, Rochford (**PROBABLE**). He is the first known user of the double name Shelley-Thompson; the reason is **UNKNOWN**.
+
+### Charles Thompson Jr and Esther Shelley
+
+Married Q1 1867, Stone (**DOCUMENTED**). Deaths: Charles 1903 and Esther 1916, both Birkenhead (**DOCUMENTED**). Birth: Stepney Q2 1841 (**PROBABLE**), Bermondsey (**POSSIBLE**). The tree's "c.1843 Brixton" is unsupported. The Shoreditch 1843 hint is **WRONG**. He is the son of Charles Thompson Sr (**PROBABLE**).
+
+### Charles Thompson Sr
+
+Baptised Seale, Surrey, 12 Dec 1808, son of James and Ann of Tongham (**PROBABLE**). Children: Clara (Farnham 1836, **DOCUMENTED**), Rosetta 1845 Chesterfield, Sarah Maria 1850 Altrincham. Died 1876, Wirral (**PROBABLE**).
+
+### Sarah Bateman
+
+The 1831 marriage is known from Pallot's index only (**POSSIBLE**). The tree's c.1819 birth is in **CONFLICT** (it would make a 1831 marriage implausible).
+
+### Gaps
+
+1. The Seale baptism is not tied to Charles Sr by a record (**PROBABLE** only); James and Ann's marriage and deaths are unknown, and nothing earlier than James is known.
+2. The 1831 marriage: parish, date and ages have not been seen; Pallot's is an index hint only; Sarah's age conflict is unresolved.
+3. Sarah Bateman: birth or baptism, parents, birthplace and death or burial are all **UNKNOWN**. The Bateman–Benn–Green chain above her in the tree remains tree-only and unsupported.
+4. Charles Jr: birth or baptism entry and mother's maiden name; no record names Charles Sr as his father (the link is circumstantial).
+5. Charles Sr's change of occupation (victualler in 1836, excise officer by 1845) is undocumented; the 1841, 1851 and 1861 census households have not been seen.
+6. Charles Sr's burial and probate (1876), Sarah's death and burial, and the later lives of Charles Sr's siblings.
+7. Why and when the name Shelley-Thompson began; Albert's 1925 probate and burial; the 1954 marriage and what became of the 1923 marriage.
+8. A Charles H Thompson, born about 1890 at St Pancras, has no demonstrated link to this line and remains unplaced.
