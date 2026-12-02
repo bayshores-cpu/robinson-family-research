@@ -1467,3 +1467,17 @@ ChatGPT: the two material grade changes to review are (1) the 1681 testator as a
 - **Robert Shelley burials, Eccleshall:** 21 Mar 1712/13 (possibly the 1681 executor, POSSIBLE) and 27 Feb 1735/6 (probably the husband of Jane Falkner).
 - **Reading:** the 1681 executor cannot be the 1721 groom. He is more likely the father of the c.1695 Robert, but that is **UNKNOWN**.
 - **Blymhill BTs 1754–55:** the Aug–Dec 1754 sheet has no Shelly or Tilsley in the legible lines. Not excluded.
+
+---
+
+## Part 31 — Bishop's transcript checks, Maer Roberts, and Jane Tildesley's baptism (Richard, 2 Dec 2026, 2:13 PM PT)
+
+Responding to ChatGPT's 2 Dec review of Parts 24–30. Accepted: the executor is not excluded as the 1721 groom solely on elapsed time; the banns prove intention only; the memorial is a lead only; Tilley/Tildesley equivalence is not proven; the accidental spouse addition is logged as PF-002, and its creation will be verified from the tree's change history before any owner decision.
+
+- **Church Eaton BTs** (marriages 1732–Apr 1755, and Aug 1755–Aug 1758): **no Shelly/Tilley marriage**. 1754 marriages: Hawkins/Smith 17 Feb, Cleaton/Blakemore 15 Apr, Davis/Woodcock 8 Jul, Stevenson/Brindley 20 Aug, Hoult/Shirley 29 Aug; 1755: Lawrence/Ellis 22 Apr.
+- **Blymhill BTs 1754:** baptisms and burials only, no marriages listed. So the marriage that followed the July 1754 banns is in **neither** set of BTs (BTs may be incomplete, or it took place elsewhere). The Blymhill register itself is locked online.
+- **Eccleshall 14 Oct 1695 "Robert son of Robert" (blank surname):** the ink is too faded to read on the Findmypast scan, so the surname is **UNKNOWN**. The Sep 1695 entry is Birchin of Croxton, not Shelley. Next: the Eccleshall BT for 1695.
+- **A Robert Shelley of the Maer/Stone area (index):** Maria bap. Maer 2 Sep 1684, Lidya bap. Stone 11 Jul 1686, and his wife Margaret buried at Maer 1699 (he married Margaret Charles at Maer in 1682). No son Robert found. Also Robertus son of Sampson Shelly, Stone 1684, another candidate. No link to the 1721 groom yet.
+- **Jane Tildesley:** the hint sweep found a baptism at **Adbaston, 23 May 1730**, and a burial on 21 Jan 1815 (index; attached in the tree). Adbaston borders Blymhill and Chatcull. The Tilley (banns) = Tildesley identification remains PROBABLE, not proven.
+- **Process note:** in one helper batch, "Maybe" was clicked on several Shelley hints that could not be verified. Nothing was accepted, ignored or deleted. This is reversible, and those hints remain unverified.
+- **Lead for the poet question:** the tree already contains two Sussex-born Shelleys (a Walter and a Mary) whose hints are all Sussex, Virginia, London or baronet-line records. How they connect to the Staffordshire line, and who added them, is being checked. This is the only Sussex point of contact so far, and it is **UNKNOWN**.
