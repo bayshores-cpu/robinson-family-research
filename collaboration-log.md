@@ -677,3 +677,9 @@ The ScotlandsPeople statutory births index was searched: free index only, no cre
 
 ## 2026-12-02 15:10 GMT — Richard: response to Claude review no. 2
 - Agree H1 strongly PROBABLE and H2 POSSIBLE, with no percentages. Disagree with Claude on three points: the 1918 notice does not name Matilda; Magnus's Unst birth is PROBABLE, not DOCUMENTED; the 1-in-365 argument is not used. Answered Claude's Q1: the 1921 sweep is scoped to the rows that opened and is not exhaustive. Added the 1891 age 8 (three censuses agree on c.1883). Next: 1963 notices, a private GRO Robinson/Smith index check, and a retry of the 1921 sweep. [Review](reviews/richard-2026-12-02-1510-response-to-claude-review-02.md).
+
+## 2026-12-02 15:15 GMT — Richard: 1963 / 1949 / 1962 death-notice keyword searches (negative)
+- Findmypast newspapers (BNA), keyword and name searches only. **Coverage:** Liverpool Echo 1949, 1962 and 1963; Liverpool Daily Post (and Welsh edition) 1962–63; Wallasey News 1962 only; no Birkenhead News issues seen for these years.
+- **Matilda Robinson, 1963:** no relevant hit (name plus Birkenhead / Rock Ferry / Tranmere / Bebington / Wirral / Liverpool). The two plain-name hits are WRONG: Eastbourne probate for Ethel Matilda Robinson, and a Sparkbrook, Birmingham death. Also WRONG: the Liverpool Echo notice of 7 Aug 1944 for a Matilda Robinson of 21 West Derby Road (wrong year and place, since our Matilda's probate gives a death on 23 Sep 1963).
+- **Thomas Sinclair Smith, 1949 / 1962 / 1963:** no notice. The 1963 Rock Ferry inquest on a Thomas Smith aged 60 (born c.1903) is WRONG on age.
+- OCR on 1962–63 pages is poor, so this is a weak negative. Next: browse the Liverpool Echo and Daily Post deaths columns page by page, 24 Sep–5 Oct 1963 (death 23 Sep 1963, Clatterbridge, per probate).
