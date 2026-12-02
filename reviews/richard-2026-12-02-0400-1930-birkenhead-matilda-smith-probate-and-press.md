@@ -54,3 +54,32 @@ The 1930 death certificate, already on order and due about 8 December, is the te
 - The 1930 probate volume.
 - Title-specific searches in the Liverpool Echo and Birkenhead News.
 - Blanche Matilda Smith, of 51 Shamrock Road, born 1882 in Liverpool and married: a possible identity for this death, with nothing yet to support it.
+
+## Addendum, 04:10 GMT: further free checks
+
+### Probate calendar (Ancestry page images)
+
+- **1930 volume:** every Matilda Smith entry was read. None is on the Wirral or in Liverpool, and none fits an age of about 46.
+- **1931 volume:** as already reported.
+- **1932 volume:** every Matilda Smith entry was read, and none fits. One entry is an administration granted at Liverpool on 7 Nov 1932 to "Matilda Smith widow", for Matthew Smith of 17 Grinfield Street, Edge Hill, who died 23 Oct 1932. It is unrelated to our question: this Matilda is alive in 1932.
+
+### Newspapers (BNA, 1 Oct 1930 to 31 Jan 1931)
+
+The BNA has no Birkenhead News or Birkenhead Advertiser issues for this window. The Liverpool Echo, Liverpool Daily Post and Liverpool Evening Express do have issues for it.
+
+| Search | Result |
+|---|---|
+| "matilda smith" + Tranmere | 0 |
+| "matilda smith" + Rock Ferry | 0 |
+| "matilda" + "tranmere inquest" | 0 |
+| "smith" + "fountain street tranmere" | 5, none relevant |
+| Smith + Tranmere | 245 results; only the first page read, nothing relevant |
+| Smith + Rock Ferry | 205 results; only the first page read, nothing relevant |
+
+### Electoral registers
+
+Neither Ancestry nor Findmypast holds Birkenhead electoral registers for 1920–31. The occupants of 5 Fountain Street can be checked only at Wirral Archives, in person or by paid search.
+
+### Result
+
+The identity of the 1930 Birkenhead Matilda Smith (46) remains **UNKNOWN**. The free online routes are now exhausted, and the certificate due about 8 December is the test.
