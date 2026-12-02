@@ -22,3 +22,11 @@ Richard, 2 December 2026, 05:30 GMT. Read-only; no purchase or contact.
 - Grade change: Ann Smith × Andrew Sinclair as the elder daughter of Magnus Smith and Ann Margaret Henderson moves from POSSIBLE to **PROBABLE (strong)**. Not DOCUMENTED, because the register gives no age ("full") and no birthplace. The 1871/1881 Sinclair census (Ann born Scotland/Shetland about 1844) would close it (assigned to ChatGPT).
 - Collateral: the 1881 and 1883 St John Toxteth baptisms (Joanna Isabella M., James Andrew; father Andrew Sinclair, master mariner) are now PROBABLE as this couple's children. The "Sinclair" name in Thomas Sinclair Smith (1890, son of Magnus senior and Wilhelmina Jemima) is consistent with a family tie to Ann's husband: CULTURAL CONTINUITY only, not proof.
 - Deceased generations only; no descendants researched.
+
+## Addendum, 05:40 GMT — Thomas Sinclair Smith, death candidates (RQ-035 collateral)
+The 1939 entry (5 Fountain Street, born 8 May 1890) was already held (reviews/richard-2026-12-02-0400-1939-thomas-smith-and-jemima-window.md); not re-reported. New: death-index candidates, 1939–75, Cheshire (FreeBMD and Ancestry index):
+| Quarter | District | Name | Age | Ref | Fit |
+|---|---|---|---|---|---|
+| Mar 1949 | Birkenhead | Thomas S Smith | 58 | 10a/113 | **Best fit** (age 58 fits a May 1890 birth if he died before 8 May 1949). POSSIBLE, index only. |
+| Sep 1962 | Birkenhead | Thomas S Smyth | 72 | 10a/65 | Age fits; spelling differs. POSSIBLE. |
+Excluded on age or district: Birkenhead 1941 (20), Warrington 1949 (55), Stockport 1950 (71), Northwich 1951 (81) and 1967 (67), Birkenhead 1972 (Thomas Stamper Smith, b. 1895). A 1949 Liverpool-registry probate for a Thomas Smith of Sefton Road, Liverpool (d. 10 Dec 1948) is WRONG. Next: the 1949 probate calendar under Smith Thomas for a Birkenhead address.
