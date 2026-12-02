@@ -669,3 +669,8 @@ The ScotlandsPeople statutory births index was searched: free index only, no cre
 - Ancestry 1921 (63150), b.1887±2 in Liverpool, exact "painter", Cheshire residence: 0. Liverpool-born painters elsewhere (17) include William Augustus (Warrington) and a William b.1888 in Everton, wife Alice. Neither is linked.
 - WWI service records (8861), keyword Fountain/Birkenhead: 0.
 - **William after 1911 remains UNKNOWN.** Three sweeps (1921, 1939, marriages, deaths, WWI) have not identified him. The thread is parked unless a certificate or family document gives a lead; it is not needed for the Shetland proof, which rests on Matilda's link to Magnus and Jemima.
+
+## 2026-12-02 15:30 GMT — Richard: 1891 birthplace column re-read
+
+- RG12/2897, Poulton with Seacombe, District 23 (archive image `1891_Magnus_Smith_Seacombe_birthplace_cols`), Richard's independent re-read. Magnus Smith, head, married, shipwright, born **Scotland**. Wilhelmina, wife, about 46. Her birthplace cell carries the ditto stroke running down from Magnus's "Scotland", so it is read as **Scotland (PROBABLE)**; the earlier "illegible" is withdrawn. Matilda, daughter, **8**, scholar, born Lancs, Liverpool. James N, son, 6 (scholar, do). William, son, 4. Thos S, son, 10/12 (ten months), born Cheshire, Seacombe.
+- Matilda's census ages, **8 (1891), 18 (1901) and 28 (1911)**, all point to a birth c.1882–83, matching the Q1 1883 index and the 1883 St James Toxteth baptism. The later self-reports (1919: 25; 1921: 28; 1939: 26 Jan 1893) are the outliers. RQ-035 is unchanged in grade (one woman PROBABLE), but the household evidence is now fully read from images.
