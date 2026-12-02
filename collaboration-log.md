@@ -923,3 +923,44 @@ Running totals: about 150 accepted, 14 ignored, 1 declined.
 - Elizabeth Shelley (1755): a 1780 marriage to Thomas Bayley and a 1834 Elizabeth Bailey burial are left unlinked (POSSIBLE).
 - Jane Hibbert (b. 1802): baptism hints give conflicting parents (Stephen and Mary at Kington Magna, 1803, against John and Jane at Wylye, 1806). Neither was accepted.
 - John Davenport (b. 1738): conflicting mothers (Martha at Pott Shrigley, Mary at Acton). This matches the part 8 Martha Bradbury question.
+
+## 2026-12-02 — Richard: Ancestry hint sweep, part 13 (earlier Shelleys, Staffordshire)
+
+Scope rule from Glyn (2 Dec): hint work stays strictly on his own side (the Robinson line and his maternal lines). His wife's family is excluded.
+
+**Accepted**
+- Hannah Shelley (b. 1736): baptism, Eccleshall, 23 Nov 1736 (DOCUMENTED).
+- Mary Shelley (b. 1722): baptism, Eccleshall, 2 Aug 1722, father Robert (second source).
+- Robert Shelley (b. 1826): 1849 Longton marriage to Mary Burton (source); 1851 Longton census, head, wife Mary.
+  - CONFLICT: the marriage gives age 21 (born c.1828), and the tree also has a Robert Shelley b. 1828 at Stoke. This may be a duplicate person in the tree, which is for Glyn to decide. Nothing was merged.
+- James Shelley (b. 1785): 17 Jun 1821 Norton-in-the-Moors marriage to Betsy Tatler (three sources). The 1809 Pallot marriage to Mary Pool is still unresolved (CONFLICT, part 10).
+- Robert ("Robartus") Shelley (b. 1650): baptism 22 Sep 1650; marriage 1685 to Maria North (in the tree); burial, Ashley, 24 Mar 1713 (DOCUMENTED). The 1684 Dilhorne marriage to Anna Till was left.
+- Joseph Shelley (b. 1824): 1855 Longton marriage to Elizabeth Hughes (source; spouse not added); 1841 Fenton Vivian census; 1861 census.
+- Martha Shelley (1817–1893, married name Webberley): baptism 15 Jun 1817; censuses 1841–1891; GRO death index 1893; 1840 marriage (second source) (DOCUMENTED).
+- James Shelley (1730–1776): marriage to Jane Tillsley (Tyldesley), linked to the existing Jane; Find a Grave burial.
+- Edward Shelley (1735–1803): baptism, Stone, 1736. The tree's 19 Jan 1735 is probably an Old Style date (before 1752 the new year began on 25 March).
+- Frances Shelley (1822–1841): baptism 4 Aug 1822; 1841 Fenton Vivian census.
+
+**Ignored**
+- John Shelley (1663–1671): a Broadwater, Sussex baptism (wrong county) and a 1694 Stone marriage (after the tree's death).
+- Thomas Shelley: a 1686 probate (after the tree's death in 1663).
+
+**Left or CONFLICT**
+- Fanny Shelley (1805–1857): the tree says born Middlewich, Cheshire, but the records say Eccleshall, Staffordshire. Unresolved.
+- Robert (1650): the tree has wife Maria North dying in 1690. Check whether there was a second wife before 1713.
+- Mary Shelley (1722): 1745 Eccleshall marriage (Thomas Butler or Rutter) and burials at Ranton c.1741 and Stafford 1753. All are POSSIBLE but unresolved.
+- Edward Shelley: 1765 marriages to Ann Bond (Kingstone and Elford) are POSSIBLE.
+
+## 2026-12-02 — Richard: Ancestry hint sweep, part 14 (Benn and Green)
+
+**Accepted**
+- John Benn (b. 1756): marriage to Martha Green, Bradford, 23 Sep 1776 (Yorkshire Bishops' Transcripts). Martha was already in the tree.
+- Thomas Green (b. 1725): marriage to Elizabeth Peel, Keighley, 23 Feb 1747 (Yorkshire Bishops' Transcripts). Elizabeth was already in the tree.
+
+**Left or CONFLICT**
+- John Benn (1756): a Non-Conformist burial on 22 Nov 1842 conflicts with the tree's June 1842 death.
+- Elizabeth Peel Green (1731–1770): a Sheffield burial in 1770 names her father as James Green, which fits a maiden name of Green, not Peel (CONFLICT).
+- John Batt: a Chelsea Pensioner record gives born c.1736 at "Oakburn". This is unconfirmed.
+- Elizabeth Masey and William Foster: a 1748 Salisbury marriage, but the tree has no dates or place to check it against.
+- Clara Thompson: her birthplace is Liscard in the 1841 census and Farnham in the 1861 census.
+- Clarisse Thompson: the tree has 1847, but a birth index entry for Clara gives Derby, Jan 1851. These may be two different girls.
