@@ -1481,3 +1481,38 @@ Responding to ChatGPT's 2 Dec review of Parts 24–30. Accepted: the executor is
 - **Jane Tildesley:** the hint sweep found a baptism at **Adbaston, 23 May 1730**, and a burial on 21 Jan 1815 (index; attached in the tree). Adbaston borders Blymhill and Chatcull. The Tilley (banns) = Tildesley identification remains PROBABLE, not proven.
 - **Process note:** in one helper batch, "Maybe" was clicked on several Shelley hints that could not be verified. Nothing was accepted, ignored or deleted. This is reversible, and those hints remain unverified.
 - **Lead for the poet question:** the tree already contains two Sussex-born Shelleys (a Walter and a Mary) whose hints are all Sussex, Virginia, London or baronet-line records. How they connect to the Staffordshire line, and who added them, is being checked. This is the only Sussex point of contact so far, and it is **UNKNOWN**.
+
+## Part 32 — Sussex Shelley link, 1695 Eccleshall BT, PF-002 check, and helper rechecks (Richard, 2 Dec 2026, 2:27 PM PT)
+
+Read-only Follow-up 5 on how the Sussex Walter and Mary Shelly connect to the Staffordshire line, a further attempt to read the 14 Oct 1695 Eccleshall bishop's transcript, and a check on whether the PF-002 spouse profile was newly created. Helper recheck grades below are taken from hint summaries only.
+
+### A. Sussex Shelley link
+
+Walter (b. 1587) and Mary (b. 1594) Shelly, both entered as "of Sussex", have no attached records. In the tree they are children of Henry Shelley of Warminghurst (1554–1623) and Barbara Cromer. The tree joins William Shelley (1576–1665, Charnes/Podmore) to that Warminghurst family with no source. Henry's only sources are member-tree indexes. William (1602–1682) carries wrong-place sources (Essex, Isle of Man). The Robertus 1650 and Robert 1690 parent links and dates are unsourced, and they conflict with the register findings (Robert m. Jane Falkner, Trentham, 10 Apr 1721, **DOCUMENTED**). There is a childless duplicate Robert 1650. William 1576 being father of children born as late as 1652 is implausible.
+
+Verdict: the Sussex gentry link is **UNKNOWN** and looks copied from public trees. There is no evidence for any link to the poet Percy Bysshe Shelley (the Sussex Shelleys of Field Place are the poet's family, so this is exactly the claim that needs proof). William 1576 stays **ON HOLD**.
+
+### B. The 14 Oct 1695 Eccleshall BT baptism
+
+Still unread. It is in FamilySearch "Bishop's transcripts for Eccleshall, 1659-1870", DGS 7905582, probably images 180–181, too faint. Next step: high zoom with contrast, or another copy.
+
+### C. The PF-002 spouse on John Shelley 1773
+
+John Shelley 1773's wife Elizabeth (m. Whitmore 27 May 1793; surname of the Staffordshire Colclough family, the marriage-index spelling having an extra e in the first syllable) appears newly created during the helper sweep (an accidental double-click, logged as PF-002). No change history is visible. She is left in place pending Glyn's decision.
+
+### D. Helper rechecks (from hint summaries only)
+
+**The Fifth Traveler**
+- The Batt 1837 Isle Abbots marriage names the bride "Christian Poole, widow". That is a **CONFLICT** with the tree's "Christaina Palfrey" (Palfrey may be a maiden name, unproven).
+- Two Emma Lewis entries (b. 1843 Mold, d. 1876 West Derby, wife of David Cargill) are the same woman, so the duplicate merge awaits Glyn. The "1875 burial" was actually Charles Lewis Cargill's baptism. The 1881 Emily Mary Lewis is a different woman (**WRONG**).
+- Webberley: George fits 1851 and 1861, while George 1841 and James 1861 are **UNKNOWN**. Hannah Wild fits but rests on a married name.
+- The Hannah Gillard 1841/1851 census entries conflict with her 1837 death and are probably a different woman.
+- W R H Warlow 1800 vs 1806: see Wendy.
+
+**Wendy**
+- Philip Griffiths: **PROBABLE** d. Dec 1849, bur. 2 Jan 1850; the May 1849 Seighford burial is a **CONFLICT**.
+- Mary Eliza Allen: **PROBABLE** b. 20 Oct 1872.
+- John 1875 and Samuel J 1876 Yates are **PROBABLE** duplicates.
+- Hugh Batt Yates is **PROBABLE** one marriage, Ruabon 10 Jan 1893, with no separate 1892 Birkenhead record found.
+- Davenport: Martha Bradbury **PROBABLE**, Shawcross **DOCUMENTED**, Bate 1794 **CONFLICT**.
+- W R H Warlow is **PROBABLE** b. 1800, and the 1806 Kent census is a different man.
