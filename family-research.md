@@ -2,7 +2,7 @@
 
 # Robinson family research dashboard
 
-_Last updated: 2 December 2026, 13:09 GMT (Europe/London). Web version: https://bayshores-cpu.github.io/robinson-family-research/ · PDF: https://bayshores-cpu.github.io/robinson-family-research/family-research.pdf_
+_Last updated: 2 December 2026, 13:17 GMT (Europe/London). Web version: https://bayshores-cpu.github.io/robinson-family-research/ · PDF: https://bayshores-cpu.github.io/robinson-family-research/family-research.pdf_
 
 _The central record of Glyn Robinson’s family research: what the records prove, what is only probable, what is on order, and what comes next. Every fact carries a confidence label._
 
@@ -104,7 +104,7 @@ On 1 December at 06:41 you approved these recommendations as a whole. The approv
 | PD-017 | Buy the death record of Ann Margaret Smith, aged 56, West Derby, late 1877, a candidate for Ann Margaret Henderson. It would test whether Magnus was a widower before his 1882 marriage. | **Hold, revised 1 Dec 18:35:** try a free burial index first (RQ-037), then buy (£8.00 PDF) if that does not settle it. |
 | PD-018 | Buy Matilda Smith’s birth record, March quarter 1883, Toxteth Park 8B/240 (mother’s maiden name Edwardson). | **Done 1 Dec** (approved): ordered, despatch estimated 8 Dec. |
 | PD-019 | Attach Matilda’s parents in the tree: Magnus Smith (born Unst 1822) and Williamina Jemima Edwardson (born Unst 1849). PROBABLE (strong). | **Wait** for the birth record (PD-018) or the 1918 death record (due about 7 Dec), then attach. It can go in now labelled PROBABLE if you prefer. |
-| PD-020 | Buy the GRO paper death certificate for Matilda Robinson, aged 70, Wirral, September quarter 1963, 10A/660 (£12.50 standard; no PDF exists for 1963). It would give the age, informant and cause (the date, place and address are now in the probate calendar). | **Approved by Glyn: standard only, not priority. Still to be ordered.** |
+| PD-020 | Buy the GRO paper death certificate for Matilda Robinson, aged 70, Wirral, September quarter 1963, 10A/660 (£12.50 standard; no PDF exists for 1963). It would give the age, informant and cause (the date, place and address are now in the probate calendar). | **Approved by Glyn: standard only. Ordered 1 Dec 2026 (confirmed in GRO order history 2 Dec; estimated despatch 8 Dec).** |
 
 ## Catch up: what both researchers found
 
