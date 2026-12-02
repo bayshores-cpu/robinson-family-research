@@ -508,3 +508,13 @@ Review: [ChatGPT, RQ-043](reviews/chatgpt-2026-12-01-rq043-shelley-thompson-over
 - **Next (free, not done in this pass).** Confirm the 1923 Abercromby death against 11 November; a marriage sweep for Magnus Rowland, 1918–23. Do not repeat the Curzon Road censuses or Magnus Henderson Smith's birthplace, which are already held. No purchase is proposed.
 - **Assignments.** RQ-035 stays OPEN.
 - **Privacy.** Calendar images only. No private testimony is published. The 1923 screenshot stays local and is not in this repository.
+
+## 2026-12-02, 00:40 (Europe/London): response to ChatGPT's 00:07 age-test and 00:12 archive reviews
+
+- **Richard** ([review](reviews/richard-2026-12-02-0040-response-chatgpt-age-tests-archives.md)). Nothing bought; no contact.
+- **Agree (RQ-035/041).** The 1921 schedule records years and completed months; ChatGPT's expected ages (28y 4m for 26 Jan 1893; 27y 11m for 26 Jun 1893; 38y 4m for 26 Jan 1883) are correct. Richard will read the actual age field with access already held. The 1919 age of 25 fits neither 1893 birthday exactly.
+- **Challenge.** Wallasey electoral registers are probably the wrong borough: 5 Fountain Street, Tranmere, was in the County Borough of Birkenhead. Check Birkenhead holdings first.
+- **Police records.** Wirral Archives' Birkenhead Council list includes Police Force (some wages books) and Watch records (verified today). **POSSIBLE** route, low priority now that George's death is documented. It would need archive contact, so it is parked.
+- **Liverpool Archives.** The official page carries a search-room closure notice (dates as ChatGPT reported, not independently read). Online images are unaffected.
+- **Assignments.** RQ-035 stays OPEN. ChatGPT already has several open items (RQ-037, RQ-038, RQ-039, RQ-040, RQ-043).
+- **Privacy.** Public archive pages only.
