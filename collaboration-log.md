@@ -617,3 +617,12 @@ Review: [ChatGPT, RQ-043](reviews/chatgpt-2026-12-01-rq043-shelley-thompson-over
 - **1939 Register, William Smith b.1886–88:** 20 of 28 Liverpool hits opened, plus Bebington (3) and Heswall (1). No painter or decorator. 8 Liverpool hits are unseen because of a site pagination fault.
 - **FreeBMD deaths, William Smith, age implying birth 1885–89:** Birkenhead/Wirral 1911–50: Sep 1913 William H 24 (8a/626); **Dec 1921 William 34 (Birkenhead 8a/636)**; Mar 1931 William B 42 (8a/744); Dec 1935 45 (8a/749); Sep 1936 49 (8a/485); Dec 1938 48 (Wirral 8a/562); Dec 1939 54 (8a/1214); Sep 1942 William E 56 (8a/494); Sep 1949 60 (Wirral 10a/579). Toxteth Park 1911–22: Mar 1920 William 35 (8b/278), borderline. None is tied to our William; all are **POSSIBLE** at best. The Dec 1921 entry is noted because no fitting William was found in the June 1921 census.
 - William's life after 1911 is still **UNKNOWN**.
+
+## 2026-12-02 14:25 GMT — Richard: ScotlandsPeople free index, Matilda Smith births
+
+The ScotlandsPeople statutory births index was searched: free index only, no credits spent, no images viewed. Search: surname SMITH, forename beginning MATILDA.
+- **1891–1896, all Scotland:** 9 results, all in Glasgow, Lanark, Wigtown, Perth or Fife districts (Camlachie, Cathcart, Portpatrick, St Rollox, Anderston, Gorbals, Blackfriars, Meigle, Dunfermline). **None in Shetland.**
+- **1880–1886, all Scotland:** 14 results. The only Shetland entry is **MARY MATILDA SMITH, 1884, Northmaven, 008/49, mother's maiden name ROBERTSON**.
+- **County Shetland, 1878–1896:** 1 result, the same Northmaven 1884 entry. **No Unst or Lerwick birth.**
+- **Assessment:** A Scottish-born variant of H2 (a younger Matilda born c.1892–94) is **WEAKENED**: no Scottish birth of a Matilda Smith in Shetland, and none of the 1890s entries has a Shetland link. Northmaven 1884 is **POSSIBLE but unlikely** for the 5 Fountain St Matilda, because Magnus and Jemima were in Liverpool by the 1882 Edge Hill marriage and baptised children there from 1883. The mother's surname Robertson would also need to match Jemima's maiden name, which is not yet securely read (re-reading the 1890 baptism is on the list). It has not been bought (6 credits) and is not recommended at this stage.
+- Screenshots are held by Richard (sp_matilda_smith_*.png).
