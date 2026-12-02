@@ -1117,3 +1117,41 @@ Same rules as part 17: source-only or the person's own event/Residence, no new p
 - John Robertson's 1766 baptism suggests new parents.
 - Stewart, Galloway, Meiklejohn, Buchanan and Campbell (16th–17th century): only Geneanet, member-tree or new-person hints, so nothing accepted.
 - Smith and Sinclair: no pending hints.
+
+---
+
+## Part 19 — Wendy batch 4 (Shelley, Webberley, Wootton, Tyldesley) and Richard's verification, 2 Dec 2026
+
+### Rule applied
+A baptism that names the mother by her married surname counts as a match when the father's name, the mother's first name, the parish and the dates all fit. Spot-checks of the saved sources:
+- Ann Shelley's baptism, 23 Aug 1767 at Standon: father James Shelley, mother "Jane Shelley". This fits the tree's parents James Shelley (1730) and Jane Tyldesley.
+- Martha Shelley's baptism, 22 Jan 1797 at Eccleshall: father James Shelley, mother "Mary Shelley". This fits James Shelley (1760) and Mary Furber.
+
+### Accepted (Baptism, Burial or Death row only)
+- Shelley baptisms, children of James (1760) and Mary: Elizabeth 1781, Ann 1783, James 1785, Mary 1787, John 1789, Martha 1797, Robert 1799, Esther 1801, Thomas 1803, Fanny 1805. All at Eccleshall.
+- Ann Shelley 1767, Standon.
+- Webberley: George (baptised 1819, buried 1870), William (1840, 1877), James (1842, 1879), Martha (buried 1860).
+- Thomas Wootton: burial 1895.
+- Jane Tyldesley: burial at Standon (Find a Grave).
+
+### Second-couple check (Richard)
+A search for Staffordshire baptisms with parents James and Mary Shelley, 1780–1808, returned one coherent run at Eccleshall (1781–1805). This matches the tree's family; Sarah and Robert were baptised together on 25 Aug 1799. The only outlier is George Frederick Handel Shalley, baptised 1798 at Pattingham, a parish in south-west Staffordshire about 25 miles away. He's graded as a separate family, not a second couple at Eccleshall. James 1809 and Ann 1812 at Longton belong to a later couple, possibly James 1785's own family; this is UNKNOWN. Verdict: the Eccleshall baptisms stand as DOCUMENTED in parentage, with the married-surname caveat.
+
+### POSSIBLE
+- William Wootton's baptism, 31 May 1820 at Eccleshall, gives father Samuel and mother "Nancy". The tree has Ann Shelley. Nancy is a common pet form of Ann, so this is POSSIBLE; not yet saved.
+
+### CONFLICTS
+- Jane Tyldesley: the tree has her born 13 Aug 1743, while Find a Grave gives 23 May 1730. Her death is 17 Jan 1815 in the tree and 11 Jan 1815 on Find a Grave. With a 1743 birth she'd have been about 12 when her first child was born in the 1750s, so the tree's birth year is probably wrong. Not edited.
+- Sarah Shelley: the tree has her born 4 May 1798, but she was baptised 25 Aug 1799 together with Robert. That suggests twins born in 1799, or a late baptism.
+- Joseph 1793 and Elizabeth 1724: their Baptism rows were flagged DIFFERENT, so they weren't saved.
+- Sarah 1756: her mother would have been 13 on the tree's dates (tied to the Tyldesley birth-year problem).
+- Hannah Webberley (died Australia 1929) and William Wootton (died Birkenhead 1902): their death rows were flagged DIFFERENT, so they weren't saved.
+
+### Possible duplicates (not merged)
+- James Shelley 1760, two entries; one says "Croxton, Norfolk", which is probably the Staffordshire Croxton mislabelled.
+- Ellen and Helen Shelley 1795: the baptism is indexed as Helen, 6 Nov 1795.
+- Martha Shelley 1814 and Martha Shelley 1817.
+- Ann Shelley 1767: the tree checker flags a possible duplicate.
+
+### Percy Bysshe Shelley watch
+In every Shelley record reviewed so far, the parish is in Staffordshire. Nothing points to Sussex, Surrey, London or a gentry family. Background research on the poet's lineage follows in Part 20.
