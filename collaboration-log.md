@@ -2263,3 +2263,108 @@ The 1871 death entry (parents' wording and informant) is the record that can set
 8. For George and Hannah Davenport: how should the competing death candidates of 1841 (Wrenbury) and 1846 (Wrenbury, Nantwich) be ranked without an age?
 9. For the Lewis of Mold family: is Emma more likely the daughter of William, or of a Charles, given the 1841 and 1861 households that show no Emma?
 10. For Charles Cargill of Guthrie: with Angus parish coverage this thin, is the 1871 death image the only way to decide between David and Mary Ley and Alexander and Elizabeth?
+
+## Part 42: Hannah Lowe's baptism; Mary Brill and Fanny Wild, Shelley sisters; Warlow sons and witnesses; Emma Lewis settled at Chester; Bowker and Bowcock at Nantwich; Edwardson of Unst; master pedigree v3.4 (2 Dec 2026, PT)
+
+Helper findings since Part 41, from queue items Q55 to Q81 as recorded in the claims file and the helper logs, with the browser checks of the same afternoon and the tree edits made since Part 41, plus the changes to the master pedigree from v3.3 to v3.4. Only events dated 1899 or earlier are included. Civil-registration book and page references, tree and person identifiers, local-index record numbers and later-life facts are left out. Census references are archive piece numbers only. One maiden name is withheld in this draft, as in Part 41.
+
+**Grades.** **DOCUMENTED** (a register entry, image or full transcript read), **PROBABLE**, **POSSIBLE**, **WRONG**, **CONFLICT** and **UNKNOWN**. Under the Q10 rule, an item known only from an index line or a hint is **PROBABLE** at most.
+
+**Queue numbering.** Item numbers were reused in places. Q58 means Helper 1's Esther Shelley search; Helper 4's James Warlow write-up, first called Q58, is Q61. Helper 6's Q66 was first logged as Q61.
+
+### Hannah Lowe, wife of Joseph Shelley of Bank House (Q73, Q79)
+
+**Her baptism is now DOCUMENTED.** The Eccleshall Holy Trinity register, read from the image, has: "17 [May 1798] Bapt Hannah Daughter of Thomas & Ann Lowe [Woodwallgreen?] / born March 14th 1797". So 14 March 1797 is her birth and 17 May 1798 her baptism. The tree's two dates were not in conflict. They were two events. That conflict is closed. She is the only Hannah Lowe born at Eccleshall in 1794-1800. She lived at Woodwall Green in 1841 and 1851 and later gave Woodwall as her birthplace, so she is **PROBABLE (strong)** as Joseph's wife. Her parents, Thomas and Ann Lowe, rise from **POSSIBLE** to **PROBABLE**. Ann's maiden name is **UNKNOWN**. The Ashley baptisms of 1558-1866 have no Hannah Lowe, which is a real negative.
+
+**The marriage, 11 May 1820, Eccleshall Holy Trinity** (image read): by banns, both of the parish. Joseph signed and Hannah made her mark. The witnesses were a Shelley (first name unclear) and William Smith: **DOCUMENTED**. Census transcripts (Findmypast) place the family at Woodwall Green in 1841 (piece HO107/988) and 1851 (HO107/2000). They place Hannah with her son Joseph in Croxton in 1871 (RG10/2826) and at Eccleshall in 1881 (RG11/2694). The 1841 household includes Esther, 2, and an Isaac Wild, 7 (see below).
+
+### Mary and Fanny Shelley: Aylesbury and Stoke (Q78 and browser checks)
+
+**Mary Brill, born Mary Shelley.** The marriage of Joseph Brill and Mary Shelley, 24 September 1846, St Mary, Aylesbury, is now confirmed by a second index: **PROBABLE**, index only. The 1851 Aylesbury census index (HO107/1721) shows Joseph Brill, parish clerk, 37, and Mary, 29, with their two small children. It also lists **Ester Shelley, 11**. Esther Shelley of Croxton, the direct ancestor, was born about 1839-40. A girl of that name and age in the house of a Mary born Shelley points to Mary as her older sister. So **Mary Brill = Mary, born 1822, daughter of Joseph Shelley of Bank House, moves from POSSIBLE to PROBABLE.** The census image (read on Findmypast) gives both Mary's and Ester's birthplace as "Staffordsh Woodwould Gre[en]", which is probably Woodwall Green, Croxton, the Shelley family place. Ester, 11, is listed as a visitor and a "Farmer's Daur". This raises **Mary Brill = Mary, born 1822, to PROBABLE (strong)**. It is still not **DOCUMENTED**, because Ester's relationship to Mary is not stated and no record names a parent linking this household to Mary Brill's 1858 remarriage (widow, father Joseph Shelley, farmer, witness Esther: **DOCUMENTED**). An Oxfordshire index lists the will of Joseph Brill of Aylesbury, parish clerk, 1854, with no abstract.
+
+**Fanny Wild, born Fanny Shelley.** The 1841 (Willow Street) and 1851 Stoke-upon-Trent census indexes (HO107/991, HO107/2007) show Isaac Wild, cotton throwster and beer seller, and his wife Fanny. In 1851 she was 46 and born at **Eccleshall**, and a son of 15 is indexed as "Ishelley", a Shelley name. Fanny Wild is **PROBABLE** as Fanny Shelley of the Bank House family. Her son Isaac was born about 1834, so the Isaac Wild registered at Stoke in September 1841 is **not** him. That boy is another child and stays **POSSIBLE**. The Isaac Wild, 7, in Joseph and Hannah's 1841 household fits Fanny's son.
+
+**Esther's own baptism** is still **UNKNOWN** (Q58). The Eccleshall, Broughton and Croxton registers for 1838-41 are not on FreeREG, and there is no civil birth for her in the local or national indexes. A Charlotte Shelley, born at Trentham in 1838 to a mother named Lowe, is a **POSSIBLE** unlisted sister only.
+
+**Robert Shelley, the waggoner of 1721 (Q71, Q79).** The Eccleshall christening of James, son of Robert Shelley, January 1729/30, and the burial of Robert Shelley, February 1735/6, were re-read on the images (**DOCUMENTED**; abodes uncertain). An index lists a "Robertus Shelley" burial at Ashley in December 1679. If it were true, it would rule out the 1679 Ashley Robertus. On the image the reader could not find the name, so it is **UNKNOWN**, and that baptism stays a **POSSIBLE** candidate. Robert's parents stay **UNKNOWN**.
+
+**Jane (Tildesley) Shelley.** Two FamilySearch indexes agree on a burial at Standon in January 1815, aged 84: **PROBABLE**. That is Standon, not Church Eaton, where the tree has it. The image is unchecked.
+
+### Warlow: sons, a missionary and two witnesses (Q61, Q64, Q75)
+
+**James Warlow, cotton broker, married Clara Howell on 12 September 1867 at Knotty Ash St John**, by licence. The register names his father as **William Robert Harris Warlow**, gentleman: **DOCUMENTED**. Their daughter Edith was born on 5 September 1870 and baptised at St Peter, Liverpool: **DOCUMENTED**. That this father is the tree's W R H Warlow is **PROBABLE**, and James's baptism is **UNKNOWN**. So James is held, not added to the tree.
+
+**Hannah Warlow's marriage, 28 June 1864, West Derby St Mary**, names her father as "William Robert Harris Warlow, Missionary": **DOCUMENTED**. It joins the full name to the missionary of the 1861 Northfleet, Kent census (RG9/472): William, 55, with Mary, 52, born Nantwich, Hannah, 24, and Ann, 14. That household moves from **CONFLICT** to **PROBABLE** as his, though its ages run several years low.
+
+**A new conflict: the witnesses.** Hannah's witnesses were James and Ann Jane Warlow. They had been read as her brother and sister. But the 1851 Everton household of George H Warlow, of a different Warlow family, has children Ann Jane, born 1842, and James J, born 1843. The witnesses may be George's children. "The witness James is Hannah's brother" falls to **POSSIBLE**. James the 1867 groom is unaffected, because his own register names his father.
+
+**Joseph Warlow, born 1844** (the direct line) still has no baptism on FreeREG or the Lancashire OPC for 1836-60. His parentage stays **PROBABLE**. The probate calendar page for an 1862 death did not load (**UNKNOWN**). The two 1863 Warlow entries are other people (**WRONG**). No index record of Joseph's 1868 Nantwich marriage was found.
+
+### Lewis of Mold: Emma settled (Q55, Q60 and browser checks; Q80)
+
+**Emma's 1861 census** is Chester, St John the Baptist (RG9/2626): Emma Lewis, servant, 19, born Mold, Flintshire. **DOCUMENTED** as a transcription. The Newport, Monmouthshire Emma is a different woman (**WRONG**). This conflict is closed.
+
+**Her father.** The Cheshire Bishop's Transcript of the Wallasey St Hilary marriage, 11 November 1869, names Emma's father as **William Lewis**. The "Charles" that had worried us was the groom's father, Charles Cargill: **DOCUMENTED** as a transcription. The tree already had William and Mary, so it was right. That conflict is closed too.
+
+**The family.** The 1851 Bistree, Mold census index (HO107/2501) has William, 41, brickman, born Kinnerton, and Mary, 33, born Mold. With them are eight children, among them Emma, 8: **PROBABLE** (index; the image is restricted). In 1871 Emma was at Claughton with Grange with David and their first daughter (RG10/3752). In 1881 her widowed mother Mary was at Mold with two of Emma's orphaned sons (RG11/5508): both **DOCUMENTED** as transcriptions. William and Mary's marriage at Mold, 18 March 1837, is **PROBABLE**. William's death at Holywell late in 1880, aged 72, is **PROBABLE**. A Ewloe couple and a Manchester 1875 burial are **WRONG**.
+
+### Bowker and Bowcock at Nantwich (Q65)
+
+The Cheshire Parish Register Database transcripts settle most of this branch:
+
+- George Bowker, baptised 30 September 1814, son of James, clock maker, and Catherine; Margaret Bowcock, baptised 18 October 1813, daughter of Bromfield, painter, and Mary: **DOCUMENTED**.
+- Marriages: James Bowker and Catherine, 27 December 1803; Bromfield Bowcock and **Mary Allecock**, 14 September 1800; George and Margaret, 31 October 1847: **DOCUMENTED**.
+- Bromfield's burial, 26 February 1834, aged 65, and Mary's, 30 July 1849, aged 71: **DOCUMENTED**. Mary Allecock is now in the tree.
+- A James Bowker baptised in 1785, son of George and Ann, cordwainer, is **DOCUMENTED**, but only **PROBABLE** as the clock maker. His parents are not added.
+- **A new conflict:** Catherine Bowker of Wood Street was buried on 24 March 1846, aged 72 (**DOCUMENTED**). The tree has her death in 1855, and no Nantwich burial matches that year.
+
+### Thompson, Seale and Selby (Q55, Q56, Q59, Q66, Q80)
+
+Charles Thompson Jr's birth falls in 1841 (**PROBABLE**), not "about 1843, Brixton", which is **WRONG**. The tree now says about 1841, London. His 1867 marriage age is still a small conflict. The Seale baptism of Charles, son of James and Ann, 12 December 1808, is **DOCUMENTED**, and it is **PROBABLE** as Charles Sr. No record shows the double surname "Shelley-Thompson" in use at the 1867 marriage. Albert James is the first person known to use it. Sarah Bateman's baptism is still **UNKNOWN**; Selby is **PROBABLE**. The 1851 Knutsford census index has Charles, 42, born Farnham, excise officer, and Sarah, 32, born Selby, with four young daughters.
+
+### Edwardson and Smith of Unst (Q57, Q70, Q77, Q81)
+
+The Unst baptism register, read from the image, says: "John Edwardson & Catherine Smith in North Dale a daughter Williamina Jemima born 8 June Bapt 16 Sept" 1849: **DOCUMENTED**. John Edwardson and Catherine Smith married at Unst on 21 February 1839 (**DOCUMENTED**). Williamina and her parents are now in the tree. Her brothers and sisters were baptised in 1839-52 (**PROBABLE**, index), and the household appears in the 1851, 1861 and 1871 Unst census indexes (**PROBABLE**). The Thomas Smith baptised in 1784 is downgraded to **POSSIBLE** as Magnus Smith's father. His death is **UNKNOWN**.
+
+### Robinson and others (Q62, Q67, Q68, Q74, Q76)
+
+- **Mary Carr.** A member tree's "Mary Jane Thurlaway" is a mix-up (**WRONG**). A different Mary Thurlaway married at Easington in 1878. The 1882 bride is Mary Carr.
+- **York.** An infant James, son of John, brickmaker, and Jane, was baptised and buried in January 1849 at St Cuthbert, York (**DOCUMENTED**). He is **PROBABLE** as their child. The Nun Monkton registers survive at North Yorkshire Archives, though not on FreeREG. Henry Ward's marriage is still **UNKNOWN**.
+- **Somerset.** William Batt was buried at Curry Mallet on 21 April 1820, aged 53 (**DOCUMENTED**). Robert Gaylard married Ann Sharman at Long Sutton on 25 September 1771 (**DOCUMENTED**). They are **PROBABLE** as Hannah Gillard's parents, and held.
+- **Yorkshire.** Two Kildwick burials of sons of Tindal and Mary Green, 1732 and 1740/41, are **DOCUMENTED**. Tindall's own baptism is still **UNKNOWN**.
+- **Wiltshire and Dorset.** Joseph Yates of Boveridge was buried at Cranborne on 22 March 1875, aged 72 (**DOCUMENTED**). His 1803 Dinton baptism, parents Samuel and Ann, is now in a second index (**PROBABLE (strong)**).
+- **Davenport.** The 1841 Wrenbury burial once offered for George Davenport (born 1773) is of a boy of five (**WRONG**). George's death is **UNKNOWN**.
+
+### The master pedigree: v3.4
+
+v3.4 (6:10 PM PT) folds in everything above, with the tree edits. It closes seven tree-against-record conflicts: a birth date the tree has now corrected, Hannah Lowe's dates, the Thurlaway name, an index page slip for a later marriage, Emma Lewis's father, Emma's 1861 census and Williamina's birth date. It opens three: the 1864 Warlow witnesses, Catherine Bowker's two deaths, and Williamina's date, which was closed at once from the image. Six corrections are proposed. Two gaps close (Emma's 1869 marriage and Hannah Lowe's baptism) and one opens (Catherine Bowker's death). Most of the gaps that remain now need register images or a browser rather than free indexes.
+
+**Counts at v3.4.** Seventy-one ancestors are listed on one side of the tree (plus two **POSSIBLE**-only) and seventeen on the Robinson side. Conflicts: 91 (22 between helpers, 69 between the tree and the records), of which 15 are closed and 76 open. Proposed tree corrections: 67. Open gaps: 35.
+
+### Later findings (18:04-18:13 PT)
+
+- **Warlow (conflict A1).** William Robert Harris Warlow and the William Warlow, missionary, of the 1861 Northfleet, Kent census are the same man: **PROBABLE**. Hannah's 1864 marriage at West Derby St Mary, entry 340, names her father as "William Robert Harris Warlow, Missionary".
+- **Davenport (conflict A3).** There are two different George Davenports. Mary Davenport's mother is Hannah Bate (Marbury, 3 March 1794): **PROBABLE**. "Shawcross" belongs to the other George, the Godley George Devonport, and is a **PROBABLE** misattribution.
+- **Cargill (conflict B10).** Charles Cargill died on 15 February 1871 at Guthrie: **DOCUMENTED**. The burial-index hint dated 31 December 1871 is **WRONG** as his burial. His burial date is **UNKNOWN**.
+- **Edwardson.** John Edwardson died on 10 March 1891 at Unst, widowed, aged 76: **PROBABLE** (index). His parents, Daniel Edwardson and Elizabeth Jack, are **POSSIBLE**.
+- **Lewis (conflict B63).** Closed: the tree is correct. The tree's 1869 marriage fact for Emma names her father as William Lewis, and neither "Charles" nor "farmer" appears on it.
+
+### Open questions for ChatGPT
+
+1. The 1851 Aylesbury census image shows Mary Brill and Ester Shelley, 11, with the same Staffordshire birthplace ("Woodwould Green"), and Ester as a "Farmer's Daur". Is that enough to treat Mary Brill as Esther's sister, or is a record naming a parent needed?
+2. Do the Eccleshall birthplace and the son "Ishelley" make Fanny Wild a safe working identification as Fanny Shelley, without a marriage record?
+3. How should the 1864 witnesses be weighed, given a second Warlow family with an Ann Jane and a James of the right ages?
+4. Catherine Bowker: the 1846 burial, aged 72, against the tree's 1855 death. Which record would decide it fastest?
+5. With Hannah Lowe's parents now Thomas and Ann of Woodwall Green, where is their marriage most likely recorded?
+
+### Privacy self-check
+
+- [x] No living people are named, including the tree owner; the generations after 1899 are not mentioned.
+- [x] No GRO references: no civil-registration volume or page numbers and no certificate numbers.
+- [x] No 20th-century details: no event after 1899 (later deaths, marriages and certificate orders are left out).
+- [x] The withheld maiden name does not appear.
+- [x] No tree number, person identifiers, record keycodes, FamilySearch record IDs or local-index codes.
+- [x] No relatives from the other side of the family.
+- [x] No spouses who could still be living.
+- [x] Census references are archive piece numbers only.
+- [x] check_privacy.py run on this file (result recorded in the claims line).
