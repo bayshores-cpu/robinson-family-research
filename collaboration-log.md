@@ -1743,3 +1743,350 @@ The other York brides of 1839 are **WRONG**: Jane Clark married Matthew Bellerby
 **Warlow (nineteenth-century baptisms only).** The St Peter, Liverpool, baptisms of the children of William, upholsterer, and Mary remain **DOCUMENTED** (Thomas, 1825; Mary, 1827; John, 1828; William, 1830; Hannah, 1835; Catherine, 1837; and a later John, 1840). No baptism of Joseph Warlow (birth registered Q3 1844, West Derby) was found in Lancashire or Cheshire. The 1824 marriage is still **DOCUMENTED** as a transcript.
 
 **Smith / Shetland (nineteenth-century facts only).** Magnus Smith, ship carpenter, married Williamina Jemima Edwardson at Edge Hill on 24 May 1882 (**DOCUMENTED**, transcript: he is a widower, father Thomas Smith, fisherman; her father is John Edwardson, fisherman). His first wife, Ann Margaret Henderson, is not on the direct line if the later children are Williamina's. A baptism of Magnus at Unst on 16 November 1822, son of Thomas Smith, is **PROBABLE** (held, not re-seen). The 1841 Unst household is **DOCUMENTED**. Matilda Smith's birth is a **CONFLICT** between an 1883 Toxteth Park index (two entries that year) and a later date in the tree; no local birth in the early 1890s was found. Parentage as Magnus and Williamina's daughter is **PROBABLE**, not proved. James Nicholson Smith (late 1884, Toxteth) and Thomas Sinclair Smith (1890, Birkenhead) are **PROBABLE** brothers. The 1817 Unst marriage of Thomas Smith and Martha Johnsdaughter is **PROBABLE** under Q10 (held, not re-seen).
+
+## Part 40 — Hibbert and Yates; Shelley side branches and the Standon families; Thompson of Seale, Marylebone and Ash; Rawcliffe and Ward; St Vigeans Cargills; Edwardson of Unst; Croxton 1867 and the Lymington gap (Richard, 2 Dec 2026, 4:45 PM PT)
+
+Helper findings since Part 39, from the queue items named below, as recorded in the claims file and in the helper logs, the Standon chain note, and the master pedigree. Only events dated 1899 or earlier are included. Civil-registration book and page references, tree and person identifiers, and later-life facts are omitted. An addendum records later nineteenth-century results that arrived after the sections below were first drafted, including the Croxton register image. ChatGPT is asked to review the grades and the open questions at the end.
+
+**Queue numbering.** Several item numbers were used twice. This draft follows the claims-file definitions and DONE lines, and notes the collisions:
+
+- **Q22** is Helper 2's Hibbert and Yates work (DONE). A Helper 3 claim first logged as Q22 was corrected to Q24 and is not covered here.
+- **Q26** is Helper 1's Shelley side branches (DONE). Helper 4 also claimed a "Q26" for the 1867 Croxton marriage indexes and the Lymington Warlows, later corrected to **Q34** (DONE). Those results are included because they were in the brief, under their own headings.
+- **Q27** is Helper 5's Thompson follow-ups (DONE), including James of Tongham and a fold-in of the 1831 St Marylebone marriage. Some of that item concerned events after 1899; those are omitted.
+- **Q28** is Helper 6's Rawcliffe and Ward work (DONE).
+- **Q29** is Helper 2's Edwardson work (DONE). Later-life facts after 1899 are omitted.
+- **Q30** collided. Helper 1's DONE item (a late-century identity test) is omitted under the date rule. Richard's Standon families request, first called Q30, was taken as **Q31** (Helper 1, DONE). A later Helper 3 claim, Lewis of Mold, reused Q30; it was not marked DONE in the claims file. Nineteenth-century results from that item are in the addendum.
+- **Q32** is Helper 5's Thompson-Bateman double-marriage test (DONE; first claimed as Q30, then renumbered).
+- **Q33** is Helper 6's St Vigeans Cargill work (DONE).
+- **Q35** is Helper 4's Birkenhead Warlow births (DONE).
+
+---
+
+### Hibbert and Yates, including the 1861 Boveridge household (Q22)
+
+Jane Hibbert, who married Joseph Yates at Dinton on 28 June 1826, still has **UNKNOWN** parents and baptism. Two 1803 candidates were tested; neither can be attached. She is not to be confused with Samuel Yates's wife Jane (Good), who also appears in Dinton returns with a Barford St Martin birthplace.
+
+**Wilton, 13 July 1803, parents George and Elizabeth Hibberd** remains **POSSIBLE** only, and was not independently confirmed in this pass. No free register page, FreeREG entry, or public transcript of that baptism was found. Wiltshire FreeREG baptisms of Jane Hibberd / Hibbert / Hibbard, 1798-1810, returned none; that is a coverage gap (Barford, Dinton, Wilton, Burcombe, Baverstock and South Newton are not in FreeREG), not evidence that no baptism exists. Wiltshire FHS CMB 10 (the thirteen parishes west of Salisbury, including Wilton and Barford St Martin) lists a Jane Hibberd baptism in 1803, year only, with no parish and no parents. The same index also has Jane Hibberd baptisms in 1801, 1802, 1804 and 1806, so there is more than one Jane. A George Hibberd married Elizabeth Hayton at Bishopstone by Wilton on 20 July 1772 (Hardwicke, public index). That is 31 years before 1803 and is only a possible earlier couple. Census birthplaces already logged for this Jane are Barford (1851 and 1871, not re-opened in this pass) and Dinton (1861, re-seen below). Wilton sits between those parishes, so a Wilton baptism is geographically possible; it still does not agree with a stated Barford birthplace unless she was baptised in one place and born in the other.
+
+**Kington Magna, 7 January 1803, parents Stephen and Mary Hibberd** — the baptism itself is **DOCUMENTED**. Dorset OPC, parish register transcript (Kim Parker): 7 January 1803, Jane, daughter of Stephen and Mary Hibberd, https://www.opcdorset.org/KingtonMagnaFiles/KingtonMagnaBaps1670-1812.htm. FreeREG agrees: Kington Magna All Saints, 7 January 1803, father Stephen, mother Mary, surname Hibberd, Identity with Joseph Yates's wife remains only **POSSIBLE**; the census birthplaces (Barford / Dinton, not Dorset) are against it.
+
+Facts that are **DOCUMENTED** for the Kington Magna child, and that apply to Joseph's wife only if that identification is later proved: Stephen Hibbard of West Stower married Mary Parsons of Kington Magna, by banns, on 29 December 1788 (witnesses James Godwin and James Barter), https://www.opcdorset.org/KingtonMagnaFiles/KingtonMagnaMarrs1672-1841.htm. A later marriage, 20 August 1827, of a Stephen Hibberd, bachelor, to Mary Parsons, is a different couple of the next generation. Children of Stephen and Mary at Kington Magna, same baptism transcript: Philip, 15 August 1790; Stephen, 26 July 1793 (as Hibbard); William, 19 June 1796; Charles, 30 June 1799; Jane, 7 January 1803. Jane Hibberd witnessed Charles Hibberd's marriage to Mary Sprackling on 12 May 1825 at Kington Magna, "with consent of parents" (**DOCUMENTED**), which shows a Jane Hibberd still unmarried and in that parish thirteen months before the Dinton wedding. In 1841 at Kington Magna (FreeCEN, HO107/293B, Redlane, ED 4, Corner, p. 16): Stephen Hibberd, 80, independent, born out of county, with a Jane Hibberd, 30, born Dorset, A Jane aged 30 is a poor fit for a January 1803 baptism (she would have been 38). That younger Jane's identity is **UNKNOWN**. No Jane Hibberd aged about 35-40 is in the parish under her maiden name, which is compatible with the 1803 baptizee having married and left, and is not identification.
+
+**Wylye, 25 December 1806, parents John and Jane**, remains **WRONG** for this woman.
+
+**Jane Cooper married Joseph Yeates, 1825, Salisbury St Martin** remains a **CONFLICT** with identifying that bride as Jane Hibbert, and is **PROBABLE** as a different couple from the 1826 Dinton marriage, pending the two register images. FreeREG has no Joseph Yates / Yeats / Yeates marriage in Wiltshire in 1824-27 (Dinton and Salisbury St Martin are not in FreeREG). CMB 7 (Salisbury St Martin name index) lists Jane Cooper as a bride once, and Joseph Yeats listed twice as marrying; that is consistent with a St Martin marriage of those names existing, but it does not give the year or prove they married each other. The 1826 Dinton marriage names the bride Hibbert. Unless the Dinton image shows Joseph as a widower, the 1825 St Martin couple should be kept separate. CMB 10 separately lists a Jane Hibberd bride in 1825 in the Dinton-cluster parishes; that is not the Salisbury Cooper marriage.
+
+**No Hibberd household in Barford St Martin was found in 1841** on the FreeCEN Branch and Dole pages opened in this pass. Neighbouring South Newton and Wilton do have Hibberd households; that is not a Barford family. This is an absence in the opened transcripts, not a proof that Hibberds never lived in Barford.
+
+Other records of Joseph's wife, re-seen or already held:
+
+- Marriage, 28 June 1826, Dinton St Mary, Joseph Yates and Jane Hibbert, Hardwicke entry 74, Wiltshire and Swindon History Centre PR/101/1/9 — still **PROBABLE** (index only). CMB 10 has Jane Hibbert, bride, 1826, in this parish cluster, which is consistent. The image is still needed.
+- 1841, Dinton: Yeats, Joseph, 35; Jane, 35; Charles, 12; Sarah, 10; Emma, 8; Samuel, 5; James, 3; Benjamin, 1. **PROBABLE** as this couple (FreeCEN, 1841, Dinton).
+- 1861, Cranborne, taken at Boveridge, Boveridge Road, RG9/1335, page 2, schedule 15: Joseph Yates, head, married, 58, agricultural labourer, born Wiltshire Dinton; Jane Yates, wife, married, 58, born Wiltshire Dinton; Louisa Yates, daughter, unmarried, 15, scholar, born Dorset Cranborne. **DOCUMENTED** household (FreeCEN, 1861, Cranborne / Boveridge). This confirms the 1861 birthplace as Dinton and supports a daughter Louisa (not added in this work).
+- 1851 and 1871 for this Jane were not re-found on FreeCEN in this pass. The earlier statement that she gave Barford in those years is not re-verified here.
+- Burial 24 January 1876, Cranborne, and a matching civil death in the March quarter of 1876, age 73, remain **PROBABLE** as already logged.
+
+---
+
+### Shelley side branches (Q26)
+
+Read-only searches on FreeREG, FreeBMD and FreeCEN, using the direct Shelley line already set out in the chain compilation: Esther, daughter of Joseph (about 1793) and Hannah Lowe; Joseph, son of James (baptised Blymhill, 1760) and Mary Furber; that James, son of James and Jane Tildesley; and that older James, son of Robert and Jane Falkner (married Trentham, 1721). FreeREG still has no Eccleshall baptisms or marriages, no Croxton marriages, and no pre-1800 Blymhill, Adbaston or Trentham (a miss there is not a negative). Croxton St Paul burials and Standon All Saints are now in FreeREG. FreeCEN Staffordshire returned no Shelley rows for 1841, 1851, 1871 or 1881 (coverage gap). The known 1861 Eccleshall and Croxton households remain the usable FreeCEN hits.
+
+**Siblings of Esther (children of Joseph and Hannah Lowe).**
+
+- Mary, about 1822: marriage, 5 April 1858, Stafford Christ Church, entry 113, Joseph Proffitt, 43, widower, tailor, of Audley, father Joseph Proffitt, tailor, to Mary Brill, 36, widow, of New Street, **father Joseph Shelley, farmer**. Witnesses Charles Milditch and **Esther Shelley**. **DOCUMENTED** as Joseph of Bank House's daughter and Esther's sister (FreeREG, Stafford Christ Church). Her first husband (Brill) remains **UNKNOWN** on free sites. A same-week Stafford marriage of Mary Shelley, 40, spinster, father Benjamin Shelley, labourer, to Richard Jenkinson is a **different woman** (**WRONG** for this Mary; FreeREG, Stafford).
+- John, about 1836, and sister Esther, 21, dressmaker, born Croxton, in the 1861 Croxton household of John Shelley, 24, journeyman miller, born Croxton, with wife Mary: **DOCUMENTED** (FreeCEN, 1861, Eccleshall / Croxton; already held).
+- Joseph, about 1826, miller, born Eccleshall, in the 1861 Croxton Mill Bank household with wife Eliza and **mother Hannah**, widow, 64, formerly farmer's wife, born Eccleshall: **DOCUMENTED** as Hannah's son (FreeCEN, 1861). He is **not** the same person as Joseph baptised at Stoke in 1824 (see the collateral children below); they should not be merged.
+- Fanny 1824, Martha 1827, Elizabeth 1830, Thomas 1832 and Henry 1834: vital events still **UNKNOWN** on free indexes in this pass (Eccleshall and Croxton baptism gap; no new FreeCEN rows).
+
+**Siblings of Joseph about 1793 (children of James, 1760, and Mary Furber).** Eccleshall baptisms remain a FreeREG coverage gap.
+
+- Fanny, 1805, and Isaac Wild: marriage, 18 April 1833, Hanley St John (bishop's transcript), both of that parish, both signed, no fathers named (FreeREG). Burial, 4 February 1857, Longton St Paul, Fanny Wild, age 51, abode Willow Cot (FreeREG). A civil death for Fanny Wild was registered in the March quarter of 1857, Stoke-upon-Trent. Marriage and burial identity **PROBABLE** (age fits a birth about 1805-06). The tree death **1 February 1856** is in **CONFLICT** with the 4 February 1857 burial and the 1857 civil registration. A second Fanny Shelley marriage, to Paul Holt on 8 August 1834 at Stoke, is a different woman or is unlinked.
+- Thomas, 1803: burial, 14 November 1878, Croxton St Paul, Thomas Shelley, age 75, abode Croxton (FreeREG). A civil death in the December quarter of 1878, Stone, age 75, matches. Burial and civil death **DOCUMENTED**. A December 1879 Stone death, age 50, is a different man. The 1839 Cooper marriage remains **UNKNOWN** on FreeREG (Croxton and Eccleshall marriages not covered).
+- Robert, 1799: burial, 29 March 1881, Croxton St Paul, Robert Shelley, age 81, abode Eccleshall (FreeREG). Burial **DOCUMENTED**. A civil death in the March quarter of 1881, Stone, age 82, is a one-year difference, not a different man. The 1827 Glover marriage is still **UNKNOWN** on FreeREG. A duplicate tree entry for this Robert should not be merged.
+- John, 1789: a civil death in the September quarter of 1869, Stoke-upon-Trent, age 80, is **PROBABLE**. Two FreeREG burials in the window are **WRONG** (Rev. John Shelley, 24 December 1868, Bradley, age 58, vicar; John Shelley, 21 November 1869, Wordsley workhouse, which fits a Stourbridge death, age 69). Marriage, 28 September 1817, Bucknall St Mary, John Shelley of Bucknall to Elizabeth Wallen of Bucknall (no ages or fathers; FreeREG), is **POSSIBLE** (the name is Wallen on FreeREG, not Walters). Stoke baptisms from 1818 to a John and Elizabeth Shelley, labourer then carter, are a **PROBABLE** family of some John married by 1818; identity with this John is **POSSIBLE** only.
+- Ann, 1783, and Samuel Wootton, 15 May 1817, Eccleshall: spouse remains **PROBABLE** from an accepted hint only; **UNKNOWN** on free indexes in this pass (Eccleshall gap).
+- James, 1785: marriage to Mary Pool, 22 May 1809, and burial, 27 January 1855, Stoke, age 70, already **DOCUMENTED** in the chain (FreeREG). A civil death in the March quarter of 1855, Stoke-upon-Trent, is **PROBABLE**. A duplicate tree entry should not be merged.
+- Martha, 1797, and Richard Glover, 28 December 1820, Eccleshall: spouse still **PROBABLE** from an accepted hint only; no new free-index hit.
+- Elizabeth 1781, Mary 1787, Ellen or Helen 1795, Sarah 1799, Esther 1801, and Jane 1791: **UNKNOWN** on free indexes in this pass.
+
+**Collateral children of James, 1785, already in the tree** (nieces and nephews of Joseph about 1793).
+
+- Martha, 27 November 1814, Stoke, father James, mother Mary, labourer: baptism **DOCUMENTED** (FreeREG, Stoke-upon-Trent).
+- Martha, 15 June 1817, Stoke, father James, mother Mary, carter: baptism **DOCUMENTED** (FreeREG, Stoke-upon-Trent). Which girl is the 27 January 1840 Webberley bride remains **CONFLICT**. The 1840 marriage itself is **DOCUMENTED** (FreeREG).
+- Frances, 20 January 1822, and Frances, 4 August 1822, both James and Elizabeth: both baptisms **DOCUMENTED**; whether there were two daughters is **UNKNOWN**.
+- Joseph, 15 February 1824, Stoke, father James, mother Elizabeth, carter: baptism **DOCUMENTED** (FreeREG, Stoke-upon-Trent). This is not Esther's brother Joseph of 1826; they should not be merged. A Longton marriage to Elizabeth Hughes on 25 December 1855 is not in FreeREG; a Stoke-upon-Trent civil marriage in the December quarter of 1855 is only **POSSIBLE** for that wedding (the bride was not found on the same index page).
+- Robert, 10 May 1826, James and Elizabeth, carter: baptism **DOCUMENTED**.
+- Charles and Robert, 15 June 1828, James and Elizabeth, labourer, same day: baptisms **DOCUMENTED**. Charles buried 17 March 1833, Stoke, age 4, abode Wharf: burial **DOCUMENTED** (FreeREG, Stoke-upon-Trent).
+
+**Siblings of James, 1760 (children of James and Jane Tildesley).**
+
+- John, baptised 4 August 1765, Standon All Saints, father James, mother Jane: **DOCUMENTED** (FreeREG, Standon All Saints). Burial, 22 December 1767, Standon, abode Chatcul: **DOCUMENTED** (FreeREG, Standon). The competing burial, 11 November 1766 at Stone, abode Stone, is a **different John** (**WRONG** for this child; FreeREG, Stone).
+- Ann, baptised 23 August 1767, Standon, father James, mother Jane: **DOCUMENTED** (FreeREG, Standon All Saints).
+- Mary, baptised 11 June 1769, Standon, father James, mother Jane: **DOCUMENTED** as a further child, not in earlier sibling lists; whether she is already in the tree is **UNKNOWN**. FreeREG, Standon All Saints.
+- Elizabeth, 2 March 1755, Blymhill, and a possible marriage to Thomas Bayley, 17 January 1780, Eccleshall: not in FreeREG (pre-1800 Blymhill and Eccleshall gaps). The possible marriage remains **POSSIBLE**. Sarah, 1756: **UNKNOWN** (likely a Blymhill coverage gap if the baptism is real). John, 29 January 1773, Eccleshall: no new record in this pass (Eccleshall gap).
+
+**Siblings of James, about 1730 (children of Robert and Jane Falkner).**
+
+- Elizabeth, baptised 21 September 1724, Standon, father Robert, mother Jane: **DOCUMENTED** (FreeREG, Standon All Saints).
+- Mary, 2 August 1722, Eccleshall: not in FreeREG; a possible Rutter or Butler marriage is still **UNKNOWN**. A Mary baptised 2 February 1731/2 at Standon is **WRONG** for this sister (father Thomas, mother Mary; FreeREG, Standon).
+- James's own burial, 24 November 1776, Standon, abode Chatcul: burial event **DOCUMENTED** (FreeREG, Standon; no age). Identity with the 4 January 1730 Eccleshall christening and the 1754 banns man remains **PROBABLE** (Chatcul abode matches the 1767 child burial).
+- Robert, 13 July 1733, and Hannah, 23 November 1736, Eccleshall: no new free-index record (Eccleshall gap).
+
+**Civil-index notes.** A Stone civil death for Joseph Shelley in the December quarter of 1854 (no age in that year's index) **fits** the accepted 8 November 1854 burial and is **PROBABLE** as his civil registration. A March 1852 Stone death is the child already graded **WRONG**. Hannah Lowe: a Stone civil death in the September quarter of 1882, age 85, is **PROBABLE**, consistent with a 12 August 1882 burial.
+
+---
+
+### Standon Shelley families (Q31)
+
+This item tests the chain: Robert and Jane Falkner (married Trentham, 10 April 1721) to James (christened Eccleshall, 4 January 1730; buried Standon, 24 November 1776) and Jane Tildesley (banns, Church Eaton, July 1754) to James (baptised Blymhill, 4 May 1760). FreeREG coverage matters: Standon All Saints is transcribed for 1558-1812, so a miss there before 1812 is a miss in the transcript. Eccleshall Holy Trinity is transcribed only to 1667, so 1721-1780 Eccleshall events are a gap. Church Eaton and Blymhill baptisms and burials are searchable only from 1813. The Adbaston transcript ends in 1726, so Jane Tildesley's 23 May 1730 baptism falls after it.
+
+**Children of Robert and Jane, 1721-1740.**
+
+- The 10 April 1721 Trentham marriage is **UNKNOWN** on FreeREG in this pass (Trentham not in the results) and remains **DOCUMENTED** from the earlier register-image reading.
+- Elizabeth, baptised 21 September 1724, Standon, father Robert, mother Jane, abode of Chatcull: baptism **DOCUMENTED** (same FreeREG entry as above). Daughter of Robert and Jane Falkner: **PROBABLE** (names and date fit; the record does not give Falkner).
+- James, about 1730: no James baptism in Standon 1721-1740 (Standon is covered), and none elsewhere in FreeREG Staffordshire under the spellings searched. The christening is Eccleshall, 4 January 1730 (register D3767/1/5), already **DOCUMENTED** from the earlier image reading; Eccleshall is a FreeREG gap. **UNKNOWN** on FreeREG (gap, not absence).
+- The only other Standon Shelley baptism in the window is Mary, 2 February 1731/2, father Thomas, mother Mary: **WRONG** as a daughter of Robert and Jane.
+- Mary 2 August 1722, Robert 13 July 1733, and Hannah 23 November 1736 remain **UNKNOWN** on FreeREG (Eccleshall gap).
+- Other Standon Shelley events in the window belong to a second household at Bowers (John), not Chatcull, and do not name Robert.
+
+**Children of James and Jane Tildesley, 1754-1780.**
+
+- Banns, Church Eaton St Editha, entry 3, 1754: "James Shelly of Church Eaton x Jane Tillsley of Blymhill. Banns only, read out 7, 14, 21 July 1754." This is a second, independent index entry and agrees with the earlier image reading. Banns **DOCUMENTED** (FreeREG, Church Eaton St Editha). The marriage itself is still **UNKNOWN** (no marriage entry at Church Eaton or Blymhill in FreeREG).
+- Elizabeth, April 1755, and Sarah, 1756, Blymhill: **UNKNOWN** on FreeREG (baptisms before 1813 not transcribed).
+- James, baptised 4 May 1760, Blymhill: not on FreeREG (same gap). Not at Standon in 1760, which is consistent with a Blymhill baptism but is not proof. Membership of this family remains **PROBABLE**, on the extracted Staffordshire record naming parents James and Jane. No free transcript corroborates the baptism. Upgrade needs the Blymhill register image.
+- John, 4 August 1765; Ann, 23 August 1767; and Mary, 11 June 1769, all at Standon, James and Jane, abode Chatcull or Chatcul: baptisms **DOCUMENTED** (same entries as in the side-branch section); children of this couple **PROBABLE**. These three are the only Standon baptisms to a James and Jane in 1754-1780 (Standon is covered).
+- John, 29 January 1773, Eccleshall: **UNKNOWN** on FreeREG. A second John in 1773, after the 1767 burial, fits the usual reuse of a dead child's name and is **PROBABLE** as a family member on that inference only.
+- Does James 1760 belong in this family? Evidence for: the 1754 banns (DOCUMENTED); the extracted 1760 baptism naming James and Jane (index only); the same parents later baptising three children at Standon, abode Chatcull, 1765-69. Evidence against: none found. Not proved, because there is no register image or free transcript of the 1760 baptism. **PROBABLE** (strong).
+- New corroboration at Standon: burial of Esther, "dau of James and Mary Shelley", Standon, 29 June 1812 (FreeREG). Fits Esther baptised 27 September 1801 at Eccleshall, daughter of James (1760) and Mary Furber, about ten years old. No age on the record. Burial **DOCUMENTED**; identity as that Esther **PROBABLE**.
+
+**Burials of the four adults.**
+
+- Robert after 1721: no Robert or Jane Shelley burial at Standon 1721-1812 (covered), or at Chebsey, Gnosall or Seighford. The earlier image-read candidate is Eccleshall, 27 February 1736, and Eccleshall is a gap. **UNKNOWN** on FreeREG; burial **DOCUMENTED** from the earlier image reading, identity **PROBABLE**, not re-opened.
+- Jane Falkner: no burial found. **UNKNOWN**.
+- James, 24 November 1776, Standon, abode Chatcul: burial **DOCUMENTED** (same entry as above). The same man as the 1754 banns and 1760 father: **PROBABLE**, now backed by the Chatcull abode on the 1765, 1767 and 1769 baptisms and on Elizabeth's 1724 baptism. Identity with the 1730 Eccleshall christening stays **PROBABLE**.
+- Jane Tildesley, tree burial 21 January 1815 at Church Eaton (tree death 17 January): Church Eaton burials are searchable from 1813; no Jane Shelley (or variant) in January 1815. The only 1815 Jane there is Jane Foxall, 25 August 1815 (FreeREG, Church Eaton), who is not her. Blymhill burials from 1813 also have no Jane Shelley. Standon ends in 1812, so a Standon burial in 1815 would be invisible. The tree's **Church Eaton** place is not supported on FreeREG: **CONFLICT** on place. The burial itself is **UNKNOWN** on free indexes.
+- Jane's baptism, 23 May 1730, Adbaston: **UNKNOWN** (transcript ends 1726). Adbaston Tildsley baptisms 1700-1725 include Thomas, William, John, Mary, Margaret, James (5 November 1720) and Elizabeth (1725), but no Jane before 1726, which fits a 1730 date without proving it. Her father remains **UNKNOWN**.
+
+The strongest new links are the 1754 banns on a second index, and the Chatcull abode shared by Elizabeth 1724, the 1765-69 baptisms, and the 1776 burial: one family at one hamlet across 1724-1776, **PROBABLE**. Still unproven: that the 1730 Eccleshall christening is the James of the 1754 banns and the Standon father; the 1760 Blymhill baptism; and Robert's parentage. Those cannot be settled on FreeREG because Eccleshall, and Church Eaton and Blymhill baptisms and burials before 1813, are not transcribed.
+
+Two leads only **POSSIBLE**, not claimed: Jane Shelley married Francis Cox at Gnosall on 6 June 1740; and Blymhill Tillsley or Tildesley marriages (Thomas Heskey or Ersky and Elizabeth Tillsley, 12 September 1756; Joseph Richards and Anne Tildesley, 28 December 1773) may be Jane's kin. No link is recorded.
+
+---
+
+### Croxton 1867 marriage indexes (Helper 4; first logged as Q26, later Q34)
+
+The aim was a free transcript of the marriage of Charles Thompson and Esther Shelley, said to be 7 February 1867 at Croxton St Paul, with ages, condition, residences, fathers, occupations and witnesses.
+
+Staffordshire BMD returns one hit: Thompson, Charles, and Shelley, Esther, year 1867, Croxton St Paul. The index gives names, year and church only. It does not give the day or month, ages, condition, residences, fathers, occupations or witnesses. **DOCUMENTED** as a local marriage index, not as a register transcript. https://www.staffordshirebmd.org.uk/marriagesearch.php
+
+FreeBMD shows Esther Shelley and Charles Thompson as the only two names on the same Stone registration-district marriage page in the March quarter of 1867, and therefore each other's spouses on that index page. **DOCUMENTED** as a civil-index pairing, not as a register transcript. The index does not give a date within the quarter, or the other details wanted.
+
+The exact date 7 February 1867 is not in Staffordshire BMD or FreeBMD (year or quarter only). It remains **PROBABLE** from an earlier parish-register reading, not **DOCUMENTED** from a transcript found in this pass. FreeREG has no Croxton, Eccleshall or Broughton registers for this marriage. No public FamilySearch page was reached (fetch blocked). Staffordshire Parish Register Society has no Croxton, Eccleshall or Broughton printed register covering 1867. A secondary narrative (https://www.liverpoolrevival.org.uk/people-god-has-used/charles-thompson) says Charles Thompson, born in London on 20 May 1841, married Esther Shelley in 1867 at the age of 25; it gives no date, church, fathers or witnesses, and is **PROBABLE** as identity support only. Its claim that she was a direct descendant of Percy Shelley was not evidenced here and is not used.
+
+Ages, condition, residences, fathers' names and occupations, and witnesses remain **UNKNOWN** on every free source reached.
+
+A later reading of the Croxton St Paul register image, in the addendum below, upgrades the marriage, and Esther's father, from **PROBABLE** to **DOCUMENTED**.
+
+---
+
+### The Lymington gap (same Helper 4 item)
+
+The tree target is William Robert Harris Warlow, baptised 12 January 1802 at Lymington, born 6 December 1800, parents James and Frances; and a probable brother Richard Warlow (about 1800, Lymington, plumber). Wanted: the marriage of James and Frances (her maiden name; "Frances Batt" is an unproven suggestion), the children's baptisms, and the parents' burials.
+
+FreeREG returned no Warlow, Warlo, Worlow or Warlowe baptisms, marriages or burials in Hampshire, Dorset or Wiltshire for 1760-1830. That agrees with the standing note that FreeREG has no Hampshire Warlow baptisms or marriages in 1760-1820. This is a coverage gap, not a negative proof. **UNKNOWN**.
+
+Hampshire OPC (Knightroots) was not reachable from the fetch environment. A January snapshot of the Lymington parish page, preserved in the Wayback Machine, states that there are no baptism, marriage or burial transcriptions for Lymington yet, and the same for Boldre. No Warlow appears in the fragmentary sample entries.
+
+The Hampshire Genealogical Society index on FHS-Online does not cover the years needed for the marriage or the 1800-1802 baptisms: Lymington baptisms 1662-1751 (with gaps) and 1842-1874 (gap 1752-1841); marriages last year 1753; burials 1842-1865 only. Boldre, East Boldre and Milford follow the same pattern. A surname search for Warlow found no burials in the 1842-1865 index (**DOCUMENTED** as absent from that index; they may have died before 1842, after 1865, or away from Hampshire), no marriages (expected, given the 1753 cutoff), and one baptism, Meyler-Warlow 1874, which is the **WRONG** period for James and Frances's children.
+
+No Warlow death was found in the Lymington or New Forest civil death indexes from 1837 through the end of the nineteenth century (**DOCUMENTED** as absent). Frances Warlow deaths in England and Wales, 1837-1880, that were opened were children, **WRONG** for James's wife. James Warlow deaths in that span were not identified as the Lymington man; none in Hampshire or Lancashire was a fit, and later identifications stayed **UNKNOWN**.
+
+No free marriage of a Frances Batt to a James Warlow was found. "Frances Batt" remains unproven / **UNKNOWN**. The 12 January 1802 Lymington baptism was not re-documented in this fetch (FamilySearch blocked; no public record page found) and stays as previously described, **UNKNOWN** here.
+
+**Result:** no free transcript was found of James Warlow and Frances (maiden name still **UNKNOWN**), of the children's Lymington baptisms, or of James's or Frances's burials. Absence from the free indexes that exist is **DOCUMENTED**; the events themselves stay **UNKNOWN** and need the parish registers or bishop's transcripts.
+
+---
+
+### James and Ann Thompson of Tongham, and Charles Jr's birth (Q27)
+
+Seale St Lawrence baptisms and burials 1538-1840 are on FreeREG (other transcript); marriages are not transcribed at all. The marriage register exists at Surrey History Centre; the listed gaps do not include 1795-1802.
+
+**Marriage of James and Ann: UNKNOWN.** Not in FreeREG for Surrey, Hampshire or Sussex, 1785-1805, under Thompson or Thomson. The most likely place is Seale itself. Her maiden name is not invented here. James Thompson marriages found in that window (Lambeth, Bermondsey, Brighton; brides Sarah, Susannah or Frances) are **WRONG** for this couple.
+
+**James's burial: PROBABLE** as this James. FreeREG: James Thompson buried 28 September 1838, Seale St Lawrence, age 67. A matching civil death was registered in the September quarter of 1838, Farnham (Seale is in that district). Age 67 implies birth about 1770-71, which fits a labourer at Tongham whose known children were baptised at Seale 1803-1818. Right parish, right name, right generation. Not **DOCUMENTED**: the burial as transcribed does not give abode, occupation, or "husband of Ann", and there could be another James in the parish. No other James Thompson burial was found at Seale, Farnham, Ash, Puttenham, Frensham or Elstead in 1800-1850.
+
+**James's baptism: UNKNOWN.** The only James Thompson in FreeREG Surrey and Hampshire, 1768-1773, is Richmond St Mary Magdalene, 14 April 1773, father James, The age would be 65 at the September 1838 burial against a stated 67, and Richmond is not the Seale and Farnham cluster. **POSSIBLE** only, and low; do not link. No James Thompson baptism at Seale or Farnham in the (complete) Seale baptisms 1768-73.
+
+**Ann's burial and baptism: UNKNOWN.** No Ann, Anne or Hannah Thompson burial at Seale, Farnham, Ash, Puttenham, Frensham or Elstead 1800-1840 (Seale burials end 1840 on FreeREG). No Ann Thompson civil death in the nearby districts 1838-1850. Maiden name still **UNKNOWN**.
+
+Other Seale-area Thompson burials 1800-1840, not automatically this family: William, 7 June 1824, Seale, age 27, **POSSIBLE** an older son or another household, unlinked (FreeREG, Seale); Henry, 27 August 1839, Seale, age 4, abode Tongham; Frederick, 4 May 1840, Seale, age 3 months, abode Tongham; Martha Ann, 15 June 1840, Seale, age 33, abode Tongham, too young to be James's wife Ann, **POSSIBLE** a Tongham daughter-in-law and unlinked (FreeREG, Seale). Lucy, 4 October 1838, Ash, is not obviously the Lucy baptised at Seale in 1815.
+
+**Charles Thompson Jr, birth 1841.** A mission biography date of 20 May 1841 sits in the window implied by later nineteenth-century census ages, and the 1851 census image already held gives Charles, 9, born Middlesex, London. FreeBMD confirms three separate London-area civil registrations, not a single mis-copy: two different Stepney registrations in the June quarter of 1841, and one Bermondsey registration in the December quarter of 1841. No mother's maiden name is in the 1841 index. FreeREG baptisms 1840-43 naming a Charles Thompson, parents Charles and Sarah, returned none in Middlesex, London and Surrey (coverage for Stepney and Bermondsey is thin or absent, so a no-hit is not a negative).
+
+The two Stepney June-quarter 1841 entries remain the better pair, **PROBABLE** as a class; which of the two pages is **UNKNOWN**. The quarter matches a 20 May 1841 birth, and Stepney is in Middlesex, which matches the 1851 birthplace. The Bermondsey December-quarter entry is **POSSIBLE** only, and low: the quarter conflicts with 20 May 1841, and Bermondsey was then in Surrey, not Middlesex. A 1841 Bermondsey census hint (Charles, 30, wife Mary, 25, Maria, 1) already conflicts with wife Sarah. Parents are still not named on any free birth or baptism record. Charles Jr as son of Charles Sr and Sarah Bateman stays **PROBABLE** on the circumstantial case already logged, not upgraded.
+
+Clara Thompson's later life after 1861, and other Q27 follow-ups that fall after 1899, are omitted here. Clara's baptism is treated under the Ash and Marylebone section, because it was re-used in Q32.
+
+---
+
+### St Marylebone, 1831: Charles Thompson and Sarah Bateman (Q27 and Q32)
+
+An earlier grade of **POSSIBLE** (Pallot's index only) is superseded. The marriage register was image-read in the December sweep (London Church of England marriages, St Marylebone, LMA P89/MRY1/201, no. 323, by banns, by Jno Moore, curate). Charles Thompson (condition looks like bachelor; the word was hard to read) of this parish, and Sarah Bateman, spinster, of this parish, 31 July 1831. Both signed. Witnesses John Bennett and Judith Bennett. A banns entry is also indexed 1831 (P89/MRY1/298). Pallot's itself was not accepted: it gives only "Chas Thompson", parish St Marylebone, spouse Sarah Bateman, year 1831, no day.
+
+Grade for the event (Charles Thompson married Sarah Bateman at St Marylebone on 31 July 1831): **PROBABLE** (register image read; both "of this parish"; no ages, occupations or fathers' names on the entry as reported). Grade that this is Charles Sr of Seale and Sarah of the later censuses: still **PROBABLE**, not **DOCUMENTED** — the image does not name a father, a Seale origin, or an occupation. Children's records (Clara, 1836, Farnham, father Charles, victualler, mother Sarah; later excise-officer censuses with wife Sarah born Selby) still do the joining work.
+
+The tree's Sarah "born about 1819, Tolley" remains impossible for an 1831 bride (about age 12). Census ages in 1851, 1861 and 1871 give about 1812-19, and the 1851 image says born Yorkshire, Selby (HO107/2163, folio 402, p. 39). Keep the 1819 year **WRONG**; birth year **UNKNOWN** within about 1812-19; place Selby **PROBABLE** (census only). Her parents were not re-opened and remain **UNKNOWN**.
+
+Clara's baptism is already **DOCUMENTED**: 10 June 1836, Farnham St Andrew, privately baptised, father Charles Thompson, victualler, mother Sarah (FreeREG, Farnham St Andrew). The 1851 census image (age 14, scholar, born Surrey, Farnham) agrees with 1836, not 1838. A 1861 Stafford hint "born 1838, Farnham" is two years out; treat 1838 as a census-age approximation, not a second birth. Two later marriage candidates, both **POSSIBLE**, neither tied by a father's name or a spouse: a Wirral civil marriage in the September quarter of 1875, and a Lichfield civil marriage in the December quarter of 1876. The other names on those index pages were not read. Later life after 1861 remains **UNKNOWN**.
+
+---
+
+### Richard Thompson of Ash, and Elizabeth Bateman (Q32)
+
+Question: is the Richard Thompson who, on a compiled site, married Elizabeth Bateman on 25 December 1831 at St Marylebone the brother of Charles Sr (Richard baptised Seale, 7 April 1805, son of James and Ann), and are Elizabeth and Sarah Bateman sisters from Selby?
+
+**Richard, son of James and Ann, baptised Seale 7 April 1805: DOCUMENTED as a baptism.** FreeREG, Seale St Lawrence, other transcript, entry 194: Richard, male, father James, mother Ann, surname Thompson, He is **PROBABLE** as Charles Sr's brother (same parents, same parish, two entries in the same transcript).
+
+**Marriage of Richard Thompson and Elizabeth Bateman, 25 December 1831, St Marylebone: POSSIBLE only** (compiled site, no primary transcript found). The compiled Pirbright genealogy (https://www.pirbright.info/People/b4.html and https://www.pirbright.info/People/b114.htm) is a secondary narrative, not a register transcript; anything that rests on it alone is **POSSIBLE** until a primary record is read. The site states the 25 December 1831 marriage, an Elizabeth Bateman baptism at Selby on 14 February 1808 (born 13 February), a Seale baptism for Richard, later Worplesdon and Pirbright census citations, and burials at Pirbright in 1881 and 1887. It does not name Elizabeth's parents, and does not give a census birthplace beyond the baptism statement "Selby". FreeREG has no St Marylebone marriages for 1831 (the same coverage gap as Charles and Sarah) and no Selby baptisms 1806-10. Two other Elizabeth Bateman marriages in 1830 (St George Hanover Square, 8 July, to George Thomas Lee; Llanasa, Flintshire, 28 October, to Thomas Hart) are different brides.
+
+A Richard and Elizabeth Thompson couple is documented in the Seale and Ash cluster from 1833. That is consistent with a late-1831 marriage but does not by itself prove the Marylebone date, the church, or the bride's maiden name Bateman.
+
+**Ash and Worplesdon baptisms, father Richard, mother Elizabeth, surname Thompson, all DOCUMENTED:**
+
+- Sarah, 15 December 1833, Ash St Peter, abode Ash, father a labourer (FreeREG).
+- William, 27 September 1835, Ash St Peter, abode Ash, father a publican (FreeREG).
+- Lucy, 28 January 1838, Ash St Peter, abode Ash, father a publican (FreeREG). Lucy buried 4 October 1838, Ash St Peter, age 11 months (FreeREG). No matching Farnham-district civil death was found; the burial stands; the civil index is **UNKNOWN**.
+- Albert James, 23 February 1840, Worplesdon St Mary the Virgin, abode Willey Green, father a farmer (FreeREG). A Guildford-district civil birth in the March quarter of 1840 is **DOCUMENTED** as an index, tied to this baptism.
+
+Do not confuse William baptised 3 April 1832 at Ash, son of Stephen and Martha, labourer, with this couple. Stephen is the Seale 30 November 1806 brother; he and Martha of Tongham are a separate household.
+
+Later children named on the compiled site are not on FreeREG (Wyke and Pirbright baptisms appear untranscribed). Matching Guildford-district civil birth indexes, names and years agreeing with the compiled list, are **PROBABLE** as this couple's later children (name, year and district fit; not a baptism): Jane Ann, December quarter 1842; Charles, March quarter 1845; Richard, December quarter 1847 (compiled: baptised 25 December 1847, Wyke); Mary, June quarter 1850; John, September quarter 1852 (compiled: September 1852, Worplesdon). These indexes do not name the parents.
+
+Civil deaths only (burials not on FreeREG): Elizabeth Thompson, September quarter 1881, Guildford, age 74 (implies birth about 1806-07). Fits the compiled burial before 5 August 1881, age 73, and a birth about 1808 closely. **PROBABLE** as Richard's wife. Richard Thompson, December quarter 1887, Guildford, age 84 (implies birth about 1802-03). The compiled site says buried 28 November 1887, aged 82. Minor **CONFLICT** on the stated age (84 versus 82 versus a 7 April 1805 baptism, which would be 82 in November 1887). Still **PROBABLE** as the same man (right district and year; age within a couple of years of the 1805 baptism).
+
+Census images cited by the compiled site were not readable on FreeCEN (no Surrey Richard Thompson hits in 1841, 1851, 1861 or 1881 in the searches used). Until those images are read, Elizabeth's birthplace (Selby, or only "Yorkshire") is **UNKNOWN** in primary sources, and Richard's birthplace (Seale or not) is **UNKNOWN** in primary sources.
+
+**Is the Ash and Worplesdon Richard the Seale 1805 brother? PROBABLE, not documented.** For: Ash and Worplesdon sit next to Seale, Tongham and Farnham; he is a publican at Ash in 1835-38, and Charles Sr was a victualler at Farnham in June 1836 (Clara's baptism); first daughter Sarah 1833; daughter Lucy 1838 (James and Ann also had a Lucy, baptised Seale 1815); son Albert James 1840 (Charles Jr later gave that unusual double name to his own son in 1871); civil death age in the early 1800s; the compiled site identifies the Seale baptism. Against: no census birthplace yet; no marriage image; the death-index age 84 is slightly high for an April 1805 birth. Do not treat him as a documented brother until a census birthplace is read. This family stayed in the Guildford, Ash and Pirbright cluster. No free-index evidence was found that they lived in Bermondsey or Southwark in 1841, or later in Cheshire with Charles Sr.
+
+**Are Sarah and Elizabeth Bateman sisters? POSSIBLE only. Same parents: UNKNOWN.** Sarah, wife of Charles Sr, is **PROBABLE** as born Selby, Yorkshire, from the 1851 census image already read; her baptism and parents remain **UNKNOWN**. Elizabeth's Selby baptism is stated only by the compiled site and is not in FreeREG. The site does not name her parents. Her civil death age 74 in 1881 is compatible with a birth about 1807-08. Two Bateman brides at the same church five months apart would be a real pattern if the December marriage is confirmed. The two husbands are **PROBABLE** brothers, which would make a sister-pair a natural reading, not a proof. Naming (Lucy; Albert James; Joseph Bateman in the next generation of both lines) is suggestive, not evidence. Do not link Elizabeth as Sarah's sister, and do not attach Selby parents, until Elizabeth's baptism image and the 1851 census birthplace are read.
+
+A Guildford-district civil birth in the March quarter of 1871 for Joseph Bateman Thompson is **DOCUMENTED** as an event in that district; parentage **POSSIBLE** from the compiled site only (assigned there to William Thompson and Elizabeth Stevens). The distinctive second forename is the same as Charles Jr's son Joseph Bateman Thompson (Birkenhead, 1875).
+
+---
+
+### Rawcliffe and Ward (Q28)
+
+Rawcliffe here is the township near York (historic St Olave / York registration district; adjoining Skelton and Overton), not Rawcliffe near Snaith or Goole.
+
+**John Robinson's baptism, about 1815-22, father William, remains UNKNOWN.** No FreeREG baptism of a John Robinson, father William, was found in 1808-23 at Skelton, York St Olave, York St Michael le Belfrey, Overton, Nun Monkton, Moor Monkton, Hammerton, Whixley, Poppleton, Clifton or Rawcliffe. Those place-names do not appear in the result lists, so the registers are likely not transcribed on FreeREG for this period. That is a coverage gap, not a finding that the baptism is absent from the original registers.
+
+A William Robinson family is on FreeREG at York St Michael le Belfrey, abode Stonegate, occupation stocking manufacturer, wife Mary, with no son John in the set (Ellin 1814, Mary Ann 1815, William 1817, Martha Jane 1818, Mark Anthony 1820, Sarah 1821). Occupation and trade do not match a brickmaker or labourer of Rawcliffe or Clifton. Grade: **WRONG** class for the target's father unless later evidence appears. No William Robinson, brickmaker or labourer, of Rawcliffe or Clifton, with children about 1810-25, was found on FreeREG. Other York-city baptisms opened in the window had the wrong father, mother or occupation (**WRONG**).
+
+**Further children of John and Jane Robinson of Rawcliffe, 1840-55.** Mary remains the only baptism on FreeREG that fits this couple. Mary Robinson, 26 November 1840, York St Michael le Belfrey; father John, mother Jane, abode Rawcliffe, occupation brickmaker. **DOCUMENTED** (FreeREG, York St Michael le Belfrey). No further FreeREG baptism of a child of John and Jane, brickmaker, was found in the parishes searched for 1840-55.
+
+William (civil index already held): best remaining entry is the September quarter of 1842, York, with a Yorkshire BMD Skelton index entry. No matching baptism on FreeREG. Grade unchanged: **POSSIBLE**. Henry (civil index already held): December quarter of 1844, Selby, consistent with Riccall in that district. No FreeREG baptism. Grade unchanged: **POSSIBLE**. James (Alne or Tollerton, about 1851) and Ann (about 1853): **UNKNOWN** in the registers that are online on FreeREG.
+
+One baptism in the window that is not a clean fit: James Robinson, 3 March 1850, York St Maurice (Monkgate); father John, mother Jane, labourer, abode March Street, York, Same parental forenames and a York church already used by Jane's family, but the occupation is labourer not brickmaker, and the abode is March Street in York, not Fangfoss, Alne or Tollerton. **POSSIBLE** a different John and Jane; **CONFLICT** with this family's occupation and later places if treated as their James.
+
+Family movements: Rawcliffe by 26 November 1840 is **DOCUMENTED**. Riccall 1844, Alne or Tollerton 1851, and Gildersome 1853 are not confirmed in baptism registers on these free sites.
+
+**Henry Ward, stonemason, and Mary.** No FreeREG marriage of Henry Ward or Warde to Mary in Yorkshire, 1805-1820. Maiden name **UNKNOWN**.
+
+Mary Ward, buried 10 February 1834, York St Maurice (Monkgate), age 35, abode Barkerhill: **PROBABLE** Jane's mother (same church and same abode as the 1825-32 children of Henry and Mary already logged). Age 35 implies birth about 1798-99, so about 19 at Jane's baptism on 4 June 1818, which is possible. The burial does not name a husband or occupation (FreeREG, York St Maurice).
+
+Mary Ward, buried 24 October 1828, York St Sampson, age 47, abode Swinegate: **WRONG** for this mother if the 1825-32 St Maurice and Barkerhill children are the same family (she would already have been dead before Richard, 1832; FreeREG, York St Sampson).
+
+No adult Henry Ward burial was found in York city on FreeREG in 1818-75. An infant George Henry Ward, 6 October 1844, and a Henry Ward buried at Husthwaite in 1852, age 21, are **WRONG** as Jane's father. Civil deaths of Henry Ward in the York district, 1840-1875, include entries in 1842, 1844, 1854, 1858 and 1865; the 1844 entry is **POSSIBLE** the same event as the infant burial. Which, if any, of the others is the stonemason is **UNKNOWN**.
+
+---
+
+### St Vigeans Cargills (Q33)
+
+The marriage of David Cargill and Mary Ley (9 March 1795, St Vigeans) and seven children at Ponderlawfield, Covehaven and Hays, 1796-1810, remain **DOCUMENTED** from the earlier pass. St Vigeans official deaths and burials exist only for 1830-1848. Guthrie official deaths and burials exist only for 1716-1794, so there are no official Guthrie burials for the nineteenth century in the Old Parish Registers.
+
+**Burials of David Cargill at St Vigeans (FreeREG), none of which can be tied to Mary Ley by a relationship stated on the entry:**
+
+- 3 May 1837, age 16, abode Auchmithie: **WRONG** as the father (married 1795) and **WRONG** as the son David baptised 12 June 1798 (FreeREG, St Vigeans).
+- 5 January 1838, age 82, abode New Shore Head, born about 1756: **POSSIBLE** as the father (he would have married at about 39). The abode is not Ponderlawfield, Covehaven or Hays (FreeREG, St Vigeans).
+- 1844 (no day or month in the transcript), age 69, abode Auchmithie, notes "Seaman", born about 1775: **POSSIBLE** as the father (married at about 20). Auchmithie is closer to the couple's later abodes than New Shore Head is. **WRONG** as the son David of 1798 (who would have been about 46, not 69; FreeREG, St Vigeans).
+
+Which of the 1838 and 1844 adult burials, if either, is Mary Ley's husband is **UNKNOWN**. No burial of an adult Mary Cargill or Mary Ley was found in Angus on FreeREG, 1810-1875. Mary's death and burial remain **UNKNOWN**. If she died before 1830 or after 1848, she would be outside the surviving St Vigeans burial register. She is not in the 1841 Angus census under Cargill (the oldest Mary in that index is recorded as born 1791).
+
+**1841 candidates (FreeCEN, Angus):**
+
+- David Cargill, 65, linen hand-loom weaver, East Mill Wynd, Arbroath, with Anne, 25, and Eliza Hutcheon, 10: age fits the 1844 burial; occupation and address **CONFLICT** with that burial's "Seaman" of Auchmithie; no wife Mary. **POSSIBLE** the father or a different David (FreeCEN, 1841, Arbroath).
+- David Cargill, 60, Barngreen, Arbroath, in a household with Helen Cargill, 50: **POSSIBLE** another man; weak for the 1795 husband (FreeCEN, 1841, Arbroath).
+- David Cargill, 45, fisherman, Village of Auchmithie, St Vigeans, with Isobel, 50, and children: age 45 fits the son baptised 12 June 1798; the place fits the family's later Covehaven, Hays and Auchmithie abodes. **PROBABLE** that son, now married; not a household of David and Mary Ley (FreeCEN, 1841, St Vigeans).
+- John Cargill, 35, fisherman, Auchmithie, wife Jean: **POSSIBLE** the son baptised 18 February 1800 (a little young; he should have been recorded as 40). The son William, baptised 11 April 1802, was **not identified** in the 1841 Angus index (**UNKNOWN**).
+
+**Charles at Muir of Turin, 1841 — DOCUMENTED**, and there is no sign of David or Mary in that household or parish. FreeCEN, 1841, Guthrie, piece 291, ED 1, p. 12, Turin Muir: Charles Cargill, 40, agriculture; Barbara, 35; Agnes, 14; Charles, 12; Jean, 10; William, 7; James, 5; Ann, 3; all born Angus. Ages are consistent with the 1824 marriage and with the 1851 household already logged. Son John (born 19 June 1825) is not in this house. A John ("Jo") Cargill, 15, male servant, at Mains of Guthrie in the same enumeration district is **PROBABLE** Charles's son John, working nearby (FreeCEN, 1841, Guthrie).
+
+No David or Mary Cargill of the parents' generation appears in Guthrie in 1841. There is no evidence on these free sites that David and Mary Ley themselves moved to Guthrie. The connection to Muir of Turin is Charles's own, from his 1824 marriage onwards.
+
+**Alexander Cargill, weaver, wife Elizabeth, Angus about 1770-1830**, remains **UNKNOWN** as a record. Still no FreeREG marriage of Alexander Cargill to Elizabeth (or Elspeth, Betty, Lise) in Angus, Kincardineshire or Perthshire, 1770-1815. Among Cargill baptisms in Angus, 1770-1830, there is no child whose mother is Elizabeth (or a variant) and whose father is Cargill, and no Charles son of Alexander. An 1836 St Vigeans burial of Alexander, age 17, and an 1843 Arbroath burial of Elizabeth Lamb Cargill, "a girl", are **WRONG** as the alleged parents of a man born 1796. No Alexander Cargill of an age to be Charles's father appears in the 1841 Angus census. Nothing found on these free sites supports the parents named on the 1871 death.
+
+**Barbara Robertson's parents.** No FreeREG marriage of John Robertson to Barbara Peter was found in Angus, Kincardineshire or Perthshire, 1785-1812. Other John Robertson marriages in Arbroath or St Vigeans in the window have different brides and are **WRONG** for this couple. The marriage is **UNKNOWN**. No FreeREG baptism of a Barbara Robertson, parents John and Barbara Peter, was found in those counties, 1795-1810. Two Dundee baptisms have the wrong parents and are **WRONG**. Barbara's own baptism remains **UNKNOWN**. Her 1841 and 1851 ages still fit a birth about 1801-06, but they do not name her parents.
+
+**Does this move the Charles identification?** The 1 September 1796 St Vigeans baptism of Charles, son of David Cargill and Mary Ley, remains **DOCUMENTED**, and it still matches the Guthrie crofter's census birthplace (St Vigeans) and his age at death (75 in February 1871). This pass did not find David and Mary at Guthrie, but it did find a fishing family of the right generation still around Auchmithie in 1841, consistent with the couple's later abodes, and it found Charles himself at Turin Muir in 1841, already married. It also found no Alexander Cargill, weaver, with a wife Elizabeth, and no children of such a couple, in the FreeREG Angus baptisms 1770-1830 or in the 1841 census. That adds weight on the David-and-Mary-Ley side, and still none on the Alexander-and-Elizabeth side. It does not remove the 1871 death entry, which is **DOCUMENTED** as an informant statement that the parents were Alexander Cargill, weaver, and Elizabeth "Lise". Identifying the Guthrie crofter with the 1796 baptism therefore remains a **CONFLICT**.
+
+---
+
+### Edwardson of Unst, including the 1841 Stove census (Q29)
+
+Facts after 1899 (including a later death identification) are omitted here.
+
+**Birth and baptism, already held, not re-seen: DOCUMENTED.** Unst Old Parish Register: "1849. John Edwardson & Catherine Smith in North Dale a daughter Williamina Jemima born 8 June bapt 16 Sept." The index date 16 September 1849 is the baptism, not the birth. Father John Edwardson, fisherman, is independently **DOCUMENTED** on the 26 May 1882 Edge Hill St Catherine marriage (entry 470), already held. FreeREG has no Shetland Edwardson baptisms in 1845-62 (coverage gap, not a negative).
+
+**1841, Stove, Unst — parents' household, independently confirmed in this pass. DOCUMENTED.** FreeCEN: John Edwardson, 25, farmer and fisherman; Catherine, 23; Robert, 5 months; all born Shetland. Piece 11, ED 7, page 11. This is the only adult John and Catherine of this age in 1841 Unst on FreeCEN. It fits the 21 February 1839 marriage of John Edwardson of Newgord and Katherine Smith of Stove (image already held, **DOCUMENTED**). Williamina is not yet born.
+
+**Different woman, 1841, Bighton, Unst — WRONG for the 1882 bride.** Williamina Edwardson, 9 (born about 1832), in the household of Magnus Edwardson, 36, farmer and fisherman, and Margaret, 42 (FreeCEN, 1841, Unst, Bighton). She is about seventeen years too old for a birth on 8 June 1849. Do not attach.
+
+**1851 and 1861 Unst households, already held from images, not on FreeCEN in this pass (coverage gap): DOCUMENTED.** 1851, Budagarth, Unst: John Edwardson, 36, fisherman; Catherina, 32; Robert, 10; Tamar, 8; Eliza, 6; Magnus, 3; Willaminna, 1; all born Unst. Willaminna, age 1, fits the 8 June 1849 birth. 1861, Unst: John, 45, fisherman; wife Catherina, 44; Wilhelmina, 11, and younger children. A second 1861 Williamina Edwardson, 29, is the Bighton woman above (**WRONG** for the 1882 bride). An 1871 Unst index already held (Wilhelmina, 21) is **POSSIBLE** only (index, image not opened in this pass). If that index is right, she was still in Unst in 1871.
+
+**How she reached Liverpool or Wirral before the 26 May 1882 marriage remains UNKNOWN.** No FreeCEN hit for her as Edwardson in Lancashire or Cheshire before 1882. If the 1871 Unst index is right, any move falls in 1871 to May 1882.
+
+**Magnus Smith senior's siblings Johanna (about 1826) and Thomas (about 1832).** 1841, Watquoy, Unst: **DOCUMENTED** (re-confirmed). Martha Johnson, 50, agricultural labourer; Magnus Smith, 19; Johanna Smith, 15; Thomas Smith, 9. FreeCEN, piece 11, ED 7, page 10. 1851 and 1861 Shetland placements are **UNKNOWN** (FreeCEN Shetland gap). Johanna's 3 April 1858 Aberdeen death, age 32, naming parents Thomas Smith, white fisher, and Martha maiden Jamieson, remains **PROBABLE** (strong) as the 1841 Watquoy sister (already held; not re-seen). A 1871 Johan Smith, age 42, in Aberdeen, is **WRONG** for her (she was already dead). Thomas Smith, 1851, Newton, Skene, Aberdeenshire, servant, unmarried, 18, birth county Shetland Isles, birth place "North Uist", is a **POSSIBLE** lead only (North Uist is in the Outer Hebrides, not Unst, unless the image shows a mistranscription). Do not attach.
+
+---
+
+### Birkenhead Warlow births (Q35)
+
+FreeBMD Warlow births in the Birkenhead district, in a period when the public index does not give a mother's maiden name, include, among earlier known children of Joseph and Mary Ann (Bowker), later registrations for Annie (September quarter 1885), Harold Thomas (June quarter 1890), Joseph Marcus (March quarter 1891), Frank Benjamin (September quarter 1892), and Thomas Bowker (March quarter 1893). "Thomas Bowker Warlow" (1893) carries the Bowker surname: a child or grandchild of Mary Ann (Bowker) Warlow is a **PROBABLE** family link; the generation is **UNKNOWN** (Mary Ann was about 42 in 1893; an older son could be the father). Whether Joseph Marcus, 1891, is a son of Joseph senior or a grandson is **UNKNOWN**. No Warlow marriage was found in Birkenhead or Wirral, 1886-95, in this pass (the search may have been capped; not a firm negative). The 1891 census household of Joseph Warlow is still needed to settle which children are his.
+
+---
+
+### Addendum: later nineteenth-century findings
+
+These results arrived after the sections above were drafted. The 1858 Stafford marriage of Mary, with Esther Shelley as a witness, is already in the Shelley side-branches section.
+
+**Croxton St Paul register, 7 February 1867.** The register image has now been read (Findmypast; Staffordshire Record Office register). Marriage by banns: Charles Thompson, 26, bachelor, grocer, of Birkenhead, father Charles Thompson, excise officer; Esther Shelley, 27, spinster, of Croxton, father Joseph Shelley, farmer; witnesses Joseph Shelley and an unreadable "? Thompson". **DOCUMENTED**. This upgrades the marriage, and Esther's father, from **PROBABLE**.
+
+**Charles Thompson Sr's career, 1836-1876.** Charles, baptised at Seale on 16 December 1808, can be followed from 1836 to a probable death in early 1876:
+
+- 10 June 1836, Farnham: a victualler, at the baptism of his daughter Clara (**DOCUMENTED**).
+- The 1841 Bermondsey census hint (wife Mary, child Maria only) is **WRONG** for this family; their 1841 household remains **UNKNOWN**.
+- 1845-46, Bolsover and Chesterfield: excise officer. Rosetta was baptised at Bolsover on 20 April 1845, her father an excise officer (**DOCUMENTED**). Clarissa's birth was registered in the same district in late 1846. The 1861 census later gives both girls' birthplace as Bakewell, a **CONFLICT** or loose memory against the Bolsover register.
+- 1850-51, Nether Knutsford: Officer of Excise and Inland Revenue; the 1851 census household is **DOCUMENTED**. Sarah Maria was born in 1850 and was probably buried at Knutsford in November 1851.
+- By mid-1852 the family was in Stafford (birth of James Bateman). The 1861 Stafford household, Charles an Officer of Inland Revenue and Charles Jr a grocer, is **DOCUMENTED**.
+- 1871, Great Neston: still Inland Revenue; the household is **DOCUMENTED**.
+- Death, first quarter of 1876, Wirral, aged 67: **PROBABLE** as this man. Burial **UNKNOWN**. A 1870 Southwark poor-law admission of a Charles Thompson born 1808 is **WRONG** for a man recorded as an Inland Revenue officer at Great Neston in 1871.
+
+**Yates and Batt, Somerset to Chirk.** Emma Batt, unmarried, 23, was a farm servant at Pitminster (Bickenhall), born Isle Abbotts, in 1861 (**DOCUMENTED**). She married Benjamin Yates at Otterford on 11 April 1862 (already **DOCUMENTED**). By 26 February 1863 they were at Chirk Castle Gardens, where their daughter Sarah was born. The reason for the move is **UNKNOWN**, though later baptisms call Benjamin a gamekeeper. Susan Jane was baptised on 28 December 1879 at Esclusham, parents Benjamin and Emma, of Llwyn Enion, father a gamekeeper (**DOCUMENTED**). By then the family had left Chirk parish. The 1891 household at Rhosllanerchrugog is **DOCUMENTED**: Benjamin, 51, coke-oven labourer, born Dinton; Emma, 52, born Curry Mallet; son John, 16, born Chirk; and daughter Susan J, 11, born Wrexham. Benjamin was no longer a gamekeeper by 1891.
+
+**John Robinson and Mary Carr.** The marriage, in Durham in early 1882, is **DOCUMENTED** from the Durham County Council local BMD index. Church, ages, abodes and fathers remain **UNKNOWN**.
+
+**Lewis of Mold.** The Lewis family of Mold and Padeswood connects to the Cargill line through Emma Lewis, who married David Cargill in Birkenhead in late 1869 (the tree gives 11 November 1869 at Wallasey St Hilary; the register has not been read). Whether her father was William Lewis, as the tree has it, or Charles, as a note on the marriage fact records, is a **CONFLICT** until that register is read. Emma as a daughter of William and Mary of Mold is therefore only **PROBABLE**. William and Mary's own marriage is **UNKNOWN**; a possible 1837 Mold St Mary index page is only **POSSIBLE**. The 1841 Bistre and the 1861 and 1871 Padeswood households are **DOCUMENTED**. Baptisms of five of their children are **DOCUMENTED**: John (born 25 September 1837, baptised 29 October 1837 at Buckley) and William (1844), Martha (1850), Rebecca (1852) and Elizabeth (1854), the last four at Bistre. No baptism for Emma was found. John, William and the younger children are collateral if the parentage holds.
+
+### Open questions for ChatGPT
+
+1. For Jane Hibbert, wife of Joseph Yates (Dinton, 1826): is the unconfirmed Wilton 1803 baptism (George and Elizabeth) a better working hypothesis than the documented Kington Magna 1803 Jane (Stephen and Mary), given that the census birthplaces are Barford and Dinton, not Dorset? How should the 1825 Salisbury St Martin marriage of Joseph Yeates and Jane Cooper be weighed against the 1826 Dinton bride named Hibbert?
+2. Does the shared Chatcull abode (Elizabeth 1724; John, Ann and Mary, 1765-69; James's burial, 1776), together with the 1754 Church Eaton banns, bind the James christened at Eccleshall on 4 January 1730 to the 1754 and 1760 men tightly enough, or does that still need the Eccleshall and Blymhill register images?
+3. The tree buries Jane Tildesley at Church Eaton in January 1815, but no such burial is in the FreeREG transcript from 1813. Where is that burial more likely to be, and does the place **CONFLICT** weaken the identification?
+4. Is the Richard Thompson of Ash and Worplesdon (publican, then farmer; wife Elizabeth; children from 1833) the Seale 1805 brother of Charles Sr? Should the 25 December 1831 St Marylebone marriage to Elizabeth Bateman remain only **POSSIBLE** until the register image is read? Are Sarah and Elizabeth Bateman sisters, or is that still only a pattern?
+5. Given that no Alexander Cargill and Elizabeth record was found in the Angus baptisms 1770-1830 or in the 1841 census, how should the 1 September 1796 St Vigeans baptism (David Cargill and Mary Ley) be weighed against the 1871 death-register informant statement? Does this pass add enough weight to move the **CONFLICT**, or not?
+6. With FreeREG silent on the York-area registers that matter, what is the best next source for the baptism of John Robinson, brickmaker, of Rawcliffe, son of William, and for a marriage of Henry Ward, stonemason, to Mary?
+7. Given the Lymington and Boldre transcript gaps, what is the most direct path to the marriage of James Warlow and Frances, to her maiden name, and to the 1800-1802 baptisms?
+8. If Williamina Jemima Edwardson was still in Unst in 1871, what free or register evidence would show how and when she reached Liverpool or Wirral before 26 May 1882?
+9. For Fanny Shelley (born 1805): should the tree's death date 1 February 1856 be treated as an error in favour of the 4 February 1857 Longton burial, or is there a way to keep both?
+10. Of the two Martha Shelleys baptised at Stoke in 1814 and 1817, which is the more likely bride of George Webberley on 27 January 1840, and what would settle the **CONFLICT**?
