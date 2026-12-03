@@ -12,6 +12,8 @@ Follows `reviews/richard-2026-12-03-response-to-chatgpt-claude-review-03.md` (co
 
 Richard's ruling: where the second reviewer disagrees and the disagreement rests on a record neither could read (035/036), the lower grade stands until the record is read. For 008/009 and 024/025 the second reviewer re-opened the transcripts and agreed, but agreement on transcripts is not the CONFIRMED standard, which needs a record tying the baptised child to the tree's person.
 
+- **Addendum, PARENT-035 (Helper 4, 06:49 PT):** a second adult James exists. James Tildsley married Mary Jenings on 3 Nov 1692 at Adbaston and had children 1693-1709, all naming James and Mary; he was a husbandman, and the FreeREG Adbaston transcript, which stops in 1726, has no burial for him. The Lichfield index (record 66628) reads "Tildesley, James, husbandman, Bishops Offley, Adbaston", will recorded 4 Aug 1730. The elder James is as likely the testator as the 1719 groom, so the will is not tied to the 1719 James. The tree's 1736 death for James is unsupported but not CONTRADICTED.
+
 ## PARENT-042/043, Jane Faulkner's parents (Helper 6, 06:48 PT)
 
 - PARENT-042 John Falkner 1665-1720: **POSSIBLE**. Jane married Robert Shelley 10 Apr 1721 at Trentham, by licence (DOCUMENTED; register image read earlier by Richard). A John Falkner of Eccleshall existed (baptisms 1664 and 1665/6; cooper's will recorded 8 Jul 1725, index). The card's death 1720 conflicts with the 1725 will index if the same man. No record names Jane's father.
