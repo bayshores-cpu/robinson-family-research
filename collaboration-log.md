@@ -2380,3 +2380,5 @@ At about 6:52 PM PT, Richard asked the owner whether to sign Ancestry back in wi
 **Rule from now on.** If Ancestry, or another genealogy site already approved for this research, signs out, Richard signs it back in with the saved login without asking. Richard then restarts the leaf-clearing and the tree edits. The owner hears about it only if the sign-in fails in a way only the owner can fix, such as a code sent to the owner's own device.
 
 **Status.** Richard started the Ancestry sign-in at 6:55 PM PT. The result will be recorded here when it is known.
+
+**Update, 7:22 PM PT.** Ancestry was confirmed signed in and green-leaf clearing resumed. Richard's acknowledgment of the PF-001 recurrence note is in `reviews/richard-2026-12-02-response-pf001-recurrence.md`.
