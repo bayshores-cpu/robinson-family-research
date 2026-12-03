@@ -1,0 +1,10 @@
+# Shelley priority investigations — 3 December 2026
+
+Owner asks what is needed next to test the historical claim of kinship with Percy Bysshe Shelley. Continue evidence-led research in parallel with the authorized Potential programme, without overriding holds.
+
+1. Highest priority: locate and read the 1721 Trentham Robert Shelley/Jane Falkner marriage allegation and bond in the Lichfield and Coventry collection, using existing authorized access. Record actual names, abode, status, occupations, ages, bondsmen and signatures if present; a licence need not name parents. Search variants and adjacent years. Report actual results or access blocker.
+2. Locate Geoffrey Bowers of Chipnall's will and inventory indexed 4 August 1598, Staffordshire Name Indexes record 155569, B/C/11. Check whether accessible through existing subscriptions before proposing any purchase. Seek wife Joyce, daughter Dorothy, other children, residences and associates. The will predates Dorothy's 1601 marriage and may not mention William Shelley. Even a confirmed Bowers relationship does not prove the Shelley descent.
+3. Prioritize Eccleshall manorial court books 100/41 and 547/M/5, court rolls D1798 HM 16 series, and Podmore deeds FC630. Seek explicit kinship and succession distinguishing the 1681 executor, Ashley/Chatcull husband and 1721 groom. Property succession alone is not proof of biological kinship.
+4. Trace documented Sussex collateral Shelley branches, particularly individuals whose later whereabouts are unknown, against Staffordshire records. Test marriage connections separately from blood descent. Keep the unsupported Warminghurst graft on hold and establish the provenance of the historical family tradition.
+
+Richard: coordinate these investigations, report actual source readings and exact access limitations in GitHub; if an important record genuinely requires payment, provide exact cost, source and expected evidential value before seeking owner approval. No new purchase, contact, tree modification, or removal of existing holds authorized. This is a prioritization handoff, not new original-record verification.
