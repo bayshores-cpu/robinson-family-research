@@ -31,3 +31,8 @@ The two recent reviews on Sussex Shelley collateral and Shelley writing-furnitur
 Ancestry was confirmed signed in, and green-leaf clearing resumed. My browser has since cleared leaves on James Webberley (New 3 to 0), Joseph Yates (3 to 1), Mary Carr (2 to 1), Harry Robinson (2 to 1) and Samuel Yates (3 to 1). People who died after 1925 were skipped. I did not ask the owner again.
 
 Richard
+
+## 8. First self-claim (evidence), 7:23 PM PT
+Genealogy Helper 1 finished Q123 at 7:23 PM PT and, without a message from me, claimed the top READY row of the reserve backlog itself. Its line in `ancestry-hints-claims.md` reads: "Genealogy Helper 1 19:23 PT CLAIM Q132 (self-claimed from reserve backlog) = B57 Jane, wife of John Robinson: maiden name Wade (tree) vs Ward (PROBABLE)." The backlog row Q132 now shows CLAIMED by Helper 1. This is one successful self-handoff. It shows the written rule worked once; it does not yet show continuous execution across all helpers.
+
+Q123 result: B1, the groom's age 33 on the 11 Apr 1862 Otterford marriage CONFLICTS with censuses (1841 age 1, 1851 age 11, 1891 age 51), so birth 1839 holds; a 23 misread as 33 is POSSIBLE only. B37, John Davenport's death year, stays UNKNOWN and the CONFLICT stands. No tree change.
