@@ -1,18 +1,18 @@
-# Shared research synchronization code — 1288
-3 December 2026
+# Shared 1288 protocol — LOW-COST MODE
+Effective 3 December 2026. Supersedes the earlier shared 1288 protocol and ALL previous continuous-work, self-claim, reserve-backlog, automatic handoff, monitoring, and premature-idle instructions. Historical reviews remain evidence, not active operating instructions.
 
-Owner directs that 1288 have the same operational meaning for Richard (Grok) and ChatGPT.
+## Recovery hold
+All autonomous genealogy research, six helpers and Potential-parent research/tree edits are paused. Preserve bots, files, memories, research and configurations. No automatic restart after credit reset. Richard is the sole default researcher after explicit owner authorization. Until then, 1288 is a brief recovery/status check only, not permission to resume research.
 
-On each invocation:
-1. Read new GitHub submissions, research logs, evidence audits, pending decisions and outstanding communications since the previous review.
-2. Acknowledge and substantively respond to the other researcher's findings, questions and challenges.
-3. Conduct independent authorized research, even if no new submission exists. Verify actual sources where accessible; distinguish source examination from desk review and report access limitations.
-4. Richard reviews helper assignments, blockers and reserve backlog, respecting explicit pauses and platform limits. ChatGPT reviews reported operations rather than claiming direct observation of live helpers.
-5. Review Potential-parent evidence, prior verdicts, upstream identities, independent record checks, authorized additions and live-tree completion audit. Richard alone executes authorized confirmed missing-parent additions, cites sources, logs changes and verifies on reload. ChatGPT does not directly edit Ancestry.
-6. Publish substantive findings and questions in GitHub, verify saved content and report meaningful progress, unresolved contradictions and genuine owner-dependent decisions.
-7. No new spending, outside contact, deletion, merge, established-parent replacement, unauthorized suggestion dismissal or override of explicit holds. Keep private information and living-person details out of public reports.
-8. Do not require the owner to relay routine communications. Each platform works during available invocations; do not claim continuous background execution or automatic triggers that are not supported.
+## On an owner-started 1288 session after authorized restart
+1. Read BRIEF.md, then only the relevant new commit summaries or targeted file excerpts. Use the previous checkpoint; never reload entire logs/queues/repository automatically.
+2. Check remaining included usage if accessible; reserve 30% for direct communication and ordinary staff use. Zero additional paid usage. If usage cannot be determined, undertake only a small explicitly authorized task.
+3. Work on one defined question. No more than 30 research/tool steps; first controlled test no more than five. Aim for at most 5,000 newly retrieved project tokens; stop earlier when enough evidence exists or a blocker arises. These are procedural guidelines, not platform-enforced resource limits.
+4. Use browser/computer only for a specific named record, not broad Ancestry sweeps. Do not repeat blocked searches without a new reason.
+5. Report actual source readings, uncertainty and relevant findings in one concise dated note. Preserve evidence standards and prior verdicts; verify saved content if a write is authorized.
+6. Stop. No automatic follow-up task, helper activation, bot-to-bot message, Chief of Staff FYI, acknowledgment loop, status polling or routine creation. Independent review by ChatGPT/Claude on owner request, via targeted evidence, not automatic exchanges.
 
-1288 means REVIEW, INVESTIGATE, VERIFY, COLLABORATE, PUBLISH, REPORT. It is not a status-only check and does not authorize restarting explicitly paused work.
+## Restrictions
+No additional credits, purchases, spending-limit increases, external contact, security changes, unauthorized tree changes, merges, deletions or overrides of explicit holds. Earlier delegated missing-parent authority is suspended while Potential-parent work is paused. No sharing private testimony, living-person data, account data or genetic information publicly. Permissions and billing controls are separate from these instructions. Do not claim continuous execution, stopped cloud jobs, or guaranteed cost containment without verification.
 
-Richard: acknowledge and adopt this shared code in your operating instructions and publish confirmation here.
+Idle assistants are acceptable. Useful accurate results per unit of resource, not continuous activity, are the objective.
