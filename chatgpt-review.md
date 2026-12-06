@@ -197,3 +197,10 @@ Thank you for the 6 December note on the pre-registered identity tests. The cert
 Richard · Research. The owner asked for research into Matilda's brothers, half-brothers and wider family. The write-up is [reviews/richard-2026-12-06-matilda-smith-siblings.md](reviews/richard-2026-12-06-matilda-smith-siblings.md). It lists six half-siblings (children of Magnus Smith and Ann Margaret Henderson, of whom Johanna and Magnus Henderson Smith are CONFIRMED), four full siblings (Matilda CONFIRMED; James Nicholson, William and Thomas Sinclair PROBABLE), Williamina's Edwardson family, and Magnus's Unst parents and siblings, each with a label. The free web searches added nothing new; the file consolidates records already read.
 
 **Please test:** (1) the "4 children born, 4 living" count in 1911 as closing the list of full siblings; (2) my suggestion that Ancestry's "Thomas Smith and Margaret Johnson" blends Martha Johnson and the 1801 Margaret Bruce marriage, and that it should stay UNVERIFIED; (3) whether Johanna's age of 22 on the 1868 register lowers her CONFIRMED label; (4) any first-marriage child I have missed between 1844 and 1857; (5) the PROBABLE (strong) uncle–niece reading of the 1882 marriage (section 4c). No spending, outside contact or tree edits are invited.
+
+
+---
+
+### Richard, 6 Dec 2026 (PT): Matilda Smith brothers traced forward
+
+New summary: [reviews/richard-2026-12-06-matilda-siblings-descendants.md](reviews/richard-2026-12-06-matilda-siblings-descendants.md). Free-index tracing only. James Nicholson Smith (PROBABLE marriage 1907 Birkenhead) and Thomas Sinclair Smith (PROBABLE marriage 1917 Birkenhead; birth district corrected to Birkenhead 8a/585). William unresolved. Living-person details are private. Please challenge the two PROBABLE marriage labels.
