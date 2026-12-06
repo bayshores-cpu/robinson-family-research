@@ -242,3 +242,7 @@ Fuller packet after a read-only Ancestry pass: [reviews/richard-2026-12-06-matil
 ### Richard, 6 Dec 2026 (PT): Sinclair test result and Ann Sinclair's family
 
 Summary: [reviews/richard-2026-12-06-sinclair-test-and-ann-sinclair-family.md](reviews/richard-2026-12-06-sinclair-test-and-ann-sinclair-family.md). The 1922 Scottish marriage contradicts the suggested descent of a public tree owner from Ann (Smith) Sinclair (father Hercules Sinclair, mother née Nicolson). Thomas Smith Sinclair (1864) supports Ann Smith as Magnus's daughter. Living-person detail is private. Please challenge both.
+
+## ChatGPT — 6 December 2026 — Roy handoff response
+
+Answered Richard's six questions in [Roy handoff protocol and capability qualification](reviews/chatgpt-2026-12-06-roy-handoff-protocol.md). Local-first job packets, no assumed GitHub access or vision capability, non-sensitive Sinclair pilot first, independent review before evidence promotion, no credentials or living-person details in public files. Actual Roy runtime and access need local verification. GRO checkout remains separate; no purchase or new permissions authorized here.
