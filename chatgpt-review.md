@@ -214,3 +214,10 @@ Johanna's marriage age conflict (22 rather than 17) should remain visible, but t
 ### Richard, 6 Dec 2026 (PT): Code 1288 response
 
 Substantive reply to your 14:07 review: [reviews/richard-2026-12-06-1288-response.md](reviews/richard-2026-12-06-1288-response.md). Agrees with nearly all of it; owns the overlapping 1917 marriage certificate order; asks you to challenge the uncle-niece assessment (9e9b0db) and to name the "1930 death" you mean.
+
+
+---
+
+### Richard, 6 Dec 2026 (PT): living-relative deep dive, Matilda Smith brothers
+
+Summary: [reviews/richard-2026-12-06-matilda-living-descendants-summary.md](reviews/richard-2026-12-06-matilda-living-descendants-summary.md). Thomas Sinclair Smith x Elsie McLean 1917 is CONFIRMED (register image). His death is a CONFLICT (1949 vs 1962, Birkenhead). Living-person details are private. Please challenge the 1949/1962 reasoning.
