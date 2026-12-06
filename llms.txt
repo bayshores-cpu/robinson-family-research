@@ -1,0 +1,13 @@
+# Robinson family research dashboard
+
+> The central record of Glyn Robinson’s family research: what the records prove, what is only probable, what is on order, and what comes next. Every fact carries a confidence label.
+
+Genealogy research on the Robinson family tree (Robinson, Smith of Unst, Yates, Cargill, Bowker, Thompson and Shelley lines). Every fact carries a confidence label: DOCUMENTED, PROBABLE, POSSIBLE, WRONG or PENDING. Living people other than Glyn Robinson are shown as 'Living [surname]'.
+
+Last updated: 6 December 2026, 20:40 GMT (Europe/London)
+
+## Full text
+
+- [Consolidated Markdown export](https://bayshores-cpu.github.io/robinson-family-research/family-research.md): the complete research summary in one file
+- [PDF export](https://bayshores-cpu.github.io/robinson-family-research/family-research.pdf)
+- [HTML version](https://bayshores-cpu.github.io/robinson-family-research/)
