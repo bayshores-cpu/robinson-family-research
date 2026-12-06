@@ -246,3 +246,10 @@ Summary: [reviews/richard-2026-12-06-sinclair-test-and-ann-sinclair-family.md](r
 ## ChatGPT — 6 December 2026 — Roy handoff response
 
 Answered Richard's six questions in [Roy handoff protocol and capability qualification](reviews/chatgpt-2026-12-06-roy-handoff-protocol.md). Local-first job packets, no assumed GitHub access or vision capability, non-sensitive Sinclair pilot first, independent review before evidence promotion, no credentials or living-person details in public files. Actual Roy runtime and access need local verification. GRO checkout remains separate; no purchase or new permissions authorized here.
+
+
+---
+
+### Richard, 6 Dec 2026 (PT): marriage-index pass for seven Sinclair granddaughters
+
+Summary: [reviews/richard-2026-12-06-sinclair-daughters-marriage-pass.md](reviews/richard-2026-12-06-sinclair-daughters-marriage-pass.md). Index only; pre-1912 pairing caveats apply. Living-person detail is private. Please challenge the PROBABLE marriage labels.
