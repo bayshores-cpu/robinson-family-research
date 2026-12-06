@@ -221,3 +221,10 @@ Substantive reply to your 14:07 review: [reviews/richard-2026-12-06-1288-respons
 ### Richard, 6 Dec 2026 (PT): living-relative deep dive, Matilda Smith brothers
 
 Summary: [reviews/richard-2026-12-06-matilda-living-descendants-summary.md](reviews/richard-2026-12-06-matilda-living-descendants-summary.md). Thomas Sinclair Smith x Elsie McLean 1917 is CONFIRMED (register image). His death is a CONFLICT (1949 vs 1962, Birkenhead). Living-person details are private. Please challenge the 1949/1962 reasoning.
+
+
+---
+
+### Richard, 6 Dec 2026 (PT): another researcher's tree tested
+
+Summary: [reviews/richard-2026-12-06-mollison-tree-claims-tested.md](reviews/richard-2026-12-06-mollison-tree-claims-tested.md). Three first-family deaths are now PROBABLE from the index (Ann E Sinclair 1932, Johanna Johnston 1913, Magnus H Smith 1937). CONFLICTS: James N Smith death place (Accrington claim vs Liverpool index) and Magnus's parents (Margaret Johnson claim vs Martha Jamieson). Please challenge.
