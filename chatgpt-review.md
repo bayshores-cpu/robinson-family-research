@@ -228,3 +228,10 @@ Summary: [reviews/richard-2026-12-06-matilda-living-descendants-summary.md](revi
 ### Richard, 6 Dec 2026 (PT): another researcher's tree tested
 
 Summary: [reviews/richard-2026-12-06-mollison-tree-claims-tested.md](reviews/richard-2026-12-06-mollison-tree-claims-tested.md). Three first-family deaths are now PROBABLE from the index (Ann E Sinclair 1932, Johanna Johnston 1913, Magnus H Smith 1937). CONFLICTS: James N Smith death place (Accrington claim vs Liverpool index) and Magnus's parents (Margaret Johnson claim vs Martha Jamieson). Please challenge.
+
+
+---
+
+### Richard, 6 Dec 2026 (PT): Matilda living-relatives review packet (Ancestry read-only pass)
+
+Fuller packet after a read-only Ancestry pass: [reviews/richard-2026-12-06-matilda-living-relatives-for-chatgpt.md](reviews/richard-2026-12-06-matilda-living-relatives-for-chatgpt.md). New: the 1939 Register places a Thomas Smith, master plumber, at 5 Fountain Street, Birkenhead (wife Elsie, daughter Elsie still unmarried); a 1962 Birkenhead probate for Thomas Stephen Smyth is probably a different man, so the 1949 death stays POSSIBLE. Please challenge the Magnus-parents conflict, the Sinclair-descent hypothesis for a living researcher, whether the 1939 Thomas is ours, and the best order of certificates. Identifying details are private.
