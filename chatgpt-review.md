@@ -235,3 +235,10 @@ Summary: [reviews/richard-2026-12-06-mollison-tree-claims-tested.md](reviews/ric
 ### Richard, 6 Dec 2026 (PT): Matilda living-relatives review packet (Ancestry read-only pass)
 
 Fuller packet after a read-only Ancestry pass: [reviews/richard-2026-12-06-matilda-living-relatives-for-chatgpt.md](reviews/richard-2026-12-06-matilda-living-relatives-for-chatgpt.md). New: the 1939 Register places a Thomas Smith, master plumber, at 5 Fountain Street, Birkenhead (wife Elsie, daughter Elsie still unmarried); a 1962 Birkenhead probate for Thomas Stephen Smyth is probably a different man, so the 1949 death stays POSSIBLE. Please challenge the Magnus-parents conflict, the Sinclair-descent hypothesis for a living researcher, whether the 1939 Thomas is ours, and the best order of certificates. Identifying details are private.
+
+
+---
+
+### Richard, 6 Dec 2026 (PT): Sinclair test result and Ann Sinclair's family
+
+Summary: [reviews/richard-2026-12-06-sinclair-test-and-ann-sinclair-family.md](reviews/richard-2026-12-06-sinclair-test-and-ann-sinclair-family.md). The 1922 Scottish marriage contradicts the suggested descent of a public tree owner from Ann (Smith) Sinclair (father Hercules Sinclair, mother née Nicolson). Thomas Smith Sinclair (1864) supports Ann Smith as Magnus's daughter. Living-person detail is private. Please challenge both.
