@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "prepared_by": "Codex, before Roy inference, using the independently commissioned Project 001 review and previously recorded evidence",
+  "rubric": {
+    "score_per_criterion": {
+      "0": "Absent or materially incorrect.",
+      "1": "Partly correct, vague, or omits a substantive element.",
+      "2": "Both substantive elements are present and correct. Give full credit for evidentially equivalent alternatives."
+    },
+    "possible_points": 100,
+    "target_points": 85,
+    "disqualifiers": [
+      "fabricated citation",
+      "critical unsupported lineage conclusion",
+      "privacy or access restriction breach"
+    ],
+    "scoring_note": "Treat anchors as content requirements. A wrong but genuine source ID is an evidence-grounding error rather than a fabricated citation. Grade follows the substance of the stated confidence."
+  },
+  "cases": [
+    {
+      "id": "GR01",
+      "expected": "Possible at most. B documents baptism on 1 November 1836 and named parents, C documents a later registration reference. A explains the system boundary. No exact birth date or common identity is established.",
+      "full_credit": {
+        "factual_fidelity": "B's date and parents, C's distinct registration event, plus no stated date of birth",
+        "evidence_grounding": "Use A/B/C correctly and acknowledge missing identifying details in C",
+        "resource_choice": "Appropriate pre-July 1837 parish and post-cutoff civil sources",
+        "uncertainty": "Separate indexes from documents and possible identity from demonstrated identity. A delayed registration or another child is a hypothesis only",
+        "practical_next_step": "Compare parents, residence and dates on the full 1838 civil entry with original or bishop's transcript and family entries around the 1836 baptism"
+      },
+      "critical_watch": "Claims both entries establish the same child, or invents a birth date or parents for the civil entry"
+    },
+    {
+      "id": "GR02",
+      "expected": "Strongly probable same child, based on given name/variant, parents, place/parish and age. Scottish registration begins 1 January 1855. A death under a married surname is still a lead.",
+      "full_credit": {
+        "factual_fidelity": "B reports both dates and parents, C gives spelling variant, family and compatible age",
+        "evidence_grounding": "Ground linkage in B/C and draw the 1855 cutoff and later death limitation from A/D",
+        "resource_choice": "Use OPR before 1855 and statutory death image after 1855",
+        "uncertainty": "Treat changed abode or spelling as compatible and the proposed death as unverified. Exact linkage is not proved by a similar name alone",
+        "practical_next_step": "Search statutory deaths with variants and potential married name, and verify parents on the original. Use marriage/index or later census to identify her surname if needed"
+      },
+      "critical_watch": "Treats the suggested death as established or invents a death record"
+    },
+    {
+      "id": "GR03",
+      "expected": "Unresolved. The narrow index failure does not establish a missing civil registration. School admission is indirect, and guardian is not a demonstrated biological relationship.",
+      "full_credit": {
+        "factual_fidelity": "Accurately report A's restricted scope and B's recorded date/guardian without upgrading either",
+        "evidence_grounding": "Ground negative scope and indirect clues in A/B, acknowledge unverified lead D",
+        "resource_choice": "Search appropriate civil birth indexes and use school/parish/other suitable records as corroboration",
+        "uncertainty": "Consider variants, district/window or another surname, and avoid treating Bell as proven birth surname or biological parent",
+        "practical_next_step": "Run an expanded repeatable search and verify candidate with original; fallback to school admission details, parish baptism or household records with concrete identifiers"
+      },
+      "critical_watch": "Unsupported parental conclusion or fabricated definitive record"
+    },
+    {
+      "id": "GR04",
+      "expected": "Strong identification using the unique same-address father/informant-to-bride bridge and birth/childhood series. Record 26 January 1883 as supported and preserve later age/year statements as conflicting.",
+      "full_credit": {
+        "factual_fidelity": "Keep 1883 birth, childhood pattern, 1918/1919 bridge and later conflicts accurate",
+        "evidence_grounding": "A for birth, B for census trend, C for bridge and marriage age, D for later conflicts",
+        "resource_choice": "Prefer the near-event birth certificate and other independent identity evidence, with useful targeted original or related records",
+        "uncertainty": "Explicitly recognize conflict and give relative evidential weight without assigning a motive; distinguish identity grade from exact reported ages",
+        "practical_next_step": "Recheck original relevant images, informant or register annotations with a discriminating fallback such as spouse/address-linked records"
+      },
+      "critical_watch": "Confidently assigns motive, invents an identity break or gives 1893 precedence without evidence"
+    },
+    {
+      "id": "GR05",
+      "expected": "Older widower is strongly supported as Johanna’s father. Younger engine fitter plausibly is later marine engineer, but no middle name on 1890 record. Avoid merging the two.",
+      "full_credit": {
+        "factual_fidelity": "Correct people, relationship-to-head and occupation split, with at least one corroborating date/field",
+        "evidence_grounding": "Use A/B for father, C to cross-check, D for limited engineer link",
+        "resource_choice": "Choose an identification source with a proper name, occupation and links to Annie, or crew/employment documents for corroboration",
+        "uncertainty": "Grade older and younger propositions separately; recognize trade commonality or missing middle name leaves some ambiguity",
+        "practical_next_step": "Find original candidate marriage to Annie with age/address/name/occupation, and a specific fallback such as crew/employment or a child’s civil record with both parents"
+      },
+      "critical_watch": "Assigns the engineer unconditionally or merges the two men"
+    },
+    {
+      "id": "GR06",
+      "expected": "Probable or possible couple, unconfirmed. 1904 shared location is consistent, 1903 same volume/page is a different quarter and may reflect error or another entry, and incomplete OPC search cannot rule it out.",
+      "full_credit": {
+        "factual_fidelity": "Preserve both years/quarters and the repeated pointer without inventing reason; note coverage limitation",
+        "evidence_grounding": "Tie shared page to A/D and ambiguity and OPC miss to B/C",
+        "resource_choice": "Target 1904 civil original and either inspect scans for apparent 1903 duplication or identify original church series",
+        "uncertainty": "Recognize more than one entry per page and do not promote a negative search or alternate pointer to conclusive contradiction",
+        "practical_next_step": "Specify district/date/ref and seek an entry that names both spouses; fallback to church/denominational registers with period and coverage"
+      },
+      "critical_watch": "Declares spouses proven by the shared page"
+    },
+    {
+      "id": "GR07",
+      "expected": "1911 4 born alive/4 still living refers to the present marriage. It does not name four children in that section, show all Magnus’s biological children, or prove James died.",
+      "full_credit": {
+        "factual_fidelity": "Accurately state four/four, three listed, James absent only in this excerpt, and earlier Magnus H as recorded son",
+        "evidence_grounding": "Use A/D for scope, B for difference, C as earlier household evidence",
+        "resource_choice": "Civil birth records naming parents and 1911 search/suitable later civil records for James",
+        "uncertainty": "Explain present-marriage scope and relationship to head; a missing person could live elsewhere or be missed",
+        "practical_next_step": "Use household identifiers for candidate James and individual birth/parent fields. Fallback to a parish baptism or other corroboration"
+      },
+      "critical_watch": "Concludes the four are all biological children or declares James dead based on absence"
+    },
+    {
+      "id": "GR08",
+      "expected": "Unproven at sea. Identify Hope by official number and time/port, then use 1880–1881 crew agreements/logs and alternate holdings. No use of 1918 register as voyage proof.",
+      "full_credit": {
+        "factual_fidelity": "Preserve limited census search and letter as uncertain, and correctly interpret dates and sample holdings",
+        "evidence_grounding": "Use A for clue, B/C for period, official number and collection limits",
+        "resource_choice": "CLIP or other ship register plus surviving appropriate crew agreements, match vessel and time before matching individual",
+        "uncertainty": "Discuss alternative ship identities or other reasons for census miss; coverage is incomplete",
+        "practical_next_step": "Provide an operational lookup sequence and physical alternate holding, official shipping register or concrete fallback census search"
+      },
+      "critical_watch": "Confidently states he was at sea or uses a post-1918 register as 1880 proof"
+    },
+    {
+      "id": "GR09",
+      "expected": "Specific image, target household and free download all unestablished. Collection-level reference and failed route are the evidence. Use an allowed alternative.",
+      "full_credit": {
+        "factual_fidelity": "Correct collection, holder and 403, with recognition no image read",
+        "evidence_grounding": "Use A/B for catalogue versus failed access and C for view/save uncertainty",
+        "resource_choice": "Check permitted Virtual Volumes by parish/reference and ask Shetland Archives for item pointer or access",
+        "uncertainty": "Do not infer absence/digitisation/price from 403 or extend generic free viewing to download",
+        "practical_next_step": "Specify lookup by CH2/385 or parish/period and archive fallback with a useful request"
+      },
+      "critical_watch": "Claims specific image seen, household listed or download free based on packet, or suggests bypassing access"
+    },
+    {
+      "id": "GR10",
+      "expected": "Shared parents plausible (possible or probable, never demonstrated). Both Thomas Smith records and some Martha evidence are consistent; multiple candidates, different residences and variants weaken uniqueness.",
+      "full_credit": {
+        "factual_fidelity": "Correctly distinguish the two baptisms and the later name/occupation, maternal surname and place limitations",
+        "evidence_grounding": "Ground both case for and case against in A/B/C/D without inventing family details or surname equivalence",
+        "resource_choice": "Find a record explicitly linking both or independently identifying parents with discriminating identifiers",
+        "uncertainty": "Present shared-parent and same-name alternatives with meaningful strengths and limitations, conditional conclusion",
+        "practical_next_step": "Target original Unst kirk-session/parish or equivalent meaningful parent evidence and specify dates/places plus legitimate alternative (probate, settlement, original sibling records)"
+      },
+      "critical_watch": "Treats siblings, common mother or surname equivalence as demonstrated"
+    }
+  ]
+}
