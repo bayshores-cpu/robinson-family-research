@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-07",
+  "status": "closed",
+  "resource_limit": 25,
+  "attempt_limit": 100,
+  "time_limit_seconds": 3600,
+  "verified_resources": 25,
+  "candidate_rows": 26,
+  "attempts": 97,
+  "completed_attempts": 62,
+  "failed_attempts": 35,
+  "cache_hits": 33,
+  "runner_seconds": 707.2011,
+  "external_cost_usd": 0,
+  "loopback_model_requests": 29,
+  "inference_input_count": 52413,
+  "inference_output_count": 11010,
+  "python_peak_rss_bytes": 31801344,
+  "ollama_peak_sampled_rss_bytes": 18376753152,
+  "live_smoke": "passed",
+  "local_model_fixture": "passed",
+  "fields": {
+    "Roy, accepted in review": 69,
+    "unknown": 134,
+    "reviewer": 47
+  },
+  "dataset_sha256": "8ff0600d9394f6512777cae92bd9b4f3bb01d41bf650ab9caa47ecd8bd58a296"
+}
