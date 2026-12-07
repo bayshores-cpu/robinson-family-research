@@ -1,0 +1,20 @@
+{
+  "diagnostic_cases": [
+    "GR03",
+    "GR04",
+    "GR05",
+    "GR10"
+  ],
+  "held_out_eligible": false,
+  "source_review_blob": "30f106009e24c5b52a9e5d048b7cca12577efb80",
+  "sha256": {
+    "inputs/cases.json": "ef8cca053d9defba4ea22968e513a129bcf5fe24f7cd0fdf4893d36995efbc6e",
+    "inputs/verified-ledgers.json": "0af6f311879c549d21af9fa1e88c839c3fa622d652c960433329f173c0a917b2",
+    "inputs/extract.txt": "6909ce79823e7751aa06e9bbfbda4bd4112281136d2982c9b2ae5cd0c8b9a478",
+    "inputs/reason.txt": "fb7380f8ec44cd0d03a86f367855107b6fceb59243c52926b43fd2f8d34f9e08",
+    "local_runtime.py": "3f749663f746794cd5cbc5b6998f14c0f7963a4d8dddda31dd072ce0a3a22a11",
+    "validation.py": "153826bb03d31fd1a2adf4a2257a7b1cf9cf4470cb91f6ad27f70a41a3e18e37",
+    "run_diagnostic.py": "8c3adc67ea898f3b2d9c2c4f4e28eba4c9ffb2d8555bcda91e2376ff71e8858b",
+    "reference/score-key.json": "f8177f5f597e014234ca4846c18580c8bdb7e5fd8ca55130653a9ae2171e822f"
+  }
+}
