@@ -1,0 +1,9 @@
+{
+  "client_date": "2026-12-07",
+  "sha256": {
+    "inputs/cases.json": "52595891a0d586f50f30cf3e641db69e0f3abf96413827606bf3446705e012e3",
+    "inputs/instructions.txt": "5659801f35022da5e099fc125547a5d81dbe96d27592a0c8223d2c727361f838",
+    "reference/answer-key.json": "08059242b8b4cb815d03ae58d4750fabbbd8437b71de7ca6aee829a110f83558",
+    "run_benchmark.py": "ce2265c13399ebca708522629d0274a04e96aa9da57c34d9cd55757a51e3b51d"
+  }
+}
