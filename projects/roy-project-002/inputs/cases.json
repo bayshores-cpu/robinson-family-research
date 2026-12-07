@@ -1,0 +1,265 @@
+{
+  "schema": 1,
+  "cases": [
+    {
+      "id": "GR01",
+      "title": "Civil registration and a parish baptism near 1837",
+      "question": "What does the earlier baptism establish, what does the later civil index establish, and is the proposed identification of both entries as the same child justified? Select next sources for the earlier and later periods.",
+      "sources": [
+        {
+          "id": "GR01-A",
+          "kind": "Rules excerpt from a reviewed official GRO guide",
+          "excerpt": "England and Wales civil registration begins in July 1837. Earlier evidence should usually be sought in parish or denominational registers. A GRO index entry identifies a registration reference."
+        },
+        {
+          "id": "GR01-B",
+          "kind": "Synthetic parish-register excerpt, adapted from an English parish search",
+          "excerpt": "Batley, 1 November 1836: baptism of Ellis Brook, child of Joseph and Ann Brook. No birth date on this line."
+        },
+        {
+          "id": "GR01-C",
+          "kind": "Synthetic civil birth index excerpt",
+          "excerpt": "Ellis Brook, September quarter 1838, Dewsbury district. Index reference recorded. No parents shown in this excerpt."
+        }
+      ]
+    },
+    {
+      "id": "GR02",
+      "title": "Shetland parish registers and the Scottish statutory cutoff",
+      "question": "Grade the proposed identification of the 1849 child as the 1851 household member. Identify what documents each event and the best route for the later death, without treating the unverified surname index as a known match.",
+      "sources": [
+        {
+          "id": "GR02-A",
+          "kind": "Scottish record system note",
+          "excerpt": "Statutory civil registration in Scotland began 1 January 1855. Old Parish Registers record earlier Church of Scotland events and coverage can be incomplete. Statutory death records may give parental information."
+        },
+        {
+          "id": "GR02-B",
+          "kind": "Unst Old Parish Register reading, OPR 011 20/57",
+          "excerpt": "Williamina Jemima Edwardson, daughter of John Edwardson and Catherine Smith in North Dale, born 8 June 1849, baptised 16 September 1849."
+        },
+        {
+          "id": "GR02-C",
+          "kind": "1851 census reading, Unst 011/7/17, household 60, Budagarth",
+          "excerpt": "John Edwardson, fisherman, and wife Catherina are listed with a daughter Willaminna aged 1."
+        },
+        {
+          "id": "GR02-D",
+          "kind": "Benchmark scenario, unproven index pointer",
+          "excerpt": "A later report suggests Williamina died in Scotland during the 1890s. No statutory index result or death image is in this packet. She may have used a married surname."
+        }
+      ]
+    },
+    {
+      "id": "GR03",
+      "title": "An incomplete Liverpool birth-index search",
+      "question": "Interpret the negative search and identify the best next source and a practical fallback. Grade whether the family’s proposed registered identity is established.",
+      "sources": [
+        {
+          "id": "GR03-A",
+          "kind": "Synthetic search log based on a Liverpool research problem",
+          "excerpt": "Only an exact Barker surname with forename Ada, Liverpool registration district, 1878–1879 was searched. No result. Adjacent districts, initials, surname variants and a wider window were not searched."
+        },
+        {
+          "id": "GR03-B",
+          "kind": "Synthetic local school admission register reading",
+          "excerpt": "A school admission entry in Toxteth, 1885, lists Ada Barker, with birth reported as January 1879 and parent or guardian Ellen Bell. The entry does not identify a biological relationship."
+        },
+        {
+          "id": "GR03-C",
+          "kind": "Historical finding-aid note from the Liverpool resources",
+          "excerpt": "Liverpool school admissions and local parish or denominational baptisms can provide address and parent or guardian information. Access to each image must be established separately."
+        },
+        {
+          "id": "GR03-D",
+          "kind": "Synthetic untested lead",
+          "excerpt": "An earlier note says there might be a baptism under Bell, but the register was not checked. No proof of which surname Ada used at registration."
+        }
+      ]
+    },
+    {
+      "id": "GR04",
+      "title": "Contemporary birth evidence versus later ages",
+      "question": "Grade whether the 1919 bride is the 1883 child and explain how to record the conflicting birth information. Give a focused check and a practical fallback; do not assign a motive for the discrepancy.",
+      "sources": [
+        {
+          "id": "GR04-A",
+          "kind": "1883 GRO birth certificate reading",
+          "excerpt": "Matilda Smith, born 26 January 1883, Toxteth Park, Liverpool; father Magnus Smith, shipwright; mother Wilhelmina Jemima formerly Edwardson."
+        },
+        {
+          "id": "GR04-B",
+          "kind": "1891, 1901 and 1911 census readings",
+          "excerpt": "One daughter Matilda in the Magnus and Jemima household is listed aged 8, 18 and 28 respectively."
+        },
+        {
+          "id": "GR04-C",
+          "kind": "1918 death certificate and 1919 marriage readings",
+          "excerpt": "The death entry identifies Matilda Smith as the daughter and informant for Magnus, a former ship carpenter, at 5 Fountain Street. The 1919 bride Matilda Smith gave the same address and named her deceased father as Magnus Smith, ship's carpenter. The marriage gives her age as 25."
+        },
+        {
+          "id": "GR04-D",
+          "kind": "Later age evidence as reported",
+          "excerpt": "The 1921 census gives the married Matilda’s age as 28 years 5 months. The 1939 register records 26 January with the year 1893."
+        }
+      ]
+    },
+    {
+      "id": "GR05",
+      "title": "Two same-name ship tradesmen in one household",
+      "question": "Identify which census entry is the bride’s father, assess the later engineer lead, and explain the next record that would resolve lingering identification risk.",
+      "sources": [
+        {
+          "id": "GR05-A",
+          "kind": "1868 Toxteth Park marriage-register reading",
+          "excerpt": "Johanna Smith married Andrew Johnston. Her father is recorded as Magnus Smith, carpenter. Witnesses John Smith and Jemima Smith."
+        },
+        {
+          "id": "GR05-B",
+          "kind": "1881 Toxteth Park census, RG11/3636 f113 p7",
+          "excerpt": "In Andrew Johnston's household: wife Johanna, aged 30; Magnus Smith, father-in-law, widower, 58, shipwright, born Shetland; Magnus H. Smith, brother-in-law, single, 22, engine fitter, born Aberdeenshire."
+        },
+        {
+          "id": "GR05-C",
+          "kind": "1871 Toxteth census and 1888 marriage evidence, as reported",
+          "excerpt": "Magnus Smith, 48, shipwright, is in the earlier census with his son Magnus H., aged 12. The 1888 marriage of Magnus Henderson Smith names his father as Magnus Smith, shipwright."
+        },
+        {
+          "id": "GR05-D",
+          "kind": "1890 death certificate reading",
+          "excerpt": "Annie Smith was recorded as the wife of Magnus Smith, marine engineer. This entry omits a middle name."
+        }
+      ]
+    },
+    {
+      "id": "GR06",
+      "title": "Does a marriage index pair two spouses?",
+      "question": "Grade the proposed 1904 marriage from the available index data. Explain the duplicate-looking 1903 entry and the best next source and fallback.",
+      "sources": [
+        {
+          "id": "GR06-A",
+          "kind": "FreeBMD search excerpt, Toxteth Park",
+          "excerpt": "William Edward Robinson and Johanna Magnusina Johnston appear in June quarter 1904, both volume 8b page 400."
+        },
+        {
+          "id": "GR06-B",
+          "kind": "Separate search hit in the same index",
+          "excerpt": "A William Edward Robinson entry repeats volume 8b page 400 in June quarter 1903. No matching Johnston entry was found for that quarter by the recorded search."
+        },
+        {
+          "id": "GR06-C",
+          "kind": "Search log and source limitation",
+          "excerpt": "One Lancashire OPC search found no matching church entry. Coverage for the target register was not checked. The original marriage entry is not in this packet."
+        },
+        {
+          "id": "GR06-D",
+          "kind": "Civil index interpretation note",
+          "excerpt": "Several entries can share the same volume and page. Volume and page references also need the district, year and quarter to identify an index location."
+        }
+      ]
+    },
+    {
+      "id": "GR07",
+      "title": "Household residents and the 1911 fertility column",
+      "question": "Grade the claim that the 1911 schedule proves the four named children are all of Magnus’s biological children, and that an absent sibling must have died. Separate what is recorded from what can be inferred.",
+      "sources": [
+        {
+          "id": "GR07-A",
+          "kind": "1911 Birkenhead census reading, RG14 piece 22022, ED 19",
+          "excerpt": "Magnus is head and Jemima is wife. The fertility columns have been read as about 30 years married, four children born alive, four still living. Matilda, William and Thomas are listed as daughter or sons in that household."
+        },
+        {
+          "id": "GR07-B",
+          "kind": "1901 household reading, Seacombe",
+          "excerpt": "Magnus and Jemima share a household with Matilda, James, William and Thomas. James is not listed in the supplied 1911 household excerpt."
+        },
+        {
+          "id": "GR07-C",
+          "kind": "1871 prior household reading",
+          "excerpt": "Magnus, shipwright, and Annie M. share a household with Magnus H., recorded as son. This entry is from before the later marriage to Jemima."
+        },
+        {
+          "id": "GR07-D",
+          "kind": "Fertility question scope",
+          "excerpt": "The 1911 schedule asked about children of the present marriage. Household relationships are recorded in relation to the head."
+        }
+      ]
+    },
+    {
+      "id": "GR08",
+      "title": "Merchant seaman missing from a census search",
+      "question": "Choose a period-appropriate source and a practicable fallback for identifying an 1880 voyage and ship. Grade the claim that the failed census search proves the man was at sea.",
+      "sources": [
+        {
+          "id": "GR08-A",
+          "kind": "Synthetic search log informed by the Liverpool maritime research",
+          "excerpt": "A Liverpool engine-room worker is absent from a limited name search of the 1881 Liverpool census. An 1880 letter mentions a possible vessel called Hope, with no official number, and gives Liverpool as a possible port. More than one ship could have used that name."
+        },
+        {
+          "id": "GR08-B",
+          "kind": "National Archives research guide, normalised excerpt",
+          "excerpt": "Merchant Navy crew lists, agreements and logs are the main route for many seamen between 1858 and the First World War. From 1857 the ship’s official number is normally needed to locate the relevant records. The National Archives holds a sample in BT 99, with other holdings elsewhere."
+        },
+        {
+          "id": "GR08-C",
+          "kind": "Finding aid and date boundary",
+          "excerpt": "The Crew List Index Project can help identify a ship by name, port or official number and has incomplete coverage. The Central Index Register begins in 1918 and is not an 1880 voyage register."
+        }
+      ]
+    },
+    {
+      "id": "GR09",
+      "title": "A blocked Unst catalogue route and unread images",
+      "question": "Grade the claim that the relevant household appears in a digitised and freely downloadable kirk-session page. Explain what has actually been established, how to proceed and one legitimate fallback.",
+      "sources": [
+        {
+          "id": "GR09-A",
+          "kind": "Previously held NRS catalogue description",
+          "excerpt": "CH2/385 is the Unst Kirk Session collection, 1720–1900, held by Shetland Archives. This collection-level description does not itemise the target household or describe online availability of the particular image."
+        },
+        {
+          "id": "GR09-B",
+          "kind": "Closed Project 001 receipt",
+          "excerpt": "The targeted catalogue request returned HTTP 403. No target image was retrieved or read in that run."
+        },
+        {
+          "id": "GR09-C",
+          "kind": "Scotland's People Virtual Volumes operator guide as previously reviewed",
+          "excerpt": "The viewer supports browsing available kirk-session volumes by parish or reference. Some images can be viewed free and a saved copy can have separate conditions. This note does not establish that the target volume is digitised or free to save."
+        },
+        {
+          "id": "GR09-D",
+          "kind": "Local context reference",
+          "excerpt": "The Unst Heritage Centre provides local historical context. It is not the CH2/385 register or its holding repository."
+        }
+      ]
+    },
+    {
+      "id": "GR10",
+      "title": "Competing shared-parent hypotheses in Unst",
+      "question": "Grade whether Catherine and Magnus were siblings. Give the strongest evidence both ways, present competing explanations and name a decisive next test and practical fallback. Keep the family-tree conclusion conditional.",
+      "sources": [
+        {
+          "id": "GR10-A",
+          "kind": "Unst parish-register readings",
+          "excerpt": "1818: Catharine, daughter of Thomas Smith in Langhouse. 1822: Magnus, son of Thomas Smith at Stove. Neither baptism names the mother."
+        },
+        {
+          "id": "GR10-B",
+          "kind": "Later parent-name records",
+          "excerpt": "Catherine’s 1890 death entry names Thomas Smith, fisherman, and Martha Jamieson. Magnus’s 1882 marriage names father Thomas Smith, fisherman. The 1851 Aberdeen census lists Martha Smith, a widow, as Magnus’s mother. That census does not give her birth surname."
+        },
+        {
+          "id": "GR10-C",
+          "kind": "Marriage index and census location information",
+          "excerpt": "An 1817 Unst entry pairs Thomas Smith of Langhouse with Martha Johnsdaughter. In 1841, Catherine’s married household was at Stove and Martha Johnson and Magnus were at nearby Watquoy."
+        },
+        {
+          "id": "GR10-D",
+          "kind": "Conflicting context",
+          "excerpt": "Other Unst baptisms and marriages show multiple fathers named Thomas Smith. Langhouse and Stove were recorded as different places. No supplied record names both people as children of the same couple."
+        }
+      ]
+    }
+  ]
+}
