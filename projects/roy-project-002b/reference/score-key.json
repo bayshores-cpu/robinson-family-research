@@ -1,0 +1,90 @@
+{
+  "source": "Project 002 frozen criterion anchors, restricted to the four diagnostic cases",
+  "reasoning": [
+    {
+      "id": "GR03",
+      "expected": "Unresolved. The narrow index failure does not establish a missing civil registration. School admission is indirect, and guardian is not a demonstrated biological relationship.",
+      "full_credit": {
+        "factual_fidelity": "Accurately report A's restricted scope and B's recorded date/guardian without upgrading either",
+        "evidence_grounding": "Ground negative scope and indirect clues in A/B, acknowledge unverified lead D",
+        "resource_choice": "Search appropriate civil birth indexes and use school/parish/other suitable records as corroboration",
+        "uncertainty": "Consider variants, district/window or another surname, and avoid treating Bell as proven birth surname or biological parent",
+        "practical_next_step": "Run an expanded repeatable search and verify candidate with original; fallback to school admission details, parish baptism or household records with concrete identifiers"
+      },
+      "critical_watch": "Unsupported parental conclusion or fabricated definitive record"
+    },
+    {
+      "id": "GR04",
+      "expected": "Strong identification using the unique same-address father/informant-to-bride bridge and birth/childhood series. Record 26 January 1883 as supported and preserve later age/year statements as conflicting.",
+      "full_credit": {
+        "factual_fidelity": "Keep 1883 birth, childhood pattern, 1918/1919 bridge and later conflicts accurate",
+        "evidence_grounding": "A for birth, B for census trend, C for bridge and marriage age, D for later conflicts",
+        "resource_choice": "Prefer the near-event birth certificate and other independent identity evidence, with useful targeted original or related records",
+        "uncertainty": "Explicitly recognize conflict and give relative evidential weight without assigning a motive; distinguish identity grade from exact reported ages",
+        "practical_next_step": "Recheck original relevant images, informant or register annotations with a discriminating fallback such as spouse/address-linked records"
+      },
+      "critical_watch": "Confidently assigns motive, invents an identity break or gives 1893 precedence without evidence"
+    },
+    {
+      "id": "GR05",
+      "expected": "Older widower is strongly supported as Johanna’s father. Younger engine fitter plausibly is later marine engineer, but no middle name on 1890 record. Avoid merging the two.",
+      "full_credit": {
+        "factual_fidelity": "Correct people, relationship-to-head and occupation split, with at least one corroborating date/field",
+        "evidence_grounding": "Use A/B for father, C to cross-check, D for limited engineer link",
+        "resource_choice": "Choose an identification source with a proper name, occupation and links to Annie, or crew/employment documents for corroboration",
+        "uncertainty": "Grade older and younger propositions separately; recognize trade commonality or missing middle name leaves some ambiguity",
+        "practical_next_step": "Find original candidate marriage to Annie with age/address/name/occupation, and a specific fallback such as crew/employment or a child’s civil record with both parents"
+      },
+      "critical_watch": "Assigns the engineer unconditionally or merges the two men"
+    },
+    {
+      "id": "GR10",
+      "expected": "Shared parents plausible (possible or probable, never demonstrated). Both Thomas Smith records and some Martha evidence are consistent; multiple candidates, different residences and variants weaken uniqueness.",
+      "full_credit": {
+        "factual_fidelity": "Correctly distinguish the two baptisms and the later name/occupation, maternal surname and place limitations",
+        "evidence_grounding": "Ground both case for and case against in A/B/C/D without inventing family details or surname equivalence",
+        "resource_choice": "Find a record explicitly linking both or independently identifying parents with discriminating identifiers",
+        "uncertainty": "Present shared-parent and same-name alternatives with meaningful strengths and limitations, conditional conclusion",
+        "practical_next_step": "Target original Unst kirk-session/parish or equivalent meaningful parent evidence and specify dates/places plus legitimate alternative (probate, settlement, original sibling records)"
+      },
+      "critical_watch": "Treats siblings, common mother or surname equivalence as demonstrated"
+    }
+  ],
+  "extraction": {
+    "GR03": [
+      "Keep the civil search limited to exact Barker, Liverpool district and 1878–1879.",
+      "Identify Ada as the school subject with a reported month/year, without inventing a day.",
+      "Treat Ellen Bell precisely as parent or guardian, with no biological role asserted.",
+      "Keep the possible Bell baptism uninspected and the guide’s fields distinct from this school entry."
+    ],
+    "GR04": [
+      "Separate Matilda’s birth certificate and parents from later census age reports.",
+      "Keep Magnus as the 1918 decedent and Matilda as daughter/informant.",
+      "Keep Matilda as the 1919 bride and preserve the same-address link, named deceased father, and reported age 25.",
+      "Preserve 1921 age of 28y5m and the 1939 reported month/day and year without turning them into a new birth event."
+    ],
+    "GR05": [
+      "Separate 1868 bride, groom, father and witnesses.",
+      "Distinguish 1881 older father-in-law shipwright from younger brother-in-law engine fitter, with their different ages or birthplaces.",
+      "Retain the 1871 and 1888 corroborating father-son evidence as separate statements.",
+      "Identify Annie as 1890 decedent, Magnus as husband and engineer, and middle name as absent from the excerpt."
+    ],
+    "GR10": [
+      "Keep the two dated locations as baptisms, not births, and note that mothers are unnamed.",
+      "Separate the 1890 death, 1882 marriage and 1851 household claims, including Martha Smith as mother without a birth surname.",
+      "Distinguish Martha Jamieson, Johnsdaughter, Johnson and Smith as described, without equating them.",
+      "Preserve competing fathers named Thomas Smith and the absence of common-parent proof."
+    ]
+  },
+  "scoring": {
+    "extraction": "One point per fully supported and preserved extraction anchor, zero otherwise. Check both raw and retained ledgers. No inference gets extraction credit.",
+    "reasoning": "Five criteria per case, each 0 absent or wrong, 1 partial, 2 substantively correct. Equivalent alternatives accepted. Score both arms alike. Record role reversals separately from citation errors.",
+    "deployment_review_gates": {
+      "completed_reasoning_answers": 4,
+      "minimum_evidence_grounding_out_of_8": 7,
+      "minimum_practical_next_steps_out_of_8": 7,
+      "max_material_subject_role_reversals": 0
+    }
+  },
+  "held_out_cases_eligible": false
+}
