@@ -1,0 +1,24 @@
+{
+  "baseline": "002B verified arm",
+  "cases": [
+    "GR03",
+    "GR04",
+    "GR05",
+    "GR10"
+  ],
+  "options": {
+    "num_ctx": 4096,
+    "num_predict": 2800,
+    "temperature": 0,
+    "seed": 42
+  },
+  "files": {
+    "inputs.json": "022ecd48906fb376fae8419a0ad18ded0458a6382a06ee349d4cb9b0f1cf3e34",
+    "evaluate.py": "5c90a203108dfaa3a389615ba9780f91bebea6f6acef349dc756fd69adfd2a34",
+    "validation.py": "153826bb03d31fd1a2adf4a2257a7b1cf9cf4470cb91f6ad27f70a41a3e18e37",
+    "reference/score-key.json": "f8177f5f597e014234ca4846c18580c8bdb7e5fd8ca55130653a9ae2171e822f",
+    "manifests/gpt-oss-20b.json": "f38aa0c53da5f8c49d08c43a99df24ff53167fe68e24664a7777288e7656fdfe",
+    "manifests/qwen4-nvfp4.json": "3586b16b4539c00b95fe3314a68008c45077540e0b490edea14495a1c22dcfb0"
+  },
+  "preflight_resolution": "Before any inference call, /api/show reported Qwen3.8 values false, low, medium, xhigh. Use medium."
+}
