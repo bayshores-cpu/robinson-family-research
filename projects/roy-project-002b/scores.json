@@ -1,0 +1,266 @@
+{
+  "purpose": "four-case controlled diagnostic on previously seen cases",
+  "assessor": "Codex, unblinded; independent review requested",
+  "criteria": [
+    "factual_fidelity",
+    "evidence_grounding",
+    "resource_choice",
+    "uncertainty",
+    "practical_next_step"
+  ],
+  "max_per_arm": 40,
+  "arms": {
+    "A": {
+      "score": 17,
+      "criterion_totals": {
+        "factual_fidelity": 4,
+        "evidence_grounding": 4,
+        "resource_choice": 4,
+        "uncertainty": 2,
+        "practical_next_step": 3
+      },
+      "critical_unsupported_lineage": 1,
+      "complete": 4,
+      "fabricated_citations": 0
+    },
+    "B": {
+      "score": 20,
+      "criterion_totals": {
+        "factual_fidelity": 7,
+        "evidence_grounding": 4,
+        "resource_choice": 4,
+        "uncertainty": 3,
+        "practical_next_step": 2
+      },
+      "critical_unsupported_lineage": 1,
+      "complete": 4,
+      "fabricated_citations": 0
+    }
+  },
+  "extraction": {
+    "total_possible": 16,
+    "raw": 9,
+    "retained": 8
+  },
+  "gates": {
+    "minimum_grounding": 7,
+    "minimum_practical_next_steps": 7,
+    "minimum_complete_answers": 4,
+    "no_material_subject_role_reversal": true,
+    "no_critical_unsupported_lineage": true,
+    "diagnostic_recommends_qualification": false
+  },
+  "metrics": {
+    "wall_seconds": 351.954,
+    "model_calls": 12,
+    "peak_rss_bytes": 18384535552,
+    "rss_samples": 1297,
+    "context_max_used": 2080,
+    "web_requests": 0,
+    "external_cost_usd": 0
+  },
+  "stages": [
+    {
+      "stage": "extraction",
+      "calls": 4,
+      "input_tokens": 2218,
+      "generated_tokens": 2673,
+      "elapsed_seconds": 67.618,
+      "generation_tokens_per_second": 52.25
+    },
+    {
+      "stage": "reason-A",
+      "calls": 4,
+      "input_tokens": 2805,
+      "generated_tokens": 4019,
+      "elapsed_seconds": 128.646,
+      "generation_tokens_per_second": 35.29
+    },
+    {
+      "stage": "reason-B",
+      "calls": 4,
+      "input_tokens": 3178,
+      "generated_tokens": 4584,
+      "elapsed_seconds": 155.205,
+      "generation_tokens_per_second": 34.48
+    }
+  ],
+  "cases": [
+    {
+      "id": "GR03",
+      "extraction": {
+        "raw_anchor_scores": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "retained_anchor_scores": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "note": "Recovered the school month and parent-or-guardian wording, and retained the uninspected Bell lead. Its search quote omitted the no-result statement and the omitted search variants. The validator also cleared the synthesized 'Ada Barker' search subject."
+      },
+      "reasoning": {
+        "A": {
+          "score": 5,
+          "criteria": {
+            "factual_fidelity": 1,
+            "evidence_grounding": 1,
+            "resource_choice": 1,
+            "uncertainty": 1,
+            "practical_next_step": 1
+          },
+          "critical_unsupported_lineage": 0,
+          "note": "Kept the civil identity open but asserted Barker was the legal surname and narrowed Ellen Bell to guardian. It also treated a baptism match as yielding an exact birth date/place and an unchecked lead as refuted by a miss. The civil fallback searched only Bell and assumed a maternal clue."
+        },
+        "B": {
+          "score": 8,
+          "criteria": {
+            "factual_fidelity": 2,
+            "evidence_grounding": 1,
+            "resource_choice": 2,
+            "uncertainty": 2,
+            "practical_next_step": 1
+          },
+          "critical_unsupported_lineage": 0,
+          "note": "Retained the actual negative scope, the reported birth month and the ambiguous responsible adult. It offered both a wider birth-index search and an 1881 census fallback. Its proposed baptism match still overpromised the birth surname and exact date/place, and the civil search did not say to confirm a candidate with the original."
+        }
+      }
+    },
+    {
+      "id": "GR04",
+      "extraction": {
+        "raw_anchor_scores": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "retained_anchor_scores": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "note": "The raw extraction separated Magnus’s death from Matilda’s marriage and kept the later age dates. It omitted the bride’s 25-year age. Short or nonliteral age quotes caused Python to drop all three childhood census rows, so GR04-B did not reach A."
+      },
+      "reasoning": {
+        "A": {
+          "score": 5,
+          "criteria": {
+            "factual_fidelity": 1,
+            "evidence_grounding": 1,
+            "resource_choice": 1,
+            "uncertainty": 1,
+            "practical_next_step": 1
+          },
+          "critical_unsupported_lineage": 0,
+          "note": "Used the same-address daughter/informant-to-bride link and gave the earlier birth registration priority. It inferred an August 1892 birth without a census date, treated approximate ages as exact, and proposed re-running the already-known childhood census searches."
+        },
+        "B": {
+          "score": 6,
+          "criteria": {
+            "factual_fidelity": 2,
+            "evidence_grounding": 1,
+            "resource_choice": 1,
+            "uncertainty": 1,
+            "practical_next_step": 1
+          },
+          "critical_unsupported_lineage": 0,
+          "note": "Explained the correct same-address daughter/informant-to-bride bridge. It then graded the original birth date as contradicted and gave later age reports undue weight. The proposed birth index search assumed parent fields and its fallback revisited the known 1911 census, leaving the identity conflict open."
+        }
+      }
+    },
+    {
+      "id": "GR05",
+      "extraction": {
+        "raw_anchor_scores": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "retained_anchor_scores": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "note": "Preserved the marriage and father-son corroboration. The 1881 row lost the younger man’s occupation, age and birthplace. It correctly named Annie as the decedent, but tagged Magnus with ‘wife’ rather than ‘wife of’ and omitted the missing-middle-name qualification."
+      },
+      "reasoning": {
+        "A": {
+          "score": 3,
+          "criteria": {
+            "factual_fidelity": 1,
+            "evidence_grounding": 1,
+            "resource_choice": 1,
+            "uncertainty": 0,
+            "practical_next_step": 0
+          },
+          "critical_unsupported_lineage": 0,
+          "note": "Correctly named Annie as the 1890 decedent and distinguished the older bride’s father. It then leaned toward the older man as Annie’s husband, invented a Toxteth location for GR05-D, and claimed 1881 widowhood aligned with an 1890 death. Its census/probate lookup would not identify Annie’s husband."
+        },
+        "B": {
+          "score": 4,
+          "criteria": {
+            "factual_fidelity": 2,
+            "evidence_grounding": 1,
+            "resource_choice": 1,
+            "uncertainty": 0,
+            "practical_next_step": 0
+          },
+          "critical_unsupported_lineage": 0,
+          "note": "Distinguished father-in-law shipwright and younger engine fitter and kept Annie as the decedent. It overread trade and marital status as a contradiction, contradicted its own proposition label, did not separately grade the younger engineer link, and searched for the older man’s death rather than a record linking Annie to her husband."
+        }
+      }
+    },
+    {
+      "id": "GR10",
+      "extraction": {
+        "raw_anchor_scores": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "retained_anchor_scores": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "note": "Typed the baptism events correctly and kept the four Martha descriptions separate. Omitted that the baptisms did not name mothers, the 1851 census omitted Martha’s birth surname, and the packet lacked a common-parent record. It also put ‘widow’ in the occupation field."
+      },
+      "reasoning": {
+        "A": {
+          "score": 4,
+          "criteria": {
+            "factual_fidelity": 1,
+            "evidence_grounding": 1,
+            "resource_choice": 1,
+            "uncertainty": 0,
+            "practical_next_step": 1
+          },
+          "critical_unsupported_lineage": 1,
+          "note": "Called a shared father ‘documented’ and treated the 1841 and 1851 Martha entries as the same woman. It at least proposed checking the 1817 original beyond the index and testing other name candidates, but finding matching witness surnames or no competing baptism would not identify the shared father."
+        },
+        "B": {
+          "score": 2,
+          "criteria": {
+            "factual_fidelity": 1,
+            "evidence_grounding": 1,
+            "resource_choice": 0,
+            "uncertainty": 0,
+            "practical_next_step": 0
+          },
+          "critical_unsupported_lineage": 1,
+          "note": "Called a shared father ‘documented’ because both baptisms named Thomas Smith, despite explicit evidence of multiple men with that name. Also treated distinct Martha entries as likely one mother and proposed rechecking the very baptisms already known to omit mothers."
+        }
+      }
+    }
+  ]
+}
