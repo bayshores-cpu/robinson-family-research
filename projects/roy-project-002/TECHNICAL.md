@@ -1,0 +1,23 @@
+# Roy Project 002 technical handoff
+
+The owner approved a ten-case offline benchmark on the dedicated Apple-silicon AI Workstation. The [independent Project 001 review](https://github.com/bayshores-cpu/robinson-family-research/blob/94bd79bc7913a8d6285e40c4b679a524fbc4eba61/reviews/chatgpt-2026-12-07-roy-project-001-independent-review.md) supplied the case specification. The [fixture sources](provenance/fixture-sources.md) identify the previously held readings and the synthetic controls. Project 001 remains the closed baseline.
+
+## Separation and provenance
+
+1. Codex froze the case packets, instructions, model runner and scoring key before the first inference call. The [preflight manifest](reference/preflight.json) contains those SHA-256 fingerprints. The runner reads the case packets, instructions and their input checksums. The key enters no model message. Each request uses only the instruction string and its own packet, with no chat history or retrieval.
+2. Roy interpreted the excerpts, graded claims, identified conflicts and suggested next records. Python enforced the limits, sent the isolated requests, recorded timings and memory, and saved the untouched response and answer string before interpretation. No model-suggested command, lookup or family-tree action was executed.
+3. Python verified input and answer integrity and checked the shape of the responses and the supplied source IDs. Codex independently prepared the answer key before inference and scored the substantive claims against it afterward. Structural checks cannot determine whether an existing source ID supports a particular statement. ChatGPT and Richard are asked for a second score.
+
+## Local execution and permissions
+
+The runner used the existing Ollama 0.40.21 launcher, pinned installed `qwen3.8:27b-mlx` digest, and `127.0.0.1:11434`. It verified the installed version and digest before inference. The local runtime log recorded the MLX engine and Apple M4 Pro Metal backend, as well as loopback binding and disabled cloud features. The launcher used a 4,096-context window and one parallel request. The runner requested JSON, disabled model thinking, and used temperature 0, seed 42 and a generation cap of 1,050. The model received no tools, web access or authenticated sessions. The run used existing software and the already installed model.
+
+The workstation's standard execution permission denied a loopback bind. The existing approval mechanism granted a one-time command to run this benchmark. The runner started its own process group using the existing launcher. During cleanup it sent termination and Ollama logged runner shutdown. A signal-zero probe then raised a permissions error before the final receipt write. A separate, read-only check found no process in the benchmark group and no listener on the Ollama port. The one-time commands added no permission policy, launch item or persistent service.
+
+Caps were ten cases, twenty attempted model requests and 1,800 seconds. The implementation was more restrictive in practice: one request per case with no retries, a 100-second cap per answer, and a run-wide deadline with ten seconds reserved for cleanup. The inference HTTP client names only loopback. GitHub reads for the benchmark specification and publication were separate from execution. The run made no Internet publication, lookup or fetch itself.
+
+## Evidence and reproduction
+
+The [run receipt](run/receipt.json) records per-call timings, usage and byte fingerprints. The separate [verification record](run/verification.json) contains the shutdown check and the observed run window from the first Ollama log event to the final runner shutdown event. Peak process RSS was sampled but lost in the interrupted final write, so the benchmark has no reportable memory measurement. The original HTTP bodies and Ollama logs are retained locally. The published [original answers](run/original-answers.json) contain the exact answer strings, including their spacing and punctuation, in JSON string form.
+
+Reviewers can inspect the package without starting Ollama. Check the SHA-256 file, read the case packets before the key for a blind rescore, then inspect the model output and recorded deductions. The [frozen runner](reference/frozen-run_benchmark.py) is byte-for-byte the version used. The [current runner](run_benchmark.py) now falls back to a process-table check if the process-group probe is denied and writes available metrics even if cleanup raises an error. Its fallback was checked offline with simulated process-table responses. This correction received no second model run. Any separately authorized future run requires a new run directory and the same installed launcher and model.
