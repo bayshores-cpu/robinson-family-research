@@ -1,0 +1,12 @@
+{
+  "purpose": "calibration using unchanged original case packets and reference key",
+  "baseline_commit": "6c09ca44a12cf8c84147c3351f52b8d4068759b6",
+  "baseline_key_sha256": "08059242b8b4cb815d03ae58d4750fabbbd8437b71de7ca6aee829a110f83558",
+  "baseline_max_prompt_eval_count": 625,
+  "sha256": {
+    "inputs/cases.json": "52595891a0d586f50f30cf3e641db69e0f3abf96413827606bf3446705e012e3",
+    "inputs/instructions.txt": "b00d4a8746242ffffa685757b6e685851a01e82703e3c580b5f405ff2e7e2b1e",
+    "run_calibration.py": "31dea2b4296f39a462c4c24a99c5a3a35cbd2e8f48acabefe6db0ffcba50c333",
+    "mechanical.py": "d3b908dc068ec871efaed0446132e32bbe4a96a5899ba885bec3a0f9f40da921"
+  }
+}
