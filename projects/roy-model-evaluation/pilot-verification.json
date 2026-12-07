@@ -1,0 +1,36 @@
+{
+  "destination": "same owner-only ChatGPT Page",
+  "owner_only_verified": true,
+  "direct_nonowner_grants": 0,
+  "inherited_access_sources": 0,
+  "matched_assignment_version": 1,
+  "assignment_block_sha256": "a282d8a35e29bff18d0e5a8f6a49efd708b4236d2c95cb6bebbbd9383f132506",
+  "result_block_sha256": "d977202f3ef516e5fda7da206131c64b9b7e64ca7e6dc4016e6f5b381f3eba0a",
+  "same_page_readback": true,
+  "expected_sum": 42,
+  "verified_sum": 42,
+  "verified_count": 4,
+  "result_retrieved_and_checked": true,
+  "human_copy_paste_steps": 0,
+  "independent_chatgpt_session_review": "pending",
+  "actor_on_assignment_creation": "chatgpt",
+  "execution": "one deterministic workstation invocation via Codex",
+  "private_page_identifiers_published": false,
+  "local_execution_result": {
+    "job_id": "ROY-HANDOFF-001",
+    "manifest_version": 1,
+    "manifest_sha256": "9b902be86c912e8c4b67709217b8314c3f67654a694e156d1a769305f352f578",
+    "inputs_count": 4,
+    "sum": 42,
+    "checks": [
+      "changed_manifest_rejected",
+      "changed_destination_rejected",
+      "arbitrary_command_rejected",
+      "duplicate_reservation_rejected"
+    ],
+    "local_invocations": 1,
+    "elapsed_seconds": 0.0003,
+    "external_cost_usd": 0,
+    "status": "completed"
+  }
+}
