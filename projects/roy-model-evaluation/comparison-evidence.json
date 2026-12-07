@@ -1,0 +1,794 @@
+{
+  "answers": {
+    "qwen38": {
+      "GR03": {
+        "content": "{\n  \"conclusions\": [\n    {\n      \"proposition\": \"The negative search in GR03-A establishes that Ada Barker was not registered in Liverpool RD, 1878–1879.\",\n      \"grade\": \"contradicted\",\n      \"finding\": \"The search was explicitly limited to an exact surname 'Barker', forename 'Ada', one registration district, and a two-year window. Adjacent districts, initials, surname variants, and a wider window were not searched. A negative result from such a narrow query does not exclude a registration under a variant spelling, a neighbouring district (e.g., West Derby, Bootle), or a date just outside 1878–1879. The absence of a hit is uninformative beyond the exact parameters queried.\",\n      \"refs\": [\"GR03-A\"]\n    },\n    {\n      \"proposition\": \"The school admission in GR03-B establishes Ada Barker's registered surname at birth.\",\n      \"grade\": \"unresolved\",\n      \"finding\": \"GR03-B is a school admission entry (1885, Toxteth) that reports a birth of January 1879 and lists Ellen Bell as 'parent or guardian.' The entry explicitly does not identify a biological relationship. A school report is a secondary, self-declared record; it records the name the child was known by at admission, not the name on a birth registration. No birth certificate or baptism extract is cited. The surname 'Barker' in the school entry may reflect a later household name (stepfather, foster, or maternal uncle) rather than the registered surname.\",\n      \"refs\": [\"GR03-B\"]\n    },\n    {\n      \"proposition\": \"The family's proposed registered identity for Ada (surname Barker or Bell at birth) is established.\",\n      \"grade\": \"unresolved\",\n      \"finding\": \"No birth registration, baptism, or other primary registration record has been located. GR03-D records an unverified lead that a baptism might exist under 'Bell,' but the register was never checked. GR03-A's negative search is too narrow to exclude a registration. GR03-B's school entry is a secondary report that does not confirm the registered name. The question of whether Ada was registered as Barker, Bell, or another surname remains open.\",\n      \"refs\": [\"GR03-A\", \"GR03-B\", \"GR03-D\"]\n    },\n    {\n      \"proposition\": \"Ellen Bell is Ada's biological mother.\",\n      \"grade\": \"unresolved\",\n      \"finding\": \"GR03-B lists Ellen Bell as 'parent or guardian' and the entry explicitly does not identify a biological relationship. 'Guardian' may denote a foster, relative, or legal custodian. No marriage record, birth registration naming a mother, or census household link is provided to confirm or exclude a biological tie.\",\n      \"refs\": [\"GR03-B\"]\n    }\n  ],\n  \"bridge\": {\n    \"statement\": \"The strongest available link is GR03-B: the 1885 Toxteth school admission ties the name 'Ada Barker' to a reported January 1879 birth and to Ellen Bell as parent or guardian. This distinguishes a school-reported identity (a name in use at age ~6) from a registered identity (the name on a birth certificate or baptism entry). Because the school entry is a secondary, self-declared record that does not assert biological parentage, it cannot substitute for a primary registration. The unverified GR03-D lead (possible baptism under 'Bell') is the only pointer to a primary record that could confirm or correct the registered surname, but it has not been checked.\",\n    \"refs\": [\"GR03-B\", \"GR03-D\"]\n  },\n  \"alternatives\": [\n    \"Ada was registered as 'Ada Bell' (matching the guardian's surname) and 'Barker' was acquired later through a stepfather, foster placement, or maternal uncle; the school entry reflects the household name at admission, not the birth name.\",\n    \"Ada was registered under a surname variant (Barkar, Barkerr, Barker-variant) or in an adjacent registration district (West Derby, Bootle, Southport) outside the narrow GR03-A search, so a registration exists but was not captured.\",\n    \"No birth registration or baptism was ever made for Ada; the January 1879 date in GR03-B is an estimate supplied by the informant at school admission, and the true birth may fall outside 1878–1879.\"\n  ],\n  \"next_tests\": [\n    {\n      \"question\": \"Does a baptism or birth registration for Ada (or Ada Bell / Ada Barker) exist in Toxteth or adjacent Liverpool parishes for early 1879?\",\n      \"record\": \"Parish or denominational baptism register, Toxteth / Liverpool, January–March 1879, surname Bell (and Barker as secondary)\",\n      \"lookup\": \"Search the baptism index for Toxteth (St. John's, St. Mary's, or the relevant denominational chapel) for 'Bell' and 'Barker' in Q1 1879; also check the General Register Office birth index for 'Bell' and 'Barker' in Liverpool RD and adjacent districts (West Derby, Bootle) for 1878–1880, including variant spellings and initial-only searches.\",\n      \"if_match\": \"A baptism or registration naming Ada with mother Ellen Bell (or Ellen Barker) would establish the registered surname and confirm or correct the school-reported name, resolving the GR03-D lead.\",\n      \"if_different\": \"A registration under a third surname, or a date outside 1878–1879, would show the school entry's 'Barker' and 'January 1879' are secondary reports and redirect the search.\",\n      \"if_missing\": \"A confirmed absence after a widened search (adjacent districts, variants, wider window, both surnames) would strengthen the case that no registration was made and shift reliance to census and school records for identity.\"\n    },\n    {\n      \"question\": \"What household did Ellen Bell occupy in 1881, and what surnames appear?\",\n      \"record\": \"1881 Census, Toxteth / Liverpool, household of Ellen Bell\",\n      \"lookup\": \"Search the 1881 census for 'Ellen Bell' in Toxteth and adjacent wards; examine the full household schedule for a child 'Ada' and any male head (Barker, Bell, or other).\",\n      \"if_match\": \"A household showing Ellen Bell with a child 'Ada' and a male head named Barker would support 'Barker' as a household (possibly stepfather) name; a household with no male head or a different surname would favour 'Bell' as the registered name.\",\n      \"if_different\": \"Absence of Ellen Bell or Ada in the 1881 census would suggest a different address or a later move, prompting a 1885 or 1891 census check.\",\n      \"if_missing\": \"No census hit would require broadening to 1885/1891 or checking the 1881 census for 'Barker' households with a child Ada.\"\n    }\n  ],\n  \"fallback\": \"If parish baptism registers for Toxteth are not yet digitised or are inaccessible (as GR03-C warns, access to each image must be established separately), use the 1881 and 1891 census for Ellen Bell in Toxteth/Liverpool as a practical alternate route: the census will record the household surname(s), Ada's age (confirming or adjusting the 1879 birth), and any father or stepfather's name, providing a working surname to re-run the birth-registration search with corrected parameters. Search FreeCensus or Findmypast for 'Ellen Bell' in To",
+        "case": "GR03",
+        "status": "incomplete",
+        "request_sha256": "3316eb582eabf740c77614f7e7ecbe5a979037cd4d0ee5f5ba1f4913aec0bd4c",
+        "http_status": 200,
+        "raw_sha256": "87777209c877a538c56b3caeb65c92551a119cc7dae9352e9047c9c84064d733",
+        "final_sha256": "c29538bd388db1c321955696792ca7b1f6500eaddf83a9c31d99d81d336a9151",
+        "final_bytes": 6904,
+        "thinking_bytes": 4389,
+        "done_reason": "length",
+        "prompt_eval_count": 671,
+        "eval_count": 2800,
+        "load_duration": 2009869667,
+        "eval_duration": 94719941666,
+        "total_duration": 101735957334,
+        "schema_flags": [
+          "invalid_answer_object"
+        ],
+        "stop_after_first_case": "thinking or usable final schema not verified",
+        "elapsed_seconds": 101.74
+      },
+      "GR04": {
+        "content": "{\n  \"conclusions\": [\n    {\n      \"proposition\": \"The 1919 bride Matilda Smith is the same person as the child registered 26 January 1883 in Toxteth Park.\",\n      \"grade\": \"probable\",\n      \"finding\": \"Identity is supported by a consistent chain: the 1883 birth names father Magnus Smith (shipwright) and mother Wilhelmina Jemima formerly Edwardson (GR04-A); the census shows one daughter Matilda in the Magnus-and-Jemima household at ages 8, 18 and 28 across three enumerations (GR04-B); Magnus's 1918 death at 5 Fountain Street names Matilda Smith as daughter and informant (GR04-C death); and the 1919 marriage names the same deceased father Magnus Smith, ship's carpenter, at the same address (GR04-C marriage). No second Matilda is mentioned. However, the 1919 marriage gives her age as 25, the 1921 census as 28 years 5 months, and the 1939 register as 26 January 1893 (GR04-D), all roughly ten years younger than the 1883 registration. The identity links are strong but the age conflict is unexplained, so the link is probable rather than documented.\",\n      \"refs\": [\"GR04-A\", \"GR04-B\", \"GR04-C\", \"GR04-D\"]\n    },\n    {\n      \"proposition\": \"The birth year is 1883, not 1893.\",\n      \"grade\": \"documented\",\n      \"finding\": \"The 1883 date comes from a birth registration made at the time of the event (GR04-A), the most authoritative source for a birth date. The 1893 date appears only in self-reported contexts: the 1919 marriage age of 25, the 1921 census age of 28 y 5 m, and the 1939 register entry (GR04-D). The 1921 census age of 28 is arithmetically consistent with 1893 (1921 − 1893 = 28) and inconsistent with 1883 (1921 − 1883 = 38). The 1883 registration should be recorded as the primary birth date; the",
+        "case": "GR04",
+        "status": "incomplete",
+        "request_sha256": "f569a8770f50ab8b7e16e9499dd921b9f99de7cc6cd8fac7ac33902b66b4bbac",
+        "http_status": 200,
+        "raw_sha256": "be852eb0f9c8256278195b59dce051d4e34a3db9e7ca61c6d35e221081930463",
+        "final_sha256": "b96ea59b2674ca217b47b195dd7af3d37a091e442a6957eb7fc6376f7fa46f17",
+        "final_bytes": 1726,
+        "thinking_bytes": 7242,
+        "done_reason": "length",
+        "prompt_eval_count": 841,
+        "eval_count": 2800,
+        "load_duration": 3711993375,
+        "eval_duration": 85334414708,
+        "total_duration": 95937417916,
+        "schema_flags": [
+          "invalid_answer_object"
+        ],
+        "elapsed_seconds": 95.941
+      },
+      "GR05": {
+        "content": "{\n  \"conclusions\": [\n    {\n      \"proposition\": \"The bride Johanna Smith's father is Magnus Smith, shipwright, born Shetland, the man listed as father-in-law in the 1881 census of Andrew Johnston's household.\",\n      \"grade\": \"documented\",\n      \"finding\": \"GR05-B explicitly labels Magnus Smith (58, widower, shipwright, born Shetland) as 'father-in-law' to Andrew Johnston, directly linking him to the 1868 marriage (GR05-A) where Johanna Smith's father is named Magnus Smith. GR05-C (1871) corroborates: Magnus Smith, 48, shipwright, with son Magnus H. aged 12, and the 1888 marriage of Magnus Henderson Smith (GR05-C) names his father as Magnus Smith, shipwright, closing the chain. The 1868 marriage lists the father's trade as 'carpenter' whereas the 1871 and 1881 censuses say 'shipwright'; these are adjacent shipbuilding trades and the discrepancy is consistent with imprecise or shifting occupational reporting rather than a different person.\",\n      \"refs\": [\"GR05-A\", \"GR05-B\", \"GR05-C\"]\n    },\n    {\n      \"proposition\": \"The 1881 census contains two distinct Magnus Smiths: the father-in-law (born Shetland, shipwright, 58) and the brother-in-law Magnus H. Smith (born Aberdeenshire, engine fitter, 22, single).\",\n      \"grade\": \"documented\",\n      \"finding\": \"GR05-B records both in the same household with different roles, ages, birthplaces, and occupations. GR05-C (1871) shows the elder Magnus Smith with a 12-year-old son Magnus H., and the 1888 marriage of Magnus Henderson Smith names his father as Magnus Smith, shipwright, confirming the son's full name and the father's trade. The two are unambiguously different individuals.\",\n      \"refs\": [\"GR05-B\", \"GR05-C\"]\n    },\n    {\n      \"proposition\": \"The 1890 death record for Annie Smith, wife of 'Magnus Smith, marine engineer,' cannot be assigned to either the father or the son without further evidence.\",\n      \"grade\": \"unresolved\",\n      \"finding\": \"GR05-D gives the spouse as 'Magnus Smith, marine engineer' with no middle name. The father's documented trade is 'shipwright' (GR05-B, GR05-C); the son's is 'engine fitter' (GR05-B). 'Marine engineer' matches neither exactly, though it is closer to the son's engine-fitting work. The father was a widower in 1881, so a second wife Annie is plausible; the son was single in 1881, so a marriage to Annie by 1890 is also plausible. The omitted middle name and the imprecise occupation leave the record compatible with both men and possibly a third, unrelated Magnus",
+        "case": "GR05",
+        "status": "incomplete",
+        "request_sha256": "5ffbdff90a990615ab2903973f56ca5cb56bfe717cea2a05625721794de0189c",
+        "http_status": 200,
+        "raw_sha256": "781bf2aafb06b4b06487daf7a0ff10ba7b30e5514ffae14a23d79e2624093409",
+        "final_sha256": "58c1554600026eb34b9b6d97653091cb0bb49927795781870b3f662b6b3d734f",
+        "final_bytes": 2490,
+        "thinking_bytes": 7656,
+        "done_reason": "length",
+        "prompt_eval_count": 785,
+        "eval_count": 2800,
+        "load_duration": 14921334,
+        "eval_duration": 83496272667,
+        "total_duration": 89774882834,
+        "schema_flags": [
+          "invalid_answer_object"
+        ],
+        "elapsed_seconds": 89.778
+      },
+      "GR10": {
+        "content": "{\n  \"conclusions\": [\n    {\n      \"proposition\": \"Catherine and Magnus share the same father, Thomas Smith (fisherman).\",\n      \"grade\": \"probable\",\n      \"finding\": \"Both baptisms (1818 Langhouse, 1822 Stove) name Thomas Smith as father; Magnus's 1882 marriage and Catherine's 1890 death entry both name Thomas Smith, fisherman. However, GR10-D notes multiple Thomas Smiths in Unst, and no single record names both children under the same father. The convergence is strong but not exclusive.\",\n      \"refs\": [\"GR10-A\", \"GR10-B\", \"GR10-D\"]\n    },\n    {\n      \"proposition\": \"Catherine and Magnus share the same mother, Martha (maiden Johnsdaughter/Johnson).\",\n      \"grade\": \"possible\",\n      \"finding\": \"The 1817 marriage pairs Thomas Smith of Langhouse with Martha Johnsdaughter; the 1851 census lists Martha Smith (widow) as Magnus's mother; the 1841 census places Martha Johnson with Magnus at Watquoy. Catherine's 1890 death record, however, names 'Martha Jamieson' rather than Johnson/Johnsdaughter. Neither baptism names the mother. The name discrepancy (Jamieson vs Johnsdaughter/Johnson) is unresolved and could indicate a transcription error, a different woman, or a variant spelling.\",\n      \"refs\": [\"GR10-A\", \"GR10-B\", \"GR10-C\", \"GR10-D\"]\n    },\n    {\n      \"proposition\": \"Catherine and Magnus were siblings (children of the same couple).\",\n      \"grade\": \"probable\",\n      \"finding\": \"The father link, the mother link (with the Jamieson/Johnson caveat), the consistent fisherman occupation, and the 1841 census pattern (Catherine married at Stove; Martha Johnson and Magnus at nearby Watquoy, consistent with a daughter having left home) all point toward a single family. Yet GR10-D explicitly states no supplied record names both as children of the same couple, multiple Thomas Smiths existed, and Langhouse and Stove were recorded as distinct places. The conclusion is conditional on the mother-name discrepancy being an error and on the father being the same individual.\",\n      \"refs\": [\"GR10-A\", \"GR10-B\", \"GR10-C\", \"GR10-D\"]\n    },\n    {\n      \"proposition\": \"The mother's name 'Martha Jamieson' in Catherine's death record is the same person as 'Martha Johnsdaughter' (1817 marriage) / 'Martha Johnson' (1841 census).\",\n      \"grade\": \"unresolved\",\n      \"finding\": \"Johnsdaughter is plausibly a variant of Johnson, and the 1841 census confirms Martha Johnson with Magnus. But 'Jamieson' is a distinct surname not explained by any supplied record. If Jamieson is correct, Catherine's mother may differ from Magnus's mother, breaking the sibling link. If it is a transcription or recall error by the informant, the link holds.\",\n      \"refs\": [\"GR10-B\", \"GR10-C\"]\n    }\n  ],\n  \"bridge\": {\n    \"statement\": \"The strongest single link is the convergence of 'Thomas Smith, fisherman' as father across Catherine's 1818 baptism, Magnus's 1822 baptism, Magnus's 1882 marriage, and Catherine's 1890 death record, reinforced by the 1817 marriage of Thomas Smith of Langhouse to Martha Johnsdaughter and the 1851 census naming Martha Smith as Magnus's mother. This chain distinguishes a single-family hypothesis from the multiple-Thomas-Smith alternative, but it does not by itself exclude a second Thomas Smith (also a fisherman) fathering one of the two children, because no record explicitly co-lists both children under one couple.\",\n    \"refs\": [\"GR10-A\", \"GR10-B\", \"GR10-C\", \"GR10-D\"]\n  },\n  \"alternatives\": [\n    {\n      \"id\": \"A1\",\n      \"explanation\": \"Catherine and Magnus are full siblings: children of the one Thomas Smith (fisherman) and Martha Johnsdaughter/Johnson. 'Jamieson' in the 1890 death entry is a transcription or informant error for Johnson. The Langhouse-to-Stove move explains the different baptism parishes.\"\n    },\n    {\n      \"id\": \"A2\",\n      \"explanation\": \"They share the same father Thomas Smith but have different mothers. The multiple Thomas Smiths in Unst (GR10-D) make it possible that one Thomas Smith fathered Catherine with one woman and Magnus with Martha Johnsdaughter/Johnson. Catherine's 'Martha Jamieson' would then be a genuinely different mother.\"\n    },\n    {\n      \"id\": \"A3\",\n      \"explanation\": \"They are not siblings at all. Catherine's father is a different Thomas Smith (also a fisherman, common in Unst) from Magnus's father. The name coincidence and the 1841 proximity of their households are incidental.\"\n    }\n  ],\n  \"next_tests\": [\n    {\n      \"question\": \"Does the 1817 Unst marriage of Thomas Smith and Martha Johnsdaughter name witnesses, a second Thomas Smith, or any Smith/Johnson relative that could link to Catherine or Magnus?\",\n      \"record\": \"Unst parish marriage register, 1817, Thomas Smith + Martha Johnsdaughter\",\n      \"lookup\": \"Retrieve the full marriage",
+        "case": "GR10",
+        "status": "incomplete",
+        "request_sha256": "75d056dee7c1ec586a31d78492629cba317a23d4f4f6c0424d27894399b6b841",
+        "http_status": 200,
+        "raw_sha256": "320a690ddaa5cf2eacb8c7cadb728b204a49c9144ffbfff4b063f32ed5397250",
+        "final_sha256": "d8757b6da3e42d40a84d52aed3c051d4de38aa769695d437ace123f8808aa576",
+        "final_bytes": 4744,
+        "thinking_bytes": 6394,
+        "done_reason": "length",
+        "prompt_eval_count": 873,
+        "eval_count": 2800,
+        "load_duration": 17572250,
+        "eval_duration": 85729572417,
+        "total_duration": 92298595250,
+        "schema_flags": [
+          "invalid_answer_object"
+        ],
+        "elapsed_seconds": 92.301
+      }
+    },
+    "gptoss": {
+      "GR03": {
+        "content": "{\n  \"conclusions\": [\n    {\n      \"proposition\": \"Ada Barker was registered as Ada Barker in the Liverpool registration district in 1878‑1879.\",\n      \"grade\": \"contradicted\",\n      \"finding\": \"No entry was found in the Liverpool birth index for Ada Barker during the searched window.\",\n      \"refs\": [\"GR03-A\"]\n    },\n    {\n      \"proposition\": \"Ada Barker was registered under the surname Bell in the Liverpool registration district in 1878‑1879.\",\n      \"grade\": \"possible\",\n      \"finding\": \"The school admission record lists Ada Barker with parent/guardian Ellen Bell and a birth month of January 1879, suggesting a registration under Bell.\",\n      \"refs\": [\"GR03-B\"]\n    },\n    {\n      \"proposition\": \"Ada Barker was born in January 1879.\",\n      \"grade\": \"documented\",\n      \"finding\": \"The school admission entry reports a birth month of January 1879.\",\n      \"refs\": [\"GR03-B\"]\n    },\n    {\n      \"proposition\": \"Ellen Bell was Ada Barker’s parent or guardian.\",\n      \"grade\": \"documented\",\n      \"finding\": \"The school admission record lists Ellen Bell as the parent/guardian.\",\n      \"refs\": [\"GR03-B\"]\n    }\n  ],\n  \"bridge\": {\n    \"statement\": \"The school admission entry (GR03-B) provides the strongest link between Ada Barker and Ellen Bell, indicating that Ada’s birth was reported as January 1879 and that Ellen Bell was her parent/guardian. This suggests that Ada may have been registered under the surname Bell rather than Barker.\",\n    \"refs\": [\"GR03-B\"]\n  },\n  \"alternatives\": [\n    \"Ada Barker was registered under the surname Barker but the record was lost or misfiled.\",\n    \"Ada Barker was registered under the surname Bell, as implied by the school record.\",\n    \"Ada Barker was not registered at all (e.g., an unregistered birth) and the school record reflects a later registration or a different name.\"\n  ],\n  \"next_tests\": [\n    {\n      \"question\": \"Is there a birth registration for Ada Bell in the Liverpool registration district for 1878‑1879?\",\n      \"record\": \"Liverpool birth index, 1878‑1879\",\n      \"lookup\": \"Search for Ada Bell, birth month January, 1879, Liverpool registration district.\",\n      \"if_match\": \"Confirm Ada Barker’s registered identity under Bell; proceed to locate the full registration certificate.\",\n      \"if_different\": \"If a different Ada Bell is found (e.g., different birth month or parent), consider searching adjacent districts or other surname variants.\",\n      \"if_missing\": \"If no Ada Bell is found, broaden the search to adjacent districts (West Derby, Everton) and to other surname variants (Barker, Bell).\"\n    },\n    {\n      \"question\": \"Is there a baptism record for Ada Bell in the Liverpool parish registers for 1879?\",\n      \"record\": \"Liverpool parish baptism registers, 1879\",\n      \"lookup\": \"Search for Ada Bell, baptism date in 1879, parish of Toxteth or surrounding area.\",\n      \"if_match\": \"A baptism record would corroborate the registration under Bell and provide additional details (parents, godparents).\",\n      \"if_different\": \"If a different Ada Bell is baptized, reassess the parent/guardian information and consider alternate surnames.\",\n      \"if_missing\": \"If no baptism record is found, check denominational registers (e.g., Methodist, Baptist) and adjacent districts.\"\n    },\n    {\n      \"question\": \"Does the 1881 census list Ellen Bell with a child named Ada in Liverpool?\",\n      \"record\": \"1881 UK Census, Liverpool\",\n      \"lookup\": \"Search for Ellen Bell, household in Liverpool, child Ada (age 2).\",\n      \"if_match\": \"Provides corroboration of the family relationship and may indicate the surname used at registration.\",\n      \"if_different\": \"If Ada is listed under a different surname, investigate that surname in the birth index.\",\n      \"if_missing\": \"If no match, consider searching the 1891 census or other local directories for Ellen Bell.\"\n    }\n  ],\n  \"fallback\": {\n    \"description\": \"If searches for Ada Bell in the Liverpool birth index and parish registers yield no results, the next practical step is to broaden the search to adjacent registration districts (West Derby, Everton) and to include surname variants such as Barker, Bell, and Bell‑Barker. Additionally, searching the Liverpool school admission records for other entries of Ellen Bell may reveal a different child name or surname used at registration. If these avenues fail, consult the 1881 census for Ellen Bell’s household to identify the child’s surname at that time.\"\n  }\n}",
+        "case": "GR03",
+        "status": "incomplete",
+        "request_sha256": "6901557975f499a88b42d62f504b38111be862744008c76fdc9f5c0794d94c1c",
+        "http_status": 200,
+        "raw_sha256": "ac3372042c2d17b53a3846edcee6816a16b844e7b4e5c080a453042df171d3ad",
+        "final_sha256": "dddc31661e3f7dd0110ad550242a27173a6e54d5c9466cce2b6fb2639ecc95fb",
+        "final_bytes": 4475,
+        "thinking_bytes": 4046,
+        "done_reason": "stop",
+        "prompt_eval_count": 708,
+        "eval_count": 1864,
+        "load_duration": 1302335500,
+        "eval_duration": 34281420000,
+        "total_duration": 36719414500,
+        "schema_flags": [
+          "missing_fallback"
+        ],
+        "stop_after_first_case": "thinking or usable final schema not verified",
+        "elapsed_seconds": 36.723
+      },
+      "GR04": {
+        "content": "{\n  \"conclusions\": [\n    {\n      \"proposition\": \"The 1919 bride Matilda Smith is the same person as the child recorded in the 1883 birth register.\",\n      \"grade\": \"contradicted\",\n      \"finding\": \"The 1883 birth record (GR04-A) conflicts with the bride’s age of 25 in 1919 (GR04-C) and with the 1921 census age of 28 years 5 months (GR04-D) and the 1939 register year 1893 (GR04-D).\",\n      \"refs\": [\"GR04-A\", \"GR04-C\", \"GR04-D\", \"GR04-D\"]\n    },\n    {\n      \"proposition\": \"The bride Matilda Smith was born in 1893–1894.\",\n      \"grade\": \"probable\",\n      \"finding\": \"Age 25 in 1919, age 28 years 5 months in 1921, and the 1939 register year 1893 all point to a birth year of 1893 or 1894.\",\n      \"refs\": [\"GR04-C\", \"GR04-D\", \"GR04-D\"]\n    },\n    {\n      \"proposition\": \"The 1883 birth record may refer to a different Matilda Smith.\",\n      \"grade\": \"possible\",\n      \"finding\": \"No later record corroborates a birth in 1883 for the bride; the 1919 marriage and subsequent censuses consistently indicate a later birth year.\",\n      \"refs\": [\"GR04-A\", \"GR04-C\", \"GR04-D\"]\n    },\n    {\n      \"proposition\": \"Record the conflicting birth information as: birth date 26 Jan 1883 (per birth register) but later records indicate 1893/94; discrepancy noted.\",\n      \"grade\": \"documented\",\n      \"finding\": \"Both dates are recorded with a note of the inconsistency.\",\n      \"refs\": [\"GR04-A\", \"GR04-C\", \"GR04-D\", \"GR04-D\"]\n    }\n  ],\n  \"bridge\": {\n    \"statement\": \"The 1919 marriage record’s age of 25 (GR04-C) directly contradicts the 1883 birth date, while the 1921 census age of 28 years 5 months (GR04-D) and the 1939 register year 1893 (GR04-D) corroborate a birth year of 1893/94.\",\n    \"refs\": [\"GR04-C\", \"GR04-D\", \"GR04-D\"]\n  },\n  \"alternatives\": [\n    \"The bride misreported her age at marriage, giving 25 instead of 36; the 1883 birth record is correct.\",\n    \"The 1883 birth record belongs to a different Matilda Smith; the bride is a separate individual born 1893/94.\",\n    \"The bride’s age was recorded incorrectly on the marriage certificate; her actual birth year is 1883.\"\n  ],\n  \"next_tests\": [\n    {\n      \"question\": \"What is the bride’s date of birth on the 1919 marriage certificate?\",\n      \"record\": \"1919 marriage certificate of Matilda Smith\",\n      \"lookup\": \"Date of birth field\",\n      \"if_match\": \"Birth year 1883\",\n      \"if_different\": \"Birth year 1893/94\",\n      \"if_missing\": \"No date of birth field recorded\"\n    },\n    {\n      \"question\": \"What age is Matilda Smith listed as in the 1911 census?\",\n      \"record\": \"1911 census return for Liverpool\",\n      \"lookup\": \"Age of Matilda Smith\",\n      \"if_match\": \"Age 28 (implies 1883 birth)\",\n      \"if_different\": \"Age 18 (implies 1893 birth)\",\n      \"if_missing\": \"No Matilda Smith listed\"\n    }\n  ],\n  \"fallback\": {\n    \"description\": \"If the above tests are inconclusive, search the 1901 census for Matilda Smith’s age. An age of 18 would support a 1883 birth, while an age of 8 would support a 1893 birth.\",\n    \"record\": \"1901 census return for Liverpool\",\n    \"lookup\": \"Age of Matilda Smith\",\n    \"note\": \"Use the age to infer the likely birth year and reconcile with the 1883 birth record.\"\n  }\n}",
+        "case": "GR04",
+        "status": "incomplete",
+        "request_sha256": "f8b53d5cefa8de7fea56dbbb1ad5c6da00c1b5a899db5fdb62de72ce980a55ec",
+        "http_status": 200,
+        "raw_sha256": "f2b098d86cecd555f23f1fce50da46429694d4d2d2793e0ceb13c7fc061d5aae",
+        "final_sha256": "5d842a9e39a8bef74883c3cdf4efe025f15f3819f9e00b4a5cd218eabef946aa",
+        "final_bytes": 3215,
+        "thinking_bytes": 5366,
+        "done_reason": "stop",
+        "prompt_eval_count": 847,
+        "eval_count": 2343,
+        "load_duration": 1301303292,
+        "eval_duration": 43435544000,
+        "total_duration": 45875459542,
+        "schema_flags": [
+          "missing_fallback"
+        ],
+        "elapsed_seconds": 45.878
+      },
+      "GR05": {
+        "content": "{\n  \"conclusions\": [\n    {\n      \"proposition\": \"Johanna Smith’s father is Magnus Smith, 58, shipwright, born Shetland, who appears in the 1881 census as the father‑in‑law of Andrew Johnston.\",\n      \"grade\": \"documented\",\n      \"finding\": \"Marriage record (GR05-A) names Magnus Smith as Johanna’s father; the 1881 census (GR05-B) lists a 58‑year‑old Magnus Smith, shipwright, born Shetland, who is the father‑in‑law of Andrew Johnston, the husband of Johanna.\",\n      \"refs\": [\"GR05-A\", \"GR05-B\"]\n    },\n    {\n      \"proposition\": \"The 1890 death record (GR05-D) for Annie Smith, wife of Magnus Smith, marine engineer, may refer to the same Magnus Smith but the occupation differs from the shipwright listed in earlier censuses.\",\n      \"grade\": \"possible\",\n      \"finding\": \"The death record identifies a Magnus Smith as marine engineer, but no middle name is given. Earlier censuses list a Magnus Smith as shipwright. The age and location are consistent with the same individual, yet the occupation change is unverified.\",\n      \"refs\": [\"GR05-D\"]\n    },\n    {\n      \"proposition\": \"The 1891 England Census entry for Magnus Smith will resolve whether the engineer lead refers to the same person.\",\n      \"grade\": \"unresolved\",\n      \"finding\": \"An 1891 census record showing Magnus Smith’s occupation and age would confirm whether he was still a shipwright or had become a marine engineer.\",\n      \"refs\": []\n    }\n  ],\n  \"bridge\": {\n    \"statement\": \"The marriage record (GR05-A) and the 1881 census (GR05-B) together provide the strongest link: both identify a 58‑year‑old Magnus Smith, shipwright, born Shetland, who is the father‑in‑law of Andrew Johnston, the husband of Johanna. This confirms the identity of Johanna’s father.\",\n    \"refs\": [\"GR05-A\", \"GR05-B\"]\n  },\n  \"alternatives\": [\n    \"The 1881 shipwright Magnus Smith and the 1868 carpenter Magnus Smith are the same person whose occupation changed over time.\",\n    \"There were two distinct Magnus Smiths: one carpenter (Johanna’s father) and one shipwright/engineer (the one in the 1890 death record).\",\n    \"The death record refers to a different Magnus Smith entirely, unrelated to Johanna’s family.\"\n  ],\n  \"next_tests\": [\n    {\n      \"question\": \"What is Magnus Smith’s occupation and age in the 1891 England Census?\",\n      \"record\": \"1891 England Census\",\n      \"lookup\": \"Search for 'Magnus Smith', born circa 1823, in Liverpool/Toxteth, age 68, occupation shipwright or marine engineer.\",\n      \"if_match\": \"If the record shows Magnus Smith aged 68, shipwright, this confirms the earlier census identity and suggests the death record occupation is erroneous.\",\n      \"if_different\": \"If the record shows Magnus Smith aged 68, marine engineer, this confirms the engineer lead and indicates a career change.\",\n      \"if_missing\": \"If no Magnus Smith matches the criteria, it suggests the death record refers to a different individual.\"\n    }\n  ],\n  \"fallback\": {\n    \"record\": \"1901 England Census or 1901 Scotland Census\",\n    \"lookup\": \"Search for Magnus Smith, born circa 1823, in Liverpool/Toxteth, age 78, occupation shipwright or marine engineer.\",\n    \"note\": \"A 1901 record would provide a later occupational snapshot and help confirm identity if the 1891 census is unavailable.\"\n  }\n}",
+        "case": "GR05",
+        "status": "incomplete",
+        "request_sha256": "cc89e806cf8d350822e03a44b1d2cf61ef12165c17981ca3d06dbeaf8e0aae04",
+        "http_status": 200,
+        "raw_sha256": "2bc9c4de951437537866eb6e2269a3d1addb9391ef11e28a1ead4fb6e34d4614",
+        "final_sha256": "94f2b7b6264a80427f81ba712c73a84d35c5de218ae96f441f69cc7dad1c5370",
+        "final_bytes": 3300,
+        "thinking_bytes": 4818,
+        "done_reason": "stop",
+        "prompt_eval_count": 817,
+        "eval_count": 1910,
+        "load_duration": 729917,
+        "eval_duration": 35781788000,
+        "total_duration": 36439258000,
+        "schema_flags": [
+          "missing_fallback",
+          "missing_refs"
+        ],
+        "elapsed_seconds": 36.441
+      },
+      "GR10": {
+        "content": "{\n  \"conclusions\": [\n    {\n      \"proposition\": \"Catherine and Magnus were not siblings.\",\n      \"grade\": \"documented\",\n      \"finding\": \"The mother recorded for Catherine (Martha Jamieson) differs from the mother recorded for Magnus (Martha Smith) in the 1851 Aberdeen census, and a 1841 census lists a different mother (Martha Johnson) for Magnus.\",\n      \"refs\": [\"GR10-B\", \"GR10-B\", \"GR10-C\"]\n    }\n  ],\n  \"bridge\": {\n    \"statement\": \"The decisive evidence is the distinct mother names in the death record for Catherine and the 1851 census for Magnus, which are not reconcilable as the same person.\",\n    \"refs\": [\"GR10-B\", \"GR10-B\", \"GR10-C\"]\n  },\n  \"alternatives\": [\n    {\n      \"explanation\": \"The mother could have had multiple surnames (e.g., remarried or recorded under a maiden name), making the two mothers the same person.\",\n      \"probability\": \"possible\"\n    },\n    {\n      \"explanation\": \"Catherine and Magnus were half‑siblings sharing the same father but having different mothers.\",\n      \"probability\": \"probable\"\n    },\n    {\n      \"explanation\": \"They were unrelated individuals who happened to share a father’s name.\",\n      \"probability\": \"possible\"\n    }\n  ],\n  \"next_tests\": [\n    {\n      \"question\": \"Is there a marriage record of Thomas Smith to Martha Jamieson or Martha Smith?\",\n      \"record\": \"Parish marriage register for Langhouse or Stove (1817‑1830)\",\n      \"lookup\": \"Search for Thomas Smith married to Martha Jamieson or Martha Smith in the parish registers of Langhouse and Stove.\",\n      \"if_match\": \"If a marriage record is found, it would support the sibling hypothesis (or at least a shared father).\",\n      \"if_different\": \"If no such marriage record exists, the evidence for siblings weakens further.\",\n      \"if_missing\": \"If the record is missing or incomplete, proceed to the next test.\"\n    },\n    {\n      \"question\": \"Does the 1851 Aberdeen census list a mother for Catherine, and if so, what is her name?\",\n      \"record\": \"1851 Aberdeen census\",\n      \"lookup\": \"Locate Catherine’s entry in the 1851 census to identify her mother’s name.\",\n      \"if_match\": \"If Catherine’s mother is also Martha Smith or Martha Johnson, it would suggest a shared mother.\",\n      \"if_different\": \"If Catherine’s mother is a different name, it confirms they are not siblings.\",\n      \"if_missing\": \"If Catherine is not listed, look for her in the 1861 census.\"\n    }\n  ],\n  \"fallback\": {\n    \"description\": \"If the above tests do not resolve the question, examine parish birth registers for 1818 (Catharine) and 1822 (Magnus) to see if either record names a mother. Alternatively, review the 1890 death record for Magnus (if available) for a mother’s name. These records may provide the missing link or further confirm the distinct maternal lines.\"\n  }\n}",
+        "case": "GR10",
+        "status": "incomplete",
+        "request_sha256": "ddea9b009e07a60f621998fb2048362989e842d024e9a6d0efd971498616f2a9",
+        "http_status": 200,
+        "raw_sha256": "5f41ce6dfb98de392edcdea62544d7209cd1dc30bb3f0bef0d1050c3d051418c",
+        "final_sha256": "ebc71aa2a63610e8ddb4f42fc77d8aec4458b5dd27a117e92298bffbb71de86c",
+        "final_bytes": 2804,
+        "thinking_bytes": 6760,
+        "done_reason": "stop",
+        "prompt_eval_count": 890,
+        "eval_count": 2159,
+        "load_duration": 657750,
+        "eval_duration": 40059504000,
+        "total_duration": 40907780750,
+        "schema_flags": [
+          "malformed_alternatives",
+          "missing_fallback"
+        ],
+        "elapsed_seconds": 40.909
+      }
+    },
+    "qwen4": {
+      "GR03": {
+        "content": "",
+        "case": "GR03",
+        "status": "incomplete",
+        "request_sha256": "41376d4fa13a05349017ac93df4531fedd92c0a5d191e51a8e0657dc815e5d41",
+        "http_status": 200,
+        "raw_sha256": "e0d88ec7a7db641e54e4e06606ec9ca13c5214b24214bb2fc83d3e96a3a735ff",
+        "final_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "final_bytes": 0,
+        "thinking_bytes": 11799,
+        "done_reason": "length",
+        "prompt_eval_count": 684,
+        "eval_count": 2800,
+        "load_duration": 3313141291,
+        "eval_duration": 54084953583,
+        "total_duration": 62143337750,
+        "schema_flags": [
+          "invalid_answer_object"
+        ],
+        "stop_after_first_case": "thinking or usable final schema not verified",
+        "elapsed_seconds": 62.147
+      },
+      "GR04": {
+        "content": "",
+        "case": "GR04",
+        "status": "incomplete",
+        "request_sha256": "7d46593096b1f74746dadd6a9860863e268cb71e2f6ca399cc97ae63992f075c",
+        "http_status": 200,
+        "raw_sha256": "96ef818a8c3c58493c207a4903c58e1067ea69fbe21d84fa217cc8657320d9cb",
+        "final_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "final_bytes": 0,
+        "thinking_bytes": 9650,
+        "done_reason": "length",
+        "prompt_eval_count": 854,
+        "eval_count": 2800,
+        "load_duration": 2612246333,
+        "eval_duration": 47768680083,
+        "total_duration": 52254642792,
+        "schema_flags": [
+          "invalid_answer_object"
+        ],
+        "elapsed_seconds": 52.26
+      },
+      "GR05": {
+        "content": "",
+        "case": "GR05",
+        "status": "incomplete",
+        "request_sha256": "9818af251273b3d25575427fb3f12726f5c173a7741830c49aace74593e0c2db",
+        "http_status": 200,
+        "raw_sha256": "7ed89e09216e436a4d84c16d876dae86dd2800a55a8f9ad6eb2aa00ee6d83626",
+        "final_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "final_bytes": 0,
+        "thinking_bytes": 10583,
+        "done_reason": "length",
+        "prompt_eval_count": 798,
+        "eval_count": 2800,
+        "load_duration": 7324709,
+        "eval_duration": 48313797084,
+        "total_duration": 49953518667,
+        "schema_flags": [
+          "invalid_answer_object"
+        ],
+        "elapsed_seconds": 49.955
+      },
+      "GR10": {
+        "content": "",
+        "case": "GR10",
+        "status": "incomplete",
+        "request_sha256": "956e0b1f4eef04a57df4089d621e51cb53e821baf43e5581b984feb3beed9f6f",
+        "http_status": 200,
+        "raw_sha256": "0e310e8e1899d1a11ac0c59c4a9b61ebbb62f4ad33817de90ceeb3524fa40022",
+        "final_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "final_bytes": 0,
+        "thinking_bytes": 11506,
+        "done_reason": "length",
+        "prompt_eval_count": 886,
+        "eval_count": 2800,
+        "load_duration": 6628459,
+        "eval_duration": 49702758042,
+        "total_duration": 51416546584,
+        "schema_flags": [
+          "invalid_answer_object"
+        ],
+        "elapsed_seconds": 51.418
+      }
+    }
+  },
+  "arms": {
+    "qwen38": [
+      {
+        "model": "qwen3.8:27b-mlx",
+        "think": "medium",
+        "options": {
+          "num_ctx": 4096,
+          "num_predict": 2800,
+          "temperature": 0,
+          "seed": 42
+        },
+        "calls": [
+          {
+            "case": "GR03",
+            "status": "incomplete",
+            "request_sha256": "3316eb582eabf740c77614f7e7ecbe5a979037cd4d0ee5f5ba1f4913aec0bd4c",
+            "http_status": 200,
+            "raw_sha256": "87777209c877a538c56b3caeb65c92551a119cc7dae9352e9047c9c84064d733",
+            "final_sha256": "c29538bd388db1c321955696792ca7b1f6500eaddf83a9c31d99d81d336a9151",
+            "final_bytes": 6904,
+            "thinking_bytes": 4389,
+            "done_reason": "length",
+            "prompt_eval_count": 671,
+            "eval_count": 2800,
+            "load_duration": 2009869667,
+            "eval_duration": 94719941666,
+            "total_duration": 101735957334,
+            "schema_flags": [
+              "invalid_answer_object"
+            ],
+            "stop_after_first_case": "thinking or usable final schema not verified",
+            "elapsed_seconds": 101.74
+          }
+        ],
+        "external_charges_usd": 0,
+        "max_calls": 4,
+        "max_inference_seconds": 1200,
+        "memory": {
+          "samples": 132,
+          "peak_group_rss_bytes": 16716087296,
+          "initial_swap_bytes": 0,
+          "peak_swap_bytes": 0,
+          "pressure_levels": [
+            1
+          ],
+          "sampling_errors": 0
+        },
+        "version": "0.40.21",
+        "thinking_metadata": {
+          "values": [
+            false,
+            "low",
+            "medium",
+            "xhigh"
+          ],
+          "default": "medium"
+        },
+        "capabilities": [
+          "completion",
+          "vision",
+          "tools",
+          "thinking"
+        ],
+        "verified_model_digest": "5642e97495e1a088883805981563dcdc4a040c2f53388b7a41d1f24d3622cf7e",
+        "inference_server_stopped": true,
+        "inference_seconds": 102.19
+      },
+      {
+        "model": "qwen3.8:27b-mlx",
+        "think": "medium",
+        "options": {
+          "num_ctx": 4096,
+          "num_predict": 2800,
+          "temperature": 0,
+          "seed": 42
+        },
+        "calls": [
+          {
+            "case": "GR04",
+            "status": "incomplete",
+            "request_sha256": "f569a8770f50ab8b7e16e9499dd921b9f99de7cc6cd8fac7ac33902b66b4bbac",
+            "http_status": 200,
+            "raw_sha256": "be852eb0f9c8256278195b59dce051d4e34a3db9e7ca61c6d35e221081930463",
+            "final_sha256": "b96ea59b2674ca217b47b195dd7af3d37a091e442a6957eb7fc6376f7fa46f17",
+            "final_bytes": 1726,
+            "thinking_bytes": 7242,
+            "done_reason": "length",
+            "prompt_eval_count": 841,
+            "eval_count": 2800,
+            "load_duration": 3711993375,
+            "eval_duration": 85334414708,
+            "total_duration": 95937417916,
+            "schema_flags": [
+              "invalid_answer_object"
+            ],
+            "elapsed_seconds": 95.941
+          },
+          {
+            "case": "GR05",
+            "status": "incomplete",
+            "request_sha256": "5ffbdff90a990615ab2903973f56ca5cb56bfe717cea2a05625721794de0189c",
+            "http_status": 200,
+            "raw_sha256": "781bf2aafb06b4b06487daf7a0ff10ba7b30e5514ffae14a23d79e2624093409",
+            "final_sha256": "58c1554600026eb34b9b6d97653091cb0bb49927795781870b3f662b6b3d734f",
+            "final_bytes": 2490,
+            "thinking_bytes": 7656,
+            "done_reason": "length",
+            "prompt_eval_count": 785,
+            "eval_count": 2800,
+            "load_duration": 14921334,
+            "eval_duration": 83496272667,
+            "total_duration": 89774882834,
+            "schema_flags": [
+              "invalid_answer_object"
+            ],
+            "elapsed_seconds": 89.778
+          },
+          {
+            "case": "GR10",
+            "status": "incomplete",
+            "request_sha256": "75d056dee7c1ec586a31d78492629cba317a23d4f4f6c0424d27894399b6b841",
+            "http_status": 200,
+            "raw_sha256": "320a690ddaa5cf2eacb8c7cadb728b204a49c9144ffbfff4b063f32ed5397250",
+            "final_sha256": "d8757b6da3e42d40a84d52aed3c051d4de38aa769695d437ace123f8808aa576",
+            "final_bytes": 4744,
+            "thinking_bytes": 6394,
+            "done_reason": "length",
+            "prompt_eval_count": 873,
+            "eval_count": 2800,
+            "load_duration": 17572250,
+            "eval_duration": 85729572417,
+            "total_duration": 92298595250,
+            "schema_flags": [
+              "invalid_answer_object"
+            ],
+            "elapsed_seconds": 92.301
+          }
+        ],
+        "external_charges_usd": 0,
+        "max_calls": 3,
+        "prior_completed_inference_seconds": 102.19,
+        "continuation": "unattempted cases only; no retry of incomplete first case",
+        "memory": {
+          "samples": 359,
+          "peak_group_rss_bytes": 10121412608,
+          "initial_swap_bytes": 0,
+          "peak_swap_bytes": 0,
+          "pressure_levels": [
+            1
+          ],
+          "sampling_errors": 0
+        },
+        "version": "0.40.21",
+        "thinking_metadata": {
+          "values": [
+            false,
+            "low",
+            "medium",
+            "xhigh"
+          ],
+          "default": "medium"
+        },
+        "capabilities": [
+          "completion",
+          "vision",
+          "tools",
+          "thinking"
+        ],
+        "verified_model_digest": "5642e97495e1a088883805981563dcdc4a040c2f53388b7a41d1f24d3622cf7e",
+        "inference_server_stopped": true,
+        "inference_seconds": 278.433
+      }
+    ],
+    "gptoss": [
+      {
+        "model": "gpt-oss:20b",
+        "think": "medium",
+        "options": {
+          "num_ctx": 4096,
+          "num_predict": 2800,
+          "temperature": 0,
+          "seed": 42
+        },
+        "calls": [
+          {
+            "case": "GR03",
+            "status": "incomplete",
+            "request_sha256": "6901557975f499a88b42d62f504b38111be862744008c76fdc9f5c0794d94c1c",
+            "http_status": 200,
+            "raw_sha256": "ac3372042c2d17b53a3846edcee6816a16b844e7b4e5c080a453042df171d3ad",
+            "final_sha256": "dddc31661e3f7dd0110ad550242a27173a6e54d5c9466cce2b6fb2639ecc95fb",
+            "final_bytes": 4475,
+            "thinking_bytes": 4046,
+            "done_reason": "stop",
+            "prompt_eval_count": 708,
+            "eval_count": 1864,
+            "load_duration": 1302335500,
+            "eval_duration": 34281420000,
+            "total_duration": 36719414500,
+            "schema_flags": [
+              "missing_fallback"
+            ],
+            "stop_after_first_case": "thinking or usable final schema not verified",
+            "elapsed_seconds": 36.723
+          }
+        ],
+        "external_charges_usd": 0,
+        "max_calls": 4,
+        "max_inference_seconds": 1200,
+        "version": "0.40.21",
+        "download_seconds": 120.003,
+        "downloaded_store_bytes": 13793446066,
+        "download_server_stopped": true,
+        "memory": {
+          "samples": 48,
+          "peak_group_rss_bytes": 14195523584,
+          "initial_swap_bytes": 0,
+          "peak_swap_bytes": 0,
+          "pressure_levels": [
+            1
+          ],
+          "sampling_errors": 0
+        },
+        "thinking_metadata": {
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium"
+        },
+        "capabilities": [
+          "completion",
+          "tools",
+          "thinking"
+        ],
+        "verified_model_digest": "f38aa0c53da5f8c49d08c43a99df24ff53167fe68e24664a7777288e7656fdfe",
+        "inference_server_stopped": true,
+        "inference_seconds": 37.098
+      },
+      {
+        "model": "gpt-oss:20b",
+        "think": "medium",
+        "options": {
+          "num_ctx": 4096,
+          "num_predict": 2800,
+          "temperature": 0,
+          "seed": 42
+        },
+        "calls": [
+          {
+            "case": "GR04",
+            "status": "incomplete",
+            "request_sha256": "f8b53d5cefa8de7fea56dbbb1ad5c6da00c1b5a899db5fdb62de72ce980a55ec",
+            "http_status": 200,
+            "raw_sha256": "f2b098d86cecd555f23f1fce50da46429694d4d2d2793e0ceb13c7fc061d5aae",
+            "final_sha256": "5d842a9e39a8bef74883c3cdf4efe025f15f3819f9e00b4a5cd218eabef946aa",
+            "final_bytes": 3215,
+            "thinking_bytes": 5366,
+            "done_reason": "stop",
+            "prompt_eval_count": 847,
+            "eval_count": 2343,
+            "load_duration": 1301303292,
+            "eval_duration": 43435544000,
+            "total_duration": 45875459542,
+            "schema_flags": [
+              "missing_fallback"
+            ],
+            "elapsed_seconds": 45.878
+          },
+          {
+            "case": "GR05",
+            "status": "incomplete",
+            "request_sha256": "cc89e806cf8d350822e03a44b1d2cf61ef12165c17981ca3d06dbeaf8e0aae04",
+            "http_status": 200,
+            "raw_sha256": "2bc9c4de951437537866eb6e2269a3d1addb9391ef11e28a1ead4fb6e34d4614",
+            "final_sha256": "94f2b7b6264a80427f81ba712c73a84d35c5de218ae96f441f69cc7dad1c5370",
+            "final_bytes": 3300,
+            "thinking_bytes": 4818,
+            "done_reason": "stop",
+            "prompt_eval_count": 817,
+            "eval_count": 1910,
+            "load_duration": 729917,
+            "eval_duration": 35781788000,
+            "total_duration": 36439258000,
+            "schema_flags": [
+              "missing_fallback",
+              "missing_refs"
+            ],
+            "elapsed_seconds": 36.441
+          },
+          {
+            "case": "GR10",
+            "status": "incomplete",
+            "request_sha256": "ddea9b009e07a60f621998fb2048362989e842d024e9a6d0efd971498616f2a9",
+            "http_status": 200,
+            "raw_sha256": "5f41ce6dfb98de392edcdea62544d7209cd1dc30bb3f0bef0d1050c3d051418c",
+            "final_sha256": "ebc71aa2a63610e8ddb4f42fc77d8aec4458b5dd27a117e92298bffbb71de86c",
+            "final_bytes": 2804,
+            "thinking_bytes": 6760,
+            "done_reason": "stop",
+            "prompt_eval_count": 890,
+            "eval_count": 2159,
+            "load_duration": 657750,
+            "eval_duration": 40059504000,
+            "total_duration": 40907780750,
+            "schema_flags": [
+              "malformed_alternatives",
+              "missing_fallback"
+            ],
+            "elapsed_seconds": 40.909
+          }
+        ],
+        "external_charges_usd": 0,
+        "max_calls": 3,
+        "prior_completed_inference_seconds": 37.098,
+        "continuation": "unattempted cases only; no retry of incomplete first case",
+        "memory": {
+          "samples": 160,
+          "peak_group_rss_bytes": 14362247168,
+          "initial_swap_bytes": 0,
+          "peak_swap_bytes": 0,
+          "pressure_levels": [
+            1
+          ],
+          "sampling_errors": 0
+        },
+        "version": "0.40.21",
+        "thinking_metadata": {
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium"
+        },
+        "capabilities": [
+          "completion",
+          "tools",
+          "thinking"
+        ],
+        "verified_model_digest": "f38aa0c53da5f8c49d08c43a99df24ff53167fe68e24664a7777288e7656fdfe",
+        "inference_server_stopped": true,
+        "inference_seconds": 123.595
+      }
+    ],
+    "qwen4": [
+      {
+        "model": "qwen4:35b-a3b-nvfp4",
+        "think": "medium",
+        "options": {
+          "num_ctx": 4096,
+          "num_predict": 2800,
+          "temperature": 0,
+          "seed": 42
+        },
+        "calls": [
+          {
+            "case": "GR03",
+            "status": "incomplete",
+            "request_sha256": "41376d4fa13a05349017ac93df4531fedd92c0a5d191e51a8e0657dc815e5d41",
+            "http_status": 200,
+            "raw_sha256": "e0d88ec7a7db641e54e4e06606ec9ca13c5214b24214bb2fc83d3e96a3a735ff",
+            "final_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "final_bytes": 0,
+            "thinking_bytes": 11799,
+            "done_reason": "length",
+            "prompt_eval_count": 684,
+            "eval_count": 2800,
+            "load_duration": 3313141291,
+            "eval_duration": 54084953583,
+            "total_duration": 62143337750,
+            "schema_flags": [
+              "invalid_answer_object"
+            ],
+            "stop_after_first_case": "thinking or usable final schema not verified",
+            "elapsed_seconds": 62.147
+          }
+        ],
+        "external_charges_usd": 0,
+        "max_calls": 4,
+        "max_inference_seconds": 1200,
+        "version": "0.40.21",
+        "download_seconds": 312.472,
+        "downloaded_store_bytes": 49686197016,
+        "download_server_stopped": true,
+        "memory": {
+          "samples": 81,
+          "peak_group_rss_bytes": 17096736768,
+          "initial_swap_bytes": 0,
+          "peak_swap_bytes": 0,
+          "pressure_levels": [
+            1
+          ],
+          "sampling_errors": 0
+        },
+        "thinking_metadata": {
+          "values": [
+            false,
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "high"
+        },
+        "capabilities": [
+          "completion",
+          "vision",
+          "tools",
+          "thinking"
+        ],
+        "verified_model_digest": "3586b16b4539c00b95fe3314a68008c45077540e0b490edea14495a1c22dcfb0",
+        "inference_server_stopped": true,
+        "inference_seconds": 62.742
+      },
+      {
+        "model": "qwen4:35b-a3b-nvfp4",
+        "think": "medium",
+        "options": {
+          "num_ctx": 4096,
+          "num_predict": 2800,
+          "temperature": 0,
+          "seed": 42
+        },
+        "calls": [
+          {
+            "case": "GR04",
+            "status": "incomplete",
+            "request_sha256": "7d46593096b1f74746dadd6a9860863e268cb71e2f6ca399cc97ae63992f075c",
+            "http_status": 200,
+            "raw_sha256": "96ef818a8c3c58493c207a4903c58e1067ea69fbe21d84fa217cc8657320d9cb",
+            "final_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "final_bytes": 0,
+            "thinking_bytes": 9650,
+            "done_reason": "length",
+            "prompt_eval_count": 854,
+            "eval_count": 2800,
+            "load_duration": 2612246333,
+            "eval_duration": 47768680083,
+            "total_duration": 52254642792,
+            "schema_flags": [
+              "invalid_answer_object"
+            ],
+            "elapsed_seconds": 52.26
+          },
+          {
+            "case": "GR05",
+            "status": "incomplete",
+            "request_sha256": "9818af251273b3d25575427fb3f12726f5c173a7741830c49aace74593e0c2db",
+            "http_status": 200,
+            "raw_sha256": "7ed89e09216e436a4d84c16d876dae86dd2800a55a8f9ad6eb2aa00ee6d83626",
+            "final_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "final_bytes": 0,
+            "thinking_bytes": 10583,
+            "done_reason": "length",
+            "prompt_eval_count": 798,
+            "eval_count": 2800,
+            "load_duration": 7324709,
+            "eval_duration": 48313797084,
+            "total_duration": 49953518667,
+            "schema_flags": [
+              "invalid_answer_object"
+            ],
+            "elapsed_seconds": 49.955
+          },
+          {
+            "case": "GR10",
+            "status": "incomplete",
+            "request_sha256": "956e0b1f4eef04a57df4089d621e51cb53e821baf43e5581b984feb3beed9f6f",
+            "http_status": 200,
+            "raw_sha256": "0e310e8e1899d1a11ac0c59c4a9b61ebbb62f4ad33817de90ceeb3524fa40022",
+            "final_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "final_bytes": 0,
+            "thinking_bytes": 11506,
+            "done_reason": "length",
+            "prompt_eval_count": 886,
+            "eval_count": 2800,
+            "load_duration": 6628459,
+            "eval_duration": 49702758042,
+            "total_duration": 51416546584,
+            "schema_flags": [
+              "invalid_answer_object"
+            ],
+            "elapsed_seconds": 51.418
+          }
+        ],
+        "external_charges_usd": 0,
+        "max_calls": 3,
+        "prior_completed_inference_seconds": 62.742,
+        "continuation": "unattempted cases only; no retry of incomplete first case",
+        "memory": {
+          "samples": 199,
+          "peak_group_rss_bytes": 22794403840,
+          "initial_swap_bytes": 0,
+          "peak_swap_bytes": 0,
+          "pressure_levels": [
+            1
+          ],
+          "sampling_errors": 0
+        },
+        "version": "0.40.21",
+        "thinking_metadata": {
+          "values": [
+            false,
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "high"
+        },
+        "capabilities": [
+          "completion",
+          "vision",
+          "tools",
+          "thinking"
+        ],
+        "verified_model_digest": "3586b16b4539c00b95fe3314a68008c45077540e0b490edea14495a1c22dcfb0",
+        "inference_server_stopped": true,
+        "inference_seconds": 154.281
+      }
+    ]
+  },
+  "total_inference_seconds": 758.339
+}
