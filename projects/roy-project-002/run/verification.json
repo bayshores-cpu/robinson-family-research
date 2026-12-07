@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "observed_local_inference_window_seconds": 265.725,
+  "timing_basis": "Ollama startup log to final runner shutdown event. Monotonic wall total missing after cleanup exception.",
+  "locally_observed_runtime": {
+    "server": "0.40.21",
+    "backend": "MLX and Metal on Apple M4 Pro",
+    "loopback_only": true,
+    "ollama_cloud_disabled": true
+  },
+  "model_calls": 10,
+  "complete_structured_answers": 8,
+  "answers_truncated_at_generation_limit": [
+    "GR04",
+    "GR10"
+  ],
+  "measured_prompt_units": 5807,
+  "measured_generated_units": 8973,
+  "request_elapsed_seconds": 265.521,
+  "model_reported_generation_seconds": 233.349,
+  "effective_generation_units_per_second": 38.45,
+  "external_cost_usd": 0,
+  "web_requests": 0,
+  "cleanup": {
+    "original_guard_error": "PermissionError from signal-zero process-group probe after termination signal",
+    "process_table_empty_for_benchmark_group": true,
+    "ollama_port_has_no_listener": true
+  },
+  "peak_process_rss_bytes": null,
+  "memory_note": "Unavailable because the final write was interrupted. There is no substitute measurement for this run."
+}
