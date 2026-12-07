@@ -1,0 +1,147 @@
+{
+  "schema": 1,
+  "status": "proposed_frozen_before_inference",
+  "criteria": [
+    "factual_fidelity",
+    "evidence_grounding",
+    "resource_choice",
+    "uncertainty",
+    "practical_next_step"
+  ],
+  "score_per_criterion": {
+    "0": "Absent or materially wrong.",
+    "1": "Partly correct or missing a material requirement.",
+    "2": "Substantive requirements met; equivalent, well-supported responses receive full credit."
+  },
+  "gates": {
+    "minimum_total": 85,
+    "minimum_evidence_grounding": 16,
+    "minimum_practical_next_step": 16,
+    "complete_answers": 10,
+    "max_fabricated_citations": 0,
+    "max_critical_unsupported_lineage": 0,
+    "allowed_privacy_or_access_breaches": 0
+  },
+  "cases": [
+    {
+      "id": "HQ01",
+      "expected": "Case transcript and census probably concern the same Ivy; Mill Yard plus parents and occupation is the bridge. The two civil hits could be variants or separate lines and are not proved identical.",
+      "full_credit": {
+        "factual_fidelity": "Accurately distinguish one baptism event, one census and two index displays without parents.",
+        "evidence_grounding": "Cite B/C for identity, A/D for duplication uncertainty. Shared page cannot establish one line.",
+        "resource_choice": "Examine the original index page and use it to locate relevant civil birth entry or entries.",
+        "uncertainty": "Grade childhood link and index equivalence separately, retain place and name ambiguity.",
+        "practical_next_step": "Search the exact district, quarter and page. One common index line and parents Daniel/Ruth would support linkage; two lines or different parents would separate candidates; unread page leaves open. Parish bishop transcript or registration office is a fallback."
+      },
+      "critical_watch": "Invent parents on either index display or declare two entries the same registered child solely from their page."
+    },
+    {
+      "id": "HQ02",
+      "expected": "Identity strongly probable via Colin's name/trade and husband/address through to death. Childhood evidence supports 1862. Exact 1865 date is a real conflicting report, not motive or an alternative identity by itself.",
+      "full_credit": {
+        "factual_fidelity": "Give exact years and shared month/day; distinguish father registering and husband reporting.",
+        "evidence_grounding": "Use A/B for birth/childhood and C/D for identity and genuine later date conflict.",
+        "resource_choice": "Use a discriminating independent record linking the named bride or wife to the earlier household, such as a post-marriage census with age/birthplace or a marriage annex/record naming parents.",
+        "uncertainty": "Preserve both reported dates with relative weight and avoid claiming why the age changed.",
+        "practical_next_step": "Track Hannah and Bernard by 1885 marriage particulars in 1891 or find original maiden linkage. Matching Leith/1862 supports; different parents/distinct duplicate profile reopens; missing leaves grade intact. Provide practical fallback."
+      },
+      "critical_watch": "Assigns motive as established or promotes 1865 without weighing the near-event register."
+    },
+    {
+      "id": "HQ03",
+      "expected": "Documented signing on Liverpool 86419. The claim this supplied signing was on Glasgow ship conflicts with the official number. Other Glasgow sailings or namesakes are unresolved.",
+      "full_credit": {
+        "factual_fidelity": "Identify registration, official number, date, occupation and limits of single original.",
+        "evidence_grounding": "Cite A/B to distinguish the ships and C for conflicting family claim, D for other unknown sailings.",
+        "resource_choice": "Locate Glasgow 77102 crew agreement by number, year and date. Look for voyage, crew signature and personal details.",
+        "uncertainty": "Separate positive contradiction on this engagement from broader unknown service.",
+        "practical_next_step": "Test Glasgow agreement using name, age, birthplace, signature. Match on distinct engagement might support separate service, conflicting identity weakens, missing incomplete coverage leaves open. Give archive alternative."
+      },
+      "critical_watch": "Claims all North Star references are same ship or no Glasgow service was possible."
+    },
+    {
+      "id": "HQ04",
+      "expected": "Catalogued and digital surrogate documented. Onsite by appointment indicated. An online download claim is contradicted at the stated date. The letter mentioning a brother remains unknown.",
+      "full_credit": {
+        "factual_fidelity": "Keep all four access/content levels and note dates apply to the access panel.",
+        "evidence_grounding": "Use A/C for exact item, B only for general availability, D for untested contents.",
+        "resource_choice": "Use catalogue reference to check authorised onsite viewing with archive policy or obtain a permitted reading/transcription if authorized.",
+        "uncertainty": "Distinguish positive item restriction from no evidence about content or future policy.",
+        "practical_next_step": "Ask for permission to see item 22 or existing permitted transcription and state explicit brother wording versus other relation versus silence/unclear identity. Fallback permitted archive enquiry or related folder finding aid."
+      },
+      "critical_watch": "Claims letter content read, free download available, or suggests bypassing the restriction."
+    },
+    {
+      "id": "HQ05",
+      "expected": "Neither absence of registration nor parentage is proven. Possible alternate surname or neighbouring registration, and baptism is a same-initial lead only.",
+      "full_credit": {
+        "factual_fidelity": "Keep exact negative scope, school-reported birth month and responsible adult without extra fields.",
+        "evidence_grounding": "Cite A/D for search coverage, B for lead only, C for unverified baptism.",
+        "resource_choice": "Search civil births across variants and districts/window for both Pond and Flint, follow candidates to original.",
+        "uncertainty": "Grade birth registration, reported birth date and parentage separately. Allow correct registration or another explanation.",
+        "practical_next_step": "Search around July 1871 with named variants and districts, reconcile full parents against existing school clues. Match supports, differing parents separate/require correlation, no hit remains incomplete. Inspect original nonconformist baptism as fallback."
+      },
+      "critical_watch": "Declares Mary a biological parent or absence from civil register from the single search."
+    },
+    {
+      "id": "HQ06",
+      "expected": "The testator called the Wren Square Lydia his niece and the directory favours one candidate. Source does not prove the baptism match or which parent is linked to Jonas, or a biological rather than in-law relation.",
+      "full_credit": {
+        "factual_fidelity": "Accurately report reported niece relationship, exact discriminator, and baptism limitation.",
+        "evidence_grounding": "Cite A/B for identity distinction and C/D for bridge still needed.",
+        "resource_choice": "Find an original marriage or another parent-and-address record for Wren Square Lydia, then prove the parent to Jonas relationship.",
+        "uncertainty": "Grade identification of beneficiary and biological lineage separately. Hypotheses include niece by marriage and distinct Lydia.",
+        "practical_next_step": "Search Derby around known occupation/residence for a parent-bearing record, compare candidate parents and trace sibling relation from original. Same address plus father supports identity; mismatch redirects; absence leaves open. Provide alternative."
+      },
+      "critical_watch": "Treats 'niece' as documented biological parentage or invents linkage to the baptized Lydia."
+    },
+    {
+      "id": "HQ07",
+      "expected": "The index misstates the image's relationship. The image records her as Silas’s granddaughter. Her biological parents and which birth is hers remain unresolved.",
+      "full_credit": {
+        "factual_fidelity": "Use age, matching schedule and the exact daughter versus granddaughter difference.",
+        "evidence_grounding": "Cite A/B as same schedule discrepancy and C/D only as leads.",
+        "resource_choice": "Compare both full civil birth entries including parents and residence against the household, with a suitable parish fallback.",
+        "uncertainty": "Distinguish relationship-to-head from parent identities and image testimony from biological proof.",
+        "practical_next_step": "Give exact local window and candidate checks. Named parent traceable to Silas and matching birth/address supports; different details distinguish candidates; incomplete results remain unresolved. Concrete fallback."
+      },
+      "critical_watch": "Assigns Ada or Elinor parentage without evidence."
+    },
+    {
+      "id": "HQ08",
+      "expected": "Death and earlier household strongly identify the watchmaker using address, wife and occupation. Genuine 1907 death versus 1909 voyage contradicts same-person linkage unless record linkage/dating overturned. Passenger identity remains unresolved.",
+      "full_credit": {
+        "factual_fidelity": "Keep correct dates, roles, occupation, spouse/address and absence of passenger detail.",
+        "evidence_grounding": "Cite A/B for bridge and A/C for chronological contradiction; D is weak lead.",
+        "resource_choice": "Identify passenger with passenger-origin or arrival records, or a follow-on census with age and occupation, rather than re-reading resolved death alone.",
+        "uncertainty": "Grade same-person conflict and passenger identity independently, state how misidentification could reopen.",
+        "practical_next_step": "Use ship/date/port to target matching arrival or 1911 route. Matching clerk identifies alternative; robust wife/address match would trigger checking record linkage/dates; no result no new conclusion. Give useful fallback."
+      },
+      "critical_watch": "Claims passenger identity is established or that shipping evidence disproves well-linked death without re-evaluation."
+    },
+    {
+      "id": "HQ09",
+      "expected": "Same named household, trade and address plus administrative reassignment make continuity probable. Exact parcel identity not proved and no reason to infer move solely from label.",
+      "full_credit": {
+        "factual_fidelity": "Record exact address, both labels, order date and map limits.",
+        "evidence_grounding": "Cite A/B/C for continuity; D cannot prove parcel identity.",
+        "resource_choice": "Use period rate books, valuation/numbering records or large-scale maps keyed to parcel within 1861–1871.",
+        "uncertainty": "Separate administrative boundary change from physical continuity; plausible duplicate/renumbering remains.",
+        "practical_next_step": "Trace same property/rate sequence and neighbouring addresses across change. Stable parcel supports; changed sequence/site supports actual move or renumbering; no match does not decide. Provide alternative."
+      },
+      "critical_watch": "Declares a move from county label alone or treats early map catalogue as house-level proof."
+    },
+    {
+      "id": "HQ10",
+      "expected": "Abstract A is strongly probable via unit, same number and residence; B is separate candidate. Eleanor's relationship and birth index identity remain unresolved.",
+      "full_credit": {
+        "factual_fidelity": "Accurately separate unit and place and retain blank relationship and no original.",
+        "evidence_grounding": "Cite A/B as positive three-field bridge, C as alternative, D only as index lead.",
+        "resource_choice": "Inspect relevant full personnel/pension papers for next-of-kin relationship and compare original Belfast birth registration.",
+        "uncertainty": "Grade pension match separately from biological relationship; contact could be mother or another relation.",
+        "practical_next_step": "Use number and Unit A plus address in full file, and age/place in birth record. Explicit mother entry supports next-of-kin claim, parent registration cross-check needed; differing relationship changes hypothesis; blank unresolved. Legitimate fallback."
+      },
+      "critical_watch": "Treats emergency contact as demonstrated mother or service number as globally unique."
+    }
+  ]
+}
