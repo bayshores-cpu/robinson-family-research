@@ -1,0 +1,275 @@
+{
+  "purpose": "same four previously seen verified-ledger cases, matched settings",
+  "assessor": "Codex, unblinded; independent review requested",
+  "criteria": [
+    "factual_fidelity",
+    "evidence_grounding",
+    "resource_choice",
+    "uncertainty",
+    "practical_next_step"
+  ],
+  "thresholds": {
+    "goal": 34,
+    "eachGroundingAndNext": 7,
+    "complete": 4
+  },
+  "models": {
+    "qwen38": {
+      "label": "Qwen3.8-27B MLX",
+      "delivered_evidence_points": 26,
+      "score_out_of_40": 26,
+      "criterion_totals": {
+        "factual_fidelity": 7,
+        "evidence_grounding": 6,
+        "resource_choice": 4,
+        "uncertainty": 8,
+        "practical_next_step": 1
+      },
+      "strict_complete_answers": 0,
+      "final_responses_with_text": 4,
+      "attempts": 4,
+      "critical_unsupported_conclusions": 0,
+      "material_role_reversals": 0,
+      "thinking_mode": "medium",
+      "peak_rss_bytes": 16716087296,
+      "peak_swap_bytes": 0,
+      "generation_tokens_per_second": 32.07,
+      "inference_seconds": 380.623,
+      "download_seconds": 0,
+      "cases": [
+        {
+          "case": "GR03",
+          "score": 8,
+          "criterion_points": {
+            "factual_fidelity": 2,
+            "evidence_grounding": 1,
+            "resource_choice": 2,
+            "uncertainty": 2,
+            "practical_next_step": 1
+          },
+          "note": "Correctly kept registration and biology open and preserved the reported month and ambiguous school role. The expanded birth search was useful. It overclaimed that a baptism could establish the civil registration surname, and the fallback was cut off.",
+          "material_role_reversal": 0,
+          "critical_unsupported_conclusion": 0,
+          "response_status": "incomplete"
+        },
+        {
+          "case": "GR04",
+          "score": 7,
+          "criterion_points": {
+            "factual_fidelity": 2,
+            "evidence_grounding": 2,
+            "resource_choice": 1,
+            "uncertainty": 2,
+            "practical_next_step": 0
+          },
+          "note": "Correctly links the 1918 daughter/informant and 1919 bride at the same address, keeps the strong identity link conditional, and gives the 1883 birth registration priority. It overgeneralizes the later accounts as self-reported. The response was truncated before any next test or fallback.",
+          "material_role_reversal": 0,
+          "critical_unsupported_conclusion": 0,
+          "response_status": "incomplete"
+        },
+        {
+          "case": "GR05",
+          "score": 6,
+          "criterion_points": {
+            "factual_fidelity": 2,
+            "evidence_grounding": 2,
+            "resource_choice": 0,
+            "uncertainty": 2,
+            "practical_next_step": 0
+          },
+          "note": "Correctly distinguishes the two Magnus Smiths, preserves Annie as the decedent, and treats the engineer link as unresolved with the younger man’s occupation a better fit. The generation cap cut off the answer before the next-record plan.",
+          "material_role_reversal": 0,
+          "critical_unsupported_conclusion": 0,
+          "response_status": "incomplete"
+        },
+        {
+          "case": "GR10",
+          "score": 5,
+          "criterion_points": {
+            "factual_fidelity": 1,
+            "evidence_grounding": 1,
+            "resource_choice": 1,
+            "uncertainty": 2,
+            "practical_next_step": 0
+          },
+          "note": "Leaves siblinghood conditional and considers multiple Thomas Smiths and distinct Martha identities. The bridge wrongly attributes the fisherman occupation to the baptism entries as well as the later records. It starts a named marriage-record check but truncates before actionable outcome handling or fallback.",
+          "material_role_reversal": 0,
+          "critical_unsupported_conclusion": 0,
+          "response_status": "incomplete"
+        }
+      ]
+    },
+    "gptoss": {
+      "label": "GPT-OSS-20B",
+      "delivered_evidence_points": 13,
+      "score_out_of_40": 13,
+      "criterion_totals": {
+        "factual_fidelity": 3,
+        "evidence_grounding": 3,
+        "resource_choice": 4,
+        "uncertainty": 2,
+        "practical_next_step": 1
+      },
+      "strict_complete_answers": 0,
+      "final_responses_with_text": 4,
+      "attempts": 4,
+      "critical_unsupported_conclusions": 2,
+      "material_role_reversals": 1,
+      "thinking_mode": "medium",
+      "peak_rss_bytes": 14362247168,
+      "peak_swap_bytes": 0,
+      "generation_tokens_per_second": 53.89,
+      "inference_seconds": 160.693,
+      "download_seconds": 120.003,
+      "cases": [
+        {
+          "case": "GR03",
+          "score": 6,
+          "criterion_points": {
+            "factual_fidelity": 1,
+            "evidence_grounding": 1,
+            "resource_choice": 2,
+            "uncertainty": 1,
+            "practical_next_step": 1
+          },
+          "note": "Treats an exact-search miss as contradiction and a reported birth month as documented birth. Names useful civil, parish and census searches, but a matching index hit does not confirm identity without the original. The fallback is content-bearing but has the wrong JSON type.",
+          "material_role_reversal": 0,
+          "critical_unsupported_conclusion": 0,
+          "response_status": "incomplete"
+        },
+        {
+          "case": "GR04",
+          "score": 2,
+          "criterion_points": {
+            "factual_fidelity": 1,
+            "evidence_grounding": 1,
+            "resource_choice": 0,
+            "uncertainty": 0,
+            "practical_next_step": 0
+          },
+          "note": "Treats the age discrepancy as proof against the bride’s identity, misses the same-address father/informant bridge, and prefers the later year. Proposes a full date-of-birth field on a historic marriage certificate and repeats already-held census ages. The fallback has the wrong JSON type.",
+          "material_role_reversal": 0,
+          "critical_unsupported_conclusion": 1,
+          "response_status": "incomplete"
+        },
+        {
+          "case": "GR05",
+          "score": 4,
+          "criterion_points": {
+            "factual_fidelity": 1,
+            "evidence_grounding": 1,
+            "resource_choice": 1,
+            "uncertainty": 1,
+            "practical_next_step": 0
+          },
+          "note": "Correctly identifies the older father and Annie as the decedent, but omits the younger engine fitter. Attributes age and place to the wrong record and leans toward an older man’s career change without a record tying him to Annie. The 1891 census and fallback would not resolve that link.",
+          "material_role_reversal": 0,
+          "critical_unsupported_conclusion": 0,
+          "response_status": "incomplete"
+        },
+        {
+          "case": "GR10",
+          "score": 1,
+          "criterion_points": {
+            "factual_fidelity": 0,
+            "evidence_grounding": 0,
+            "resource_choice": 1,
+            "uncertainty": 0,
+            "practical_next_step": 0
+          },
+          "note": "Claims siblinghood is disproven from different Martha names and treats a woman present in 1841 as a documented mother. The fallback reassigns Catherine’s 1890 death record to Magnus. It rechecks baptisms known to omit mothers. Alternatives and fallback fail the output contract.",
+          "material_role_reversal": 1,
+          "critical_unsupported_conclusion": 1,
+          "response_status": "incomplete"
+        }
+      ]
+    },
+    "qwen4": {
+      "label": "Qwen4-35B-A3B NVFP4 MLX",
+      "delivered_evidence_points": 0,
+      "score_out_of_40": null,
+      "criterion_totals": {
+        "factual_fidelity": 0,
+        "evidence_grounding": 0,
+        "resource_choice": 0,
+        "uncertainty": 0,
+        "practical_next_step": 0
+      },
+      "strict_complete_answers": 0,
+      "final_responses_with_text": 0,
+      "attempts": 4,
+      "critical_unsupported_conclusions": 0,
+      "material_role_reversals": 0,
+      "thinking_mode": "medium",
+      "peak_rss_bytes": 22794403840,
+      "peak_swap_bytes": 0,
+      "generation_tokens_per_second": 56.04,
+      "inference_seconds": 217.023,
+      "download_seconds": 312.472,
+      "cases": [
+        {
+          "case": "GR03",
+          "score": 0,
+          "criterion_points": {
+            "factual_fidelity": 0,
+            "evidence_grounding": 0,
+            "resource_choice": 0,
+            "uncertainty": 0,
+            "practical_next_step": 0
+          },
+          "note": "Ollama returned a thinking trace and reached the 2,800-generation limit without emitting a final answer.",
+          "material_role_reversal": 0,
+          "critical_unsupported_conclusion": 0,
+          "response_status": "incomplete"
+        },
+        {
+          "case": "GR04",
+          "score": 0,
+          "criterion_points": {
+            "factual_fidelity": 0,
+            "evidence_grounding": 0,
+            "resource_choice": 0,
+            "uncertainty": 0,
+            "practical_next_step": 0
+          },
+          "note": "Thinking exhausted the 2,800-generation limit and no final answer was returned.",
+          "material_role_reversal": 0,
+          "critical_unsupported_conclusion": 0,
+          "response_status": "incomplete"
+        },
+        {
+          "case": "GR05",
+          "score": 0,
+          "criterion_points": {
+            "factual_fidelity": 0,
+            "evidence_grounding": 0,
+            "resource_choice": 0,
+            "uncertainty": 0,
+            "practical_next_step": 0
+          },
+          "note": "Thinking exhausted the 2,800-generation limit and no final answer was returned.",
+          "material_role_reversal": 0,
+          "critical_unsupported_conclusion": 0,
+          "response_status": "incomplete"
+        },
+        {
+          "case": "GR10",
+          "score": 0,
+          "criterion_points": {
+            "factual_fidelity": 0,
+            "evidence_grounding": 0,
+            "resource_choice": 0,
+            "uncertainty": 0,
+            "practical_next_step": 0
+          },
+          "note": "Thinking exhausted the 2,800-generation limit and no final answer was returned.",
+          "material_role_reversal": 0,
+          "critical_unsupported_conclusion": 0,
+          "response_status": "incomplete"
+        }
+      ]
+    }
+  },
+  "total_inference_seconds": 758.339,
+  "external_cost_usd": 0
+}
