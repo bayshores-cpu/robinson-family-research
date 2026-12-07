@@ -1,0 +1,714 @@
+{
+  "schema_version": 1,
+  "title": "Roy Project 001 initial research seeds",
+  "source": {
+    "url": "https://github.com/bayshores-cpu/robinson-family-research/blob/99b581468c316b6bcb7ad44277747fd97b3803de/reviews/chatgpt-2026-12-07-roy-resource-seed-library.md",
+    "git_blob": "2f4e27e4a198b31def7dad3166c64e708840ddcb",
+    "sha256": "a932088ed564c5abc1df27028f00d0210c78448b3091e827aaf6c2d42065fe90",
+    "source_date": "2026-12-07"
+  },
+  "benchmark": {
+    "verified_dataset_sha256": "8ff0600d9394f6512777cae92bd9b4f3bb01d41bf650ab9caa47ecd8bd58a296",
+    "verified_resources": 25,
+    "retrieval_attempts": 97,
+    "closed": true
+  },
+  "uk_priority": [
+    {
+      "id": "UK-01",
+      "name": "FreeBMD",
+      "url": "https://www.freebmd.org.uk/",
+      "seed_purpose": "Civil registration index",
+      "focus": "england-wales",
+      "priority": "standard",
+      "source_role": "volunteer index transcription",
+      "search_method": "Search by event, names, district and a wide year range. Check the coverage table before drawing a negative conclusion.",
+      "reliability": "An index reference can identify the record to seek. Verify the certificate or parish entry where the distinction matters.",
+      "alternative": "Try the official GRO index or local civil registration indexes.",
+      "benchmark": {
+        "comparison": "verified_same_source",
+        "verified_pages": [
+          "https://www.freebmd.org.uk/"
+        ],
+        "note": null
+      },
+      "verification_state": "seed_lead"
+    },
+    {
+      "id": "UK-02",
+      "name": "FreeCEN",
+      "url": "https://www.freecen.org.uk/",
+      "seed_purpose": "Census transcriptions; check coverage",
+      "focus": "britain",
+      "priority": "standard",
+      "source_role": "volunteer census transcription",
+      "search_method": "Start with county and census year. Try surname variants and nearby households, then check county coverage.",
+      "reliability": "The transcription can locate an entry. Compare household details against the return where accessible.",
+      "alternative": "Use the national census guide or the appropriate Scottish or Irish operator.",
+      "benchmark": {
+        "comparison": "verified_same_source",
+        "verified_pages": [
+          "https://www.freecen.org.uk/"
+        ],
+        "note": null
+      },
+      "verification_state": "seed_lead"
+    },
+    {
+      "id": "UK-03",
+      "name": "FreeREG",
+      "url": "https://www.freereg.org.uk/",
+      "seed_purpose": "Parish register transcriptions",
+      "focus": "britain",
+      "priority": "standard",
+      "source_role": "volunteer parish transcription",
+      "search_method": "Search by county, parish, event and date range. Include witness search where appropriate.",
+      "reliability": "Check transcription coverage and read the register for parentage or witnesses.",
+      "alternative": "Use Lancashire OPC, the relevant archive or a permitted register image.",
+      "benchmark": {
+        "comparison": "verified_same_source",
+        "verified_pages": [
+          "https://www.freereg.org.uk/"
+        ],
+        "note": null
+      },
+      "verification_state": "seed_lead"
+    },
+    {
+      "id": "UK-04",
+      "name": "GRO",
+      "url": "https://www.gro.gov.uk/gro/content/certificates/login.asp",
+      "seed_purpose": "Enhanced birth/death indexes; registration and paid certificates; no login by Roy",
+      "focus": "england-wales",
+      "priority": "standard",
+      "source_role": "official civil registration index and certificates",
+      "search_method": "Use the published family-history guide and compare index variants before choosing a reference.",
+      "reliability": "An official index points to a record. A certificate may supply additional evidence. The account route remains owner-operated.",
+      "alternative": "Use FreeBMD or county indexes when the official route needs owner action.",
+      "benchmark": {
+        "comparison": "verified_reference_route_only",
+        "verified_pages": [
+          "https://www.gov.uk/research-family-history"
+        ],
+        "note": null
+      },
+      "verification_state": "seed_lead"
+    },
+    {
+      "id": "UK-05",
+      "name": "FamilySearch",
+      "url": "https://www.familysearch.org/",
+      "seed_purpose": "Catalogue and collections; account/image restrictions",
+      "focus": "liverpool-wirral",
+      "priority": "first",
+      "source_role": "catalogue, index and images vary by collection",
+      "search_method": "Use the catalogue and the public collection descriptions for Liverpool schools, workhouse and Catholic records. Check the coverage and restrictions first.",
+      "reliability": "Record whether you found an index, transcription, linked image or member tree. Public metadata does not establish image access.",
+      "alternative": "Try Liverpool Archives or an alternate denominational register guide.",
+      "benchmark": {
+        "comparison": "not_covered",
+        "verified_pages": [],
+        "note": null
+      },
+      "verification_state": "seed_lead"
+    },
+    {
+      "id": "UK-06",
+      "name": "National Archives Discovery",
+      "url": "https://discovery.nationalarchives.gov.uk/",
+      "seed_purpose": "UK archival catalogue and record guides",
+      "focus": "britain",
+      "priority": "standard",
+      "source_role": "official archival catalogue",
+      "search_method": "Search with collection references, ship information, place names or relevant record series, and check which repository holds the material.",
+      "reliability": "A catalogue description is a locator. Actual images and access conditions need separate checks. API content retention follows its operator terms.",
+      "alternative": "Go directly to the holding archive or use an official subject guide.",
+      "benchmark": {
+        "comparison": "verified_reference_route_only",
+        "verified_pages": [
+          "https://www.api.gov.uk/tna/discovery/"
+        ],
+        "note": null
+      },
+      "verification_state": "seed_lead"
+    },
+    {
+      "id": "UK-07",
+      "name": "Probate Search",
+      "url": "https://probatesearch.service.gov.uk/",
+      "seed_purpose": "Probate index and ordering",
+      "focus": "england-wales",
+      "priority": "standard",
+      "source_role": "official probate index and orders",
+      "search_method": "Start with the surname and plausible probate years. Distinguish date of death from date of grant.",
+      "reliability": "An index entry does not reproduce a will. Orders require owner authority.",
+      "alternative": "Use the National Archives guide for probate before 1858.",
+      "benchmark": {
+        "comparison": "verified_reference_route_only",
+        "verified_pages": [
+          "https://www.gov.uk/search-will-probate"
+        ],
+        "note": null
+      },
+      "verification_state": "seed_lead"
+    },
+    {
+      "id": "UK-08",
+      "name": "The Gazette",
+      "url": "https://www.thegazette.co.uk/",
+      "seed_purpose": "Official notices",
+      "focus": "britain",
+      "priority": "standard",
+      "source_role": "official published notices",
+      "search_method": "Search name, place, occupation and date range, then inspect the notice heading and issue metadata.",
+      "reliability": "An official notice documents the published event. Confirm identity before linking people with similar names.",
+      "alternative": "Check probate grants, newspapers and archive catalogues.",
+      "benchmark": {
+        "comparison": "not_covered",
+        "verified_pages": [],
+        "note": null
+      },
+      "verification_state": "seed_lead"
+    },
+    {
+      "id": "UK-09",
+      "name": "CWGC",
+      "url": "https://www.cwgc.org/",
+      "seed_purpose": "War casualty records",
+      "focus": "britain",
+      "priority": "standard",
+      "source_role": "official casualty and commemoration register",
+      "search_method": "Search surname, service number and surname variants where the index permits.",
+      "reliability": "The register is evidence for commemoration or a casualty entry. It is separate from a service file.",
+      "alternative": "Use the National Archives military guides, service or medal records.",
+      "benchmark": {
+        "comparison": "attempt_blocked",
+        "verified_pages": [],
+        "note": "The benchmark stopped after HTTP 403 on the site's robots route."
+      },
+      "verification_state": "seed_lead"
+    },
+    {
+      "id": "UK-10",
+      "name": "GENUKI",
+      "url": "https://www.genuki.org.uk/",
+      "seed_purpose": "Geographic genealogy guidance",
+      "focus": "britain",
+      "priority": "standard",
+      "source_role": "secondary place and source guide",
+      "search_method": "Use the historic parish and county to identify record keepers and boundary changes.",
+      "reliability": "Treat editorial entries as guidance and confirm the collection with the operator.",
+      "alternative": "Use ordinance or tithe maps and regional archive catalogues.",
+      "benchmark": {
+        "comparison": "not_covered",
+        "verified_pages": [],
+        "note": null
+      },
+      "verification_state": "seed_lead"
+    },
+    {
+      "id": "UK-11",
+      "name": "ScotlandsPeople",
+      "url": "https://www.scotlandspeople.gov.uk/",
+      "seed_purpose": "Scottish records, free indexes and paid images",
+      "focus": "shetland-scotland",
+      "priority": "first",
+      "source_role": "official registers, indexes and images",
+      "search_method": "Search the correct parish, event and date range. Read coverage notes before interpreting a negative result.",
+      "reliability": "Check the operator's current terms and separate index access from image access. Sign-in and purchases require the owner.",
+      "alternative": "Use the public NRS guides, a permissible transcription or a holding archive.",
+      "benchmark": {
+        "comparison": "not_covered",
+        "verified_pages": [],
+        "note": null
+      },
+      "verification_state": "seed_lead"
+    },
+    {
+      "id": "UK-12",
+      "name": "Virtual Volumes",
+      "url": "https://www.scotlandspeople.gov.uk/content/using-virtual-volumes",
+      "seed_purpose": "Kirk session access guidance; account restrictions",
+      "focus": "shetland-scotland",
+      "priority": "first",
+      "source_role": "official digital reading-room and collection guide",
+      "search_method": "Locate an archive reference and check volume contents before browsing images.",
+      "reliability": "A volume may be free to view while saving an image or using an account has separate conditions.",
+      "alternative": "Use the NRS or Shetland Archives catalogue and arrange owner-assisted access if needed.",
+      "benchmark": {
+        "comparison": "not_covered",
+        "verified_pages": [],
+        "note": null
+      },
+      "verification_state": "seed_lead"
+    },
+    {
+      "id": "UK-13",
+      "name": "NRS catalogue",
+      "url": "https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/",
+      "seed_purpose": "Scottish archive references",
+      "focus": "shetland-scotland",
+      "priority": "first",
+      "source_role": "official archive catalogue",
+      "search_method": "Search by reference, such as CH2/385. Record the repository and access status.",
+      "reliability": "A catalogue entry establishes the description and repository. It does not establish digitisation or a family's presence.",
+      "alternative": "Use Shetland Archives or permitted published archive finding aids.",
+      "benchmark": {
+        "comparison": "specific_route_blocked",
+        "verified_pages": [],
+        "note": "HTTP 403 on the targeted Unst entry. The listing was excluded from the benchmark."
+      },
+      "verification_state": "seed_lead"
+    },
+    {
+      "id": "UK-14",
+      "name": "Shetland Museum and Archives",
+      "url": "https://www.shetlandmuseumandarchives.org.uk/",
+      "seed_purpose": "Estate and local records",
+      "focus": "shetland-scotland",
+      "priority": "first",
+      "source_role": "official local archive catalogue",
+      "search_method": "Search by historic place, estate or call number. Cross-check spelling variants and whether the source is a description, image or paper item.",
+      "reliability": "Catalogue descriptions are authoritative for scope and provenance. Check the underlying rental or record before inferring a relationship.",
+      "alternative": "Try NRS references, the heritage centre or the Shetland Family History Society.",
+      "benchmark": {
+        "comparison": "verified_same_source",
+        "verified_pages": [
+          "https://www.shetlandmuseumandarchives.org.uk/collections/archive/resources"
+        ],
+        "note": null
+      },
+      "verification_state": "seed_lead"
+    },
+    {
+      "id": "UK-15",
+      "name": "Shetland FHS",
+      "url": "https://www.shetland-fhs.org.uk/",
+      "seed_purpose": "Specialist publications and indexes",
+      "focus": "shetland-scotland",
+      "priority": "first",
+      "source_role": "specialist society indexes and publications",
+      "search_method": "Search the parish and period for society transcripts, indexes or a published guide.",
+      "reliability": "A society transcription is a useful reading aid. Cross-check against the register for a disputed name.",
+      "alternative": "Use ScotlandsPeople, the Shetland Archives catalogue, or an owner-approved reference copy.",
+      "benchmark": {
+        "comparison": "not_covered",
+        "verified_pages": [],
+        "note": null
+      },
+      "verification_state": "seed_lead"
+    },
+    {
+      "id": "UK-16",
+      "name": "NLS Maps",
+      "url": "https://maps.nls.uk/",
+      "seed_purpose": "Historical maps",
+      "focus": "shetland-scotland",
+      "priority": "first",
+      "source_role": "official historical map portal",
+      "search_method": "Start with historic locality spellings and compare map dates, scales and nearby places.",
+      "reliability": "A map can document a place or boundary at its publication date. It does not prove who occupied it.",
+      "alternative": "Use the verified National Library of Scotland map help or place-name records.",
+      "benchmark": {
+        "comparison": "verified_reference_route_only",
+        "verified_pages": [
+          "https://geo.nls.uk/search/help.html"
+        ],
+        "note": "The map help was verified. The map portal's robots route returned HTTP 405."
+      },
+      "verification_state": "seed_lead"
+    },
+    {
+      "id": "UK-17",
+      "name": "ScotlandsPlaces",
+      "url": "https://scotlandsplaces.gov.uk/",
+      "seed_purpose": "Place names and historical records",
+      "focus": "shetland-scotland",
+      "priority": "first",
+      "source_role": "historical place-name guide and records portal",
+      "search_method": "Search place-name variants and locate the original name-book or tax record reference.",
+      "reliability": "Record the collection and document type. Map or name-book evidence supports geography rather than family identity.",
+      "alternative": "Use NRS catalogue references, NLS Maps or local archive guides.",
+      "benchmark": {
+        "comparison": "not_covered",
+        "verified_pages": [],
+        "note": null
+      },
+      "verification_state": "seed_lead"
+    },
+    {
+      "id": "UK-18",
+      "name": "Lancashire OPC",
+      "url": "https://www.lan-opc.org.uk/",
+      "seed_purpose": "Parish transcriptions",
+      "focus": "liverpool-wirral",
+      "priority": "first",
+      "source_role": "volunteer parish transcription",
+      "search_method": "Search Liverpool parish, denomination, date range and the available coverage.",
+      "reliability": "A transcription is derivative evidence. Compare disputed spellings against the register.",
+      "alternative": "Use FreeREG, Liverpool Archives or the relevant church collection.",
+      "benchmark": {
+        "comparison": "not_covered",
+        "verified_pages": [],
+        "note": null
+      },
+      "verification_state": "seed_lead"
+    },
+    {
+      "id": "UK-19",
+      "name": "Lancashire BMD",
+      "url": "https://www.lancashirebmd.org.uk/",
+      "seed_purpose": "Local civil indexes",
+      "focus": "liverpool-wirral",
+      "priority": "first",
+      "source_role": "local civil registration index",
+      "search_method": "Search the register district and time range. Check which subdistricts or years are covered.",
+      "reliability": "The local index is a locator. Confirm identities from the underlying record.",
+      "alternative": "Compare FreeBMD or the national GRO reference where appropriate.",
+      "benchmark": {
+        "comparison": "not_covered",
+        "verified_pages": [],
+        "note": null
+      },
+      "verification_state": "seed_lead"
+    },
+    {
+      "id": "UK-20",
+      "name": "Cheshire BMD",
+      "url": "https://www.cheshirebmd.org.uk/",
+      "seed_purpose": "Local indexes and marriage pairings",
+      "focus": "liverpool-wirral",
+      "priority": "first",
+      "source_role": "local civil registration index",
+      "search_method": "Search by event and place, checking Wirral district and marriage venue coverage.",
+      "reliability": "A local pairing can narrow the match. It does not establish details not included in the index.",
+      "alternative": "Check Wirral Archives, FreeBMD and the original register.",
+      "benchmark": {
+        "comparison": "not_covered",
+        "verified_pages": [],
+        "note": null
+      },
+      "verification_state": "seed_lead"
+    },
+    {
+      "id": "UK-21",
+      "name": "Liverpool Archives",
+      "url": "https://liverpool.gov.uk/libraries/archives-family-history/",
+      "seed_purpose": "Workhouse, school and local records",
+      "focus": "liverpool-wirral",
+      "priority": "first",
+      "source_role": "official local archive catalogue and access guide",
+      "search_method": "Use archive series and institution names for school, workhouse and similar records.",
+      "reliability": "A catalogue hit and the underlying source are different. Published provider restrictions govern automated access.",
+      "alternative": "Use a permitted FamilySearch collection description or official alternative finding aid.",
+      "benchmark": {
+        "comparison": "attempt_blocked",
+        "verified_pages": [],
+        "note": "A matching wildcard rule needed review. The content page was not retrieved."
+      },
+      "verification_state": "seed_lead"
+    },
+    {
+      "id": "UK-22",
+      "name": "Wirral Archives",
+      "url": "https://www.wirral.gov.uk/libraries-and-archives/wirral-archives-service",
+      "seed_purpose": "Electoral and local records",
+      "focus": "liverpool-wirral",
+      "priority": "first",
+      "source_role": "official local archive service",
+      "search_method": "Use historic ward, parish, address and year for electoral rolls and local records.",
+      "reliability": "Check date coverage, eligibility for access and the original record before drawing conclusions.",
+      "alternative": "Use Cheshire BMD and a period map to resolve locality or district changes.",
+      "benchmark": {
+        "comparison": "not_covered",
+        "verified_pages": [],
+        "note": null
+      },
+      "verification_state": "seed_lead"
+    },
+    {
+      "id": "UK-23",
+      "name": "CLIP",
+      "url": "https://www.crewlist.org.uk/",
+      "seed_purpose": "Maritime records; incomplete sample",
+      "focus": "britain",
+      "priority": "standard",
+      "source_role": "specialist maritime index",
+      "search_method": "Try vessel name, official ship number and port of registry. Check whether the year and series are in the sample.",
+      "reliability": "The index provides leads to crew agreements. Missing matches may reflect incomplete coverage.",
+      "alternative": "Use the verified National Archives crew-list guide or the holding maritime archive.",
+      "benchmark": {
+        "comparison": "response_non_storable",
+        "verified_pages": [],
+        "note": "The benchmark received a response it could not retain."
+      },
+      "verification_state": "seed_lead"
+    },
+    {
+      "id": "UK-24",
+      "name": "Leicester Historical Directories",
+      "url": "https://le.ac.uk/library/special-collections/explore/historical-directories",
+      "seed_purpose": "England/Wales trade and residence directories",
+      "focus": "england-wales",
+      "priority": "standard",
+      "source_role": "digitised trade and residence directories",
+      "search_method": "Search by directory, town and year, then read the page and nearby listings.",
+      "reliability": "A directory can support a trade or address. Missing entries do not establish absence.",
+      "alternative": "Use local archives or compare the nearest census and electoral rolls.",
+      "benchmark": {
+        "comparison": "not_covered",
+        "verified_pages": [],
+        "note": null
+      },
+      "verification_state": "seed_lead"
+    },
+    {
+      "id": "UK-25",
+      "name": "Toxteth Park Cemetery",
+      "url": "https://toxtethparkcemetery.co.uk/",
+      "seed_purpose": "Burial transcriptions",
+      "focus": "liverpool-wirral",
+      "priority": "first",
+      "source_role": "burial transcription",
+      "search_method": "Search name and burial date variants, and record the grave or register reference.",
+      "reliability": "A burial transcription can locate a grave. Compare the register or death record when identity is uncertain.",
+      "alternative": "Use Liverpool Archives or the relevant cemetery register.",
+      "benchmark": {
+        "comparison": "not_covered",
+        "verified_pages": [],
+        "note": null
+      },
+      "verification_state": "seed_lead"
+    }
+  ],
+  "uk_backlog": [
+    {
+      "id": "UK-LATER-01",
+      "name": "Bayanne",
+      "url": "https://www.bayanne.info/Shetland/",
+      "seed_purpose": "member-tree leads only",
+      "source_role": "member-tree lead only",
+      "verification_state": "later_seed_lead",
+      "benchmark": {
+        "comparison": "not_covered",
+        "verified_pages": []
+      }
+    },
+    {
+      "id": "UK-LATER-02",
+      "name": "South West Heritage Trust",
+      "url": "https://swheritage.org.uk/",
+      "seed_purpose": "Somerset settlement papers",
+      "source_role": "official regional archive",
+      "verification_state": "later_seed_lead",
+      "benchmark": {
+        "comparison": "not_covered",
+        "verified_pages": []
+      }
+    },
+    {
+      "id": "UK-LATER-03",
+      "name": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/collections",
+      "seed_purpose": null,
+      "source_role": "museum finding guide",
+      "verification_state": "later_seed_lead",
+      "benchmark": {
+        "comparison": "verified_reference_route_only",
+        "verified_pages": [
+          "https://www.rmg.co.uk/collections/research-guides/research-guide-c4-merchant-navy-sources-enquiries"
+        ]
+      }
+    },
+    {
+      "id": "UK-LATER-04",
+      "name": "Maritime History Archive",
+      "url": "https://www.mun.ca/mha/",
+      "seed_purpose": null,
+      "source_role": "university archive",
+      "verification_state": "later_seed_lead",
+      "benchmark": {
+        "comparison": "attempt_redirected",
+        "verified_pages": []
+      }
+    },
+    {
+      "id": "UK-LATER-05",
+      "name": "Vision of Britain",
+      "url": "https://www.visionofbritain.org.uk/",
+      "seed_purpose": null,
+      "source_role": "historical geography reference",
+      "verification_state": "later_seed_lead",
+      "benchmark": {
+        "comparison": "not_covered",
+        "verified_pages": []
+      }
+    },
+    {
+      "id": "UK-LATER-06",
+      "name": "British History Online",
+      "url": "https://www.british-history.ac.uk/",
+      "seed_purpose": null,
+      "source_role": "transcribed publications",
+      "verification_state": "later_seed_lead",
+      "benchmark": {
+        "comparison": "verified_same_source",
+        "verified_pages": [
+          "https://www.british-history.ac.uk/"
+        ]
+      }
+    },
+    {
+      "id": "UK-LATER-07",
+      "name": "Internet Archive",
+      "url": "https://archive.org/",
+      "seed_purpose": null,
+      "source_role": "digitised copies; verify original edition",
+      "verification_state": "later_seed_lead",
+      "benchmark": {
+        "comparison": "not_covered",
+        "verified_pages": []
+      }
+    },
+    {
+      "id": "UK-LATER-08",
+      "name": "HathiTrust",
+      "url": "https://www.hathitrust.org/",
+      "seed_purpose": null,
+      "source_role": "digitised publications; access varies",
+      "verification_state": "later_seed_lead",
+      "benchmark": {
+        "comparison": "not_covered",
+        "verified_pages": []
+      }
+    },
+    {
+      "id": "UK-LATER-09",
+      "name": "British Newspaper Archive",
+      "url": "https://www.britishnewspaperarchive.co.uk/",
+      "seed_purpose": "restricted",
+      "source_role": "restricted newspaper search service",
+      "verification_state": "later_seed_lead",
+      "benchmark": {
+        "comparison": "not_covered",
+        "verified_pages": []
+      }
+    },
+    {
+      "id": "UK-LATER-10",
+      "name": "PRONI",
+      "url": "https://www.nidirect.gov.uk/proni",
+      "seed_purpose": null,
+      "source_role": "official Northern Ireland archive",
+      "verification_state": "later_seed_lead",
+      "benchmark": {
+        "comparison": "verified_same_source",
+        "verified_pages": [
+          "https://www.proni.gov.uk/family-and-local-history-archives",
+          "https://www.proni.gov.uk/proni-historical-maps-viewer",
+          "https://www.nidirect.gov.uk/articles/public-record-office-northern-ireland"
+        ]
+      }
+    },
+    {
+      "id": "UK-LATER-11",
+      "name": "National Library of Wales",
+      "url": "https://www.library.wales/",
+      "seed_purpose": null,
+      "source_role": "official national library",
+      "verification_state": "later_seed_lead",
+      "benchmark": {
+        "comparison": "attempt_blocked",
+        "verified_pages": []
+      }
+    },
+    {
+      "id": "UK-LATER-12",
+      "name": "Irish Genealogy",
+      "url": "https://www.irishgenealogy.ie/",
+      "seed_purpose": null,
+      "source_role": "official Irish records portal",
+      "verification_state": "later_seed_lead",
+      "benchmark": {
+        "comparison": "attempt_transport_failed",
+        "verified_pages": []
+      }
+    }
+  ],
+  "us_backlog": [
+    {
+      "id": "US-LATER-01",
+      "description": "NARA genealogy https://www.archives.gov/research/genealogy and census guide https://www.archives.gov/research/census/online-resources",
+      "urls": [
+        "https://www.archives.gov/research/genealogy",
+        "https://www.archives.gov/research/census/online-resources"
+      ],
+      "verification_state": "later_seed_lead"
+    },
+    {
+      "id": "US-LATER-02",
+      "description": "Library of Congress https://www.loc.gov/ and Chronicling America https://www.loc.gov/collections/chronicling-america/",
+      "urls": [
+        "https://www.loc.gov/",
+        "https://www.loc.gov/collections/chronicling-america/"
+      ],
+      "verification_state": "later_seed_lead"
+    },
+    {
+      "id": "US-LATER-03",
+      "description": "BLM General Land Office https://glorecords.blm.gov/",
+      "urls": [
+        "https://glorecords.blm.gov/"
+      ],
+      "verification_state": "later_seed_lead"
+    },
+    {
+      "id": "US-LATER-04",
+      "description": "USGenWeb https://usgenweb.org/",
+      "urls": [
+        "https://usgenweb.org/"
+      ],
+      "verification_state": "later_seed_lead"
+    },
+    {
+      "id": "US-LATER-05",
+      "description": "FamilySearch catalogue https://www.familysearch.org/search/catalog",
+      "urls": [
+        "https://www.familysearch.org/search/catalog"
+      ],
+      "verification_state": "later_seed_lead"
+    },
+    {
+      "id": "US-LATER-06",
+      "description": "Ellis Island passenger search https://www.statueofliberty.org/discover/passenger-ship-search/",
+      "urls": [
+        "https://www.statueofliberty.org/discover/passenger-ship-search/"
+      ],
+      "verification_state": "later_seed_lead"
+    },
+    {
+      "id": "US-LATER-07",
+      "description": "National Park Service Civil War Soldiers and Sailors https://www.nps.gov/civilwar/soldiers-and-sailors-database.htm",
+      "urls": [
+        "https://www.nps.gov/civilwar/soldiers-and-sailors-database.htm"
+      ],
+      "verification_state": "later_seed_lead"
+    },
+    {
+      "id": "US-LATER-08",
+      "description": "Digital Public Library of America https://dp.la/",
+      "urls": [
+        "https://dp.la/"
+      ],
+      "verification_state": "later_seed_lead"
+    },
+    {
+      "id": "US-LATER-09",
+      "description": "State archives, county clerks, state vital records offices and state historical societies: choose jurisdictions after the owner authorizes family research. No living-person searches.",
+      "urls": [],
+      "verification_state": "later_seed_lead"
+    }
+  ],
+  "historical_source_leads_as_supplied": "Unst kirk session CH2/385; NRS RH9/15/176 (1716–17 rental); Shetland Archives D14/223–224, D14/231, D14/234 (rental/tax material); D14/178–181 (Stove 1849), D14/184 (Stove 1858), D14/321–326 (Haroldswick division); OS1/31/22–23 (name books); CC17 (testaments). Catalogue entries do not establish digitisation, tenant coverage or an ancestral relationship. Earlier research-queue.md distinguishes D14/238 as mid-parish only. Maritime: TNA BT139/142 engineer records, crew agreements BT99, medal cards BT351. FamilySearch Liverpool school admissions collection 4487240, workhouse 4489063, Catholic registers 4489062: coverage and access to be checked. Never bypass restrictions. Local BMD marriage coverage tables are useful before searching.",
+  "handling": "Seed entries guide offline planning. A verified benchmark page can support facts stated on that page. A related product or account route stays unverified unless a later assignment establishes it."
+}
