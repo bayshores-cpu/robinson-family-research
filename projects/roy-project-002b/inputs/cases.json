@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "cases": [
+    {
+      "id": "GR03",
+      "title": "An incomplete Liverpool birth-index search",
+      "question": "Interpret the negative search and identify the best next source and a practical fallback. Grade whether the family’s proposed registered identity is established.",
+      "sources": [
+        {
+          "id": "GR03-A",
+          "kind": "Synthetic search log based on a Liverpool research problem",
+          "excerpt": "Only an exact Barker surname with forename Ada, Liverpool registration district, 1878–1879 was searched. No result. Adjacent districts, initials, surname variants and a wider window were not searched."
+        },
+        {
+          "id": "GR03-B",
+          "kind": "Synthetic local school admission register reading",
+          "excerpt": "A school admission entry in Toxteth, 1885, lists Ada Barker, with birth reported as January 1879 and parent or guardian Ellen Bell. The entry does not identify a biological relationship."
+        },
+        {
+          "id": "GR03-C",
+          "kind": "Historical finding-aid note from the Liverpool resources",
+          "excerpt": "Liverpool school admissions and local parish or denominational baptisms can provide address and parent or guardian information. Access to each image must be established separately."
+        },
+        {
+          "id": "GR03-D",
+          "kind": "Synthetic untested lead",
+          "excerpt": "An earlier note says there might be a baptism under Bell, but the register was not checked. No proof of which surname Ada used at registration."
+        }
+      ]
+    },
+    {
+      "id": "GR04",
+      "title": "Contemporary birth evidence versus later ages",
+      "question": "Grade whether the 1919 bride is the 1883 child and explain how to record the conflicting birth information. Give a focused check and a practical fallback; do not assign a motive for the discrepancy.",
+      "sources": [
+        {
+          "id": "GR04-A",
+          "kind": "1883 GRO birth certificate reading",
+          "excerpt": "Matilda Smith, born 26 January 1883, Toxteth Park, Liverpool; father Magnus Smith, shipwright; mother Wilhelmina Jemima formerly Edwardson."
+        },
+        {
+          "id": "GR04-B",
+          "kind": "1891, 1901 and 1911 census readings",
+          "excerpt": "One daughter Matilda in the Magnus and Jemima household is listed aged 8, 18 and 28 respectively."
+        },
+        {
+          "id": "GR04-C",
+          "kind": "1918 death certificate and 1919 marriage readings",
+          "excerpt": "The death entry identifies Matilda Smith as the daughter and informant for Magnus, a former ship carpenter, at 5 Fountain Street. The 1919 bride Matilda Smith gave the same address and named her deceased father as Magnus Smith, ship's carpenter. The marriage gives her age as 25."
+        },
+        {
+          "id": "GR04-D",
+          "kind": "Later age evidence as reported",
+          "excerpt": "The 1921 census gives the married Matilda’s age as 28 years 5 months. The 1939 register records 26 January with the year 1893."
+        }
+      ]
+    },
+    {
+      "id": "GR05",
+      "title": "Two same-name ship tradesmen in one household",
+      "question": "Identify which census entry is the bride’s father, assess the later engineer lead, and explain the next record that would resolve lingering identification risk.",
+      "sources": [
+        {
+          "id": "GR05-A",
+          "kind": "1868 Toxteth Park marriage-register reading",
+          "excerpt": "Johanna Smith married Andrew Johnston. Her father is recorded as Magnus Smith, carpenter. Witnesses John Smith and Jemima Smith."
+        },
+        {
+          "id": "GR05-B",
+          "kind": "1881 Toxteth Park census, RG11/3636 f113 p7",
+          "excerpt": "In Andrew Johnston's household: wife Johanna, aged 30; Magnus Smith, father-in-law, widower, 58, shipwright, born Shetland; Magnus H. Smith, brother-in-law, single, 22, engine fitter, born Aberdeenshire."
+        },
+        {
+          "id": "GR05-C",
+          "kind": "1871 Toxteth census and 1888 marriage evidence, as reported",
+          "excerpt": "Magnus Smith, 48, shipwright, is in the earlier census with his son Magnus H., aged 12. The 1888 marriage of Magnus Henderson Smith names his father as Magnus Smith, shipwright."
+        },
+        {
+          "id": "GR05-D",
+          "kind": "1890 death certificate reading",
+          "excerpt": "Annie Smith was recorded as the wife of Magnus Smith, marine engineer. This entry omits a middle name."
+        }
+      ]
+    },
+    {
+      "id": "GR10",
+      "title": "Competing shared-parent hypotheses in Unst",
+      "question": "Grade whether Catherine and Magnus were siblings. Give the strongest evidence both ways, present competing explanations and name a decisive next test and practical fallback. Keep the family-tree conclusion conditional.",
+      "sources": [
+        {
+          "id": "GR10-A",
+          "kind": "Unst parish-register readings",
+          "excerpt": "1818: Catharine, daughter of Thomas Smith in Langhouse. 1822: Magnus, son of Thomas Smith at Stove. Neither baptism names the mother."
+        },
+        {
+          "id": "GR10-B",
+          "kind": "Later parent-name records",
+          "excerpt": "Catherine’s 1890 death entry names Thomas Smith, fisherman, and Martha Jamieson. Magnus’s 1882 marriage names father Thomas Smith, fisherman. The 1851 Aberdeen census lists Martha Smith, a widow, as Magnus’s mother. That census does not give her birth surname."
+        },
+        {
+          "id": "GR10-C",
+          "kind": "Marriage index and census location information",
+          "excerpt": "An 1817 Unst entry pairs Thomas Smith of Langhouse with Martha Johnsdaughter. In 1841, Catherine’s married household was at Stove and Martha Johnson and Magnus were at nearby Watquoy."
+        },
+        {
+          "id": "GR10-D",
+          "kind": "Conflicting context",
+          "excerpt": "Other Unst baptisms and marriages show multiple fathers named Thomas Smith. Langhouse and Stove were recorded as different places. No supplied record names both people as children of the same couple."
+        }
+      ]
+    }
+  ]
+}
