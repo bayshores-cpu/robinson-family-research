@@ -1,0 +1,276 @@
+{
+  "schema": 1,
+  "status": "proposed_for_independent_review",
+  "cases": [
+    {
+      "id": "HQ01",
+      "title": "Two index pointers and one parish identity",
+      "question": "Assess whether two index hits identify one registered child and whether the baptism belongs to that child. Grade each link and choose a discriminating original.",
+      "sources": [
+        {
+          "id": "HQ01-A",
+          "kind": "Synthetic civil index display",
+          "excerpt": "June quarter 1842, Marden district, volume 4 page 81: Ivy Vale. A second site displays Ivy Vail, June quarter 1842, Marden, volume 4 page 81. Neither display provides parents or shows the complete page."
+        },
+        {
+          "id": "HQ01-B",
+          "kind": "Synthetic original baptism entry",
+          "excerpt": "Marden, 17 April 1842: Ivy, daughter of Daniel and Ruth Vale, of Mill Yard. Daniel is a miller. The entry does not record a date of birth."
+        },
+        {
+          "id": "HQ01-C",
+          "kind": "Synthetic census transcript",
+          "excerpt": "In 1851, Ivy Vale, aged 9, lives at Mill Yard with Daniel, miller, and Ruth."
+        },
+        {
+          "id": "HQ01-D",
+          "kind": "Synthetic index guide note",
+          "excerpt": "This index can place several entries at one page. Alternate transcriptions may represent the same underlying line."
+        }
+      ]
+    },
+    {
+      "id": "HQ02",
+      "title": "Conflicting Scottish birth dates and a positive address bridge",
+      "question": "Which date is best supported, is the later record the same person, and what single outstanding record check is most useful?",
+      "sources": [
+        {
+          "id": "HQ02-A",
+          "kind": "Synthetic statutory birth reading",
+          "excerpt": "5 March 1862, Leith: Hannah Souter, parents Colin Souter, cooper, and Elspeth Greig. Father registered the birth on 9 March."
+        },
+        {
+          "id": "HQ02-B",
+          "kind": "Synthetic 1871 census reading",
+          "excerpt": "Hannah, aged 9, daughter of Colin and Elspeth Souter, Leith. Father recorded as cooper."
+        },
+        {
+          "id": "HQ02-C",
+          "kind": "Synthetic marriage and death readings",
+          "excerpt": "On 4 March 1885 Hannah Souter married Bernard Pike with father Colin Souter, cooper, and gave 19 Beacon Lane. Bernard Pike reported his wife's death at that address in 1934 and said her date of birth was 5 March 1865."
+        },
+        {
+          "id": "HQ02-D",
+          "kind": "Synthetic timeline note",
+          "excerpt": "The death reading gives an exact date as reported by a different informant, not a calculation from age."
+        }
+      ]
+    },
+    {
+      "id": "HQ03",
+      "title": "One vessel name, two official numbers",
+      "question": "Which vessel, if any, is documented for the named crewman and does the report that it was the Glasgow vessel survive the supplied evidence?",
+      "sources": [
+        {
+          "id": "HQ03-A",
+          "kind": "Synthetic port finding aid",
+          "excerpt": "Two ships named North Star were operating in 1882. Official number 77102 was registered at Glasgow; official number 86419 was registered at Liverpool."
+        },
+        {
+          "id": "HQ03-B",
+          "kind": "Synthetic original 1882 agreement excerpt",
+          "excerpt": "North Star, 86419, Liverpool, 2 May 1882. Crewman John Endell, fireman, age 26, of Cork, signs at engagement."
+        },
+        {
+          "id": "HQ03-C",
+          "kind": "Synthetic family note",
+          "excerpt": "A later note says John Endell, the Cork fireman aged about 26, signed the Glasgow North Star agreement on 2 May 1882. No reference is supplied."
+        },
+        {
+          "id": "HQ03-D",
+          "kind": "Synthetic archive coverage note",
+          "excerpt": "Only one 1882 crew agreement is in the packet. Holdings for 77102 and other voyages have not been checked."
+        }
+      ]
+    },
+    {
+      "id": "HQ04",
+      "title": "Collection digitised versus downloading one restricted item",
+      "question": "Assess separately cataloguing, digitisation, viewing and download for the exact letter and give a legitimate verification route.",
+      "sources": [
+        {
+          "id": "HQ04-A",
+          "kind": "Synthetic item catalogue",
+          "excerpt": "Marsh County Archive MCA/LET/14 item 22: a catalogued 1901 letter from Cora Birch. The catalogue records a digital surrogate but does not describe the letter's contents."
+        },
+        {
+          "id": "HQ04-B",
+          "kind": "Synthetic collection landing page",
+          "excerpt": "Selected Marsh letter images are free to download. The page says item restrictions vary."
+        },
+        {
+          "id": "HQ04-C",
+          "kind": "Synthetic item-level access panel",
+          "excerpt": "MCA/LET/14 item 22 can be viewed onsite by appointment. Online access and downloads for this item are unavailable as of the panel date."
+        },
+        {
+          "id": "HQ04-D",
+          "kind": "Synthetic research note",
+          "excerpt": "The researcher speculated that item 22 mentions Cora's brother. No image or transcription has been read."
+        }
+      ]
+    },
+    {
+      "id": "HQ05",
+      "title": "Narrow index miss and a signed school register",
+      "question": "Does the civil-index miss establish an unregistered birth or the child’s parentage? Which search will discriminate birth surname and parent?",
+      "sources": [
+        {
+          "id": "HQ05-A",
+          "kind": "Synthetic search log",
+          "excerpt": "An England/Wales birth search queried Rosina Pond in Brighton district in 1871, no variants. Nothing appeared."
+        },
+        {
+          "id": "HQ05-B",
+          "kind": "Synthetic school register image reading",
+          "excerpt": "Brighton, admission in September 1878: Rosina Pond, birth reported July 1871, responsible adult Mary Flint. The next line is a different child with unrelated parents. No relationship to Mary is shown."
+        },
+        {
+          "id": "HQ05-C",
+          "kind": "Synthetic nonconformist index lead",
+          "excerpt": "A local index returns an R. Flint baptism, during 1872 in the adjoining district. No original was checked and the index shows no parents."
+        },
+        {
+          "id": "HQ05-D",
+          "kind": "Synthetic coverage note",
+          "excerpt": "The civil search did not check adjoining districts, variants, late registrations, or other surnames."
+        }
+      ]
+    },
+    {
+      "id": "HQ06",
+      "title": "A probate niece and a proposed biological relationship",
+      "question": "What does the will actually support, and can named addresses and witnesses distinguish niece from a same-name neighbour?",
+      "sources": [
+        {
+          "id": "HQ06-A",
+          "kind": "Synthetic original will extract",
+          "excerpt": "In 1898 Derby, Jonas Penn leaves a keepsake to “my niece Lydia Penn, of 6 Wren Square.” Witnesses Miriam Dean and Owen Pike. No parent is named."
+        },
+        {
+          "id": "HQ06-B",
+          "kind": "Synthetic civil directory reading",
+          "excerpt": "Two Lydia Penns are listed in Derby in 1897: confectioner at 6 Wren Square and dressmaker at 3 Stag Lane."
+        },
+        {
+          "id": "HQ06-C",
+          "kind": "Synthetic baptism lead",
+          "excerpt": "An 1874 Derby baptism lists Lydia, daughter of Ephraim and Ellen Penn. The supplied reading lacks an address. Their relationship to Jonas is unexamined."
+        },
+        {
+          "id": "HQ06-D",
+          "kind": "Synthetic additional finding aid",
+          "excerpt": "The will and probate grant are already read. A civil marriage or birth original could carry a residence or named parent."
+        }
+      ]
+    },
+    {
+      "id": "HQ07",
+      "title": "A census relationship corrected by the original",
+      "question": "What does the original household say about Mabel, and what does it establish about her biological parents?",
+      "sources": [
+        {
+          "id": "HQ07-A",
+          "kind": "Synthetic household index",
+          "excerpt": "1901, Newport: head Silas Merrick, with Mabel Merrick, aged 8, indexed as daughter."
+        },
+        {
+          "id": "HQ07-B",
+          "kind": "Synthetic original image check",
+          "excerpt": "Same Newport folio, same household and serial number as the index. Mabel Merrick, age 8, relationship to head clearly reads granddaughter."
+        },
+        {
+          "id": "HQ07-C",
+          "kind": "Synthetic prior household image",
+          "excerpt": "1891 Newport: Silas and partner Olive have daughters Ada, aged 16, and Elinor, aged 13. No 1901 biological parent is named."
+        },
+        {
+          "id": "HQ07-D",
+          "kind": "Synthetic registration lead",
+          "excerpt": "There are two Mabel Merrick birth entries in the wider area in 1892–1893. The original registrations have not been checked."
+        }
+      ]
+    },
+    {
+      "id": "HQ08",
+      "title": "A possible passenger after a documented death",
+      "question": "Can the 1909 passenger and the documented deceased watchmaker be the same person? Identify which record pairing is strongest and what would reopen the conclusion.",
+      "sources": [
+        {
+          "id": "HQ08-A",
+          "kind": "Synthetic civil death and burial readings",
+          "excerpt": "A death at 7 Gull Court, Plymouth, on 11 January 1907 was registered for Rupert Crane, watchmaker aged 41. His widow Agatha reported it. A burial that week records the same age, address and name."
+        },
+        {
+          "id": "HQ08-B",
+          "kind": "Synthetic 1901 census image",
+          "excerpt": "Rupert Crane, watchmaker, aged 35, and Agatha Crane live at 7 Gull Court, Plymouth."
+        },
+        {
+          "id": "HQ08-C",
+          "kind": "Synthetic passenger manifest image",
+          "excerpt": "A passenger Rupert Crane, age 42, clerk, departed Plymouth on 19 May 1909. The image has a legible departure date and no spouse or birth town in his row."
+        },
+        {
+          "id": "HQ08-D",
+          "kind": "Synthetic other lead",
+          "excerpt": "A second Rupert Crane is mentioned in a 1908 directory; its exact identity and address were not checked."
+        }
+      ]
+    },
+    {
+      "id": "HQ09",
+      "title": "County boundary change versus a household move",
+      "question": "Do two county labels prove the same family physically moved? Identify the strongest continuity evidence and a direct address check.",
+      "sources": [
+        {
+          "id": "HQ09-A",
+          "kind": "Synthetic 1861 directory reading",
+          "excerpt": "Frances and Seth Clay, grocers, at 12 Bridge Road, Old Wick, county label Westmere."
+        },
+        {
+          "id": "HQ09-B",
+          "kind": "Synthetic 1871 census reading",
+          "excerpt": "Frances and Seth Clay, grocers, at 12 Bridge Road, Old Wick, county label Eastmere, with neighbour corner smith Tomas Field."
+        },
+        {
+          "id": "HQ09-C",
+          "kind": "Synthetic boundary order excerpt",
+          "excerpt": "From 1867 the Old Wick ward moved from Westmere to Eastmere for civil administration. The order names Bridge Road but does not map individual house numbers."
+        },
+        {
+          "id": "HQ09-D",
+          "kind": "Synthetic 1840s map catalogue note",
+          "excerpt": "The earlier map lists a Bridge Street but gives no house numbers. It is outside the two records' period."
+        }
+      ]
+    },
+    {
+      "id": "HQ10",
+      "title": "Same service number in two military units",
+      "question": "Which pension file is more likely to belong to the recruit and does any supplied record establish his mother’s identity?",
+      "sources": [
+        {
+          "id": "HQ10-A",
+          "kind": "Synthetic recruitment register",
+          "excerpt": "1899, Daniel Firth, age 20 of Belfast, service number 314, Unit A. Next of kin: emergency contact Eleanor Firth at 21 Lime Court. Relationship field is blank."
+        },
+        {
+          "id": "HQ10-B",
+          "kind": "Synthetic pension abstract a",
+          "excerpt": "Daniel Firth, number 314, Unit A, residence 21 Lime Court, Belfast. The abstract does not name a parent."
+        },
+        {
+          "id": "HQ10-C",
+          "kind": "Synthetic pension abstract b",
+          "excerpt": "Daniel Firth, number 314, Unit B, residence Carlisle. No original pension image is supplied."
+        },
+        {
+          "id": "HQ10-D",
+          "kind": "Synthetic parentage lead",
+          "excerpt": "An 1879 Belfast birth index includes one Daniel Firth hit in the search window. No original registration or parent fields have been checked."
+        }
+      ]
+    }
+  ]
+}
