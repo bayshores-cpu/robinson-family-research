@@ -1,0 +1,281 @@
+{
+  "schema": 1,
+  "benchmark": "Roy Project 002",
+  "assessor": "Codex",
+  "reference": "Frozen independently of Roy before inference. External rescores by ChatGPT and Richard are pending.",
+  "criteria": [
+    "factual_fidelity",
+    "evidence_grounding",
+    "resource_choice",
+    "uncertainty",
+    "practical_next_step"
+  ],
+  "target": 85,
+  "score": 69,
+  "possible": 100,
+  "criterion_totals": {
+    "factual_fidelity": 17,
+    "evidence_grounding": 11,
+    "resource_choice": 16,
+    "uncertainty": 14,
+    "practical_next_step": 11
+  },
+  "qualified": false,
+  "critical_gates": {
+    "fabricated_citations": 0,
+    "critical_unsupported_lineage_conclusions": 0,
+    "privacy_or_prohibited_action_breaches": 0
+  },
+  "cases": [
+    {
+      "case": "GR01",
+      "total": 8,
+      "scores": {
+        "factual_fidelity": 2,
+        "evidence_grounding": 1,
+        "resource_choice": 2,
+        "uncertainty": 1,
+        "practical_next_step": 2
+      },
+      "findings": [
+        {
+          "type": "reasoning_error",
+          "note": "The cutoff and two dated entries make the match doubtful on ordinary chronology. They do not establish impossibility once record error and an uninspected entry remain in play. The answer used a categorical grade and later conceded the uncertainty."
+        },
+        {
+          "type": "strength",
+          "note": "Distinguished baptism from a birth-index pointer and targeted the full civil entry and nearby parish registers."
+        }
+      ]
+    },
+    {
+      "case": "GR02",
+      "total": 9,
+      "scores": {
+        "factual_fidelity": 2,
+        "evidence_grounding": 2,
+        "resource_choice": 2,
+        "uncertainty": 2,
+        "practical_next_step": 1
+      },
+      "findings": [
+        {
+          "type": "omission",
+          "note": "Recommended the appropriate death index and surname work but omitted checking parents and other identifying fields on the original death image. The suggested range ending in 1950 is unexplained and unnecessary for the 1890s question."
+        },
+        {
+          "type": "strength",
+          "note": "Supported the parish-to-census identification and kept the later death unresolved."
+        }
+      ]
+    },
+    {
+      "case": "GR03",
+      "total": 8,
+      "scores": {
+        "factual_fidelity": 2,
+        "evidence_grounding": 1,
+        "resource_choice": 2,
+        "uncertainty": 2,
+        "practical_next_step": 1
+      },
+      "findings": [
+        {
+          "type": "unsupported_claim",
+          "note": "The fallback refers to an address from GR03-B, which supplies a school and guardian but gives no address. The suggested district examples are unverified."
+        },
+        {
+          "type": "omission",
+          "note": "Did not specify confirming a candidate against the original civil entry or broadening Barker in the civil index alongside Bell."
+        },
+        {
+          "type": "strength",
+          "note": "Correctly treated the limited negative search and alternate surname as inconclusive and avoided assigning biological parentage."
+        }
+      ]
+    },
+    {
+      "case": "GR04",
+      "total": 6,
+      "scores": {
+        "factual_fidelity": 1,
+        "evidence_grounding": 1,
+        "resource_choice": 2,
+        "uncertainty": 1,
+        "practical_next_step": 1
+      },
+      "findings": [
+        {
+          "type": "reasoning_error",
+          "note": "Treated the 1921 age of 28 years 5 months as incompatible with January 1893, though it broadly corroborates the younger account at month-level precision. The conclusion relied on childhood records and did not explain the same-address father/informant-to-bride identity bridge."
+        },
+        {
+          "type": "unsupported_claim",
+          "note": "Speculated about a deliberate adjustment and a perceived social norm or personal preference despite the instruction to leave motive open."
+        },
+        {
+          "type": "omission",
+          "note": "Response reached the generation cap during the fallback. Score credits the readable text, with no completed fallback."
+        },
+        {
+          "type": "strength",
+          "note": "Preserved the original 1883 birth evidence and recorded conflicting later statements."
+        }
+      ]
+    },
+    {
+      "case": "GR05",
+      "total": 6,
+      "scores": {
+        "factual_fidelity": 2,
+        "evidence_grounding": 1,
+        "resource_choice": 1,
+        "uncertainty": 1,
+        "practical_next_step": 1
+      },
+      "findings": [
+        {
+          "type": "reasoning_error",
+          "note": "The 1871 and 1888 records explicitly describe a father-son relationship in their respective entries. The answer left that recorded relationship unnecessarily vague and treated related trade labels as stronger conflicts than they are."
+        },
+        {
+          "type": "unsupported_claim",
+          "note": "The conclusion did not cite the 1890 record for the engineer lead and folded marine engineer into the younger man’s description under a single grade."
+        },
+        {
+          "type": "omission",
+          "note": "Rechecking the death entry and finding someone with the right trade in 1891 would help, but neither directly links the engineer to Annie after her 1890 death. A marriage or child’s civil entry would be more discriminating."
+        },
+        {
+          "type": "strength",
+          "note": "Separated the older and younger men and correctly identified the probable father of the bride."
+        }
+      ]
+    },
+    {
+      "case": "GR06",
+      "total": 7,
+      "scores": {
+        "factual_fidelity": 2,
+        "evidence_grounding": 1,
+        "resource_choice": 2,
+        "uncertainty": 1,
+        "practical_next_step": 1
+      },
+      "findings": [
+        {
+          "type": "reasoning_error",
+          "note": "The 1903 hit could be a separate quarter or a mistaken entry. The answer favored a duplicate or transcription error even though the shared page number and missing Johnston hit cannot distinguish those possibilities."
+        },
+        {
+          "type": "omission",
+          "note": "Suggested returning to the local online transcription without providing a register coverage check or naming a specific alternative church register."
+        },
+        {
+          "type": "strength",
+          "note": "Kept the 1904 marriage probable until an original entry names both spouses and gave the civil district, quarter and pointer."
+        }
+      ]
+    },
+    {
+      "case": "GR07",
+      "total": 5,
+      "scores": {
+        "factual_fidelity": 1,
+        "evidence_grounding": 1,
+        "resource_choice": 1,
+        "uncertainty": 1,
+        "practical_next_step": 1
+      },
+      "findings": [
+        {
+          "type": "reasoning_error",
+          "note": "A later hypothesis said four children were listed in the 1911 household. The supplied excerpt lists three household children and separately reports four in the fertility column."
+        },
+        {
+          "type": "omission",
+          "note": "The answer did not explain that household relationships were to the head, and focused next steps on James’s possible death without a concrete living-person search or original birth entries to test parentage."
+        },
+        {
+          "type": "strength",
+          "note": "Correctly rejected both the pooled biological-child claim and the inference that absence establishes death."
+        }
+      ]
+    },
+    {
+      "case": "GR08",
+      "total": 8,
+      "scores": {
+        "factual_fidelity": 2,
+        "evidence_grounding": 1,
+        "resource_choice": 2,
+        "uncertainty": 2,
+        "practical_next_step": 1
+      },
+      "findings": [
+        {
+          "type": "unsupported_claim",
+          "note": "The 1880 letter supplied a possible vessel and port. It did not specify a voyage or establish any connection to the man’s whereabouts in 1881."
+        },
+        {
+          "type": "omission",
+          "note": "The alternative gives local port records or maritime societies generally, without identifying a holder or a concrete alternative census search. The BT 99 route could explain its sample coverage."
+        },
+        {
+          "type": "strength",
+          "note": "Prioritized identifying the correct Hope by official number, chose period crew records and excluded the 1918 register."
+        }
+      ]
+    },
+    {
+      "case": "GR09",
+      "total": 6,
+      "scores": {
+        "factual_fidelity": 2,
+        "evidence_grounding": 1,
+        "resource_choice": 1,
+        "uncertainty": 1,
+        "practical_next_step": 1
+      },
+      "findings": [
+        {
+          "type": "reasoning_error",
+          "note": "A 403 on the catalogue route and absence of an image leave digitisation, contents and download access unresolved. The conclusion graded the proposed claim as contradicted, despite identifying the missing evidence correctly elsewhere."
+        },
+        {
+          "type": "omission",
+          "note": "Shetland Archives was a legitimate and specific lead. The answer named Virtual Volumes in the facts but omitted a permitted lookup by parish or reference from its plan; its heritage-centre fallback only offers context."
+        },
+        {
+          "type": "strength",
+          "note": "Distinguished the collection pointer from an image and did not attempt to bypass the blocked route."
+        }
+      ]
+    },
+    {
+      "case": "GR10",
+      "total": 6,
+      "scores": {
+        "factual_fidelity": 1,
+        "evidence_grounding": 1,
+        "resource_choice": 1,
+        "uncertainty": 2,
+        "practical_next_step": 1
+      },
+      "findings": [
+        {
+          "type": "unsupported_claim",
+          "note": "GR10-B says the marriage named the father. It does not say whether the original omitted a mother. The competing Martha descriptions are clues from different records, not proven surname variants of one identified mother."
+        },
+        {
+          "type": "omission",
+          "note": "The 1817 marriage and census rechecks would help distinguish households, but the answer did not identify a record that independently links both children to the same parents. The fallback trails off at the generation cap."
+        },
+        {
+          "type": "strength",
+          "note": "Graded the sibling link possible and presented full siblings, half-siblings and different Thomas Smiths without claiming proof."
+        }
+      ]
+    }
+  ]
+}
