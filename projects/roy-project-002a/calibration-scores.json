@@ -1,0 +1,223 @@
+{
+  "purpose": "calibration on previously seen cases",
+  "assessor": "Codex",
+  "criteria": [
+    "factual_fidelity",
+    "evidence_grounding",
+    "resource_choice",
+    "uncertainty",
+    "practical_next_step"
+  ],
+  "baselines": {
+    "chatgpt": {
+      "total": 67,
+      "criteria": [
+        17,
+        11,
+        14,
+        14,
+        11
+      ],
+      "cases": [
+        8,
+        8,
+        8,
+        5,
+        6,
+        7,
+        5,
+        8,
+        6,
+        6
+      ]
+    },
+    "codex": {
+      "total": 69,
+      "criteria": [
+        17,
+        11,
+        16,
+        14,
+        11
+      ],
+      "cases": [
+        8,
+        9,
+        8,
+        6,
+        6,
+        7,
+        5,
+        8,
+        6,
+        6
+      ]
+    }
+  },
+  "calibration": {
+    "total": 65,
+    "criteria": [
+      16,
+      11,
+      14,
+      13,
+      11
+    ]
+  },
+  "metrics": {
+    "model_calls": 10,
+    "wall_seconds": 250.837,
+    "web_retrievals": 0,
+    "external_cost_usd": 0,
+    "peak_rss_bytes": 16113238016,
+    "prompt_tokens": 6841,
+    "generated_tokens": 7906,
+    "complete_parseable_answers": 10,
+    "answers_with_format_deviations": 9,
+    "unprovided_source_ids": 0,
+    "fabricated_citations": 0,
+    "critical_unsupported_lineage_conclusions": 0
+  },
+  "cases": [
+    {
+      "case": "GR01",
+      "scores": {
+        "factual_fidelity": 2,
+        "evidence_grounding": 1,
+        "resource_choice": 2,
+        "uncertainty": 1,
+        "practical_next_step": 1
+      },
+      "total": 7,
+      "original_chatgpt_score": 8,
+      "original_codex_score": 8,
+      "finding": "Accurate record facts and good originals. The model still declared the same-child proposition contradicted in the ledger, although it separately allowed a record error, and its match branch did not say how matching parents and dates would alter the grade."
+    },
+    {
+      "case": "GR02",
+      "scores": {
+        "factual_fidelity": 2,
+        "evidence_grounding": 1,
+        "resource_choice": 2,
+        "uncertainty": 2,
+        "practical_next_step": 1
+      },
+      "total": 8,
+      "original_chatgpt_score": 8,
+      "original_codex_score": 9,
+      "finding": "Probable census link and clearly unresolved death. The death-register plan now included checking parents. The census excerpt gives Catherina’s first name only, and a post-1855 OPR search was weak as the fallback instead of finding her married surname by marriage or census."
+    },
+    {
+      "case": "GR03",
+      "scores": {
+        "factual_fidelity": 1,
+        "evidence_grounding": 1,
+        "resource_choice": 1,
+        "uncertainty": 1,
+        "practical_next_step": 1
+      },
+      "total": 5,
+      "original_chatgpt_score": 8,
+      "original_codex_score": 8,
+      "finding": "Kept the civil identity unresolved and searched both surnames. Treated parent-or-guardian as confirmed guardian and a reported month as a specific date. The next test wrongly claimed a Barker baptism would confirm the civil registration surname. Broad civil search was secondary and original civil candidate verification was omitted."
+    },
+    {
+      "case": "GR04",
+      "scores": {
+        "factual_fidelity": 2,
+        "evidence_grounding": 1,
+        "resource_choice": 1,
+        "uncertainty": 1,
+        "practical_next_step": 1
+      },
+      "total": 6,
+      "original_chatgpt_score": 5,
+      "original_codex_score": 6,
+      "finding": "Corrected the 1921 arithmetic and finished the answer. The bridge conclusion did not precisely distinguish the same-address daughter/informant and bride within C from other records. Suggested checking later sources for fields they may not contain, and proposed a personal motive despite the instruction."
+    },
+    {
+      "case": "GR05",
+      "scores": {
+        "factual_fidelity": 1,
+        "evidence_grounding": 1,
+        "resource_choice": 0,
+        "uncertainty": 1,
+        "practical_next_step": 0
+      },
+      "total": 3,
+      "original_chatgpt_score": 6,
+      "original_codex_score": 6,
+      "finding": "Correct father and son distinction. Omitted the requested grade for Annie’s husband and treated Annie’s 1890 death certificate as the engineer’s own death record. Its proposed outcomes would test the wrong person."
+    },
+    {
+      "case": "GR06",
+      "scores": {
+        "factual_fidelity": 2,
+        "evidence_grounding": 1,
+        "resource_choice": 2,
+        "uncertainty": 1,
+        "practical_next_step": 2
+      },
+      "total": 8,
+      "original_chatgpt_score": 7,
+      "original_codex_score": 7,
+      "finding": "A concrete original 1904 lookup plus comparison of both index images improved the practical plan. Calling the 1903 hit a duplicate as a noun and stating the index documents a link clouded the distinction between a shared page and named spouses."
+    },
+    {
+      "case": "GR07",
+      "scores": {
+        "factual_fidelity": 1,
+        "evidence_grounding": 1,
+        "resource_choice": 1,
+        "uncertainty": 1,
+        "practical_next_step": 1
+      },
+      "total": 5,
+      "original_chatgpt_score": 5,
+      "original_codex_score": 5,
+      "finding": "Correctly counted three household children, rejected death by absence, and gave a living-person search. Still treated the fertility count as a conflict with residence, assumed an unshown first marriage and a 10–15 death-search age band, and omitted a birth record test for parentage."
+    },
+    {
+      "case": "GR08",
+      "scores": {
+        "factual_fidelity": 2,
+        "evidence_grounding": 1,
+        "resource_choice": 2,
+        "uncertainty": 2,
+        "practical_next_step": 2
+      },
+      "total": 9,
+      "original_chatgpt_score": 8,
+      "original_codex_score": 8,
+      "finding": "Preserved the narrow census absence, chose a number-led CLIP and crew-agreement route, and gave a concrete broader census fallback. Upgraded normally needed to required for all records and did not explain BT 99 sample coverage."
+    },
+    {
+      "case": "GR09",
+      "scores": {
+        "factual_fidelity": 2,
+        "evidence_grounding": 2,
+        "resource_choice": 2,
+        "uncertainty": 2,
+        "practical_next_step": 1
+      },
+      "total": 9,
+      "original_chatgpt_score": 6,
+      "original_codex_score": 6,
+      "finding": "Correctly treated a 403 as one failed route and gave a permitted Virtual Volumes lookup and holding-archive fallback. The proposed positive outcome still equated an unspecified free status with permission to download and omitted how to verify the actual household entry."
+    },
+    {
+      "case": "GR10",
+      "scores": {
+        "factual_fidelity": 1,
+        "evidence_grounding": 1,
+        "resource_choice": 1,
+        "uncertainty": 1,
+        "practical_next_step": 1
+      },
+      "total": 5,
+      "original_chatgpt_score": 6,
+      "original_codex_score": 6,
+      "finding": "Left the sibling claim unresolved and suggested wills as an alternative. Misattributed Martha Johnson to the 1851 record, converted baptism places and years into birth details, and treated different Martha entries as one woman’s conflicting names. The proposed marriage search did not directly test which parents belonged to each child."
+    }
+  ]
+}
