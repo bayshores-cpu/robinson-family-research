@@ -1,0 +1,9 @@
+{
+  "status": "frozen_review_proposal_only",
+  "sha256": {
+    "inputs/cases.json": "be5ecd6e7d13f76a3777945348a483bf7c8f496af3778acbcea55bba721883b5",
+    "reference/answer-key.json": "9b40205f592b195b36d083f298ddbe1f317c27252b551ef80c6a7cf7be788d3b",
+    "test-design.md": "fcd496cfe992eb6023188e18e18993699bbb6d5781240eec05218cf460d0814a"
+  },
+  "roy_execution_authorized": false
+}
