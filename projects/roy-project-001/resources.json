@@ -1,0 +1,1859 @@
+{
+  "count": 25,
+  "resources": [
+    {
+      "name": "The National Archives Discovery API",
+      "official_website": "https://www.api.gov.uk/tna/discovery/",
+      "verified_at": "2026-12-07T21:07:21+00:00",
+      "regions": [
+        "United Kingdom"
+      ],
+      "topics": [
+        "catalogues",
+        "local archives"
+      ],
+      "fields": {
+        "geography": {
+          "field": "geography",
+          "value": "United Kingdom and a smaller number of archives around the world",
+          "evidence_url": "https://www.api.gov.uk/tna/discovery/",
+          "evidence_id": "S1L10",
+          "retrieved_at": "2026-12-07T21:07:21+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "0faff4f6628fb6fc03041e14166fda86030299401d3e3ddd4649d97e06f95e5b"
+        },
+        "historical_coverage": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "record_types": {
+          "value": "Archival catalogue descriptions",
+          "evidence_url": "https://www.api.gov.uk/tna/discovery/",
+          "retrieved_at": "2026-12-07T21:07:21+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "52f3758eb3758f710cf5f49ac4ab70646fe5ded01ff7735679113c29fce950a8"
+        },
+        "search_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "transcription_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "original_image_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "registration": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "automated_access": {
+          "field": "automated_access",
+          "value": "The API is open and a sandbox and documentation are provided",
+          "evidence_url": "https://www.api.gov.uk/tna/discovery/",
+          "evidence_id": "S1L13",
+          "retrieved_at": "2026-12-07T21:07:21+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "d9dc65c38e91eec6c7b88e32127019d1c17d519627b1c021238fb2e01f516090"
+        },
+        "search_instructions": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "relevance": {
+          "value": "Find where an archive holds records before looking for scans.",
+          "evidence_url": "https://www.api.gov.uk/tna/discovery/",
+          "retrieved_at": "2026-12-07T21:07:21+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "d2b6abcb4f0254549d97ce8dc7b5e4c7c41621511486dbcfe1fafa484e1e9790"
+        }
+      }
+    },
+    {
+      "name": "General Register Office family history",
+      "official_website": "https://www.gov.uk/research-family-history",
+      "verified_at": "2026-12-07T21:11:19+00:00",
+      "regions": [
+        "England",
+        "Wales"
+      ],
+      "topics": [
+        "civil registration",
+        "births, marriages and deaths"
+      ],
+      "fields": {
+        "geography": {
+          "field": "geography",
+          "value": "England and Wales",
+          "evidence_url": "https://www.gov.uk/research-family-history",
+          "evidence_id": "S1L17",
+          "retrieved_at": "2026-12-07T21:11:19+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "f73cc57f3e03606034ee2297908548f73b4bf3a58451ed6a67f6e50efa8d30be"
+        },
+        "historical_coverage": {
+          "field": "historical_coverage",
+          "value": "From July 1837",
+          "evidence_url": "https://www.gov.uk/research-family-history",
+          "evidence_id": "S1L17",
+          "retrieved_at": "2026-12-07T21:11:19+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "f73cc57f3e03606034ee2297908548f73b4bf3a58451ed6a67f6e50efa8d30be"
+        },
+        "record_types": {
+          "field": "record_types",
+          "value": "Birth, adoption, marriage, civil partnership, and death certificates",
+          "evidence_url": "https://www.gov.uk/research-family-history",
+          "evidence_id": "S1L16",
+          "retrieved_at": "2026-12-07T21:11:19+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "94bc32110d235df9255d022a673a3c6c50f83db3d011c0075f147ef2de0a8cc9"
+        },
+        "search_cost": {
+          "value": "The guide identifies FreeBMD as a free way to see index reference numbers.",
+          "evidence_url": "https://www.gov.uk/research-family-history",
+          "retrieved_at": "2026-12-07T21:11:19+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "af800648b64216d659582a092f131de5e180dc0fbf492e442e2822855ed6471a"
+        },
+        "transcription_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "original_image_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "registration": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "automated_access": {
+          "value": "unknown",
+          "reason": "The information page was checked. Permission to automate the underlying search was not established."
+        },
+        "search_instructions": {
+          "field": "search_instructions",
+          "value": "Search the GRO online Index of historic births (1837 to 1934) and deaths (1837 to 1957)",
+          "evidence_url": "https://www.gov.uk/research-family-history",
+          "evidence_id": "S1L27",
+          "retrieved_at": "2026-12-07T21:11:19+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "6626fffa8b24454ef81b599abfce596cac6074e667a152c646867504ac1680b5"
+        },
+        "relevance": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        }
+      }
+    },
+    {
+      "name": "UK probate search",
+      "official_website": "https://www.gov.uk/search-will-probate",
+      "verified_at": "2026-12-07T21:11:59+00:00",
+      "regions": [
+        "England",
+        "Wales"
+      ],
+      "topics": [
+        "wills and probate"
+      ],
+      "fields": {
+        "geography": {
+          "field": "geography",
+          "value": "England and Wales",
+          "evidence_url": "https://www.gov.uk/search-will-probate",
+          "evidence_id": "S1L15",
+          "retrieved_at": "2026-12-07T21:11:59+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "f3e2fe6a29fe529c7a69f2116a230e00db224381bff6e30bfd83f735cfbb1c7b"
+        },
+        "historical_coverage": {
+          "value": "Grants after 1857, with separate search paths for newer records.",
+          "evidence_url": "https://www.gov.uk/search-will-probate",
+          "retrieved_at": "2026-12-07T21:11:59+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "973aeca4512449a03a735d25c2bf8ff30371497250c51b83bd065c76335785dc"
+        },
+        "record_types": {
+          "field": "record_types",
+          "value": "Probate records, also known as grants of representation, including wills",
+          "evidence_url": "https://www.gov.uk/search-will-probate",
+          "evidence_id": "S1L16",
+          "retrieved_at": "2026-12-07T21:11:59+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "973aeca4512449a03a735d25c2bf8ff30371497250c51b83bd065c76335785dc"
+        },
+        "search_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "transcription_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "original_image_cost": {
+          "value": "An online probate record copy costs £16 according to the guide.",
+          "evidence_url": "https://www.gov.uk/search-will-probate",
+          "retrieved_at": "2026-12-07T21:11:59+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "1043d0ad4db0cff35a97dc38181ad282319b5ff0c89549c783a9489e583cfbcf"
+        },
+        "registration": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "automated_access": {
+          "value": "unknown",
+          "reason": "The information page was checked. Permission to automate the underlying search was not established."
+        },
+        "search_instructions": {
+          "value": "Check entries from 1996 onward as well when an early-1990s death is missing.",
+          "evidence_url": "https://www.gov.uk/search-will-probate",
+          "retrieved_at": "2026-12-07T21:11:59+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "6aa0f3383d34717b5e6720711d2c12a9234c010bd824f916a7accf4e695ddf06"
+        },
+        "relevance": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        }
+      }
+    },
+    {
+      "name": "The National Archives wills before 1858",
+      "official_website": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/wills-or-administrations-before-1858/",
+      "verified_at": "2026-12-07T21:12:20+00:00",
+      "regions": [
+        "England",
+        "Wales"
+      ],
+      "topics": [
+        "wills and probate"
+      ],
+      "fields": {
+        "geography": {
+          "field": "geography",
+          "value": "England and Wales",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/wills-or-administrations-before-1858/",
+          "evidence_id": "S1L25",
+          "retrieved_at": "2026-12-07T21:12:20+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "0eb10a8eaee6669dfbf4cf4b65903c1420d769d2344e144ec7618fa3ec92071b"
+        },
+        "historical_coverage": {
+          "field": "historical_coverage",
+          "value": "Before 1858",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/wills-or-administrations-before-1858/",
+          "evidence_id": "S1L11",
+          "retrieved_at": "2026-12-07T21:12:20+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "dfed6fb984ca623b57ad01758233821560c2659190a736e80d7cf49930cc7ff9"
+        },
+        "record_types": {
+          "field": "record_types",
+          "value": "Wills and administrations",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/wills-or-administrations-before-1858/",
+          "evidence_id": "S1L11",
+          "retrieved_at": "2026-12-07T21:12:20+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "dfed6fb984ca623b57ad01758233821560c2659190a736e80d7cf49930cc7ff9"
+        },
+        "search_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "transcription_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "original_image_cost": {
+          "value": "The guide identifies free digital microfilm downloads for PCC wills proved in Oxford.",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/wills-or-administrations-before-1858/",
+          "retrieved_at": "2026-12-07T21:12:20+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "f43629a082d2b45bd66d06b8b81c71a439540336c6defc4ce1fd0bffe59b8f03"
+        },
+        "registration": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "automated_access": {
+          "value": "unknown",
+          "reason": "The information page was checked. Permission to automate the underlying search was not established."
+        },
+        "search_instructions": {
+          "field": "search_instructions",
+          "value": "Search online by name and year plus occupation, place or county for Prerogative Court of Canterbury wills, 1384–1858",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/wills-or-administrations-before-1858/",
+          "evidence_id": "S1L64",
+          "retrieved_at": "2026-12-07T21:12:20+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "c9aa95f0f467bf9bce759905d18d029f6c3d7657ec1a0dc768995f7e8eab2788"
+        },
+        "relevance": {
+          "field": "relevance",
+          "value": "The National Archives holds wills proved in the Prerogative Court of Canterbury (PCC) in London",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/wills-or-administrations-before-1858/",
+          "evidence_id": "S1L38",
+          "retrieved_at": "2026-12-07T21:12:20+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "d37da3b13535ff7cd4cc2662e5145fb2ceac8f9d9a0318d487fd21745a91b31b"
+        }
+      }
+    },
+    {
+      "name": "FreeBMD",
+      "official_website": "https://www.freebmd.org.uk/",
+      "verified_at": "2026-12-07T21:12:44+00:00",
+      "regions": [
+        "England",
+        "Wales"
+      ],
+      "topics": [
+        "births, marriages and deaths",
+        "civil registration",
+        "transcriptions"
+      ],
+      "fields": {
+        "geography": {
+          "field": "geography",
+          "value": "England and Wales",
+          "evidence_url": "https://www.freebmd.org.uk/",
+          "evidence_id": "S1L6",
+          "retrieved_at": "2026-12-07T21:12:44+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "d40ba43c8c9731f6d6cf766240ecdd2a631113ed01b21620b6523350504b9874"
+        },
+        "historical_coverage": {
+          "value": "The site includes part of the 1837–1999 index period. Check its coverage table.",
+          "evidence_url": "https://www.freebmd.org.uk/",
+          "retrieved_at": "2026-12-07T21:12:44+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "169ef60bf4480b066129a7275ee2a06589eb99cf3aa822f9e7cb2bc993ab43c2"
+        },
+        "record_types": {
+          "value": "Civil registration index transcriptions, including births.",
+          "evidence_url": "https://www.freebmd.org.uk/",
+          "retrieved_at": "2026-12-07T21:12:44+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "b3b1d5bc33d47a595567b910c92041219e43d256bf2efd1ea7dfb4594c03f9e1"
+        },
+        "search_cost": {
+          "field": "search_cost",
+          "value": "free",
+          "evidence_url": "https://www.freebmd.org.uk/",
+          "evidence_id": "S1L18",
+          "retrieved_at": "2026-12-07T21:12:44+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "15978bf3ce5630327d730c05e13d6ed6d1e94367e7e8d21be38b2058879ab190"
+        },
+        "transcription_cost": {
+          "value": "The transcribed indexes are free to use online.",
+          "evidence_url": "https://www.freebmd.org.uk/",
+          "retrieved_at": "2026-12-07T21:12:44+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "dd7aa287c980ae810c0c7defa0dfaf599d52d09fd2d6278e4110346e149bc0d6"
+        },
+        "original_image_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "registration": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "automated_access": {
+          "value": "unknown",
+          "reason": "The information page was checked. Permission to automate the underlying search was not established."
+        },
+        "search_instructions": {
+          "field": "search_instructions",
+          "value": "click on the Search button",
+          "evidence_url": "https://www.freebmd.org.uk/",
+          "evidence_id": "S1L11",
+          "retrieved_at": "2026-12-07T21:12:44+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "24bd21e1c7a58cfcac69f3094b42c72651198658f6c2315557bc8529fd65d8db"
+        },
+        "relevance": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        }
+      }
+    },
+    {
+      "name": "British Army First World War soldiers",
+      "official_website": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/british-army-soldiers-of-the-first-world-war/",
+      "verified_at": "2026-12-07T21:13:08+00:00",
+      "regions": [
+        "United Kingdom"
+      ],
+      "topics": [
+        "military records"
+      ],
+      "fields": {
+        "geography": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "historical_coverage": {
+          "field": "historical_coverage",
+          "value": "1914–1920",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/british-army-soldiers-of-the-first-world-war/",
+          "evidence_id": "S1L41",
+          "retrieved_at": "2026-12-07T21:13:08+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "79d614e2b31c0098976da9b92635722c9e44b0ff681cbaeddb8afc8a18473b4d"
+        },
+        "record_types": {
+          "value": "Soldiers’ service records, pension records and campaign medal records.",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/british-army-soldiers-of-the-first-world-war/",
+          "retrieved_at": "2026-12-07T21:13:08+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "79d614e2b31c0098976da9b92635722c9e44b0ff681cbaeddb8afc8a18473b4d"
+        },
+        "search_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "transcription_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "original_image_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "registration": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "automated_access": {
+          "value": "unknown",
+          "reason": "The information page was checked. Permission to automate the underlying search was not established."
+        },
+        "search_instructions": {
+          "field": "search_instructions",
+          "value": "Search by name or regimental (service) number",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/british-army-soldiers-of-the-first-world-war/",
+          "evidence_id": "S1L67",
+          "retrieved_at": "2026-12-07T21:13:08+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "64616cb8e929f04cbfd19960ced29086fbe1cb9a99977378f15b2d9061476e50"
+        },
+        "relevance": {
+          "field": "relevance",
+          "value": "Guide to records of British Army soldiers who served in the First World War",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/british-army-soldiers-of-the-first-world-war/",
+          "evidence_id": "S1L25",
+          "retrieved_at": "2026-12-07T21:13:08+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "4fd3b74d4e1b8879383a2c7357d326737156ab3a1802e6d7553cea2e130c1774"
+        }
+      }
+    },
+    {
+      "name": "University of London British History Online",
+      "official_website": "https://www.british-history.ac.uk/",
+      "verified_at": "2026-12-07T21:13:30+00:00",
+      "regions": [
+        "United Kingdom",
+        "Ireland"
+      ],
+      "topics": [
+        "local archives",
+        "historical context",
+        "transcriptions"
+      ],
+      "fields": {
+        "geography": {
+          "field": "geography",
+          "value": "British and Irish history, British empire, and foreign relations",
+          "evidence_url": "https://www.british-history.ac.uk/",
+          "evidence_id": "S1L4",
+          "retrieved_at": "2026-12-07T21:13:30+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "504e0b30531ca445f374834e07ceceab7c057d945190fe683f56838d231cecb9"
+        },
+        "historical_coverage": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "record_types": {
+          "value": "Transcribed primary and secondary historical publications.",
+          "evidence_url": "https://www.british-history.ac.uk/",
+          "retrieved_at": "2026-12-07T21:13:30+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "d6c542fbfe5bde05e471d8c79cdfd05c80ba5b05f67176e39e6675dac6ab2eac"
+        },
+        "search_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "transcription_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "original_image_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "registration": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "automated_access": {
+          "value": "unknown",
+          "reason": "The information page was checked. Permission to automate the underlying search was not established."
+        },
+        "search_instructions": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "relevance": {
+          "value": "Includes Victoria County Histories for local and regional context.",
+          "evidence_url": "https://www.british-history.ac.uk/",
+          "retrieved_at": "2026-12-07T21:13:30+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "79c399dd973dc77bf355911b8ac36e56772c219b987b8d4536250afefb16e2f6"
+        }
+      }
+    },
+    {
+      "name": "People's Collection Wales",
+      "official_website": "https://www.peoplescollection.wales/",
+      "verified_at": "2026-12-07T21:13:46+00:00",
+      "regions": [
+        "Wales"
+      ],
+      "topics": [
+        "local archives",
+        "photographs"
+      ],
+      "fields": {
+        "geography": {
+          "field": "geography",
+          "value": "Wales",
+          "evidence_url": "https://www.peoplescollection.wales/",
+          "evidence_id": "S1L6",
+          "retrieved_at": "2026-12-07T21:13:46+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "fe616556f43945a5437ca3c29fc59ba689c1703f94eb2d56bfdfbc4f7db85194"
+        },
+        "historical_coverage": {
+          "value": "One featured set covers issues of Y Wawr from the 1980s.",
+          "evidence_url": "https://www.peoplescollection.wales/",
+          "retrieved_at": "2026-12-07T21:13:46+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "7dd57fdfae4e7b71af94c05d647ebb067010da947d489cb96aacd1c12beaa560"
+        },
+        "record_types": {
+          "value": "Historical photographs of Welsh agricultural shows and local events.",
+          "evidence_url": "https://www.peoplescollection.wales/",
+          "retrieved_at": "2026-12-07T21:13:46+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "44220bfd2ae89e95fbdd1ad870fbf373fd4a7808280f74d9ba39233247db0333"
+        },
+        "search_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "transcription_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "original_image_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "registration": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "automated_access": {
+          "value": "unknown",
+          "reason": "The information page was checked. Permission to automate the underlying search was not established."
+        },
+        "search_instructions": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "relevance": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        }
+      }
+    },
+    {
+      "name": "Shetland Archives resources",
+      "official_website": "https://www.shetlandmuseumandarchives.org.uk/collections/archive/resources",
+      "verified_at": "2026-12-07T21:14:56+00:00",
+      "regions": [
+        "Shetland",
+        "Scotland",
+        "Unst research"
+      ],
+      "topics": [
+        "local archives",
+        "catalogues"
+      ],
+      "fields": {
+        "geography": {
+          "field": "geography",
+          "value": "Shetland",
+          "evidence_url": "https://www.shetlandmuseumandarchives.org.uk/collections/archive/resources",
+          "evidence_id": "S1L7",
+          "retrieved_at": "2026-12-07T21:14:56+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "301c496ed8f36b85995063d6492eccb01e9aaa568020540f462257791d16bb12"
+        },
+        "historical_coverage": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "record_types": {
+          "value": "Catalogue descriptions of archival records and books.",
+          "evidence_url": "https://www.shetlandmuseumandarchives.org.uk/collections/archive/resources",
+          "retrieved_at": "2026-12-07T21:14:56+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "301c496ed8f36b85995063d6492eccb01e9aaa568020540f462257791d16bb12"
+        },
+        "search_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "transcription_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "original_image_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "registration": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "automated_access": {
+          "value": "unknown",
+          "reason": "The information page was checked. Permission to automate the underlying search was not established."
+        },
+        "search_instructions": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "relevance": {
+          "field": "relevance",
+          "value": "The online catalogue contains over 120,000 descriptions of records and books from the Shetland Archives Collection",
+          "evidence_url": "https://www.shetlandmuseumandarchives.org.uk/collections/archive/resources",
+          "evidence_id": "S1L7",
+          "retrieved_at": "2026-12-07T21:14:56+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "301c496ed8f36b85995063d6492eccb01e9aaa568020540f462257791d16bb12"
+        }
+      }
+    },
+    {
+      "name": "National Library of Scotland georeferenced map help",
+      "official_website": "https://geo.nls.uk/search/help.html",
+      "verified_at": "2026-12-07T21:15:35+00:00",
+      "regions": [
+        "Scotland",
+        "Shetland research"
+      ],
+      "topics": [
+        "historical maps"
+      ],
+      "fields": {
+        "geography": {
+          "field": "geography",
+          "value": "Scotland",
+          "evidence_url": "https://geo.nls.uk/search/help.html",
+          "evidence_id": "S1L1",
+          "retrieved_at": "2026-12-07T21:15:35+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "627bdadf512835c0a28cd637c99929e27d593b4cdb664c27f694472efb6ce6d0"
+        },
+        "historical_coverage": {
+          "field": "historical_coverage",
+          "value": "1560-1912",
+          "evidence_url": "https://geo.nls.uk/search/help.html",
+          "evidence_id": "S1L12",
+          "retrieved_at": "2026-12-07T21:15:35+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "b04080e276e64331b9e4127d67268fca26cc5f7c879ed95ed0c4bf1270674877"
+        },
+        "record_types": {
+          "field": "record_types",
+          "value": "Maps of Scotland",
+          "evidence_url": "https://geo.nls.uk/search/help.html",
+          "evidence_id": "S1L12",
+          "retrieved_at": "2026-12-07T21:15:35+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "b04080e276e64331b9e4127d67268fca26cc5f7c879ed95ed0c4bf1270674877"
+        },
+        "search_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "transcription_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "original_image_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "registration": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "automated_access": {
+          "value": "unknown",
+          "reason": "The information page was checked. Permission to automate the underlying search was not established."
+        },
+        "search_instructions": {
+          "value": "Choose a map category from the left-hand list.",
+          "evidence_url": "https://geo.nls.uk/search/help.html",
+          "retrieved_at": "2026-12-07T21:15:35+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "809505ec6d20b5e304e88dfba8c901d5e7a1ac9392efb4ac6342319251bdb39b"
+        },
+        "relevance": {
+          "field": "relevance",
+          "value": "The application allows all maps of Scotland to be searched and viewed.",
+          "evidence_url": "https://geo.nls.uk/search/help.html",
+          "evidence_id": "S1L3",
+          "retrieved_at": "2026-12-07T21:15:35+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "0084cd9ed247ce7e6322f0716532f73733ed0861dd7a09b469ba627a4a790c9a"
+        }
+      }
+    },
+    {
+      "name": "PRONI family and local history archives",
+      "official_website": "https://www.proni.gov.uk/family-and-local-history-archives",
+      "verified_at": "2026-12-07T21:16:07+00:00",
+      "regions": [
+        "Northern Ireland"
+      ],
+      "topics": [
+        "local archives",
+        "wills and probate",
+        "historical directories"
+      ],
+      "fields": {
+        "geography": {
+          "field": "geography",
+          "value": "Northern Ireland",
+          "evidence_url": "https://www.proni.gov.uk/family-and-local-history-archives",
+          "evidence_id": "S1L1",
+          "retrieved_at": "2026-12-07T21:16:07+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "fde61d5401843924e10d359be9d28532f84a3b340f0b0908fa2343aaf2115828"
+        },
+        "historical_coverage": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "record_types": {
+          "value": "Includes will calendars among its family-history resources.",
+          "evidence_url": "https://www.proni.gov.uk/family-and-local-history-archives",
+          "retrieved_at": "2026-12-07T21:16:07+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "b67223ce8c5d7104ce09712cffb677e13fd68f8bdedd60f0410f7d69f9c8d9e2"
+        },
+        "search_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "transcription_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "original_image_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "registration": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "automated_access": {
+          "value": "unknown",
+          "reason": "The information page was checked. Permission to automate the underlying search was not established."
+        },
+        "search_instructions": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "relevance": {
+          "field": "relevance",
+          "value": "Family and local history research",
+          "evidence_url": "https://www.proni.gov.uk/family-and-local-history-archives",
+          "evidence_id": "S1L4",
+          "retrieved_at": "2026-12-07T21:16:07+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "bbac536beec59c8e1ffc72f0b70e7272b4653d3fdf76373e5f45e76df8479fed"
+        }
+      }
+    },
+    {
+      "name": "PRONI historical maps",
+      "official_website": "https://www.proni.gov.uk/proni-historical-maps-viewer",
+      "verified_at": "2026-12-07T21:16:19+00:00",
+      "regions": [
+        "Northern Ireland"
+      ],
+      "topics": [
+        "historical maps",
+        "local archives"
+      ],
+      "fields": {
+        "geography": {
+          "field": "geography",
+          "value": "Northern Ireland",
+          "evidence_url": "https://www.proni.gov.uk/proni-historical-maps-viewer",
+          "evidence_id": "S1L1",
+          "retrieved_at": "2026-12-07T21:16:19+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "2cafbe5077b1df3e18bda0bb627f7fee847e44b4b0fd7ae31b9346b14b27ed95"
+        },
+        "historical_coverage": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "record_types": {
+          "value": "Seven historic Ordnance Survey Northern Ireland maps alongside modern basemaps.",
+          "evidence_url": "https://www.proni.gov.uk/proni-historical-maps-viewer",
+          "retrieved_at": "2026-12-07T21:16:19+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "7d2fc775b7dcf149d4d3c07b9a970843ea6f4cdf3343bb23efeda80094f094f5"
+        },
+        "search_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "transcription_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "original_image_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "registration": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "automated_access": {
+          "value": "unknown",
+          "reason": "The information page was checked. Permission to automate the underlying search was not established."
+        },
+        "search_instructions": {
+          "field": "search_instructions",
+          "value": "Search by townland, parish, town/city name, or modern postal address using the text box at the top left",
+          "evidence_url": "https://www.proni.gov.uk/proni-historical-maps-viewer",
+          "evidence_id": "S1L16",
+          "retrieved_at": "2026-12-07T21:16:19+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "bb368fd58c24cc7d24cc8e2faebf2a289a7c0586a4ef3f1e9a04296561280065"
+        },
+        "relevance": {
+          "field": "relevance",
+          "value": "Provides access to historical Ordnance Survey maps of Northern Ireland for research and browsing",
+          "evidence_url": "https://www.proni.gov.uk/proni-historical-maps-viewer",
+          "evidence_id": "S1L3",
+          "retrieved_at": "2026-12-07T21:16:19+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "8e4217f5624b98194ab3a2dceaf89937a8f9ee65aaed05636c20dcd402816e8c"
+        }
+      }
+    },
+    {
+      "name": "PRONI online and in-person access",
+      "official_website": "https://www.nidirect.gov.uk/articles/public-record-office-northern-ireland",
+      "verified_at": "2026-12-07T21:16:45+00:00",
+      "regions": [
+        "Northern Ireland"
+      ],
+      "topics": [
+        "catalogues",
+        "local archives"
+      ],
+      "fields": {
+        "geography": {
+          "field": "geography",
+          "value": "Northern Ireland",
+          "evidence_url": "https://www.nidirect.gov.uk/articles/public-record-office-northern-ireland",
+          "evidence_id": "S1L141",
+          "retrieved_at": "2026-12-07T21:16:45+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "dd68ee928a4e3d661ba1809748fa1cb7f24367e5d0fec9b7f6fdf6f61d5db380"
+        },
+        "historical_coverage": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "record_types": {
+          "value": "General archive catalogue with more than one million entries.",
+          "evidence_url": "https://www.nidirect.gov.uk/articles/public-record-office-northern-ireland",
+          "retrieved_at": "2026-12-07T21:16:45+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "bebd5234e3d8c8eae152bd25e6ce234eb7cc436eec41b0ddae746531ef94b7dd"
+        },
+        "search_cost": {
+          "field": "search_cost",
+          "value": "Free",
+          "evidence_url": "https://www.nidirect.gov.uk/articles/public-record-office-northern-ireland",
+          "evidence_id": "S1L153",
+          "retrieved_at": "2026-12-07T21:16:45+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "bebd5234e3d8c8eae152bd25e6ce234eb7cc436eec41b0ddae746531ef94b7dd"
+        },
+        "transcription_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "original_image_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "registration": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "automated_access": {
+          "value": "unknown",
+          "reason": "The information page was checked. Permission to automate the underlying search was not established."
+        },
+        "search_instructions": {
+          "field": "search_instructions",
+          "value": "Search or browse over one million catalogue entries in PRONI’s archives",
+          "evidence_url": "https://www.nidirect.gov.uk/articles/public-record-office-northern-ireland",
+          "evidence_id": "S1L153",
+          "retrieved_at": "2026-12-07T21:16:45+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "bebd5234e3d8c8eae152bd25e6ce234eb7cc436eec41b0ddae746531ef94b7dd"
+        },
+        "relevance": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        }
+      }
+    },
+    {
+      "name": "Royal Museums Greenwich Merchant Navy archives",
+      "official_website": "https://www.rmg.co.uk/collections/research-guides/research-guide-c4-merchant-navy-sources-enquiries",
+      "verified_at": "2026-12-07T21:17:20+00:00",
+      "regions": [
+        "United Kingdom"
+      ],
+      "topics": [
+        "maritime history",
+        "merchant shipping"
+      ],
+      "fields": {
+        "geography": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "historical_coverage": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "record_types": {
+          "value": "Finding guide to local repositories with crew agreements, crew lists and ships’ logs.",
+          "evidence_url": "https://www.rmg.co.uk/collections/research-guides/research-guide-c4-merchant-navy-sources-enquiries",
+          "retrieved_at": "2026-12-07T21:17:20+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "286fe4d29092ff34e9029c1942131f4611c1f458c7b444ca79e450c18b2271f9"
+        },
+        "search_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "transcription_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "original_image_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "registration": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "automated_access": {
+          "value": "unknown",
+          "reason": "The information page was checked. Permission to automate the underlying search was not established."
+        },
+        "search_instructions": {
+          "field": "search_instructions",
+          "value": "Search the Library catalogue and the Archive catalogue",
+          "evidence_url": "https://www.rmg.co.uk/collections/research-guides/research-guide-c4-merchant-navy-sources-enquiries",
+          "evidence_id": "S1L10",
+          "retrieved_at": "2026-12-07T21:17:20+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "4d47bc0aed25f34e43da40fa86a39c541042dfdfc7edc704ffaadc94a14be21b"
+        },
+        "relevance": {
+          "value": "The guide points to the museum’s own library and archive catalogues as well as other repositories.",
+          "evidence_url": "https://www.rmg.co.uk/collections/research-guides/research-guide-c4-merchant-navy-sources-enquiries",
+          "retrieved_at": "2026-12-07T21:17:20+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "4d47bc0aed25f34e43da40fa86a39c541042dfdfc7edc704ffaadc94a14be21b"
+        }
+      }
+    },
+    {
+      "name": "The National Archives merchant seamen since 1918",
+      "official_website": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/merchant-seamen-serving-since-1918/",
+      "verified_at": "2026-12-07T21:17:44+00:00",
+      "regions": [
+        "United Kingdom"
+      ],
+      "topics": [
+        "maritime history",
+        "merchant shipping"
+      ],
+      "fields": {
+        "geography": {
+          "field": "geography",
+          "value": "Records cover seamen serving on British registered vessels, regardless of the seamen's nationality.",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/merchant-seamen-serving-since-1918/",
+          "evidence_id": "S1L26",
+          "retrieved_at": "2026-12-07T21:17:44+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "84ec130a39cf414383ccd406525d4aca630fad476f215741f0c1d59d9ba5abd4"
+        },
+        "historical_coverage": {
+          "value": "Principal service sources described by the guide run through 1972.",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/merchant-seamen-serving-since-1918/",
+          "retrieved_at": "2026-12-07T21:17:44+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "65972ab82164dd448ae5f97a979fcb8ba80ecbc7aff29c7598d890877e16c0e0"
+        },
+        "record_types": {
+          "value": "Central Index Register for merchant seamen, plus other service records in the guide.",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/merchant-seamen-serving-since-1918/",
+          "retrieved_at": "2026-12-07T21:17:44+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "12d47f992f812e06c9d37457481424b7d7651c7afd11870594b2533030230db3"
+        },
+        "search_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "transcription_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "original_image_cost": {
+          "value": "The guide flags Findmypast registry card searching and downloading as paid.",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/merchant-seamen-serving-since-1918/",
+          "retrieved_at": "2026-12-07T21:17:44+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "2e28f9b2cd8d8a655d2e136d280c6c27784ed244f12455649bc475763daeaff8"
+        },
+        "registration": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "automated_access": {
+          "value": "unknown",
+          "reason": "The information page was checked. Permission to automate the underlying search was not established."
+        },
+        "search_instructions": {
+          "field": "search_instructions",
+          "value": "Registry cards from the Central Index Register (1918-1941) can be searched and downloaded on Findmypast.co.uk.",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/merchant-seamen-serving-since-1918/",
+          "evidence_id": "S1L47",
+          "retrieved_at": "2026-12-07T21:17:44+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "d0fdc90167b996ba85e912d093abb4ac0ae1cd2472deea76e5b79e57f860b52a"
+        },
+        "relevance": {
+          "field": "relevance",
+          "value": "The guide is relevant for locating records of merchant seamen in service since the end of the First World War, including the Second World War, up to the last decades of the 20th century.",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/merchant-seamen-serving-since-1918/",
+          "evidence_id": "S1L25",
+          "retrieved_at": "2026-12-07T21:17:44+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "9560f84effe4976d00a77fa8551de2611327dadf47769eae9e39175fd10d04a3"
+        }
+      }
+    },
+    {
+      "name": "The National Archives merchant crew lists",
+      "official_website": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/merchant-navy-ships-records-crew-lists-musters-and-log-books",
+      "verified_at": "2026-12-07T21:18:12+00:00",
+      "regions": [
+        "United Kingdom"
+      ],
+      "topics": [
+        "merchant shipping",
+        "maritime history"
+      ],
+      "fields": {
+        "geography": {
+          "field": "geography",
+          "value": "British merchant shipping",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/merchant-navy-ships-records-crew-lists-musters-and-log-books",
+          "evidence_id": "S1L52",
+          "retrieved_at": "2026-12-07T21:18:12+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "3c6cf625fd67111e98a684c617afa75e805537ed3340b048c353c882c9e249b1"
+        },
+        "historical_coverage": {
+          "value": "Includes muster books for 1747–1834.",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/merchant-navy-ships-records-crew-lists-musters-and-log-books",
+          "retrieved_at": "2026-12-07T21:18:12+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "ba233253c7ade369c211d67175df2fbf386bbaba26f2c1fb6bb0c154a261db05"
+        },
+        "record_types": {
+          "field": "record_types",
+          "value": "crew lists, musters, and log books",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/merchant-navy-ships-records-crew-lists-musters-and-log-books",
+          "evidence_id": "S1L11",
+          "retrieved_at": "2026-12-07T21:18:12+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "5c4a9d25f86c8e77a6ea25cf7d6c44e47cfc16d7c4c6b5d246154a031a75aaf1"
+        },
+        "search_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "transcription_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "original_image_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "registration": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "automated_access": {
+          "value": "unknown",
+          "reason": "The information page was checked. Permission to automate the underlying search was not established."
+        },
+        "search_instructions": {
+          "field": "search_instructions",
+          "value": "search by ship's official number from 1857 onwards",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/merchant-navy-ships-records-crew-lists-musters-and-log-books",
+          "evidence_id": "S1L162",
+          "retrieved_at": "2026-12-07T21:18:12+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "a6a58501bbef77dd16fdd85627bfadbda649ae7ac590dfb6f1471b89539bcf88"
+        },
+        "relevance": {
+          "field": "relevance",
+          "value": "crew lists and agreements are the only records of individual merchant seamen between 1858 and the First World War",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/merchant-navy-ships-records-crew-lists-musters-and-log-books",
+          "evidence_id": "S1L61",
+          "retrieved_at": "2026-12-07T21:18:12+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "02a31aa5b869aed66e08af1651c6f3f736e630a4226670e70963f947ae47ebee"
+        }
+      }
+    },
+    {
+      "name": "The National Archives merchant seamen before 1914",
+      "official_website": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/merchant-seamen-in-service-before-1914/",
+      "verified_at": "2026-12-07T21:18:35+00:00",
+      "regions": [
+        "United Kingdom"
+      ],
+      "topics": [
+        "merchant shipping",
+        "maritime history"
+      ],
+      "fields": {
+        "geography": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "historical_coverage": {
+          "field": "historical_coverage",
+          "value": "1835 to 1913",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/merchant-seamen-in-service-before-1914/",
+          "evidence_id": "S1L26",
+          "retrieved_at": "2026-12-07T21:18:35+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "89b86c1e1a831e6bb7c9374399b552b629b19ba54a60bff56be47ba235c87ac9"
+        },
+        "record_types": {
+          "field": "record_types",
+          "value": "Registers of seamen, 1835-1857",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/merchant-seamen-in-service-before-1914/",
+          "evidence_id": "S1L43",
+          "retrieved_at": "2026-12-07T21:18:35+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "e2d4f21285230387ec4a76f80f90d2ccbfa61515597b858dde04f9bb364c77fb"
+        },
+        "search_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "transcription_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "original_image_cost": {
+          "value": "The guide marks the Findmypast register route as paid.",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/merchant-seamen-in-service-before-1914/",
+          "retrieved_at": "2026-12-07T21:18:35+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "12d686e84d1626fa1e6c8980a0588669c5f07e6c9d9443e1969fa6c260833268"
+        },
+        "registration": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "automated_access": {
+          "value": "unknown",
+          "reason": "The information page was checked. Permission to automate the underlying search was not established."
+        },
+        "search_instructions": {
+          "field": "search_instructions",
+          "value": "Search by name in the registers of merchant seamen from 1835 to 1857 at Findmypast.co.uk",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/merchant-seamen-in-service-before-1914/",
+          "evidence_id": "S1L46",
+          "retrieved_at": "2026-12-07T21:18:35+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "12d686e84d1626fa1e6c8980a0588669c5f07e6c9d9443e1969fa6c260833268"
+        },
+        "relevance": {
+          "field": "relevance",
+          "value": "Guide to finding records of merchant seamen in service before the start of the First World War",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/merchant-seamen-in-service-before-1914/",
+          "evidence_id": "S1L25",
+          "retrieved_at": "2026-12-07T21:18:35+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "577ca083d4d2308691ef86e57044f3b9147e5aa57e7e769fee297e958292f7c8"
+        }
+      }
+    },
+    {
+      "name": "The National Archives census records",
+      "official_website": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/census-records/",
+      "verified_at": "2026-12-07T21:18:59+00:00",
+      "regions": [
+        "England",
+        "Wales",
+        "Scotland",
+        "Northern Ireland research"
+      ],
+      "topics": [
+        "census"
+      ],
+      "fields": {
+        "geography": {
+          "value": "The main guide covers English and Welsh returns and includes separate notes for Scotland and Ireland.",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/census-records/",
+          "retrieved_at": "2026-12-07T21:18:59+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "3ca59ecb7e7cae51c6c072b5f00e9cc2b1dc763c22d72e624edf187386e05570"
+        },
+        "historical_coverage": {
+          "field": "historical_coverage",
+          "value": "1841 to 1921",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/census-records/",
+          "evidence_id": "S1L58",
+          "retrieved_at": "2026-12-07T21:18:59+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "8c2213478d4f5ad2dfcf64c719970cfa72ef0622f3e567aef24a934325ad3888"
+        },
+        "record_types": {
+          "field": "record_types",
+          "value": "Census returns listing individuals by name",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/census-records/",
+          "evidence_id": "S1L86",
+          "retrieved_at": "2026-12-07T21:18:59+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "f58c2dbf234b1f76d816804445cec68bbbbebfeca655563925fc8a6ea93daaf1"
+        },
+        "search_cost": {
+          "value": "The guide describes free searching with charges to view full results and digitised images on the sites it lists.",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/census-records/",
+          "retrieved_at": "2026-12-07T21:18:59+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "b0d4fcda520c2ed0bf3c9f0e12471b4c68c53d9b0a6db6ad02799472ff411791"
+        },
+        "transcription_cost": {
+          "value": "Some FreeCEN transcripts for England, Wales and Scotland are free.",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/census-records/",
+          "retrieved_at": "2026-12-07T21:18:59+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "64cbb6b2521675611086015b5862d70a3599439173dee80e63157c24acd31f1c"
+        },
+        "original_image_cost": {
+          "value": "For the sites described, the guide distinguishes free searches from paid image access.",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/census-records/",
+          "retrieved_at": "2026-12-07T21:18:59+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "b0d4fcda520c2ed0bf3c9f0e12471b4c68c53d9b0a6db6ad02799472ff411791"
+        },
+        "registration": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "automated_access": {
+          "value": "unknown",
+          "reason": "The information page was checked. Permission to automate the underlying search was not established."
+        },
+        "search_instructions": {
+          "field": "search_instructions",
+          "value": "Search by name, browse by place, or locate an exact page using the full census reference",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/census-records/",
+          "evidence_id": "S1L156",
+          "retrieved_at": "2026-12-07T21:18:59+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "53f7154540335b4235a50dc5ed32632abfd5ff11c4243f56ac03e093263d303c"
+        },
+        "relevance": {
+          "field": "relevance",
+          "value": "The 1841 census is the earliest useful census for family historians as it lists every individual by name",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/census-records/",
+          "evidence_id": "S1L86",
+          "retrieved_at": "2026-12-07T21:18:59+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "f58c2dbf234b1f76d816804445cec68bbbbebfeca655563925fc8a6ea93daaf1"
+        }
+      }
+    },
+    {
+      "name": "Glamorgan Archives",
+      "official_website": "https://glamarchives.gov.uk/",
+      "verified_at": "2026-12-07T21:19:26+00:00",
+      "regions": [
+        "Wales"
+      ],
+      "topics": [
+        "local archives",
+        "catalogues"
+      ],
+      "fields": {
+        "geography": {
+          "field": "geography",
+          "value": "Serves the County Borough Councils of Bridgend, Caerphilly, Merthyr Tydfil, Rhondda Cynon Taf, Vale of Glamorgan and the City and County of Cardiff",
+          "evidence_url": "https://glamarchives.gov.uk/",
+          "evidence_id": "S1L52",
+          "retrieved_at": "2026-12-07T21:19:26+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "5593ef1bbe1815a3bcafb8f1e5450ab96cf6a96b151a6c784e1d24781e4dc941"
+        },
+        "historical_coverage": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "record_types": {
+          "value": "Canfod, an archive catalogue describing more than 180,000 items.",
+          "evidence_url": "https://glamarchives.gov.uk/",
+          "retrieved_at": "2026-12-07T21:19:26+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "61b3a11d0a351e3a7517aff35e9cd99aa80eb763f70e95c89d8afab29fbbd521"
+        },
+        "search_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "transcription_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "original_image_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "registration": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "automated_access": {
+          "value": "unknown",
+          "reason": "The information page was checked. Permission to automate the underlying search was not established."
+        },
+        "search_instructions": {
+          "value": "Start with the Canfod catalogue.",
+          "evidence_url": "https://glamarchives.gov.uk/",
+          "retrieved_at": "2026-12-07T21:19:26+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "61b3a11d0a351e3a7517aff35e9cd99aa80eb763f70e95c89d8afab29fbbd521"
+        },
+        "relevance": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        }
+      }
+    },
+    {
+      "name": "FreeREG",
+      "official_website": "https://www.freereg.org.uk/",
+      "verified_at": "2026-12-07T21:22:57+00:00",
+      "regions": [
+        "United Kingdom"
+      ],
+      "topics": [
+        "parish and church records",
+        "transcriptions"
+      ],
+      "fields": {
+        "geography": {
+          "value": "The county selector uses the boundaries in force in 1831.",
+          "evidence_url": "https://www.freereg.org.uk/",
+          "retrieved_at": "2026-12-07T21:22:57+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "74d5b3821a9de1b8351e2a744074836b8021f87a49075da1472d1e3e5863f0f0"
+        },
+        "historical_coverage": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "record_types": {
+          "value": "Parish register transcriptions, with a search option for witnesses to a marriage or baptism.",
+          "evidence_url": "https://www.freereg.org.uk/",
+          "retrieved_at": "2026-12-07T21:22:57+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "b86c901c1fc167a8128479edc458ec1475dc474965aa873ad5e725e6ec075a54"
+        },
+        "search_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "transcription_cost": {
+          "value": "The operator describes its volunteer transcription service as free.",
+          "evidence_url": "https://www.freereg.org.uk/",
+          "retrieved_at": "2026-12-07T21:22:57+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "2a5ff83ae42594d266f3e955515e836ac2c7fe18a9aaf8a5f18d1ffeba0a2800"
+        },
+        "original_image_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "registration": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "automated_access": {
+          "value": "unknown",
+          "reason": "The information page was checked. Permission to automate the underlying search was not established."
+        },
+        "search_instructions": {
+          "value": "Start with a surname. A forename-only search also requires a county and place.",
+          "evidence_url": "https://www.freereg.org.uk/",
+          "retrieved_at": "2026-12-07T21:22:57+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "772cdc3fbcc9f044084c7e840737285bb9bc173e84b57a1fa7809ae3da1b6a3b"
+        },
+        "relevance": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        }
+      }
+    },
+    {
+      "name": "FreeCEN",
+      "official_website": "https://www.freecen.org.uk/",
+      "verified_at": "2026-12-07T21:23:04+00:00",
+      "regions": [
+        "England",
+        "Scotland",
+        "Wales",
+        "Islands"
+      ],
+      "topics": [
+        "census",
+        "transcriptions"
+      ],
+      "fields": {
+        "geography": {
+          "value": "Search groups include England, Ireland, the Islands, Scotland and Wales. Actual records depend on local coverage.",
+          "evidence_url": "https://www.freecen.org.uk/",
+          "retrieved_at": "2026-12-07T21:23:04+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "a56efeee6e603fc3f122ff7e5ef347fb69e29fe631d0f4a11785916bdb23a084"
+        },
+        "historical_coverage": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "record_types": {
+          "field": "record_types",
+          "value": "Census Records",
+          "evidence_url": "https://www.freecen.org.uk/",
+          "evidence_id": "S1L14",
+          "retrieved_at": "2026-12-07T21:20:38+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "a2f2dd8d8bc2db1ef2546a4b8676f4defb42af471ed17f107e65da81742bae13"
+        },
+        "search_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "transcription_cost": {
+          "value": "Some census transcripts for England, Wales and Scotland are available free.",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/census-records/",
+          "retrieved_at": "2026-12-07T21:18:59+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "64cbb6b2521675611086015b5862d70a3599439173dee80e63157c24acd31f1c"
+        },
+        "original_image_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "registration": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "automated_access": {
+          "value": "unknown",
+          "reason": "The information page was checked. Permission to automate the underlying search was not established."
+        },
+        "search_instructions": {
+          "field": "search_instructions",
+          "value": "Search times are limited to 100 seconds",
+          "evidence_url": "https://www.freecen.org.uk/",
+          "evidence_id": "S1L321",
+          "retrieved_at": "2026-12-07T21:20:38+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "7f45d93dfbd0070af5cdbb62b56be9d5d3c95d96a40e6f666d2b2baf59bac160"
+        },
+        "relevance": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        }
+      }
+    },
+    {
+      "name": "The National Archives 1939 Register guide",
+      "official_website": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/1939-register/",
+      "verified_at": "2026-12-07T21:21:17+00:00",
+      "regions": [
+        "England",
+        "Wales"
+      ],
+      "topics": [
+        "census",
+        "population registers"
+      ],
+      "fields": {
+        "geography": {
+          "field": "geography",
+          "value": "England and Wales",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/1939-register/",
+          "evidence_id": "S1L52",
+          "retrieved_at": "2026-12-07T21:21:17+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "4df611f24e6a154c68c05cbf5a7ac7139ae55b67301b1bf46b39b1fd54faab7b"
+        },
+        "historical_coverage": {
+          "field": "historical_coverage",
+          "value": "Civilian population of England and Wales just after the outbreak of the Second World War",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/1939-register/",
+          "evidence_id": "S1L52",
+          "retrieved_at": "2026-12-07T21:21:17+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "4df611f24e6a154c68c05cbf5a7ac7139ae55b67301b1bf46b39b1fd54faab7b"
+        },
+        "record_types": {
+          "field": "record_types",
+          "value": "National Registration records including national registration numbers and household or institution sub-numbers",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/1939-register/",
+          "evidence_id": "S1L102",
+          "retrieved_at": "2026-12-07T21:21:17+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "675b5c9eed5b31cb834cb346cc6f3718e245f1019aaf646176b381593a0a0f5c"
+        },
+        "search_cost": {
+          "field": "search_cost",
+          "value": "Free to search",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/1939-register/",
+          "evidence_id": "S1L119",
+          "retrieved_at": "2026-12-07T21:21:17+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "beea9b6f854e4a73415c46be9fd75659ccf9dc99168e1221a6c00d3ecabc3be1"
+        },
+        "transcription_cost": {
+          "field": "transcription_cost",
+          "value": "Charge to view full transcriptions",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/1939-register/",
+          "evidence_id": "S1L119",
+          "retrieved_at": "2026-12-07T21:21:17+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "beea9b6f854e4a73415c46be9fd75659ccf9dc99168e1221a6c00d3ecabc3be1"
+        },
+        "original_image_cost": {
+          "field": "original_image_cost",
+          "value": "Charge to download images of documents",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/1939-register/",
+          "evidence_id": "S1L119",
+          "retrieved_at": "2026-12-07T21:21:17+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "beea9b6f854e4a73415c46be9fd75659ccf9dc99168e1221a6c00d3ecabc3be1"
+        },
+        "registration": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "automated_access": {
+          "value": "unknown",
+          "reason": "The information page was checked. Permission to automate the underlying search was not established."
+        },
+        "search_instructions": {
+          "field": "search_instructions",
+          "value": "Search with just one or two search terms such as name and date of birth",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/1939-register/",
+          "evidence_id": "S1L161",
+          "retrieved_at": "2026-12-07T21:21:17+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "2187b501786794fae279b2ff1d74746234e2793088d5d744e40c21edc83bae67"
+        },
+        "relevance": {
+          "field": "relevance",
+          "value": "Most complete survey of the population of England and Wales between 1921 and 1951",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/1939-register/",
+          "evidence_id": "S1L53",
+          "retrieved_at": "2026-12-07T21:21:17+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "0d44b8ac73e80b68418e784f5d0e80da5b2e296ce0d382cf993352a9b2e03871"
+        }
+      }
+    },
+    {
+      "name": "The National Archives newspapers guide",
+      "official_website": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/newspapers/",
+      "verified_at": "2026-12-07T21:21:39+00:00",
+      "regions": [
+        "United Kingdom",
+        "International"
+      ],
+      "topics": [
+        "newspapers",
+        "local archives"
+      ],
+      "fields": {
+        "geography": {
+          "value": "Search routes for British and overseas newspapers.",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/newspapers/",
+          "retrieved_at": "2026-12-07T21:21:39+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "a2a98d284a12a826e1fe15a247f1c7a158ed36225c074c05fe4902fd47fdd78a"
+        },
+        "historical_coverage": {
+          "value": "Examples include 17th-, 18th- and 19th-century newspaper collections.",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/newspapers/",
+          "retrieved_at": "2026-12-07T21:21:39+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "249628ba8b7e48d143e7374a343dfe8854170825bf719efb7566cd2342db55b9"
+        },
+        "record_types": {
+          "value": "A guide to newspapers and press history, with examples of magazines, journals and transport press.",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/newspapers/",
+          "retrieved_at": "2026-12-07T21:21:39+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "86a759f80052fe41c1736db8eee891ee680dc8559af2661f750661e2041a8153"
+        },
+        "search_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "transcription_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "original_image_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "registration": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "automated_access": {
+          "value": "unknown",
+          "reason": "The information page was checked. Permission to automate the underlying search was not established."
+        },
+        "search_instructions": {
+          "field": "search_instructions",
+          "value": "Users are instructed to search Discovery, the catalogue, using the name of the territory and the phrase ‘government gazettes’ to find colonial or dominion government gazettes.",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/newspapers/",
+          "evidence_id": "S1L77",
+          "retrieved_at": "2026-12-07T21:21:39+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "6bbe515840abc9ae5e413c608457e1f349eed1c9d33a440f94153fc059020760"
+        },
+        "relevance": {
+          "field": "relevance",
+          "value": "The guide is relevant for researchers seeking newspaper collections, the history of the press, and archival records relating to press history.",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/newspapers/",
+          "evidence_id": "S1L40",
+          "retrieved_at": "2026-12-07T21:21:39+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "f2895989a6306416f5f639f3666458366265125c8450adba029781da7a4cb307"
+        }
+      }
+    },
+    {
+      "name": "The National Archives tithe records",
+      "official_website": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/tithes/",
+      "verified_at": "2026-12-07T21:22:07+00:00",
+      "regions": [
+        "England",
+        "Wales"
+      ],
+      "topics": [
+        "historical maps",
+        "land and property",
+        "local archives"
+      ],
+      "fields": {
+        "geography": {
+          "field": "geography",
+          "value": "England and Wales",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/tithes/",
+          "evidence_id": "S1L77",
+          "retrieved_at": "2026-12-07T21:22:07+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "5932b9869fe33d5725c6f83829b8a0ba413f0c63ce9d9dba70deace8ce4631df"
+        },
+        "historical_coverage": {
+          "field": "historical_coverage",
+          "value": "Early Victorian times",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/tithes/",
+          "evidence_id": "S1L61",
+          "retrieved_at": "2026-12-07T21:22:07+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "0a5b6cfd9642d71cd3fb244c7afbf21e108eb53d4ab6586e4ae2dd08d8265989"
+        },
+        "record_types": {
+          "value": "Tithe maps in IR 30 identify numbered plots found in the apportionments.",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/tithes/",
+          "retrieved_at": "2026-12-07T21:22:07+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "49865c41b620444ceca6e8303dbc43206fc96343e29f75e1e2d57626d8abb821"
+        },
+        "search_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "transcription_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "original_image_cost": {
+          "value": "The guide flags online tithe map and apportionment images at The Genealogist as paid.",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/tithes/",
+          "retrieved_at": "2026-12-07T21:22:07+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "25c6fe82ef3c107c3389b9769a2ac3e951ecfa79a065c6f67a995e99fd67c21c"
+        },
+        "registration": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "automated_access": {
+          "value": "unknown",
+          "reason": "The information page was checked. Permission to automate the underlying search was not established."
+        },
+        "search_instructions": {
+          "field": "search_instructions",
+          "value": "Records in IR 18 are arranged by county and then by tithe district, broadly in alphabetical order",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/tithes/",
+          "evidence_id": "S1L202",
+          "retrieved_at": "2026-12-07T21:22:07+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "a3d1b1ed2002628108a8d7c01bf3551b3a692c8bbbd950e93960a183f07588b3"
+        },
+        "relevance": {
+          "field": "relevance",
+          "value": "Shows where people were living and who their neighbours were in early Victorian times",
+          "evidence_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/tithes/",
+          "evidence_id": "S1L61",
+          "retrieved_at": "2026-12-07T21:22:07+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "0a5b6cfd9642d71cd3fb244c7afbf21e108eb53d4ab6586e4ae2dd08d8265989"
+        }
+      }
+    },
+    {
+      "name": "Unst Heritage Centre",
+      "official_website": "https://unstheritage.co.uk/heritage-centre/",
+      "verified_at": "2026-12-07T21:23:08+00:00",
+      "regions": [
+        "Unst",
+        "Shetland",
+        "Scotland"
+      ],
+      "topics": [
+        "local history",
+        "heritage collections"
+      ],
+      "fields": {
+        "geography": {
+          "value": "Unst in northern Shetland.",
+          "evidence_url": "https://unstheritage.co.uk/heritage-centre/",
+          "retrieved_at": "2026-12-07T21:23:08+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "d62fa1357802dff27a82dfbe047c5a8a3d2310aad396f7eb965c8b8ae1340a03"
+        },
+        "historical_coverage": {
+          "field": "historical_coverage",
+          "value": "From geological beginnings and early settlement through the centuries to modern day",
+          "evidence_url": "https://unstheritage.co.uk/heritage-centre/",
+          "evidence_id": "S1L4",
+          "retrieved_at": "2026-12-07T21:23:08+00:00",
+          "origin": "Roy, accepted in review",
+          "excerpt_sha256": "06b26a841e6879ff67f17c7cb3abb2f5540eb6ee353a28fea791534dc3d012b7"
+        },
+        "record_types": {
+          "value": "Local-history exhibits and interactive displays on crofting, industry, education and religion.",
+          "evidence_url": "https://unstheritage.co.uk/heritage-centre/",
+          "retrieved_at": "2026-12-07T21:23:08+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "e76e5494da31a692c200d0ac746e5c4b98d5fec5db80f7762401e2ad079b131e"
+        },
+        "search_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "transcription_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "original_image_cost": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "registration": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "automated_access": {
+          "value": "unknown",
+          "reason": "The information page was checked. Permission to automate the underlying search was not established."
+        },
+        "search_instructions": {
+          "value": "unknown",
+          "reason": "The reviewed source does not establish this field."
+        },
+        "relevance": {
+          "value": "The centre offers a self-guided booklet for the ruined settlements of Burral and Sandwick.",
+          "evidence_url": "https://unstheritage.co.uk/heritage-centre/",
+          "retrieved_at": "2026-12-07T21:23:08+00:00",
+          "origin": "reviewer",
+          "excerpt_sha256": "33f46c66bd28906785c5cfb6752fe703e9fe557a48d825c24cc11a1d3792ec9f"
+        }
+      }
+    }
+  ]
+}
