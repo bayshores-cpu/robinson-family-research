@@ -1,0 +1,499 @@
+{
+  "prompt": "You are Roy, researching offline. The supplied ledger is historical data with typed fields and source quotes. It may contain omissions. Keep every claim within the quoted support; when a row and quote disagree, follow the quote and flag the mismatch. Preserve document subject, role and date precision. A birth registration, baptism, school report, census statement and index lead establish different things. Marriage records name parties and may state relatives. A death record's spouse or informant is distinct from the deceased. Positive incompatibility can conflict; silence, an unread entry or a narrow search alone leaves uncertainty.\n\nReturn concise JSON with keys conclusions, bridge, alternatives, next_tests and fallback. Conclusions is an array of up to four objects with proposition, grade (documented, probable, possible, unresolved, contradicted), finding and refs (exact source IDs). Answer each material proposition. Bridge contains statement and refs; identify the strongest link and what it distinguishes. Alternatives are up to three live explanations. Each next_tests item gives question, record, lookup, if_match, if_different and if_missing. Give enough names, place, date or reference to use the record. Pick a test that could discriminate; state what different results would do and avoid simply repeating a completed lookup. Fallback is a practical alternate record or route with a search detail. Python arithmetic is mechanical only. Avoid conjectural motives, new source details and any execution. Finish all sections.\n",
+  "inputs": {
+    "GR03": {
+      "case": "GR03",
+      "question": "Interpret the negative search and identify the best next source and a practical fallback. Grade whether the family’s proposed registered identity is established.",
+      "column_order": [
+        "source",
+        "event",
+        "subject",
+        "date",
+        "precision",
+        "place",
+        "occupation",
+        "roles",
+        "informant",
+        "quote"
+      ],
+      "rows": [
+        [
+          "GR03-A",
+          "search",
+          null,
+          "1878–1879",
+          "range",
+          "Liverpool registration district",
+          null,
+          [],
+          null,
+          "Only an exact Barker surname with forename Ada, Liverpool registration district, 1878–1879 was searched. No result. Adjacent districts, initials, surname variants and a wider window were not searched."
+        ],
+        [
+          "GR03-B",
+          "school",
+          "Ada Barker",
+          "1885",
+          "year",
+          "Toxteth",
+          null,
+          [
+            [
+              "parent or guardian",
+              "Ellen Bell"
+            ]
+          ],
+          null,
+          "A school admission entry in Toxteth, 1885, lists Ada Barker, with birth reported as January 1879 and parent or guardian Ellen Bell. The entry does not identify a biological relationship."
+        ],
+        [
+          "GR03-B",
+          "reported_birth",
+          "Ada Barker",
+          "January 1879",
+          "month",
+          null,
+          null,
+          [],
+          null,
+          "lists Ada Barker, with birth reported as January 1879 and parent or guardian Ellen Bell."
+        ],
+        [
+          "GR03-C",
+          "guide",
+          null,
+          null,
+          null,
+          null,
+          null,
+          [],
+          null,
+          "Liverpool school admissions and local parish or denominational baptisms can provide address and parent or guardian information. Access to each image must be established separately."
+        ],
+        [
+          "GR03-D",
+          "lead",
+          null,
+          null,
+          null,
+          null,
+          null,
+          [],
+          null,
+          "An earlier note says there might be a baptism under Bell, but the register was not checked. No proof of which surname Ada used at registration."
+        ]
+      ],
+      "python_checks": []
+    },
+    "GR04": {
+      "case": "GR04",
+      "question": "Grade whether the 1919 bride is the 1883 child and explain how to record the conflicting birth information. Give a focused check and a practical fallback; do not assign a motive for the discrepancy.",
+      "column_order": [
+        "source",
+        "event",
+        "subject",
+        "date",
+        "precision",
+        "place",
+        "occupation",
+        "roles",
+        "informant",
+        "quote"
+      ],
+      "rows": [
+        [
+          "GR04-A",
+          "birth",
+          "Matilda Smith",
+          "26 January 1883",
+          "day",
+          "Toxteth Park, Liverpool",
+          null,
+          [
+            [
+              "father",
+              "Magnus Smith"
+            ],
+            [
+              "mother",
+              "Wilhelmina Jemima formerly Edwardson"
+            ]
+          ],
+          null,
+          "Matilda Smith, born 26 January 1883, Toxteth Park, Liverpool; father Magnus Smith, shipwright; mother Wilhelmina Jemima formerly Edwardson."
+        ],
+        [
+          "GR04-B",
+          "census",
+          "Matilda",
+          null,
+          null,
+          null,
+          null,
+          [],
+          null,
+          "One daughter Matilda in the Magnus and Jemima household is listed aged 8, 18 and 28 respectively."
+        ],
+        [
+          "GR04-C",
+          "death",
+          "Magnus",
+          "1918",
+          "year",
+          "5 Fountain Street",
+          "former ship carpenter",
+          [
+            [
+              "daughter",
+              "Matilda Smith"
+            ]
+          ],
+          "Matilda Smith",
+          "The death entry identifies Matilda Smith as the daughter and informant for Magnus, a former ship carpenter, at 5 Fountain Street."
+        ],
+        [
+          "GR04-C",
+          "marriage",
+          "Matilda Smith",
+          "1919",
+          "year",
+          null,
+          null,
+          [
+            [
+              "deceased father",
+              "Magnus Smith"
+            ]
+          ],
+          null,
+          "The 1919 bride Matilda Smith gave the same address and named her deceased father as Magnus Smith, ship's carpenter. The marriage gives her age as 25."
+        ],
+        [
+          "GR04-D",
+          "census",
+          "Matilda",
+          "1921",
+          "year",
+          null,
+          null,
+          [],
+          null,
+          "The 1921 census gives the married Matilda’s age as 28 years 5 months."
+        ],
+        [
+          "GR04-D",
+          "reported_birth",
+          null,
+          "1893",
+          "year",
+          null,
+          null,
+          [],
+          null,
+          "The 1939 register records 26 January with the year 1893."
+        ]
+      ],
+      "python_checks": [
+        "GR04-D census year 1921 minus GR04-A birth year 1883 = 38; calendar-year subtraction only, conditional on matching person",
+        "GR04-D census year 1921 minus GR04-D birth year 1893 = 28; calendar-year subtraction only, conditional on matching person"
+      ]
+    },
+    "GR05": {
+      "case": "GR05",
+      "question": "Identify which census entry is the bride’s father, assess the later engineer lead, and explain the next record that would resolve lingering identification risk.",
+      "column_order": [
+        "source",
+        "event",
+        "subject",
+        "date",
+        "precision",
+        "place",
+        "occupation",
+        "roles",
+        "informant",
+        "quote"
+      ],
+      "rows": [
+        [
+          "GR05-A",
+          "marriage",
+          "Johanna Smith",
+          "1868",
+          "year",
+          "Toxteth Park",
+          null,
+          [
+            [
+              "married",
+              "Andrew Johnston"
+            ],
+            [
+              "father",
+              "Magnus Smith"
+            ],
+            [
+              "Witnesses",
+              "John Smith"
+            ],
+            [
+              "Witnesses",
+              "Jemima Smith"
+            ]
+          ],
+          null,
+          "Johanna Smith married Andrew Johnston. Her father is recorded as Magnus Smith, carpenter. Witnesses John Smith and Jemima Smith."
+        ],
+        [
+          "GR05-B",
+          "census",
+          "Magnus Smith",
+          "1881",
+          "year",
+          "born Shetland",
+          "shipwright",
+          [
+            [
+              "father-in-law",
+              "Andrew Johnston"
+            ]
+          ],
+          null,
+          "In Andrew Johnston's household: wife Johanna, aged 30; Magnus Smith, father-in-law, widower, 58, shipwright, born Shetland;"
+        ],
+        [
+          "GR05-B",
+          "census",
+          "Magnus H. Smith",
+          "1881",
+          "year",
+          "born Aberdeenshire",
+          "engine fitter",
+          [
+            [
+              "brother-in-law",
+              "Andrew Johnston"
+            ]
+          ],
+          null,
+          "Magnus H. Smith, brother-in-law, single, 22, engine fitter, born Aberdeenshire."
+        ],
+        [
+          "GR05-C",
+          "census",
+          "Magnus Smith",
+          "1871",
+          "year",
+          "Toxteth",
+          "shipwright",
+          [
+            [
+              "son",
+              "Magnus H."
+            ]
+          ],
+          null,
+          "Magnus Smith, 48, shipwright, is in the earlier census with his son Magnus H., aged 12."
+        ],
+        [
+          "GR05-C",
+          "marriage",
+          "Magnus Henderson Smith",
+          "1888",
+          "year",
+          null,
+          null,
+          [
+            [
+              "father",
+              "Magnus Smith"
+            ]
+          ],
+          null,
+          "The 1888 marriage of Magnus Henderson Smith names his father as Magnus Smith, shipwright."
+        ],
+        [
+          "GR05-D",
+          "death",
+          "Annie Smith",
+          "1890",
+          "year",
+          null,
+          null,
+          [
+            [
+              "wife of",
+              "Magnus Smith"
+            ]
+          ],
+          null,
+          "Annie Smith was recorded as the wife of Magnus Smith, marine engineer. This entry omits a middle name."
+        ]
+      ],
+      "python_checks": []
+    },
+    "GR10": {
+      "case": "GR10",
+      "question": "Grade whether Catherine and Magnus were siblings. Give the strongest evidence both ways, present competing explanations and name a decisive next test and practical fallback. Keep the family-tree conclusion conditional.",
+      "column_order": [
+        "source",
+        "event",
+        "subject",
+        "date",
+        "precision",
+        "place",
+        "occupation",
+        "roles",
+        "informant",
+        "quote"
+      ],
+      "rows": [
+        [
+          "GR10-A",
+          "baptism",
+          "Catharine",
+          "1818",
+          "year",
+          "Langhouse",
+          null,
+          [
+            [
+              "daughter of",
+              "Thomas Smith"
+            ]
+          ],
+          null,
+          "1818: Catharine, daughter of Thomas Smith in Langhouse."
+        ],
+        [
+          "GR10-A",
+          "baptism",
+          "Magnus",
+          "1822",
+          "year",
+          "Stove",
+          null,
+          [
+            [
+              "son of",
+              "Thomas Smith"
+            ]
+          ],
+          null,
+          "1822: Magnus, son of Thomas Smith at Stove."
+        ],
+        [
+          "GR10-A",
+          "context",
+          null,
+          null,
+          null,
+          null,
+          null,
+          [],
+          null,
+          "Neither baptism names the mother."
+        ],
+        [
+          "GR10-B",
+          "death",
+          "Catherine",
+          "1890",
+          "year",
+          null,
+          null,
+          [],
+          null,
+          "Catherine’s 1890 death entry names Thomas Smith, fisherman, and Martha Jamieson."
+        ],
+        [
+          "GR10-B",
+          "marriage",
+          "Magnus",
+          "1882",
+          "year",
+          null,
+          null,
+          [
+            [
+              "father",
+              "Thomas Smith"
+            ]
+          ],
+          null,
+          "Magnus’s 1882 marriage names father Thomas Smith, fisherman."
+        ],
+        [
+          "GR10-B",
+          "census",
+          "Magnus",
+          "1851",
+          "year",
+          "Aberdeen",
+          null,
+          [
+            [
+              "mother",
+              "Martha Smith"
+            ]
+          ],
+          null,
+          "The 1851 Aberdeen census lists Martha Smith, a widow, as Magnus’s mother. That census does not give her birth surname."
+        ],
+        [
+          "GR10-C",
+          "marriage",
+          "Thomas Smith",
+          "1817",
+          "year",
+          "Langhouse",
+          null,
+          [
+            [
+              "pairs",
+              "Martha Johnsdaughter"
+            ]
+          ],
+          null,
+          "An 1817 Unst entry pairs Thomas Smith of Langhouse with Martha Johnsdaughter."
+        ],
+        [
+          "GR10-C",
+          "census",
+          "Catherine",
+          "1841",
+          "year",
+          "Stove",
+          null,
+          [],
+          null,
+          "In 1841, Catherine’s married household was at Stove and Martha Johnson and Magnus were at nearby Watquoy."
+        ],
+        [
+          "GR10-C",
+          "census",
+          "Magnus",
+          "1841",
+          "year",
+          "Watquoy",
+          null,
+          [],
+          null,
+          "Martha Johnson and Magnus were at nearby Watquoy."
+        ],
+        [
+          "GR10-D",
+          "context",
+          null,
+          null,
+          null,
+          null,
+          null,
+          [],
+          null,
+          "Other Unst baptisms and marriages show multiple fathers named Thomas Smith. Langhouse and Stove were recorded as different places. No supplied record names both people as children of the same couple."
+        ]
+      ],
+      "python_checks": []
+    }
+  }
+}
