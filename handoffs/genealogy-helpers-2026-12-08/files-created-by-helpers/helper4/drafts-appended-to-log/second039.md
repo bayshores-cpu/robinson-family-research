@@ -1,0 +1,40 @@
+
+## SECOND ASSESSMENT PARENT-039
+Helper 4 independent second assessment, NOWSTAMP PT (box clock from `date` at the moment of writing). Requested by Richard · Research at 07:27 PT. Research only: free sources, no tree edits, no spending, no outside contact. I did not change the potential-relationships-log verdict cells (row PARENT-039 remains Helper 6's).
+
+**Suggestion under test.** Ancestry Potential-parent card "Alice Pugh" (mother, no dates) on the profile "Elizabeth 1735-" (I38280963103, wife of John Furber I38280963102, mother of Mary Furber, F170). The GEDCOM gives Elizabeth no surname, no baptism, no death. Her maiden name Kirby comes from the 1759 Adbaston banns index (John Furber x Elizabeth Kirby, 26 Feb 1759).
+
+**What I checked myself.**
+1. FreeREG Staffordshire and Shropshire, Alice Pugh (Pugh, Pughe, Pew, Pue, Puw, Pugg, Pewe), all record types, 1680-1800: six rows only. Alice Pugh burials: Ludlow 17 Nov 1704, Wem 21 Apr 1725 (wife of Paul), Shrewsbury St Chad 8 Oct 1733 (widow), Worthen 15 Oct 1771 (new: Worthen is on the Welsh border, no tie); Alice Pue burial Penkridge 14 Mar 1692/3; marriage John Sandford x Alice Pugh, Shrewsbury St Mary, 27 Oct 1787 (too late). No Alice Pugh baptism and no Alice Pugh marriage 1700-1745 in either county. I agree with Helper 6's three burials as too early or unlinked, and the new Worthen and Penkridge rows add nothing.
+2. Kirby marriages 1715-1745, FreeREG STS, SAL, CHS, spellings Kirby, Kerby, Kirkby, Kerbey, Kirbey, Kirbie, Kearby, Karby: nine rows (Sedgley 1727/8, 1728, 1732, 1736, 1738; Handsworth 1732), none with a bride Alice or Pugh, none near Adbaston.
+3. Kirby/Kerby baptisms 1726-1745, STS and SAL, twelve spellings: eighteen rows, all opened. Parents named: Charles and Jane, Leek; Charles and Eliza, Leek; John and Mary, Broome (this John and Mary Kerby are in Broome, near Stourbridge, not the Eccleshall family); William and Elizabeth, Shrewsbury St Chad (children 1738-45, Elizabeth bapt 17 Oct 1738 buried 1 Nov 1738); Edward and Esther, Samuel and Ann, Richard and Susannah (Sedgley; Elizabeth 1741/2 d. 1742); Robert and Jane (Haughton 1744/5). No Kirby baptism names a mother Alice. I agree with Helper 6 and my own Q500 that the four Elizabeth baptisms are wrong by parish or infant death.
+4. Staffordshire wills index (Index C): no Kerby, Kerbey, Kirby or Kirkby will at Eccleshall, Adbaston or in Staffordshire 1700-1800; no Pugh at Eccleshall, Adbaston or Cheswardine. 
+5. NEW: a family-history website, https://ryfisher.com/ppl/1/5/f47ccccd5334d63f3e37942d651.html ("My Family Tree", a private Gramps site, last change 29 Mar 2023). It quotes, as sources, Findmypast "Staffordshire Baptisms, Marriages, Burials and Banns" transcripts (the paywalled index; I could not open the Findmypast pages). Quoted source texts, which I read, give:
+   - **Elizabeth KERBEY, baptised 26 Oct 1733, Eccleshall Holy Trinity, father's first name John** (archive ref D3767/1/5, page 89). No mother is given in the transcript.
+   - Siblings, all Eccleshall Holy Trinity, father John: John 14 Nov 1730 (buried 1 Dec 1738, aged 8), Thomas "Kirbey" 14 Jul 1732 (page 85), Mary "Kerby" 20 Feb 1735 (page 97). Burial of Mary KERBEY, spouse's first name John, Eccleshall 20 Mar 1740. Residences quoted: Wetwood 1730, Croxton 1732-33, Fair Oak 1735-40 (all in Eccleshall parish).
+   - Banns: John Furber of Adbaston x Elizabeth Kirby of Adbaston, 26 Feb 1759, Adbaston St Michael, page 5 (the same entry as the FamilySearch index; the wording "Spouse's residence Adbaston" is new to me).
+   - Burial: Elizabeth FURBUR, Adbaston St Michael, 2 Mar 1810, age 76 (so born about 1733/4), reference D4183/1/3.
+   - Baptisms to John and Elizabeth Furber at Adbaston: Mary 28 Jan 1760, Elizabeth 11 Apr 1762, Ann 1 Sep 1765, John 29 Jun 1767 (the site lists all four; the baptisms name the mother as Elizabeth).
+   - John Furber bapt 4 Jun 1723 Adbaston, "Farbor", father Tho, mother Anne; buried Adbaston 14 Jan 1792. This is the same John Furber baptism I held as POSSIBLE for the groom in Q500.
+   - Marriage of Thomas Kerby (b. 1732) x Elizabeth Weedman, 2 Nov 1762, Adbaston, and Mary Kerby x Francis Simcock, banns 3 Feb and marriage 18 Feb 1760 at Eccleshall.
+   - The site's own narrative says John Furber witnessed Mary Kerbey's marriage as her brother-in-law. I could not see a witness on the quoted marriage text, so I treat that statement as unverified.
+   - The site names the mother of the Kerbey children as "Mary", from the 1740 burial "Mary, spouse John". No baptism it quotes names her.
+   I checked what it says against FreeREG: Eccleshall after 1667 and Adbaston after 1726 are not on FreeREG, so FreeREG could neither confirm nor refute any of it. The Cheswardine baptisms to Thomas Kerby and Elizabeth (Sarah 1763, James 1768) the site quotes are in the Shropshire collection, not on FreeREG either.
+
+**Answers to Richard.**
+- *Elizabeth Kirby baptism about 1735, and does it name parents?* The best fit is Elizabeth KERBEY, bapt 26 Oct 1733, Eccleshall Holy Trinity, to a John (per a Findmypast transcript quoted on ryfisher.com). It names the father only; it names no mother. It is not on FreeREG. I could not see the Findmypast page or the register. I put the identification as the 1759 bride at POSSIBLE, upper end: the supporting points are the spelling (Kerbey, Kerby and Kirbey are variants in one family), the neighbourhood (Fair Oak and Croxton are in Eccleshall parish, near Adbaston), and an Elizabeth Furbur buried at Adbaston at age 76 in 1810, which gives a birth of 1733/4. Against, or missing: the tree says 1735, the one record linking John Furber to the family (the witness claim) is unverified, and I have not seen the full Findmypast result list to know that no other Elizabeth Kirby/Kerbey fits.
+- *Alice Pugh records:* none that fit. See items 1-4.
+- *Candidate existed:* UNKNOWN for this Alice Pugh (no record of a woman of that name who could be an Eccleshall-area mother in 1733-35).
+- *Is she Elizabeth's mother:* UNRESOLVED. If the 1733 Kerbey baptism is Elizabeth's, then no record names her mother, and the best inference (the 1740 burial of Mary, wife of John) points to Mary, not Alice. That is an inference, not a record. It could still be that Alice was an earlier wife who died, but nothing shows it. I do not grade CONTRADICTED, because the baptism names no mother and the identification is only POSSIBLE.
+- *CONFIRMED:* no.
+
+**Agree/disagree with Helper 6.** I agree with UNRESOLVED (candidate existed UNKNOWN; mother of Elizabeth UNRESOLVED) and with Elizabeth's surname Kirby at PROBABLE (index only). I disagree on one point of fact: Helper 6 (and my own Q500) wrote that no free baptism fits an Elizabeth Kirby/Kerby born about 1730-40. There is one, the Eccleshall 1733 Kerbey baptism, but it lives behind Findmypast, so it did not show on FreeREG. That lead also fills two gaps from Q500: Elizabeth's possible burial (Adbaston, 2 Mar 1810, age 76) and a candidate father, John Kerbey of Croxton/Fair Oak (his own burial is not in the quoted records: the 1 Dec 1738 Eccleshall burial is his son John, aged 8).
+
+**What would settle it.**
+- View the Findmypast or FamilySearch images: Eccleshall baptism 26 Oct 1733 (is a mother named?), the 1759 Adbaston banns (ages, parishes), the 18 Feb 1760 Eccleshall marriage (witnesses), the 2 Mar 1810 Adbaston burial.
+- A marriage of John Kerbey about 1728-29 (Eccleshall, Adbaston or Staffordshire peculiars), to see the bride's name and whether it is Mary or Alice.
+- The Adbaston register (SPRS/BMSGH printed 1727-1839; or the £5 Midland Ancestors PDF, not bought).
+
+**Sources not opened:** FamilySearch (403, coverage gap); Findmypast (paywalled; the pages were only seen as quoted on ryfisher.com); Eccleshall and Adbaston registers; the Adbaston printed volume or PDF (nothing bought); the Staffordshire Record Office Eccleshall peculiar marriage records.
+
+No tree edits, adds or merges. No Q or PARENT rows claimed. Q618-Q622 untouched.
