@@ -18,3 +18,13 @@ FamilySearch Scotland indexes (searched 9 Dec 2026). ark base: https://www.famil
 - John Smith b 27 Nov 1830 /ark:/61903/1:1:VQQV-B9W ; John Smith chr 24 Jan 1832 (b 16 Jan) /ark:/61903/1:1:VQQV-B9H
 - Thomas Smith chr 3 Aug 1832 (b 12 Jul) /ark:/61903/1:1:VQQK-MB9
 Also: father index "Thomas Smith, spouse Martha Johnson, child John Ogilvy Smith" /ark:/61903/1:1:VQQV-B9J (Births & Baptisms)
+
+5. CATHERINE SMITH (m. John Edwardson 1839)  [searched 9 Dec 2026, FamilySearch; ark base https://www.familysearch.org]
+Baptism/birth candidates (Catherine/Catharine Smith, b. ~1808-1823, Shetland):
+- Catherine Smith, chr 31 Aug 1809 (b 25 Aug 1809) BRESSAY; parents Thomas Smith & Johanna Hunter. /ark:/61903/1:1:X1Z4-26R  (different Thomas; mother Johanna Hunter, so NOT Martha)
+- Catherine Ann Smith, b 25 Nov 1819 FETLAR; father Gilbt. Smith. /ark:/61903/1:1:VQQN-3Q2
+- (Catherine Mary Smith b1811 Unst, parents Gilbert Smith & Barbara Dishington, d.1891 civil reg: /ark:/61903/1:1:XS7Z-RVM5 - not an Edwardson)
+- NO Unst baptism of any Catherine/Catharine Smith 1808-1823 surfaced; none with father Thomas Smith in Unst; none with mother Martha.
+1839 marriage John Edwardson x Catherine Smith, Unst: NOT FOUND in Scotland Marriages index (searched Edwardson/Unst 1838-40 and John Edwardson/Catherine Smith 1836-42; only civil-registration child records returned).
+Civil-registration children of John Edwardson & Catherine/Catharine Smith Edwardson (parents' side only): Magnus John XSSG-T31T; Joan X9GN-WSLD; Magnus X9GN-WSGY and X9GN-WYHX; Eliza X95N-MXSM; Thomasina X9GX-B9XT; Martha Thomasina 6TFL-RPW9; Mary Ann 6TFL-BRNC; Robert XSFB-PJGK. (all /ark:/61903/1:1:...). NOTE naming pattern: Magnus, Thomasina, Martha Thomasina - suggestive (not proof) of Thomas/Martha/Magnus family.
+Thomas Smith x Martha Johnsdaughter marriage XY7Q-WQW page: only 27 Jan 1817 Unst, spouse Martha Johnsdaughter; no residence/other detail. Magnus baptism VQQK-S5T page: b 13 Nov 1822, chr 16 Nov 1822, father Thomas Smith only; no residence/mother.
