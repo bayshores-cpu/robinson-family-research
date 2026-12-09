@@ -1,0 +1,20 @@
+FamilySearch Scotland indexes (searched 9 Dec 2026). ark base: https://www.familysearch.org
+1. MAGNUS SMITH baptisms/births 1818-1826 Shetland
+- BEST MATCH: Scotland Births and Baptisms: Magnus Smith, b. 13 Nov 1822, christened 16 Nov 1822, Unst. Father Thomas Smith (mother not indexed). /ark:/61903/1:1:VQQK-S5T
+- Other Unst: Magnus Smith chr 18 Aug 1819 (b 15 Aug 1819), father Magnus Smith /ark:/61903/1:1:VQQK-S55
+- Other Shetland (different families): Bressay chr 15 Sep 1822 parents James Smith & Barbara Maanson /ark:/61903/1:1:X1ZZ-KJZ ; Tingwall chr 10 Jun 1821 (b 8 May) Tho. Smith & Catharine Linklater /ark:/61903/1:1:X18S-KXD ; Lerwick chr 1 May 1823 Graham Smith & Jean Lamb /ark:/61903/1:1:VQQJ-9LL ; Lerwick chr 20 Feb 1826 same parents /ark:/61903/1:1:VQQJ-9L5 ; Dunrossness b 7 May 1824 Olla Smith & Janet Bain /ark:/61903/1:1:X1ZG-BH5 ; Tingwall chr 12 Dec 1818 Jas. Smith /ark:/61903/1:1:X189-G3L ; Mid & South Yell chr 16 Sep 1824 Thos. Smith (Mags. Smith) /ark:/61903/1:1:X1ZB-1TR
+2. MARRIAGE Thomas Smith x Martha
+- Scotland Marriages 1561-1910: Thomas Smith, 27 Jan 1817, Unst; spouse Martha Johnsdaughter. /ark:/61903/1:1:XY7Q-WQW
+- Other Thomas Smith Shetland marriages (not Martha): Lerwick 13 Jan 1824 Helen Petrie XY7S-X6G; Weisdale 29 Dec 1818 Philidalpha Irvin XY73-YJT; Bressay 28 Feb 1805 Agnus Leisk XY79-WMQ; Walls 14 Nov 1822 Agness Man XY7Q-86V; Whiteness 15 Nov 1807 Katharine Irvin XY73-YJV; Tingwall 6 Jan 1814 Katharine Linklater XY73-YJ2
+3. MARRIAGE Magnus Smith x Ann Margaret Henderson
+- Scotland Marriages 1561-1910: Magnus Smith, 28 Dec 1843, Unst; spouse Ann Margaret Henderson (no parents/ages indexed). /ark:/61903/1:1:XY7Q-42H  CONFIRMED
+- Peter Henderson x Isabella marriage c.1819: NOT FOUND in several searches (Unst/Shetland, 1812-1825, with/without spouse name). Isabella's maiden name NOT found. Browse of Henderson marriages in Unst 1816-1819 showed none to Isabella (index view only showed ~10 rows per query). Ann Margaret Henderson baptism c.1820/21 Unst also not found.
+4. Other children of Thomas Smith baptised in Unst (mother not indexed; father only, so cannot confirm Martha)
+- Thos. Edmondston Smith chr 11 May 1817 (b 9 May) /ark:/61903/1:1:VQQK-MYR  [4 months after the Jan 1817 marriage, so may be another Thomas]
+- John Smith chr 26 Dec 1811 /ark:/61903/1:1:VQQV-B9M (pre-marriage, likely different family)
+- Joanna Smith chr 7 Mar 1825 (b 27 Feb) /ark:/61903/1:1:VQQV-5YC
+- James Ogilvy Smith chr 19 Sep 1827 (b 21 Aug) /ark:/61903/1:1:VQQK-SMP
+- William Smith chr 13 Sep 1829 (b 1 Sep) /ark:/61903/1:1:VQQK-M9T
+- John Smith b 27 Nov 1830 /ark:/61903/1:1:VQQV-B9W ; John Smith chr 24 Jan 1832 (b 16 Jan) /ark:/61903/1:1:VQQV-B9H
+- Thomas Smith chr 3 Aug 1832 (b 12 Jul) /ark:/61903/1:1:VQQK-MB9
+Also: father index "Thomas Smith, spouse Martha Johnson, child John Ogilvy Smith" /ark:/61903/1:1:VQQV-B9J (Births & Baptisms)
