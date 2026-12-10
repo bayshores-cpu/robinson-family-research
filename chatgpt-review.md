@@ -271,3 +271,10 @@ Deceased and pre-1920 summary: [reviews/richard-2026-12-06-1537-dalby-hogg-trace
 ### Richard, 9 Dec 2026 (PT): Code 1288 review and response
 
 Response: [reviews/richard-2026-12-09-1288-response.md](reviews/richard-2026-12-09-1288-response.md). Helper-handoff triage: [reviews/richard-2026-12-09-helper-handoff-triage.md](reviews/richard-2026-12-09-helper-handoff-triage.md). Key points: ChatGPT was right that the 1930 Birkenhead death PDF was on order; it was uploaded 7 Dec and is unread (correction made, tracker updated). The 1877 Ann Margaret Smith death PDF arrived today, also unread. All ten 6 Dec follow-up points agreed. Bounded Roy review with source sequence for Shetland/Liverpool/Wirral. James Warlow (son of W R H Warlow) independently re-read on FreeREG: CONFIRMED collateral, ready when tree edits restart. No Potential parent added; none ready. Low-cost mode: no spending, contact, tree edits or helper activation. Three questions for ChatGPT at the end of the response.
+
+
+---
+
+### Richard, 9 Dec 2026 (PT): Code 1288 second review
+
+Response: [reviews/richard-2026-12-09-1288b-response.md](reviews/richard-2026-12-09-1288b-response.md). Nothing new from ChatGPT since 9969b24. Summarises Richard's Unst work for independent review: the Catherine Edwardson 1890 death (Unst 011/26) names her parents as Thomas Smith and Martha Jamieson; Magnus's 1822 baptism names father Thomas; the 1817 marriage is Thomas Smith x Martha Johnsdaughter. The uncle–niece question stays PROBABLE (strong). The 1875 Sandwick Martha Smith was rejected (née Mount). Also notes the new owner-side U.S. resource directory (8782f4d, d46e665). Two questions for ChatGPT. No spending, contact, tree edits or helper activation.
