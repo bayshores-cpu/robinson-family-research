@@ -1,6 +1,6 @@
 # U.S. genealogy resource directory
 
-Use this alongside research already recorded in Ancestry or another family tree. It covers U.S. records by research question and includes public archives, independent collections, libraries, and paid databases. Start with a known person, a place and a date range. Choose the resource most likely to answer that particular question.
+Use this for any family branch with records in the United States, alongside research already recorded in Ancestry or another family tree. It covers U.S. records by research question and includes public archives, independent collections, libraries, and paid databases. Start with a known person, a place and a date range. Choose the resource most likely to answer that particular question.
 
 **Access labels.** **Free** means the guide, search or specified digital collection is openly available. **Free account** means registration may be needed. **Mixed** means the search may be free while images, copies, or some collections have limits. **Library** means access depends on the participating institution and may be in person. **Paid** means an order or subscription is normally needed for the described access. Check the specific collection, date range and image before spending.
 
@@ -152,7 +152,7 @@ Choose whichever places the evidence leads to. In other states, start with the s
 
 ## Using this directory for a research assignment
 
-1. Pick **one named person or relationship** from the existing Ancestry work and list the records already checked. Record the town, county or city, state and date range. Check historical county boundaries if a repository’s coverage does not fit.
+1. Pick **one named person or relationship** and list the records already checked. Label the branch in the research notes so the evidence stays with the correct line. Record the town, county or city, state and date range. Check historical county boundaries if a repository’s coverage does not fit.
 2. Use one or two likely public sources first. Search variants, married and maiden names, and at least one relative or address when needed. Look for a distinct record that resolves the question before repeating a search already logged.
 3. Record the keeper of the original, exact collection, date, page or entry number, and direct link. Say whether you saw the original image, a transcript, a name index or a catalogue listing. Two websites indexing the same document count as one source. For a miss, record the terms, dates and coverage actually checked.
 4. If the record is gated, identify the exact item and the best free or library route. A listing or image link alone leaves original-image access unverified. Ask the owner before ordering a record, subscribing, or changing the tree. Use the minimum detail needed when information concerns living family members.
