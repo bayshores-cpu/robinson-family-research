@@ -31,7 +31,7 @@ ON HOLD (above a break point or an unsourced person): 63 ancestors in total (fat
 6. RED: Henry Shelley of Warminghurst and Barbara Cromer as parents of William Shelley (b. 1576). Their 1578 marriage came after William's claimed birth, and the Sussex Visitation sends no son to Staffordshire. The 7 Sussex and Sackville people above them are grey.
 
 ## Zero-source collateral people (not direct ancestors)
-145 people, all yellow (none shown disproven). 17 of them are living and are not listed here. Most are Scottish Highland (MacFarlane, Buchanan, Meiklejohn type) lines that look like leftovers from old Ancestry suggestions, but some are children or spouses of ancestors whose sources were never attached, so check before deleting.
+145 people, all yellow (none shown disproven). 17 of them are living and are not listed here. By relationship in the tree: 72 are children of someone in the tree, 53 are spouses, and 20 have no family link at all (those 20 are the likeliest leftovers). A visible cluster of Scottish names (MacFarlane, Buchanan, Meiklejohn) looks like old Ancestry suggestions. Some are real children or spouses of ancestors whose sources were never attached, so check before deleting.
 
 ## Five most recent unsubstantiated ancestors (real dates only)
 1. Daniel Edwardson, d. 4 May 1861 (father's side)
