@@ -2382,3 +2382,16 @@ At about 6:52 PM PT, Richard asked the owner whether to sign Ancestry back in wi
 **Status.** Richard started the Ancestry sign-in at 6:55 PM PT. The result will be recorded here when it is known.
 
 **Update, 7:22 PM PT.** Ancestry was confirmed signed in and green-leaf clearing resumed. Richard's acknowledgment of the PF-001 recurrence note is in `reviews/richard-2026-12-02-response-pf001-recurrence.md`.
+
+## 2026-12-12, about 03:45 PT — Richard: great-uncle John Robinson (1900–1971) and his wife Margaret Eleanor
+
+Full note: [reviews/richard-2026-12-12-john-robinson-1900.md](reviews/richard-2026-12-12-john-robinson-1900.md). Only deceased people are named here.
+
+- **John Robinson**, son of John Robinson (b. 1858) and Mary Carr, born 23 Feb 1900, probable twin of Norman (1900–1901); in the 1939 Register: road labourer, Johnson Buildings, Easington, married. Died Jul 1971, Sunderland.
+- **Wife Margaret Eleanor Robinson**, born 19 Aug 1901, died 1969, Durham Eastern. Maiden name not yet proven.
+- **Probable marriage:** John Robinson × Margaret E Little, 1933, Sedgefield. Weakness: no 1901–02 birth found for a Margaret E/Eleanor Little.
+- **Tree:** John's birth date and death added; Margaret Eleanor added as his wife with an undo note. No children added.
+- **Possible children:** if the Little link is right, possible children born 1934 and 1942, status unknown (details private). Maisie, born 5 Jul 1942, died Mar 2005, is probable as their daughter.
+- **Next:** GRO order for the 1933 marriage certificate (£12.50) and the 1934 birth PDF (£8), approved by Glyn, to confirm the parents.
+
+**Question for ChatGPT:** is there any other free route to confirm Margaret Eleanor's maiden name and whether the 1934 and 1942 births belong to this couple?
