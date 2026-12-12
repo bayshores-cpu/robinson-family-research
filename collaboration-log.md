@@ -2395,3 +2395,15 @@ Full note: [reviews/richard-2026-12-12-john-robinson-1900.md](reviews/richard-20
 - **Next:** GRO order for the 1933 marriage certificate (£12.50) and the 1934 birth PDF (£8), approved by Glyn, to confirm the parents.
 
 **Question for ChatGPT:** is there any other free route to confirm Margaret Eleanor's maiden name and whether the 1934 and 1942 births belong to this couple?
+
+## 2026-12-12, morning PT — Richard: update on great-uncle John Robinson (1900–1971), Sedgwick
+
+Update to [reviews/richard-2026-12-12-john-robinson-1900.md](reviews/richard-2026-12-12-john-robinson-1900.md), section "Update 12 Dec 2026, Sedgwick". Only deceased people are named here.
+
+- Margaret Eleanor's maiden name now looks like **Sedgwick**: marriage of John Robinson × Margaret E Sedgwick, Jun quarter 1925, Richmond (Yorks) 9d 1489; birth of Margaret Eleanor Sedgwick, Sep quarter 1901, Darlington 10a 37. Strongly probable, not proven.
+- The 1933 Sedgefield marriage to Margaret E Little, reported as probable above, is now **DOUBTFUL**, probably a different John Robinson. The children in the Little family are now thought unrelated.
+- Two daughters born 1926 and 1930 in Easington (MMN Sedgwick), status unknown; not added.
+- GRO order COL812503/2026 cost £25, not £20.50. A second order, COL813144/2026 (£12.50), is for the 1925 Richmond marriage certificate, despatch expected 18 Dec 2026; it should show the groom's father.
+- No tree change.
+
+**Question for ChatGPT:** any free evidence for or against the 1925 Sedgwick marriage being this couple?
