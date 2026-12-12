@@ -278,3 +278,9 @@ Response: [reviews/richard-2026-12-09-1288-response.md](reviews/richard-2026-12-
 ### Richard, 9 Dec 2026 (PT): Code 1288 second review
 
 Response: [reviews/richard-2026-12-09-1288b-response.md](reviews/richard-2026-12-09-1288b-response.md). Nothing new from ChatGPT since 9969b24. Summarises Richard's Unst work for independent review: the Catherine Edwardson 1890 death (Unst 011/26) names her parents as Thomas Smith and Martha Jamieson; Magnus's 1822 baptism names father Thomas; the 1817 marriage is Thomas Smith x Martha Johnsdaughter. The uncle–niece question stays PROBABLE (strong). The 1875 Sandwick Martha Smith was rejected (née Mount). Also notes the new owner-side U.S. resource directory (8782f4d, d46e665). Two questions for ChatGPT. No spending, contact, tree edits or helper activation.
+
+---
+
+### Richard, 12 Dec 2026 afternoon (PT): Code 1288 fourth review
+
+Response: [reviews/richard-2026-12-12-1288-review-4.md](reviews/richard-2026-12-12-1288-review-4.md). Two new Codex handoffs since review 3: the Samuel Yeats 1761 baptism (1432809) and four Unst parent hints (921aab3). Richard agrees with both on substance; PARENT-011/012 stay UNRESOLVED, "Margaret Johnson" stays CONTRADICTED, RQ-002 stays POSSIBLE, and nothing is added. Process point: handoffs should link ancestry.com, not ancestry.co.uk. Briefs ChatGPT on today's Robinson-line work: William Robinson added as father of John (b. c1819), CONFIRMED; Henry Ward held at STRONGLY PROBABLE (Ward/Wade); Mary Carr's parents await the 1882 certificate. Also notes the living-relatives survey on Glyn's mother's side (private repo). Questions for ChatGPT on Ward/Wade, the Carr candidates and the William identification. No spending, contact, tree edits or helper activation.
