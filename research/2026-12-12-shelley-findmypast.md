@@ -27,8 +27,8 @@ Source: Findmypast Staffordshire parish collections (GBPRS/STAFF), images read w
 2. Re-read the Blymhill 1760 image, and check Blymhill or Church Eaton for a 1754 marriage entry.
 3. Look for a Robert baptism c.1690 at Ashley, Standon and Mucklestone (maybe under the father "Robertus"), and for a remarriage by Robert after 1691.
 
-## Update, 6:00 PM PT: image browse
-- **James bap. Eccleshall 4 Jan 1729/30: FOUND** on image GBPRS/STAFF/007566565/01714 (D3767/1/5), under the heading "March 1729" (Old Style year, so not indexed): "4 Bapt James Son of Robt and Jane Shelley". No abode. This upgrades the Robert & Jane → James link to **Documented**.
+## Update, 6:00 PM PT: image browse (corrected 6:10 PM PT)
+- **James bap. Eccleshall 4 Jan 1729/30: NOT YET VERIFIED.** The browse reported a find on image 007566565/01714, but Richard's own check of that image shows it covers Jan 1727/8 to early 1728 (page headed 1727, January entries from the 19th); the March "4" entries are a marriage and burials, not a Shelley baptism. Claim withdrawn; still searching the 1729/30 pages.
 - **Blymhill 1760: CLARIFIED** on image 007605022/00650 (BAP/1264183): "James ye son of James & Jane Shelley was baptized May 4th". The "June 1st" belongs to the next entry (a Meddins child). **Documented.**
 - **1754 marriage:** no Blymhill entry. The Church Eaton banns record says married by licence on 12 Aug 1754 (curate Jno Stevenson), so the place was probably Church Eaton. The next free check is the 1754 Lichfield allegation.
 - **Remaining weak link:** whether James b.1760 is the James who married Mary Furber in 1780 (age and place fit; no burial found).
