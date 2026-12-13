@@ -18,14 +18,19 @@ audited person has a substantiation colour:
 
 | Colour | Meaning |
 |---|---|
-| **GREEN** | OK. Sourced, or **known personally** (Glyn's own first-hand knowledge, recorded as an Ancestry source on 12 Dec 2026). |
-| **YELLOW** | Needs work: unsubstantiated or only weakly sourced. |
-| **RED** | Disproven. |
-| **GREY** | Cut off: every route from this person to Glyn runs through a RED person. |
-| **UNASSESSED** (new, neutral) | Not yet reviewed. Used for collateral people who have sources but were not part of the colour audit (see section 2.4). |
+| **GREEN: proven** | A record **states the relationship** between this person and the next person toward Glyn (a baptism or birth record naming the parents, a marriage register, a 1851+ census giving the relationship to the head, a will naming the child), or Glyn knows the person first-hand ("known personally", recorded as an Ancestry source on 12 Dec 2026). **And every person on the chain down to Glyn is also green.** |
+| **BLUE: documented, link unproven** | Real records about the person exist (military, death index, census without relationships, birth index, burial) but none proves the family link, **or** the chain down to Glyn contains a link that is not proven. Each blue person carries the name of the weak link. |
+| **YELLOW: unsupported** | Only other people's trees (Ancestry Family Trees, Geneanet and similar) or no sources at all. |
+| **RED: disproven** | Records show the person, or the parent link, is wrong. Never set automatically. |
+| **GREY: cut off** | Not disproven themselves, but every route to Glyn runs through a RED person. |
 
-Some people are also **on hold**: they can be reached from Glyn only through a break point or an
-unsourced person. On hold is a flag shown on top of the colour, not a colour of its own.
+The **chain rule**: a person is green only if their own link is stated by a record *and* the next
+person toward Glyn is green, all the way down. One unproven link therefore turns everyone above it
+blue until it is settled. A person who is not connected to Glyn at all can be at most blue. A GRO
+birth *index* entry (with the mother's maiden name) is an index, not proof: it counts as blue-level
+unless backed by a certificate or baptism. The 1841 census gives no relationships; 1851+ does.
+(This replaces the earlier scheme, in which any attached source counted as green; Glyn approved the
+change on 12 Dec 2026.)
 
 Glyn wants to see these colours on an actual family tree picture, not only in tables, in a viewer
 that he can customise. He also wants the colour tree to work like a shared GitHub project: he,
@@ -119,7 +124,7 @@ level-1 `_APID`, `RIN` or `REFN` if present, and list any person it cannot match
 Richard generates this file. A tested script is described in section 6.2. It is keyed by the
 Ancestry pid.
 
-Schema (version 1):
+Schema (version 2):
 
 ```json
 {
@@ -136,9 +141,9 @@ Schema (version 1):
     "people": 688
   },
   "summary": {
-    "ancestor_father": {"GREEN": 18},
-    "ancestor_mother": {"GREEN": 19, "YELLOW": 56, "RED": 2, "GREY": 7, "on_hold": 61},
-    "collateral": {"GREEN": 31, "YELLOW": 20, "UNASSESSED": 534},
+    "ancestor_father": {"GREEN": 13, "BLUE": 5},
+    "ancestor_mother": {"GREEN": 1, "BLUE": 61, "YELLOW": 13, "RED": 2, "GREY": 7},
+    "collateral": {"GREEN": 33, "BLUE": 369, "YELLOW": 182, "GREY": 1},
     "home": {"GREEN": 1}
   },
   "people": {
@@ -147,8 +152,19 @@ Schema (version 1):
       "gedcom_xref": "@I<pid>@",
       "name": "Display name (convenience copy; the GEDCOM name wins if they differ)",
       "in_gedcom": true,
-      "colour": "GREEN | YELLOW | RED | GREY | UNASSESSED",
-      "status": "Short label, e.g. OK, OK: KNOWN PERSONALLY, NEEDS WORK, DISPROVEN, CUT OFF BY A RED, NOT YET ASSESSED",
+      "colour": "GREEN | BLUE | YELLOW | RED | GREY",
+      "status": "PROVEN | DOCUMENTED, LINK UNPROVEN | UNSUPPORTED | DISPROVEN | CUT OFF BY A RED (with KNOWN PERSONALLY appended where it applies)",
+      "own_link_proven": false,
+      "own_link_evidence": "Record that states the link to the next person toward Glyn, or why none does",
+      "own_link_to": "pid of that next person",
+      "next_toward_glyn": "pid of the next person on the shortest route to Glyn (null if not connected)",
+      "weak_link": "BLUE only: the first unproven link on the chain, in words",
+      "documented_kinds": ["census", "death index"],
+      "tree_only_sources": 0,
+      "hand_checked": false,
+      "hand_check_note": "One line on what the hand-check changed or confirmed",
+      "assessed_by": "auto | hand-check | personal knowledge | audit",
+      "connected_to_glyn": true,
       "known_personally": false,
       "group": "home | ancestor | collateral",
       "side": "father | mother | null",
@@ -156,7 +172,7 @@ Schema (version 1):
       "relationship": "For collateral people, relationship text if known, else null",
       "on_hold": false,
       "break_point": false,
-      "reason": "Why this colour / hold, plain English",
+      "reason": "Why this colour, plain English; for BLUE names the weak link",
       "source_class": "SOURCED | WEAK | UNSUBSTANTIATED | null",
       "source_summary": "Main source titles, short",
       "citations": 0,
@@ -177,37 +193,46 @@ Field notes:
 - `side`: only for direct ancestors. Father's side = Robinson, and Smith/Edwardson of Unst.
   Mother's side = Yates, Thompson, Shelley, Cargill, Batt, Warlow, Bowker and others.
 - `generation`: 0 = Glyn, 1 = parents, 2 = grandparents, and so on. `null` for collateral.
-- `on_hold`: reachable from Glyn only through a break point or an unsourced person.
-- `break_point`: this person is itself a break point (people above are on hold).
+- `on_hold` (legacy audit flag): sits above an audit break point. In the new scheme BLUE plus `weak_link` carries this meaning.
+- `break_point`: this person is itself a break point (people above it are blue).
+- `own_link_proven`: a record states this person's relationship to `own_link_to`. The colour is
+  GREEN only if this is true **and** `next_toward_glyn` is itself GREEN (or is Glyn).
+- `documented_kinds`: record types attached, classified by Ancestry collection title with the
+  mapping table in `assess_engine.py` (census with/without relationship, birth/death/marriage index,
+  baptism, marriage register, burial, military, newspaper, probate, and so on).
+- `hand_checked`: the direct-ancestor pass compared the automatic result with the audit evidence and
+  the link ledger in the research repo; `hand_check_note` says what it changed.
 - `living`: from the audit where available; otherwise the audit rule "no death or burial date and
   born after 1910". The app uses this flag for the living-person toggle.
 - Unknown extra fields must be ignored by the app, so new fields can be added later.
 
-Current contents (sample generated locally 12 Dec 2026, not published): 688 entries, one for every
-person in the GEDCOM.
+Current contents (generated locally 12 Dec 2026): 688 entries, one for every person in the GEDCOM.
 
-| Group | Green | Yellow | Red | Grey | Unassessed | On hold |
-|---|---|---|---|---|---|---|
-| Glyn (home) | 1 | | | | | |
-| Ancestors, father's side | 18 | 0 | 0 | 0 | | 0 |
-| Ancestors, mother's side | 19 | 56 | 2 | 7 | | 61 |
-| Collateral | 31 (known personally) | 20 | | | 534 | |
+| Group | Green | Blue | Yellow | Red | Grey |
+|---|---|---|---|---|---|
+| Glyn (home) | 1 | | | | |
+| Ancestors, father's side | 13 | 5 | 0 | 0 | 0 |
+| Ancestors, mother's side | 1 | 61 | 13 | 2 | 7 |
+| Collateral (585) | 33 | 369 | 182 | | 1 |
+| **All 688** | **48** | **435** | **195** | **2** | **8** |
 
-The 534 unassessed collateral people all have at least one source citation, but the colour audit
-only covered direct ancestors and zero-source collateral. They are shown in a neutral colour until
-they are assessed. Glyn himself is marked green, "known personally".
+The previous version of the data (before the 12 Dec 2026 recode) had 423 green; 375 of those moved
+to blue and 60 yellow moved to blue. Every collateral person has been assessed, so there is no
+"unassessed" colour any more. The mother's-side chain is blue mainly because one link (Glyn's mother
+to her parents) has no record that states it; the father's side is held back by one link as well.
+Glyn himself is green, "known personally".
 
 Matching check for the app: if `gedcom.sha256` differs from the loaded GEDCOM, show a small notice
 "Status file was made for a different export" and list pids that are in one file but not the other.
-People in the GEDCOM with no status entry are shown as UNASSESSED.
+People in the GEDCOM with no status entry are shown with the fallback style, labelled "no status".
 
 ---
 
 ## 3. Views and features
 
 All views use the same colours, and every coloured box also shows the status as words or a letter
-(G, Y, R, X for grey, ? for unassessed), so the meaning survives black-and-white printing and
-colour-blind viewing. On-hold people get a small "HOLD" badge or a dashed outline.
+(G, B, Y, R, X for grey), so the meaning survives black-and-white printing and
+colour-blind viewing. Blue people show their weak link in the detail panel.
 
 1. **Pedigree (ancestors) chart**, centred on Glyn, going left to right or bottom to top (pick one,
    left to right is fine), with Glyn's father and father's ancestors on one side and his mother and
@@ -224,12 +249,12 @@ colour-blind viewing. On-hold people get a small "HOLD" badge or a dashed outlin
    `https://www.ancestry.com/family-tree/person/tree/73996324/person/<pid>/facts`
    (opens in the normal browser; this is the only outbound link, and only when Glyn clicks it).
 4. **Search** by name (partial, ignores case and accents), and by pid.
-5. **Filters**: colour (multi-select), side (father / mother / collateral), group, on hold only,
+5. **Filters**: colour (multi-select), side (father / mother / collateral), group, weak link, 
    living / deceased, known personally. Filters can hide people or just dim them (dim is the default,
    so the tree shape stays visible).
 6. **Legend**: always visible or one click away, built from the config file.
 7. **Summary dashboard**: counts per colour for ancestors by side, collateral, and all people;
-   on-hold count; known-personally count; living count; unmatched/unassessed count. Should match the
+   on-hold count; known-personally count; living count; unmatched / no-status count. Should match the
    table in section 2.4 for the current data.
 8. **Printable large-print mode**: print stylesheet for **landscape US Letter**, font a little
    larger than normal (about 11–12 pt body, names in boxes at least 10 pt), legend and dashboard on
@@ -251,20 +276,19 @@ colour-blind viewing. On-hold people get a small "HOLD" badge or a dashed outlin
   `people-status.json` that is not in the config is shown with a fallback style and listed in the
   legend as "unknown status", never dropped.
 - Suggested defaults: GREEN `#D9F2D9`, YELLOW `#FFF2B3`, RED `#F5C2C2`, GREY `#D6D6D6` (same tints
-  as the printed report), UNASSESSED white with a light blue border.
+  as the printed report), BLUE `#D6E6F7`.
 
 Example:
 
 ```json
 {
   "statuses": [
-    {"colour": "GREEN", "label": "OK / sourced or known personally", "fill": "#D9F2D9", "mark": "G"},
-    {"colour": "YELLOW", "label": "Needs work", "fill": "#FFF2B3", "mark": "Y"},
+    {"colour": "GREEN", "label": "Proven", "fill": "#D9F2D9", "mark": "G"},
+    {"colour": "BLUE", "label": "Documented, link unproven", "fill": "#D6E6F7", "mark": "B"},
+    {"colour": "YELLOW", "label": "Unsupported", "fill": "#FFF2B3", "mark": "Y"},
     {"colour": "RED", "label": "Disproven", "fill": "#F5C2C2", "mark": "R"},
-    {"colour": "GREY", "label": "Cut off by a red", "fill": "#D6D6D6", "mark": "X"},
-    {"colour": "UNASSESSED", "label": "Not yet assessed", "fill": "#FFFFFF", "border": "#9BB7D4", "mark": "?"}
+    {"colour": "GREY", "label": "Cut off by a red", "fill": "#D6D6D6", "mark": "X"}
   ],
-  "on_hold": {"style": "badge", "text": "HOLD"},
   "default_depth": 5,
   "font_scale": 1.15
 }
@@ -298,25 +322,32 @@ Example:
 
 ### 6.2 Script that builds people-status.json
 
-Richard's script `make_people_status.py` (kept locally; can be copied to the private repo later):
+Richard's scripts `make_people_status.py` and `assess_engine.py` (kept in the private repo under
+`tree-viewer-data/scripts/`; `make_people_status.py` imports `assess_engine.py`):
 
-- Reads the audit data (`data.pkl`: 102 direct ancestors with colour, side, generation, on-hold and
-  reasons; 51 zero-source collateral), the newest GEDCOM, and the list of 31 people Glyn vouched for.
-- Starts every GEDCOM person as UNASSESSED, applies the ancestor rows, then the collateral rows,
-  then turns the vouched-for collateral people GREEN "OK: KNOWN PERSONALLY", then marks Glyn.
-- Adds the known-issue notes used in the large-print report, and writes the summary counts.
-- Tested 12 Dec 2026: 688 entries, all matched to the GEDCOM, counts agree with the large-print v3
-  report.
+- Reads the audit data (`data.pkl`: 102 direct ancestors with colour, side, generation and reasons;
+  51 zero-source collateral), the newest GEDCOM, and the list of 31 people Glyn vouched for.
+- `assess_engine.py` classifies every citation by its Ancestry collection title with an auditable
+  mapping table (`MAPPING`), reads the family structure, and decides for each parent, child or
+  spouse link whether a record states it (child-side records for parent links; census
+  co-residence only with relationship wording, or a child aged 15 or under in the household).
+- Propagates colour from Glyn outward (breadth-first): an ancestor is reached only through Glyn or
+  another ancestor; collaterals through a parent, child or spouse edge. A person is GREEN only if
+  their own link is proven and the next person toward Glyn is GREEN; otherwise BLUE with the weak
+  link named. Only trees or no sources: YELLOW. RED and GREY come unchanged from the audit.
+- Hand-check pass on the direct ancestors: edge-level overrides and audit break points, each with a
+  one-line note; `NO_HAND=1` shows the purely automatic result for comparison.
+- Writes the summary counts.
 
 Outline:
 
 ```python
 ged, header = read_gedcom(ged_path)          # pid = xref minus "@I" / "@"
-people = {pid: unassessed_entry(pid) for pid in ged}
-for r in audit_ancestors: apply colour, status, side, gen, on_hold, reason, sources
-for r in audit_zero_source_collateral: apply colour, status, relationship, reason
-for pid in personally_known: people[pid].update(colour="GREEN", status="OK: KNOWN PERSONALLY", known_personally=True)
-people[home_pid].update(group="home", colour="GREEN", known_personally=True)
+rel = build_relations(ged)                   # parent / child / spouse edges
+for every edge: own_link_proven = record_states_link(edge) or personally_known or hand_check_override
+bfs from Glyn: colour = GREEN if own_link_proven and next_toward_glyn is GREEN
+                       else BLUE if documented records exist (name the weak link)
+                       else YELLOW; RED / GREY from the audit
 write JSON with metadata, gedcom sha256 and summary
 ```
 
@@ -452,7 +483,7 @@ locally on Glyn's Mac or by Richard.
 
 1. **MVP**
    - Load GEDCOM + people-status.json from the local private clone; join by pid.
-   - Pedigree chart centred on Glyn with coloured boxes, letters, HOLD badges, depth control, pan/zoom.
+   - Pedigree chart centred on Glyn with coloured boxes, letters, weak-link notes, depth control, pan/zoom.
    - Person detail panel with Ancestry link.
    - Search, legend, colour/side filters.
    - Summary dashboard with counts.
@@ -469,16 +500,16 @@ locally on Glyn's Mac or by Richard.
 
 ## 10. Acceptance tests
 
-1. With the real data on Glyn's Mac, the dashboard shows: father's ancestors 18 green; mother's
-   ancestors 19 green, 56 yellow, 2 red, 7 grey, 61 on hold; collateral 31 green (known personally),
-   20 yellow, 534 unassessed; total 688 people.
+1. With the real data on Glyn's Mac, the dashboard shows: father's ancestors 13 green, 5 blue;
+   mother's ancestors 1 green, 61 blue, 13 yellow, 2 red, 7 grey; collateral 33 green, 369 blue,
+   182 yellow, 1 grey; Glyn green; total 688 people (48 green, 435 blue, 195 yellow, 2 red, 8 grey).
 2. Every GEDCOM person is matched to a status entry by pid; the unmatched list is empty.
 3. Glyn is at the centre of the pedigree; his parents appear in generation 1, with the father's side
    and mother's side on opposite sides.
 4. Clicking any box opens the detail panel with the correct Ancestry link for that pid.
-5. A grey person shows "X" and "CUT OFF BY A RED"; an on-hold person shows HOLD.
+5. A grey person shows "X" and "CUT OFF BY A RED"; a blue person's detail panel names the weak link.
 6. Search finds a person by partial name and by pid.
-7. Filters by colour, side, on hold and living work, and clearing them restores the full view.
+7. Filters by colour, side, weak link and living work, and clearing them restores the full view.
 8. With the network turned off, the app loads and works fully. The browser's network panel shows no
    requests to any outside host.
 9. Print preview is landscape letter, fonts a little larger than normal, colours printed, and living
@@ -510,8 +541,9 @@ Key points:
   to the public repo. Use fictional fixtures for tests.
 - GEDCOM is Ancestry 5.5.1. The Ancestry person id is the xref: "0 @I<pid>@ INDI".
   Join to people-status.json by pid. Handle CONC/CONT.
-- Colours: GREEN ok/known personally, YELLOW needs work, RED disproven, GREY cut off by a red,
-  UNASSESSED not yet assessed; on_hold shown as a HOLD badge. Statuses come from a config file
+- Colours: GREEN proven (a record states the link and the whole chain to Glyn is green, or known personally),
+  BLUE documented but link unproven (names the weak link), YELLOW unsupported, RED disproven, GREY
+  cut off by a red. Statuses come from a config file
   so new ones can be added.
 - MVP views: pedigree chart centred on Glyn with coloured boxes, person detail panel with link
   https://www.ancestry.com/family-tree/person/tree/73996324/person/<pid>/facts, search, filters,
@@ -528,7 +560,8 @@ Key points:
 
 1. Is it OK for ChatGPT/Codex to have read and write access to the private repo
    `robinson-dna-research-private`? Without it, ChatGPT cannot see or change the colour data.
-2. Should the 534 collateral people who have sources but were not colour-audited stay neutral
-   ("not yet assessed"), or should Richard assess them so every box has a colour?
+2. Should Glyn's personal knowledge (now Glyn, his parents and 31 relatives) also cover his siblings
+   and other relatives whose parent links are index-only? That would turn them green. (Decided
+   12 Dec 2026: the new proven / blue / yellow scheme replaces "assessed or not".)
 3. Should the viewer start with living people shown (for Glyn's own use) and hide them only when
    printing or exporting? (Recommended.)
