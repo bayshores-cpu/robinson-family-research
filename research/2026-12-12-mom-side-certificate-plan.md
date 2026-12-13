@@ -110,6 +110,21 @@ GRO order form, https://www.gro.gov.uk/gro/content/certificates/
 - 13 yellow ancestors on the mother's side are on hold above "Warlow gap": Joseph Warlow, Mary Ann Bowker, Margaret Bowcock, George Bowker, Mary Davenport, Hannah Shawcross, William Robert Harris Warlow, Mary Allecock, Phoebe Shawcross, George Davenport, James Bowker, Bromfield Bowcock, Anthony Shawcross.
 - 12 of the 13 have sources. George Davenport has none, and the Davenports above him have their own unsourced gaps.
 
+## Link 3: father of Robert Shelley (married Trentham, 10 Apr 1721)
+
+Added to answer Glyn's request (12 Dec, 4:06 PM PT) to check all three for free proof.
+
+- **No GRO certificate exists for this link.** Civil registration in England and Wales began in July 1837. Robert was born about 1690 (tree: 1690, Chatcull, Staffordshire) and died in 1736 (buried Eccleshall, February 1735/6). The proof has to come from parish registers, bishop's transcripts or wills.
+- **Free check today (FreeREG):**
+  - Robert Shelley baptisms 1670-1710: 1 hit, Romford, Essex, 5 Nov 1700. It is not him.
+  - Robert Shelly baptisms 1670-1710: 0 hits.
+  - All Shelley baptisms 1675-1705: the Staffordshire rows include no Robert. Eccleshall, Ashley and Trentham do not appear among the Staffordshire Shelley baptisms for these years, so this is a coverage gap, not proof that no baptism exists.
+- **Existing repo position:** his father is UNKNOWN, and this is the break in the Shelley line.
+  - The tree's parents, Robertus Shelley and Maria North, are not supported.
+  - Candidates are only POSSIBLE: Robertus, baptised Ashley 25 Oct 1679, son of John and Johanna (transcript only); and Robert, baptised Eccleshall 1705, son of Thomas.
+- **Verdict: not free and sufficient.** No free record found names his father. It is not a certificate question either. The next steps are register images: the Ashley 1679 baptism image, the Ashley register 1694-1705, and a Lichfield will search. These need a browser or subscription and were not done in this run.
+- **Yellows above this link:** 7 yellow ancestors on the mother's side are on hold above the Robert Shelley break, plus 2 red and 7 grey.
+
 ## Cost if Glyn chooses to order
 - Margaret's birth PDF: £8. This is the one certificate needed.
 - Benjamin's birth PDF: £8, optional.
