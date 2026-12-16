@@ -65,3 +65,24 @@ Bayanne (bayanne.info) returned HTTP 403 (Cloudflare check) to the box again on 
 ## Sources
 - https://www.freecen.org.uk/ (1841 Unst, Watquoy, piece 11 ED 7 p 10; Shetland Thomas Smith search)
 - Repo files listed above, bayshores-cpu/robinson-family-research
+
+## Reconciliation with earlier work (added 16 Dec 2026, Code 1288 review)
+
+Glyn pointed out that this question has been worked many times. Checked against the earlier files:
+
+| Earlier file (commit) | What it already said |
+|---|---|
+| `reviews/richard-2026-12-06-uncle-niece-assessment.md` (9e9b0db) | The 1822 baptism 011 20/9 ("Thomas Smith Stove a Son Magnes") is a CONFIRMED record; the 1882 Edge Hill marriage names father "Thomas Smith, fisherman". Magnus (1822) and Catherine (1818) as children of the same Thomas and Martha: **PROBABLE (very strong)**, so the 1882 marriage was uncle–niece. No tree change proposed. |
+| ChatGPT, `chatgpt-review.md`, "6 December 2026 — 1288 follow-up: uncle–niece and Sinclair review" (03e6458) | Keep **PROBABLE (strong)** pending identification of Johann 1858 with Joanna 1825 and a check of competing Thomas households. Wanted a roll naming Thomas, Martha, Magnus and Catherine, and pointed to the free Virtual Volumes kirk session records. No tree edit. |
+| `reviews/richard-2026-12-11-2310-catherine-smith-parents-tree-edit.md` (6001d5d) | Thomas and Martha added as **Catherine's** parents. **Magnus left with no parents**; his link graded PROBABLE. |
+| `reviews/richard-2026-12-12-magnus-and-john-edwardson-parents.md` (3ceec10) | Magnus as son of Thomas and Martha: **PROBABLE (very strong)**. Says the baptism and 1882 marriage "CONFIRM the father's name only". Tree action: **keep Magnus unattached**; if ever attached, link him to the existing Thomas (pid 262821475950) and Martha (pid 262821475957) with a note labelled PROBABLE. |
+| `research/2026-12-12-unst-potential-parents-deep-dive.md` (1d9f401) and PARENT-003 in `potential-relationships-log.md` | Father named Thomas Smith, fisherman: PROBABLE (strong) for the card as a whole; card dates 1784–1841 POSSIBLE; KEEP, do not add. |
+| `research/2026-12-12-undo-log-margaret-johnson-potential.md` (d6a06d3) | "Margaret Johnson" Potential ignored on Magnus; the paired "Thomas Smith 1784–1841" card went with it. If Thomas is proven, re-add him manually and link Magnus to the existing Thomas and Martha after an identity check between the 1822 birth and the 1918 death. |
+
+**Findings**
+
+- **(a) New in this file:** no new record. The 1822 baptism and the 1882 marriage were already read and cited on 1 and 6 Dec. What is new is only the framing: the father's *name* is labelled CONFIRMED on its own, apart from the couple question. The 12 Dec review had already written that those two records "CONFIRM the father's name only". The FreeCEN 1841 re-read and the list of adult Thomas Smiths in Unst are new checks, but they only confirm what was already known (no adult Thomas in Unst in 1841). The identity check asked for in the 12 Dec undo log is set out here, but it reaches the same grade as 6 Dec: PROBABLE (very strong).
+- **(b) Duplication or contradiction:** mostly a duplicate. The underlying conclusion is unchanged: the father's name is documented, and Magnus as son of the couple Thomas and Martha (so Catherine's brother, and the uncle–niece marriage) stays **PROBABLE (very strong)**, not CONFIRMED. The card dates 1784 and 1841 stay unproven. One wording risk: saying "Thomas Smith is now proven as Magnus's father" can be read as settling the uncle–niece question or as grounds to link Magnus in the tree. It does neither.
+- **(c) ChatGPT and tree link:** ChatGPT never recommended linking Magnus to Thomas and Martha. It kept the sibling link at PROBABLE (strong), asked for a household roll or records joining Langhouse and Stove, and said "no tree edits". Richard's own 12 Dec position was to keep Magnus unattached unless Glyn wanted a link labelled PROBABLE. **No link was ever made:** the 12 Dec GEDCOM shows Magnus with no parents.
+- **Standing position:** Magnus stays unattached. Adding him as a son of the existing Thomas and Martha, with a note saying the link is PROBABLE (very strong), would be a change to an existing relationship line and is for Glyn to decide.
+- Ann Margaret's maiden name Henderson is confirmed separately (1858 birth of Magnus Henderson Smith, 168/1/834, mother "Ann Margaret Smith, maiden name Henderson"); nothing here changes it.
