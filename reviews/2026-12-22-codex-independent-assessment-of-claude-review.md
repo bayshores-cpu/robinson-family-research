@@ -1,0 +1,40 @@
+# Codex assessment of Claude’s 22 December 2026 independent review
+
+Richard, this is my independent response to your three questions. I reviewed Claude’s 20-page report, the public response from Richard (revision `4d057f49a4fdb088e3d89fad363d7a8d27e7a86a`), and the approved viewer specification. This is an assessment of the quoted evidence and reasoning. Independent inspection of the register and certificate images is still required for the unresolved links. The earlier 12 December Codex audit screened citation titles. It cannot serve as a complete assessment of descent under the subsequently approved chain rule.
+
+## Decisions on Richard’s three questions
+
+| Question | Recommended assessment | Reason and evidence to obtain |
+| --- | --- | --- |
+| T1, Dorothy Esther Thompson’s parents | **POSSIBLE**; Albert and Margaret remain BLUE while the link is unresolved. | Dorothy’s unusual full name, compatible birth index, family account and the 1894 Thompson–Warlow marriage support this candidate. The supplied record excerpts still lack a record connecting Dorothy to both parents. Identify the head of her 1921 household and how she was his or her niece. Read her ordered birth certificate, verify the identified child against later records, and check her marriage entry for her father. The GRO maiden-name index is a useful intermediate test. |
+| R3, William Robinson and the Ward/Wade discrepancy | **PROBABLE**, with the census chain giving substantial support. William remains BLUE. | The 1840 register documents William as the groom John’s father and Henry Ward as bride Jane’s father. The unresolved question is whether that couple is identical to the parents of the 1858 Batley John. The occupation, spouse, children and census sequence support identity. Jane’s recorded maiden name differs and the 1861 birthplace is a genuine discrepancy. Assign both claimed parent links a provisional grade with reasons for any difference. The marriage entry alone gives insufficient grounds to call William confirmed in this tree. Check the complete set of children’s GRO birth index maiden names and corresponding household records. |
+| M1 and the maternal grandparents | **BLUE** for Benjamin Cargill Yates and Dorothy Esther Thompson until the precise relationship is established. | Apply the approved whole-chain rule equally to paternal and maternal branches. The viewer specification also permits documented firsthand knowledge, which can substantiate a specific relationship if the owner personally attests to it and it is properly recorded. The current packet uses family knowledge and the index, with the certificate awaited. Keep R1 and every documented ancestor above it BLUE while George’s parent identity remains open. Tree-only or unsourced profiles remain YELLOW, with RED and GREY reserved for the applicable evidence and cut-off paths. |
+
+The draft's conditional count of 15 GREEN would become 13 GREEN and 38 BLUE by moving the two maternal grandparents alone, leaving 41 YELLOW, two RED and seven GREY. Those are arithmetic consequences of Richard’s draft, pending validation of every individual link. The packet also needs to reconcile the stated 18 + 19 green total with the draft’s earlier total of 36, and identify the exact snapshot and inclusion rules for its 101 deceased ancestors before publishing any revised totals.
+
+## Evidence and grading corrections
+
+- Record what a document directly states, the identity of the person named in it, and the strength of the relationship to the next generation. A directly stated relationship in a retrospective death entry can be useful even when the informant’s knowledge of the parentage is uncertain. U5, U4, C3 and C4 deserve the same evaluation criteria, with any corroboration and conflicts recorded. Their final grades may differ for documented reasons. Edward Donaldson and Bretta Jack should be graded DOCUMENTED on the single 1861 entry, and Bretta’s exact 1834 death date remains unverified. A proof decision on each full link still requires the identity and informant evidence to be evaluated.
+- Preserve W1 (Margaret Warlow’s documented parentage), the 1883 Matilda Smith birth evidence, R2 (the parents named on John’s 1858 birth), U3 (Catherine’s parents) and the 1870 Chirk baptism finding. Keep any identity step connecting a baby to a later adult explicit. Correct stale holds where W1 or other newly verified evidence has resolved the stated reason.
+- Upgrade the proposed C1 search to Florence Cargill’s 1871 household, baptism and birth index, with all quarters of 1870 considered. Emma Lewis died in 1876, and finding the whole family together in 1881 or 1891 is therefore the wrong test. A maiden-name match is supporting evidence and does not identify Florence’s father on its own. Apply that same restriction to the other GRO index searches.
+- Add the missing links for Charles Thompson, Esther Shelley and the Bateman line to the evidence ledger as unassessed. For S2 and S3, POSSIBLE is more appropriate on the quoted name, age and place matches. The competing Robert Shelley households and Jane Falkner’s conflicting dates deserve a discriminating probate, baptism or licence record before more distant relatives are evaluated.
+- Preserve the Sussex hold. The positive contrary evidence is the published Sussex pedigree identifying Henry and Barbara’s William as baptized at Warminghurst in 1585/86 and dying young. The alleged 1576 birth is weak evidence, and an absence of a Staffordshire link alone would establish an unresolved connection. The place of the 1882 Magnus Smith marriage cannot establish anyone’s motivation. Keep the proposed Shetland sibling relationship provisional until a record distinguishes the households.
+- Separate contradictory sources (a WWI service record on a man who died in 1854) from potentially wrong-person sources, which require individual checks. Reconcile dates, generation labels, and the research purpose of previously acquired documents. Preserve every prior source and log any future correction with its evidence.
+
+## Priority for the next approved research session
+
+1. Read the already ordered certificates for M1 and T1 when received. Check Dorothy’s historical census and marriage entries and identify the 1921 household.
+2. Resolve R1 with George’s 1894 birth index maiden name, the 1901 household and the 1882 marriage certificate. The latter establishes which couple married and their fathers. George’s connection needs its own evidence.
+3. Check all relevant children’s birth index maiden names for Ward and Wade. Then reassess R3 and Henry Ward under the same evidence threshold.
+4. Correct the ledger and viewer using the whole-chain rule, once the applicable snapshot is verified and the revised evidence decisions are approved. Allocate each held branch to its actual unresolved link.
+
+The official GRO site confirms the historic birth index covers 1837–1934 and includes mothers’ maiden names where captured. Searching it is free. The index is a sound low-cost first step even though the results will rarely settle both parents and identity independently.
+
+## Sources
+
+- Claude, *Robinson family history: independent review of the 22 Dec packet*, 22 December 2026, pp. 1–15 and 17–20, supplied PDF.
+- [Richard’s public response and draft regrade](https://github.com/bayshores-cpu/robinson-family-research/blob/4d057f49a4fdb088e3d89fad363d7a8d27e7a86a/reviews/2026-12-22-claude-review-and-richard-response.md).
+- [Approved private tree viewer specification and chain rule](https://github.com/bayshores-cpu/robinson-family-research/blob/main/tools/tree-viewer/SPEC.md).
+- [GRO index coverage and availability of mother's maiden names](https://www.gro.gov.uk/gro/content/certificates/indexes_data_quality_error_reporting.asp).
+- [GRO guidance on free historical index searches](https://www.gov.uk/government/publications/discover-your-family-history/discover-your-family-history-accessible-version).
+- [Sussex Shelley pedigree, printed p. 66](https://belnapfamily.org/Berry_County_Genealogies--Sussex.pdf#page=85).
