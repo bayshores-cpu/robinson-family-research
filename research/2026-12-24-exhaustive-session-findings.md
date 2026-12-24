@@ -502,3 +502,21 @@ Notes and 12 screenshots are in /workspace/batch9/.
   - In 1861 Ellen Jane is at Sherburn Hill with James (79) and Jane (77) Carr. She is a daughter of James Carr (PROBABLE), which makes her an aunt or great-aunt of Joseph Carr.
   - Jonathan was born at Denholme, Yorkshire.
   - Their daughters: Ann C (5), Elizabeth (3) and Mary (2).
+
+## Batch 19 (11:45–11:56 ET) — the two Magnus Smiths, Elizabeth Carr, Allecock
+- **Two different men: CONFIRMED.** Matilda's father is the elder Magnus Smith.
+  - **Magnus Smith, shipwright, born about 1823 in Shetland.** Censuses:
+    - 1891: 23 Fell St, Seacombe (RG12/2897 f115 sch 304), with "Whillamina" 46 and children Matilda 8, James N 6, William 4 and Thomas.
+    - 1901: 20 Shakespeare Rd, Seacombe (RG13/3405 f164).
+    - 1911: 5 Fountain St, Birkenhead (RG14/22022 sch 49), aged 88.
+    - Death: Birkenhead, Dec qtr 1918, 8a 1186, aged 96.
+  - **Magnus Henderson Smith, born 2 Jul 1858 in Aberdeen** (ScotlandsPeople 168/1/834; FS 1:1:XS9R-85JH), son of Magnus Smith × Ann Margaret HENDERSON. He married Ann Wolliscroft in 1895 and died Jun qtr 1937, Liverpool North 8b 290.
+  - **Analyst note:** whether the Aberdeen father Magnus is our shipwright Magnus (an earlier marriage, which would make Magnus Henderson Smith Matilda's half-brother) is POSSIBLE only. The name and occupation fit is suggestive, not proof. This bears on RR-27, the Henderson link. GRO order COL775172 (the 1895 marriage) concerns Magnus Henderson Smith, so it will not name Matilda's father as groom; it may still name the groom's father.
+- **Elizabeth Carr married John Anderson, 20 Dec 1840, Pittington: CONFIRMED.** In 1841 she is Elizabeth Anderson, 18, with John, 24, at East Street, Sherburn (FS 1:1:MQBW-472).
+  - But FS 1:1:MQBW-HCK shows an Elizabeth Carr, aged 20, in James Carr's 1841 household. So two Elizabeths, or a double entry. UNRESOLVED.
+  - A John Anderson was buried 29 Sep 1850, aged 29 (PROBABLE). This fits the "widow" in 1851.
+  - The Blakey 1841 bride is probably Robert Carr's daughter (in 1851 the Blakeys are living with Robert Carr), so REJECTED for our Elizabeth.
+  - **Joseph Carr's parentage: UNRESOLVED.** The 1842 baptism names his mother Elizabeth CARR, while our Elizabeth was Anderson by then. The Kelloe marriage indexes his father as George Dobson.
+- **Mary Allecock: baptised 10 Jun 1778, Nantwich, daughter of Josiah × Ann. PROBABLE** (FMP GBPRS/B/771208706/1 and the bishop's transcript GBPRS/B/741902496/1). Her age at burial in 1849 (71) fits.
+  - Josiah Allecock × Ann Davis married 27 Jan 1766 (FS 1:1:F3R9-DM1).
+  - Will of Mary Bowcock, widow, Nantwich, 1849 (FMP GBPRS/CHS/748063955): PROBABLE that it is hers.
