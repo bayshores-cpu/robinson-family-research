@@ -408,3 +408,22 @@ Notes and 12 screenshots are in /workspace/batch9/.
   - Note: Charles is 12 in 1841, so born c1828–29. That clears the earlier six-month-gap worry over a 1827 Charles.
 - **Esther Shelley's baptism: NIL** (FreeREG; Findmypast Staffordshire). There is a GRO birth for SHELLEY Esther, Stone, Sep quarter 1842, 17/181, but she was 21 in 1861 and 27 at her 1867 marriage, both pointing to c1840. A different surname on the same index page proves nothing, so this is POSSIBLE only.
 - Files: /workspace/batch12/.
+
+## Batch 13 (10:40–10:51 ET) — Bowcock, Bowker, Lowe, Carr/White
+- **Bromfield Bowcock × Mary ALLECOCK: CONFIRMED (index).** 14 Sep 1800, Nantwich (FamilySearch Cheshire PR 1:1:F3R9-LJ6; BT 1:1:NHL3-7B9).
+  - Children baptised at Nantwich (CONFIRMED, index): Ann 5 Nov 1800 (buried 1801); Mary Ann 4 Aug 1802 (later Mrs Hollowood, m. 1848); Maria 7 Dec 1804; Elizabeth 6 Sep 1807; Ann 23 Oct 1810 (m. William Burgess 1847); **Margaret 18 Oct 1813** (m. George Bowker 1847); William 28 Feb 1819.
+  - Bromfield buried 26 Feb 1834, Nantwich, aged 65 (1:1:F3R6-2TL), CONFIRMED (index). Mary buried 30 Jul 1849, aged 71 (GRO Nantwich 19/35), PROBABLE.
+  - Bromfield's baptism: 1 Sep 1767, Chester St Oswald, son of William (1:1:FQ68-YXX). POSSIBLE–PROBABLE: it's the only Cheshire candidate, but about 2 years off his burial age.
+- **James Bowker × Catharine JOHNSON: CONFIRMED (index).** 27 Dec 1803, Nantwich (1:1:F3R9-GLC; BT 1:1:NHL3-RTY).
+  - Children (Nantwich): William 1804, James 1806, Elizabeth 1809, Mary 1812, **George 30 Sep 1814**, Thomas 1818, Sarah 1820 (buried 1834 aged 14). This upgrades George as son of James and Catherine to PROBABLE (strong): it fits the widow Catherine living with George in 1851.
+  - Burials: James 25 Jan 1835, aged 58, PROBABLE. "Katharine Widow Bowker" 17 Jan 1855, aged 78, PROBABLE (the 1851 age of 72 fits).
+- **Lowe:** Hannah's baptism 17 May 1798, Eccleshall (born 14 Mar 1797), parents Thomas and Ann (1:1:N651-JJ2): **CONFIRMED (index)**, up from PROBABLE.
+  - Siblings, PROBABLE one family: Ann 1780, Jane 1781, Mary 1783, John 1784, Joseph 1787, Abraham 1792, Martha 1794, James 1802.
+  - Thomas Lowe × Ann HAYWARD, 16 Jun 1777, Staffordshire, parish not shown (1:1:NJ9B-J3V): POSSIBLE.
+  - Eccleshall burials Ann 1837 (aged 81) and Thomas 1841 (aged 88): POSSIBLE.
+- **Carr × White:** the 1854 Trimdon marriage is reconfirmed (both of Grange Colliery, both fathers miners; DDR/EA/PBT/2/253).
+  - NIL on Findmypast, FamilySearch and Ancestry: Joseph's and Isabella's baptisms; the James Carr and George White families in 1841 and 1851; Joseph and Isabella in 1861.
+  - Ruled out: the 1861 Trimdon Joseph (RG09/3698 f.45 p.24, son of another Joseph and Isabella); the Penshaw Joseph (parents James and Mary); Joseph Carr × Isabella Cole, Kelloe 1861.
+  - POSSIBLE lead: the 1901 Joseph Carr, single retired miner, born Kelloe c1834 (FamilySearch 1:1:XSCQ-PFX).
+  - Note: the 1871 Edmondsley household already found (RG10/4990 f.109 p.12) remains the key link for Mary Jane.
+- Files: /workspace/batch13/.
