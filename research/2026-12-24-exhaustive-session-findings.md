@@ -661,3 +661,32 @@ Florence Emma 1895 Q1/538; Hannah Dorothy 1897 Q4/466; **Benjamin Cargill 1899 Q
 Charles 1868 Q1/429 (absent 1871, poss. d. infancy, POSSIBLE); Frances Charlotta Claretta 1869 Q3/433; **Albert James 1871 Q2/490 (Glyn's great-grandfather)**; Lizzie Mary 1872 Q4/479; Annie Maria 1874 Q1/493; Joseph Bateman 1875 Q4/476; Ellie Shelley 1877 Q3/489 ("Esther G." in 1881); Frederick Charles 1879 Q2/503; Hugh Owen 1883 Q4/436. All CONFIRMED.
 
 No tree edits, no spending, no contact. Credits spent: 0.
+
+---
+
+## Batch 28 (Dec 24, ~1:50 PM ET) — Four recently-found couples pushed one generation back (view-only; 0 credits, 0 spend)
+
+All pre-1900 ancestors → public repo. No tree edits.
+
+**1. Carr line (dad's side, via Mary Jane Carr):**
+- **James Carr (pitman) × Jane KENNEDY, marriage CONFIRMED:** 29 Jun 1805, Penshaw, by banns, both of Penshaw; Jane spelt "Kenedy". Witnesses Adam Kenedy & Robt Mitcheson. FMP Durham Marriages BT DDR/EA/PBT/2/205 (DURHAM/BT/MAR/0110215/1; NDFHS GBPRS/M/356089007/1). Penshaw BTs record their children Elizabeth (the ancestor) & Ann, of Wapping — family link CONFIRMED.
+- **James Carr's parents: PROBABLE** — Ralph Carr (pitman) × Mary née Forster, of Wapping; James bap. 28 Oct (year not indexed) Penshaw, entry No.124 (DURHAM/BT/BAP/0560801; FS image S3HY-DCX3-DY7 img 401). Same street/trade; no other Wapping Carr fits.
+- **Jane Kennedy's baptism: NIL** at Penshaw. Likely kin at Wapping: Adam, son of John Kennedy (pitman) × Margaret née Coatman (m. Penshaw 1814). Witness Adam Kenedy likely her father/brother.
+- Note: 1851 census (FS index) gives James's birthplace as Burtley, Durham; 1841 places him at Pittington — to reconcile with the Wapping baptism.
+
+**2. Cole line (dad's side, via Isabella Cole):**
+- **John COLE × Mary HOLMES, marriage CONFIRMED:** 1 Mar 1843, Bishopwearmouth St Michael (FMP GBPRS/M/356380927/1; FreeBMD Mar q 1843 Sunderland 24/200 lists Mary Holmes as bride).
+- 1851 Shadforth HO107/2391 f521 p45: John 38 b. Houghton-le-Spring, Mary 32; children Mary Jane 10, **Isabella 7**, John 4, William 1. 1861 Wingate RG9/3750 f86 p27 (indexed "Coel"): John 48 b. Colliery Row, Mary 43 b. West Rainton. → **Isabella Cole b. ~1844**, not 1847.
+- Next (not done): baptisms of John (~1813 Colliery Row) & Mary Holmes (~1818 West Rainton).
+
+**3. Warlow line (mom's side, via Margaret Josephine Warlow):**
+- **Frances BATTS baptism PROBABLE:** 5 Oct 1774 Lymington, dau Richard Batts (GBPRS/B/800289597/1); mother probably Hannah Bays (Richard × Hannah Bays m. Lymington 21 Nov 1771, GBPRS/M/810066061/1); later Lymington Batts baptisms name Richard & Hannah.
+- **James WARLOW baptism: NIL** — no Hampshire baptism ~1760–80 in FMP or Ancestry; likely from outside the county or unindexed.
+- Correction: son William Robert Harris Warlow b. 6 Dec 1800, bap. 12 Jan **1802** Lymington (GBPRS/B/800291391/1); siblings Richard 1798, Elizabeth Brown 1803.
+
+**4. Bowker line (mom's side, via Mary Ann Bowker):**
+- George Bowker bap. 30 Sep 1814 Nantwich, son of James (GBPRS/B/771217313/1).
+- **James BOWKER baptism PROBABLE:** 9 Aug 1778 Acton nr Nantwich, son of **William & Jane** Bowker (GBPRS/B/766040596/1; BT GBPRS/B/741077845/1). Supported by burial of a James Bowker of Nantwich 25 Jan 1835 aged 58 (~b.1777, GBPRS/D/767571579/1). Alternative (less likely): James son of George bap. 1785 Nantwich (would be 18 at the 1803 marriage) — census ages would settle it.
+- **Catharine JOHNSON baptism POSSIBLE:** 19 Oct 1777 Acton nr Nantwich, dau Thos Johnson (GBPRS/B/766040461/1); mother not given, other Johnson families possible.
+
+No tree edits, no spending, no contact. Credits spent: 0. (Image note: today the FMP Durham BT images, FamilySearch-hosted, opened in both viewers — not locked.)
