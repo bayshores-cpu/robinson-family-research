@@ -741,3 +741,6 @@ Image: certificates/scotlandspeople/edwardson-1861-death.jpg (private repo). Ent
 Image: certificates/scotlandspeople/magnus-smith-1822-baptism.jpg (private repo). This page is the Unst baptism **index** for 1822 (columns: birth date | baptism date | entry), not a full register entry, so it carries no mother's name, occupation or witnesses. The only "Magnus" on the page is dated **25 Dec** with a father reading like "Thomas Clark in Valyord," not Thomas Smith, and the expected 13/16 Nov dates don't appear. Reading is faint/uncertain. **Conclusion: this image does not confirm Magnus Smith's mother.** Magnus's parentage (Thomas Smith × Martha Johnson/Johnsdaughter) still stands on the independent evidence already logged — the 1817 Unst marriage and Catherine (Smith) Edwardson's 1890 death naming Thomas Smith × Martha Jamieson. P8 removed from the buy list (no value added; image already owned).
 
 No tree edits, no spending, no contact.
+
+## Order note (Dec 24, ~2:30 PM ET)
+- **Carr–Cole 1861 marriage certificate ON ORDER** (GRO COL853468/2026, £12.50 paid, est. despatch 5 Jan 2027): it is to settle Joseph Carr's father — the marriage index shows the groom's father as "George Dobson", and the certificate will confirm or correct that.
