@@ -569,3 +569,24 @@ Notes and 12 screenshots are in /workspace/batch9/.
 **4. Magnus & Williamina's later sons:** Thomas Sinclair Smith m. 12 Apr 1917 Birkenhead St Paul, bachelor 26, father Magnus Smith, to Elsie McLean (CONFIRMED, Ancestry 62258/5814798; FreeBMD Jun 1917 Birkenhead 8a/835); his death PROBABLE Mar qtr 1949 Birkenhead 10a/113 age 58. James Nicholson Smith marriage PROBABLE Jun qtr 1907 Birkenhead 8a/1050 (spouse possibly Alice Bennett); his death NIL (candidates Sep 1927 Liverpool age 42, or Mar 1952 too young). WWI service not yet checked for either. No descendants researched (privacy).
 
 Credits spent: 0. No tree edits, no spending, no contact.
+
+---
+
+## Batch 24 (Dec 24, ~12:51 PM ET) — Durham Carr/Anderson paternity, Elizabeth Carr's parents, Nantwich lines back
+
+**Dad's side — major advance on the Carr branch:**
+- **Joseph Carr's upbringing CONFIRMED.** 1851 census (HO107/2391 f.327 p.11 sched.45, Sherburn Hill, Durham): Joseph Carr, 8, b. Sherburn Hill, living under surname Carr in the household of James Carr (69) & Jane (65) — his grandparents (listed loosely as "son"). Emanuel & Elizabeth Bulmer are "visitors" in the same household, already married (Elizabeth 32, b. Wapping, Durham). Findmypast GBC/1851/0015937521. This is PROBABLE our Joseph (m. Isabella Cole 1861) — name, age, surname, grandparents all fit.
+- **Joseph's paternity:** his 1842 Chester-le-Street baptism names mother Elizabeth Carr only, no father (Findmypast GBPRS/B/303614292/1). No bastardy/settlement record found. He was raised a Carr by his maternal grandparents, so he stays a Carr; father UNRESOLVED.
+- **Elizabeth Carr's marriage to Emanuel Bulmer** 2 Feb 1851 Shadforth (FamilySearch 1:1:NNV2-FV3, reg p.107 #213; father James). Index mislabels her "single" (should be widow); image locked from home.
+- **Elizabeth Carr's parents PROBABLE (strong): James Carr (pitman) × Jane KENNEDY, of Wapping, Co. Durham.** Elizabeth bap. Penshaw, dau of James & Jane (née Kennedy), of Wapping — matches her 1851 birthplace. Findmypast Durham BT DDR/EA/PBT/2/205 (FamilySearch image 3:1:S3HY-DCX3-D3R, saved /workspace/batch24/penshaw.jpg). My reading of the image: the entry falls just after a dated Sept 1817 entry on the page, so the baptism is **spring 1818** (consistent with her 1851 age 32). **This adds a new ancestor couple on the direct Carr line: James Carr × Jane Kennedy.**
+- **John Anderson (Elizabeth's 1840 husband) death:** the 29 Sep 1850 burial (FamilySearch 1:1:JC4X-F2Q) is from the GATESHEAD register, not Pittington/Shadforth, so DROP it (NIL). Civil death PROBABLE Dec qtr 1850 Durham 24/62 (district covers Pittington/Shadforth), but pre-1866 indexes give no age — needs GRO certificate or the Shadforth burial register (film 1894217 / DGS 7565335, locked from home; no Shadforth John Anderson 1849–51 in Findmypast Durham Burials).
+
+**Mom's side — Nantwich lines back:**
+- **Josiah Allecock × Ann Davis marriage CONFIRMED:** licence bond 26 Jan 1766, married Nantwich 27 Jan 1766 (Findmypast M/737028143/1, M/770155139/1, M/745180086/1). Josiah ~20 (b. ~1746), heel-maker of Nantwich; buried Nantwich 22 Jan 1815 aged 69 (D/767569636/1). **Josiah's own baptism NIL** (no Allecock/Allcock Cheshire baptism 1743–49 on Findmypast or FamilySearch) — line ends here on free sources.
+- **Bromfield Bowcock baptism CONFIRMED in index:** 1 Sep 1767 Chester St Oswald, son of William (Findmypast GBPRS/B/765465993/1). **William Bowcock's details NIL** (only a POSSIBLE Chester burial 1800, b. ~1722).
+
+No tree edits, no spending, no contact. Credits spent: 0.
+
+### For Glyn / Paid-queue candidates from batch 24
+- **Shadforth burial/marriage register (film 1894217, DGS 7565335):** locked from home on FamilySearch; holds the 1851 Bulmer–Carr marriage image (confirms Elizabeth = widow) and possibly John Anderson's burial. Not on Findmypast Durham Burials. → For Glyn (FamilySearch access / Durham Record Office), not a straight purchase.
+- **GRO death cert, John Anderson, Dec qtr 1850 Durham 24/62 (£12.50):** would confirm he died before Elizabeth's 1851 remarriage and give age/cause. Settles whether Joseph was born before or outside the Anderson marriage. → Paid queue candidate (low priority; Joseph stays a Carr regardless).
