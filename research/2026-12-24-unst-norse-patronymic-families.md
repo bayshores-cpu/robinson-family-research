@@ -509,3 +509,48 @@ Glyn approved viewing the two register images. 6 ScotlandsPeople credits were us
 - **Burials:** Unst Jameson burials run from 1834 to 1853, including Margery 1834, Ursula 1834, John 1845, John 1850, Magnus aged 70 in 1851 and William aged 90 in 1851. None can be identified as Martha's father.
 - **Possible relatives on the same page as Martha:** Williamina, daughter of Thomas Jameson, 04 Dec 1790, residence Mailand. James, son of Walter Jameson, 28 Nov 1790, residence Houstin.
 - **Conclusion:** Martha's mother is still unknown, and no Jameson generation is added. The identification stays PROBABLE.
+
+## Free sources pass, 24 Dec 2026 ~4:20 AM
+
+Richard · Research. Free sources and already-held subscriptions only. **No ScotlandsPeople credits used.** Deceased people only. No tree edit.
+
+### Unst kirk session CH2/385/2 (Virtual Volumes, 22 images)
+
+- **Catalogue:** "Minutes (1797-1843), Accounts (1797-1828), Rolls (1823-1832), Births (1825)".
+- **Actual layout:**
+  - images 1–6: minutes Nov 1828–1843
+  - images 7–12: young communicants rolls 1823–1832
+  - images 13–14: could not be reached
+  - images 15–19: accounts and poor lists 1797–1828
+  - image 20: minutes from 4 Nov 1797 to 1798
+  - images 21–22: births 1824/25–26, mostly rubbed out
+- **Gap:** there are no minutes between about 1800 and Nov 1828. RQ-039's target years 1817, 1818 and 1822 fall in that gap. For 1825 only the births section exists.
+- **Possible roll names:** "Thomas Jamieson, Moul" (1823, image 7) and "William Henderson, watcoy/watguey" (1830, image 11). Neither is tied to our families.
+- **Target names:** none of the target surnames (Smith, Edwardson, Donaldson, Jack) or farms appear in the minutes, accounts or births.
+- **Viewer:** https://www.scotlandspeople.gov.uk/virtual-volumes/volume-images/volume_data-CH2-385-2/REX00412
+- **RQ-039:** reworded in research-queue.md: the target years fall in the 1800–1828 minutes gap; close as unanswerable from CH2/385/2 unless another volume exists.
+
+### OS Name Books (read in ScotlandsPeople Virtual Volumes, because ScotlandsPlaces is gone)
+
+| Place | Reference | Reading |
+|---|---|---|
+| Stove | OS1/31/21 p.238 | A dwelling with an attached slated schoolroom, property of Mssrs [?] Scott |
+| Greenfield | OS1/31/23 p.43 | A farmhouse, property of Mr Spence; the authorities include Mr J. Spence and a [?] Jamieson |
+| Budigarth | OS1/31/23 p.39 | Three small houses, Edmondston of Buness |
+| Watquoy ("Watguey") | OS1/31/23 p.35 | Mrs Edmondston of Buness; the authorities include a [?] Jamieson |
+| Northdale | OS1/31/23 p.20 | Listed |
+| Greatgavy | possibly "Gritguoy", p.210 | Unconfirmed |
+| Vatster, Yell | "Vatsetter", OS1/31/13 p.237 | Listed |
+
+No new relationships came from the Name Books. Greenfield and Watquoy are estate farms, and a Jamieson appears among the local authorities.
+
+### Yell OPR (004/006), free ScotlandsPeople index
+
+- **JOHN JACK's children:** Margarett 05/10/1740 (10/29), Kathren 09/10/1743 (10/33), James 03/09/1746 (10/43), Elisabath 12/12/1747 (10/50), John 27/07/1755 (10/83). This John Jack is a good fit as a candidate father for Bretta Jack, but it is not proof, and Bretta's own baptism is not indexed.
+- **Not found:** a baptism for Bretta; Elizabeth Jack 1780–95; any Edward with father Donald (all 65 DONALD* rows checked); any Edwardson-surname rows; Daniel 1782.
+- **Edward Donaldson's children:** Willamina 1780 and Henry 1790.
+
+### British Newspaper Archive (already subscribed)
+
+- **"Well-known bird watcher dead — Mr Henry Edwardson of Unst"**, Shetland News, 2 Aug 1928, p.4. He lived at Burrafirth, died 9 Jul aged 74, and watched at Hermaness from 1888 for the Edmondstons. No parents are given. He is very likely one of the Edwardson family, but that is not shown.
+- Searches for Magnus Smith, Jameson Greenfield, Watquoy and Budagarth found nothing relevant.
