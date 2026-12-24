@@ -269,3 +269,25 @@ Notes and 20 screenshots are in /workspace/batch5/.
 - Children, all Oswestry district: Sarah, Christiana, William, Benjamin and Hugh Batt are PROBABLE; John, James and Susan are POSSIBLE.
 - Joseph "Yeats" × Jane Hibbert, 28 Jun 1826, Dinton: POSSIBLE to PROBABLE.
 - Joseph and Jane in 1841 and 1851: not found.
+
+## Batch 6: Carr marriage, Warlow and Bowker (9:29 AM ET)
+Notes and screenshots are in /workspace/batch6/.
+
+**Robinson × Carr parish entry: not found online.**
+- The 1882 Durham GRO index page 10a/469 has four names on it: Robinson John, Carr Mary, Akenhead Thomas and Hancock Jane. That means the index alone doesn't prove who married whom.
+- The 1911 census (via FamilySearch) shows John Robinson at Castle Eden, married in 1882, with his wife Mary and son Arkless. The couple is already consistent with the GRO mother's maiden name of CARR for their children.
+- Searched with no match: Findmypast's Durham marriages (the only 1882 hit, at St Giles, is a different Mary Ann Bowden) and FreeREG.
+- Durham Records Online refused the connection (ERR_CONNECTION_CLOSED) from both the browser and curl, so I couldn't search it this session.
+- **What settles it:** the posted 1882 marriage certificate (GRO COL773041, sent 3 Dec) names Mary's father. Mary Jane Carr, daughter of Joseph and Isabella, stays a PROBABLE identification until it arrives.
+
+**Warlow**
+- Joseph Warlow's birth: CONFIRMED, Sep quarter 1844, West Derby 20/922.
+- Joseph in 1861: CONFIRMED (RG09/2679 f.13 p.19). Aged 16, a shipbroker's clerk boarding at 19 Great Georges Place, Liverpool, born in Walton.
+- Joseph's baptism and the family in 1851: NIL. He married at a nonconformist chapel, so his baptism may be nonconformist too.
+- Possible parents: William Warlow and Mary Davenport, married 31 Aug 1824 in Liverpool (FamilySearch ark NKJL-XMT). POSSIBLE, not yet verified.
+
+**Bowker (CONFIRMED from census transcripts)**
+- 1851 (HO107/2169 f.688): Welch Row, Nantwich. George Bowker, 36, earthenware dealer; his wife Margaret, 37; Mary Ann, 5 months; and Catherine, 72.
+- 1861 (RG09/2619 f.93): the same household, with Mary Ann now 10 and her sister Ellen, 7.
+- 1871 (RG10/3713 f.81): George, now a toy dealer, with his sister-in-law Mary Hollowood and his grandson George Picton Warlow, aged 1.
+- Margaret's maiden name is still unknown. Hollowood is a possible clue.
