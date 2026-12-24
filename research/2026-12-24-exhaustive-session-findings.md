@@ -128,3 +128,12 @@ Differences from the queue's sibling list:
 - Jane Ward candidate: Jane Warde bap 4 Jun 1818, York All Saints North Street, parents Henry & Mary (Ancestry 62232 rec 1401047; Borthwick PR/Y/ASN/4). POSSIBLE only.
 - 1841: John 20, Jane, Mary 6m, York St Olave Marygate, HO107/1241/11/1, images NRYHO107_1241_1241-0168/-0169 (Ancestry 8978 pid 11801914). Birthplace column (-0169) unread. William at Nun Monkton 1841: inconclusive (place filter failed).
 - FOR GLYN: check Findmypast Yorkshire Baptisms (Borthwick) for Nun Monkton 1815–1823 John son of William — paid source he already has, not in Allow rule.
+
+## FAM-R0 — John Sr's other children (Dec 24, ~8:10 AM ET)
+- Henry (b.1844 Riccall): 1891 RG12/4055 f.135 p.6 Cornforth (Coxhoe) — Henry 46, Margaret H 44, no children. CONFIRMED. 1901 RG13/4632 f.94 p.37 Cornforth Lane — Henry 56, Margaret H 54 b. Fishburn, nieces Ethel A 13, Sarah J 10 (George's daughters). CONFIRMED. 1911 RG14/29691 ED10 Cornforth Lane, West Cornforth — Henry 66 b. "York", coke yard labourer; Margaret H 64. CONFIRMED. Death PROBABLE: Mar q 1916 Sedgefield 10a/244 age 71. Marriage NOT FOUND; Margaret's maiden name unknown (FreeBMD candidates Teesdale Dec1866 10a/349; Auckland Jun1867 10a/251, Jun1873 10a/361, Mar1876 10a/231; Stockton Jun1868 10a/103; Durham Dec1873 10a/602).
+- William (b.1842 Rawcliffe): 1871 RG10/4282 f.6 p.3 Tollerton, unmarried, 28. CONFIRMED. 1881/marriage not found.
+- James & Ann: at home unmarried 1871 (same record). 1881/marriages not found. Ann–Oliver POSSIBLE; FreeBMD Ann Oliver Durham marriages 1868–72: Darlington Dec1868 10a/3, Mar1870 10a/9; Auckland Jun1869 10a/269; Sunderland Dec1869 10a/635; Stockton Sep1870 10a/69 (Annie); Gateshead Dec1872 10a/1278.
+- George (b.1861 Castleton): 1891 RG12/4055 f.141 p.18 Cornforth — George 30, wife Elizabeth Em 29, Dora 5, Ethel Annie 3, Sarah Jane 6m. PROBABLE. 1901/1911 not found; marriage not searched.
+- Mary (b.1840): death candidates only (Selby Jun1843 23/396 etc.). POSSIBLE.
+- Parents' 1881 household not located.
+- Next: Henry 1916 death / Margaret maiden name; GRO marriage index images; 1881 siblings without birthplace filter; George marriage (c1884–85 Durham, Elizabeth Em).
