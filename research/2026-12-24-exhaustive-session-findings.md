@@ -744,3 +744,50 @@ No tree edits, no spending, no contact.
 
 ## Order note (Dec 24, ~2:30 PM ET)
 - **Carr–Cole 1861 marriage certificate ON ORDER** (GRO COL853468/2026, £12.50 paid, est. despatch 5 Jan 2027): it is to settle Joseph Carr's father — the marriage index shows the groom's father as "George Dobson", and the certificate will confirm or correct that.
+
+## Batch 32 (Dec 24, ~2:35–3:05 PM ET) — FreeREG/FreeCEN scripted pass: Carr origins, Cole parents, Woolliscroft, Dobson (0 credits, 0 spend)
+
+Sources: FreeREG and FreeCEN, scripted, no login. Findmypast/Ancestry/FamilySearch/ScotlandsPeople need a signed-in browser, which this pass did not use. No tree edits, no contact.
+
+**1. James CARR (m. Jane Kennedy 1805 Penshaw): origin upgraded POSSIBLE → PROBABLE.**
+- FreeREG Chester-le-Street bishop's transcript, baptism **30 Apr 1780**: James, son of **Joseph (pitman) × Ann**, abode **Birtley** (FreeREG record 6833796b865574fb7a21d8ad). Batch 30 had this baptism as index-only with no residence. The residence **Birtley** matches James's 1851 birthplace "Burtley".
+- Siblings of the same Joseph × Ann, all of Birtley, pitman: Joseph bap. 11 May 1777, Ann 18 Oct 1778, Andrew 19 May 1782, John 31 Mar 1785, Ralph 29 May 1787 (FreeREG Chester-le-Street BTs).
+- Parents' marriage, PROBABLE: **Joseph Carr × Ann LOFTUS, 19 Aug 1776, Chester-le-Street** (FreeREG 68337ebc865574fb7a243320). It is in the same parish, and the first child follows in May 1777. Other Durham Joseph Carr marriages in the window are Joseph × Sally Errington 1777 Lanchester and Joseph × Hannah Palliser 1778 Darlington, both in other parishes. Neither is linked.
+- Date check: PASS (1780 birth, aged ~25 at the 1805 marriage). Still PROBABLE, not CONFIRMED: no record yet ties the 1780 Birtley James to the Penshaw/Pittington pitman by name.
+- New ancestor leads (FB): parents of Joseph Carr and of Ann Loftus (Chester-le-Street, c1740–55).
+
+**2. Jane KENNEDY's parents: still POSSIBLE (William & Jane, Lamesley).** FreeREG has no Lamesley Jane "Kenneby" 1786 baptism (Lamesley coverage is partial). Nothing new.
+
+**3. John COLE's (bap. 1816) parents: marriage upgraded NIL → PROBABLE. George COLE × Margaret REED, Horton, Northumberland, 24/26 Mar 1801** (FreeREG 5c78698ef493fd7d52bb24fd BT; 66f42f69b18f7cc774741bb2 PR).
+- Sibling baptisms name the mother as **Margaret, maiden surname REED**:
+  - Richard, born 27 Sep 1802, bap. 16 Oct 1802 Horton, "1st son"; father George, banksman, native of North Biddick; mother native of "Booksfield" (FreeREG 684d763586557455d4678700).
+  - Robert, born 15 Aug 1805, bap. 13 Oct 1805 Chester-le-Street, "2nd son"; abode Fatfield; father native of Washington, wife native of Brooksfield, Northumberland (FreeREG 68337a63865574fb7a2282e8).
+  - Ann, born 29 Jul 1807, bap. 23 Aug 1807 Chester-le-Street, "1st daughter"; father George, horsekeeper, Fatfield (FreeREG 68337a7a865574fb7a229262).
+  - George, born 3 Nov 1810, bap. 20 Jan 1811 Penshaw, "3rd Son"; father George, horse keeper, "of Washington Parish"; mother written "Mary" née REED, probably a misreading of Margaret (FreeREG 6833cb6f865574fb7a440071).
+- Our John, bap. 24 Nov 1816 Houghton-le-Spring, and sister Isabella, bap. 22 Apr 1821: father George, **horsekeeper**, mother Margaret, East Rainton. Same occupation and mother's name. Colliery Row, where George was buried, is John's 1861 birthplace.
+- Burial, PROBABLE: George Cole, 29 Jun 1839, Houghton-le-Spring, aged 66 (b. ~1773), abode **Collier Row** (FreeREG 6833aceb865574fb7a37fe3c).
+- Why PROBABLE and not CONFIRMED: no record names John as a son of Margaret née Reed. The link rests on the matching father, mother, occupation and places.
+- Collateral (siblings of John, PROBABLE): Richard 1802, Robert 1805, Ann 1807, George 1810/11, Isabella 1821.
+- New leads (FB): George Cole of North Biddick/Washington (b. ~1773) and Margaret Reed of Brooksfield, Northumberland.
+
+**4. Woolliscroft parents' marriage (Ann, b. 1863 Wirral): still NIL, but narrowed. One candidate DISPROVEN.**
+- **DISPROVEN:** John Woolliscroft × Emma GOODALL, 23 Nov 1861, Alton, Staffs (FreeREG 645690baf493fd4bf8340a2f). The groom was 21 (b. ~1840) and a labourer, and the bride 24, born Croxden, Staffs (1836 baptism; 1861 census, Uttoxeter). Ann's father John died Dec qtr 1870 aged 42 (b. ~1828). Ann's mother Emma was a widow aged 38 in 1871 and 61 in 1891, born **Flintshire (Bangor / "Llawcord")** or Denbighshire (Pickhill). The ages and birthplaces fail.
+- New: the family lived earlier in **Denbighshire**. FreeCEN 1861 Holt (RG9/4279 p.1): Emma Wooliscroft, 31, farmer's wife, b. Bangor, Flintshire, with Henry 2 and George 10m. Isycoed baptisms, father John (farmer) × Emma: **John Woodfine** 15 Feb 1857 (Sutton Green), Henry 16 Jul 1858, George 26 Jun 1860 (Common Wood). FreeCEN 1891 Grange: sons John W (b. 1857 Sutton Green, Denbighshire) and George (b. 1861 Commonwood).
+- POSSIBLE lead: the eldest son's middle name **Woodfine** may be Emma's maiden name. A John Woodfine was bap. 3 Aug 1828 Holt, son of John & Mary. No Woolliscroft × Woodfine marriage was found on FreeREG (Denbighshire, Flintshire, Cheshire, Staffordshire, Lancashire 1845–57). The civil marriage index (GRO/FreeBMD, browser) is the next check.
+
+**5. George DOBSON (putative father of Joseph Carr): NIL on free transcriptions.**
+- FreeCEN has no Durham 1841 transcription, so the 1841 George Dobson households (Pittington, Kelloe) cannot be read there.
+- FreeREG Durham Dobson baptisms 1836–45: no child of a George Dobson at or near Pittington, Kelloe, Sherburn or Chester-le-Street. George Dobson fathers appear only at Whitburn (George × Ann, 1837–39) and Barnard Castle (George × Jane, 1841).
+- No Dobson × Carr marriage in Durham 1838–50 on FreeREG.
+- Still open: the 1841 households on Findmypast/Ancestry (browser), and the GRO certificate P1 (ordered, COL853468/2026).
+
+**6. Not advanced on free transcriptions this pass:**
+- Frances Batts / Richard Batts × Hannah Bays: Lymington is not in FreeREG (Batts baptisms and marriages, Hampshire 1765–1830: 0). Stays PROBABLE.
+- Bowker/Allecock/Bowcock further back: Nantwich and Acton are not in FreeREG. Stays as in batches 24 and 29.
+- Shelley/Esther: no Eccleshall Shelley baptisms in FreeREG, and no Esther bap. 1838–42 in Staffordshire. Stays as before (P7 optional).
+- Catherine = Magnus's sister: already settled in batch 26 (both baptised children of Thomas × Martha). Martha's death still NIL; the ScotlandsPeople index needs a browser.
+- Collateral: Cole siblings listed under item 3; Carr siblings under item 1. Other sibling sets were done in batches 25–27.
+
+**Playbook note:** FreeREG's Durham bishop's-transcript baptisms often give the mother's maiden surname, the abode, and "native of …" notes. This pass used them to upgrade the Cole and Carr lines without a subscription site.
+
+No tree edits, no spending, no contact. Credits spent: 0.
