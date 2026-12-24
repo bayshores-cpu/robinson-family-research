@@ -90,3 +90,32 @@ Differences from the queue's sibling list:
 - No Mary (c1840) appears in 1861.
 - Ann (c1853, born Gildersome) is new.
 - The GRO John entry, Mar 1858, Dewsbury 09B/409 (mother's maiden name WADE), fits a Batley birth, because Batley lay in Dewsbury registration district.
+
+## Batch 3 (07:45–07:55 ET): the John Robinson and Jane Ward marriage
+
+### Marriage, from the parish register index
+- **20 Jan 1840, York St Lawrence.** John Robinson, bachelor, married Jane Ward (indexed as "Wand").
+- **Groom's father: William Robinson.**
+- Source: Ancestry 62233, record 735267, Borthwick PR/Y/L/19. https://www.ancestry.com/search/collections/62233/records/735267
+- FreeBMD agrees: Mar quarter 1840, York 23/551.
+
+### Censuses
+- **1841** (probable): York St Olave Marygate, HO107/1241/11/1/16. John 20, Jane 20, Mary 6 months. https://www.ancestry.com/search/collections/8978/records/11801914
+- **1851** (confirmed): Leeds, HO107/2320 f.1105 p.9.
+  - John 32, born "Nonmonkton". Jane 32, born York.
+  - Children: Mary 10, William 8 (born Rawcliffe), Henry 6 (born Riccall), James 1 (born Fangfoss).
+  - https://www.ancestry.com/search/collections/8860/records/12463662
+
+### Baptism of John Robinson (c1819): NOT FOUND
+- Searched with nil results:
+  - Ancestry 62236 (North Yorkshire baptisms)
+  - Ancestry 9841 (England Births & Christenings)
+  - Ancestry 62231 (Yorkshire Bishops' Transcripts), all 387 exact-name hits
+  - FreeREG (40 Yorkshire hits)
+- The Nun Monkton register is probably not indexed. Next steps: FamilySearch and a search by his father, William.
+
+### Mary (born 1840)
+- Alive in 1851, absent in 1861. No death can be tied to her yet.
+
+### Siblings' marriages
+- Too many index candidates. Each sibling needs tracing through later censuses first.
