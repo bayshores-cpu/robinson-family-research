@@ -39,6 +39,7 @@ Sign-ins use Glyn's saved logins in the Grok Bot vault. No passwords or IDs appe
 | Dec 24, 2026 | Census birthplace "Chapel Fold" was unclear | WebSearch | Chapel Fold is a street in Batley (WF17), which fits John's birth registration in Dewsbury |
 | Dec 24, 2026 | ScotlandsPlaces could not be read; it no longer serves the OS Name Books | ScotlandsPeople Virtual Volumes (FREE browse) | Unst and Yell OS Name Books OS1/31/21, OS1/31/23 and OS1/31/13 read there |
 | Dec 2026 | Maiden names not shown in the FreeBMD birth index before 1911 | GRO online index | Mother's maiden name given for each child (WARD, WADE, CARR, LEWIS, WARLOW) |
+| Dec 24, 2026 | Findmypast/Ancestry index gave a baptism with no residence (James Carr 1780), and a parents' marriage was missing from subscription indexes (George Cole × Margaret) | FreeREG (FREE, scripted) Durham bishop's transcripts | The BTs give the mother's maiden surname, abode and "native of" notes: James Carr 1780 "Birtley"; Cole children of George, mother Margaret née REED. Batch 32 |
 
 ## What each source has turned out to hold (Glyn's lines)
 
