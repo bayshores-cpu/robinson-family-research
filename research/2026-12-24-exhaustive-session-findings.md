@@ -204,3 +204,30 @@ I worked through Findmypast and FreeBMD, read-only. Notes and screenshots are in
 
 **William, James and Ann in 1881: NIL.**
 - POSSIBLE: James, 29, born Fridaythorpe, RG11/4731 f.68 p.5.
+
+## Batch 4: Thompson, Warlow, Shelley, Carr and Shetland (8:57 AM ET)
+Sources: Findmypast and the ScotlandsPeople index. Notes and screenshots are in /workspace/batch4/.
+
+**T1/M-line: Albert James Thompson × Margaret Josephine WARLOW, CONFIRMED (GRO index).** They married in the Sep quarter of 1894, Birkenhead 8a/860.
+- Margaret's birth: Jun quarter 1875, Birkenhead 8a/545, mother's maiden name BOWKER. CONFIRMED (index).
+- Her parents, Joseph and Mary Ann (Bowker) Warlow: PROBABLE. In 1891 Joseph was a cotton broker at 2 Osborne Terrace, Oxton (RG12/2892 f.85 p.3). That household includes George Picton (b. 1870 Tranmere), Harry (b. 1874 Tranmere) and Catherine (b. 1883 Nantwich). Margaret herself was a visitor at Sound Hall, Nantwich, in 1891 (RG12/2858 f.95 p.4).
+- The 1881 household and her baptism: NIL so far.
+
+**Shelley line**
+- Charles Thompson × Esther Shelley: CONFIRMED. Married 7 Feb 1867 at Croxton St Paul, Staffordshire (D6128/1/2 p.31; GRO Stone 6b/47). Esther was 27 and her father was Joseph.
+- Esther's parents: PROBABLE. In 1841 she was 2, living with Joseph and Hannah Shelley at Woodwall Green, Eccleshall (HO107/988/11 f.12 p.16).
+- Joseph Shelley × Hannah Lowe: PROBABLE. Married 11 May 1820, Eccleshall Holy Trinity (D3767/1/10 p.66).
+- Esther's baptism: NIL. The 1842 and 1855 Esthers are other families.
+- Falkner link: NIL.
+- Charles's birthplace: London (1881, RG11/3577 f.53 p.16).
+
+**Carr line**
+- R1's wife: CONFIRMED as MARY Carr (GRO Mar quarter 1882, Durham 10a/469).
+- Candidate family: POSSIBLE. In 1871 a Mary J, 9, born Wingate, was with Joseph and Isabella Carr at Edmondsley (RG10/4990 f.109 p.12). In 1881 a Mary Jane Carr, servant, born Wingate, appears at RG11/4964 f.95 p.5.
+- Joseph Carr × Isabella White: PROBABLE as the candidate parents. Married 1 Apr 1854 at Trimdon; Joseph was a minor, son of James, miner, Grange Colliery; Isabella's father was George (DDR/EA/PBT/2/253).
+- Rejected: the helper's 1891 widower John at Wingate (RG12/4111 f.14 p.21). Children with mother's maiden name CARR were registered up to 1900 (George 1894, twins 1900), and the family was at Coxhoe in 1891 (RG12/4055 f.142 p.20). So that widower is a different John.
+
+**Shetland**
+- John, son of Daniel Edwardson: CONFIRMED (index). Baptised 10 Jul 1814, Unst, ref 10/64.
+- John Edwardson × Catharine Smith: CONFIRMED. Married 21 Feb 1839, Unst, ref 011/30/212. The image had already been paid for on the account.
+- Daniel's baptism (son of Edward, 1778–88) under both Edwardson and Donaldson: NIL in Yell, North Yell & Fetlar, Unst and Northmavine. A lead still to check: an unnamed Donaldson son of Gilbert, 1786, Yell 10/167.
