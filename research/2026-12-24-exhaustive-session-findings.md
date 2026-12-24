@@ -427,3 +427,15 @@ Notes and 12 screenshots are in /workspace/batch9/.
   - POSSIBLE lead: the 1901 Joseph Carr, single retired miner, born Kelloe c1834 (FamilySearch 1:1:XSCQ-PFX).
   - Note: the 1871 Edmondsley household already found (RG10/4990 f.109 p.12) remains the key link for Mary Jane.
 - Files: /workspace/batch13/.
+
+## Batch 14 (10:52–11:06 ET) — Carr correction, Batt, Allecock, Lowe
+- **CORRECTION: the 1854 Trimdon Carr × White marriage is NOT Mary Jane's parents.** In 1871 (RG10/4990 f.109 p.12, schedule 45, Byron Row Front, Edmondsley; FMP GBC/1871/0019199946) her father Joseph is 28, a coal miner born at Sherburn Hill, and Isabella is 27, born at Collierley Row. In 1881 (RG11/4980 f.30 p.55, schedule 246, 7 Hunters Terrace, Edmondsley; FMP GBC/1881/0023254581) Joseph is 38 (born Shadforth) and Isabella 37 (born Houghton). So Joseph was born c1843 and was 11 in 1854. The Joseph Carr × Isabella White (1854) entry and the fathers James and George are REMOVED from this line.
+  - 1861, PROBABLE: Joseph, 18, single, coal miner, born Sherburn, living as son in the household of Manuel Bulmer (32) and Elizabeth (42), 88 Long Row, Coxhoe (RG09/3740 f.89 p.17; FMP GBC/1861/0019133797), with brothers Andrew 14 and William 12 and Bulmer half-siblings. So his mother Elizabeth had remarried to Bulmer.
+  - Children: Mary J 9 (Wingate), Elizabeth 8 (Coxhoe), William 6, Joseph 3, Benjamin 7, James 5, Ellen 3, John 1. Mary J was born Q1 1861, which may be before her parents married. Joseph and Isabella's marriage (c1860–62) and Isabella's maiden name are still to find.
+  - Mary Jane Carr (Stockton 1861 10a/81) as the 1882 bride stays PROBABLE, pending the 1882 certificate.
+- **Batt, 1851: CONFIRMED.** HO107/1926 f.600 p.8, Curry Mallet: William 51, farmer of 80 acres, born Staple Fitzpaine; Christian 42; Emma 13, Catherine 12, Anna 11, William 9, John 6, Elizabeth 5, Susan 4, twins Josiah & Joseph 3, Emily 1.
+  - Births, CONFIRMED (GRO, Langport): Catharine Q2 1839; William Q1 1843; Josiah and Joseph Q2 1848.
+  - William Batt died 22 Aug 1879 at Otterford, aged 78 (GRO Taunton Q3 1879 5c/203), and was buried 29 Aug 1879 at Curry Mallet (NBI). Probate Taunton 23 Aug 1880 names his widow Christian. CONFIRMED.
+- **Mary Allecock:** her burial in 1849 (born 1778) is CONFIRMED. Her baptism is NIL at Nantwich. POSSIBLE candidates: Wybunbury, 4 Feb 1781 (mother Jane), and Sandbach, 29 Nov 1778 (father Cyrus). Lead: a Josiah and Ann Allecock family at Nantwich, 1773–82.
+- **Lowe × Hayward 1777 belongs to Worcester (All Saints), not Eccleshall. REJECTED** for Hannah Lowe's parents. Thomas and Ann's marriage is back to NIL.
+- Files: /workspace/batch14/.
