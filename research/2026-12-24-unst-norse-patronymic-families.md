@@ -203,3 +203,245 @@ Glyn approved viewing the two register images. 6 ScotlandsPeople credits were us
 - Linking the 1772 Dunrossness couple to the Unst father Magnus Smith (children 1777–1802) is **UNPROVEN, and even doubtful**, because the 1772 entry says both were "both in this Parish" (Dunrossness). Bayanne's join of the 1772 marriage to the Unst Magnus is unsourced.
 - The 1784 baptism names only the father, Magnus Smith, and no mother or farm, so it does not link the 1784 Thomas to the Thomas who married Martha in 1817. That link stays **unproven**.
 - The late-entry page and the neighbouring "Magnus Smith" entry mean it is not certain there was only one Magnus Smith having children in Unst at this time.
+
+## 1611–1649 Shetland testaments: Unst entries
+
+24 December 2026. Richard · Research. Source: Francis J. Grant, *Commissariot Record of Orkney and Shetland: Register of Testaments, 1611–1684* (Scottish Record Society, 1904), Part II, Shetland, 1611–1650, an alphabetical index. Read from the Internet Archive full text (https://archive.org/details/scottishrecordso11scotuoft), searched by keyword, not page by page. Free, no credits used.
+
+**Caveat on the chain:** these testaments are from 1611–1649, about 130 years before our earliest proven Unst ancestor (Thomas Smith, baptised 1784, son of Magnus). No intermediate records link any person below to Glyn's line. Everything here is **same farm or same name, POSSIBLE context only**, never an ancestor.
+
+**Method and count:** 195 index entries are listed. An entry is included if it names Unst, or names a place in Unst without the word "Unst" (Baltasound; "par. of Uyeasound"). 26 of the 195 are cross-references ("See ...") to the same testament indexed under a spouse, so they are not separate people. Where the scan dropped the ditto mark or the first letters of a surname, the surname is supplied in square brackets from the heading above it. Two entries that the scan ran together on one line are split. Entries for "Uyeasound, par. of Aithsting" and "Uyeasound in Aithsting" are left out, because they are not in Unst.
+
+**Flagged hits**
+
+(a) Smith or Smyth in Unst:
+- "Olasdochter or Olausdochter, Barbara, spouse to Edmond Smyth, in Scrawald in Unst 17 July 1630"
+- "Smyth, Andrew, in Skegga in Unst 20 July 161 5"
+- "Smyth, Christian, spouse to Steven Manson, in Stutope in Isle of Unst 24 Aug. 1648"
+- "Smyth, William, in Stravald in Unst, and Sinnevo Johnsdochter, his spouse 5 July 1613"
+- Cross-reference: "Manson or Magnusson, Steven, in Stutope in Unst 24 Aug. 1648 See also Smyth, Christian."
+- Other Smyths in the Shetland index are outside Unst (Dunrossness, Northmavine, Delting, Bressay, Weisdale).
+
+(b) Family farms:
+- Langhous / Langhouse: "Androisdochter, Sinnevo, spouse to Magnus Williamson, in Langhous in Unst 6 July 1613"; "Johnson, Olaus, in Langhouse, Isle of Unst 17 July 1630"; "Johnstone, John, in Langhouse in Unst 27 Aug. 1648"; "Mowat, John, in Langhouse in Unst 6 July 1613"; "Williamsdochter, Annie, spouse to Mans Williamson, in Langhouse in the Isle of Unst 19 July 1627"; "Williamson, Magnus, in Langhouse in Unst. See Androsdochter, Sinnevo, and Williamson, Annie."
+- Watquhy: "Johnsdochter, Marion, spouse to NicoU Johnssone, in Watquhy, Isle of Unst 17 July 1630"; "Johnson, Nicoll, in Watquhy. See Johnsdochter, Marion."
+- Stoiff / Stoist (possibly Stove, not confirmed): "[Schewartson,] Joseph, in Stoiff, Isle of Unst 3 Aug. 1619"; "Williamson, Henrie, in Stoist in Unst 6 July 1613".
+- Uyeasound: "Nicolson, Magnus, par. of Uyeasound 29 Aug. 1634".
+- Haroldswick: "Androisdochter, Bryde, spouse to Erasmus Peterson, in Setter in Harraldswick in Unst 6 July 1613"; "Peterson, Erasmus, in Setter in Harraldswick, in Unst. See Androsdochter, Bryde."
+- Collaster (Colasetter and spelling variants): "Antoninsdochter, Agnes, in Colasetter, Isle of Unst 11 Aug. 1629"; "[Erasmusson,] Ola, in Collasetter, Isle of Unst 20 July 161 5"; "Jamesdochter, Brita, spouse to Erasmus Olasone, in Colasetter, Isle of Unst 11 Aug. 1629"; "Marcussone, Antonius, in Coliesetter in Unst. See Matchesdochter, Sinevo."; "Matchesdochter, Sinevo, relict to Antonius Marcussone, in Coliesetter in Unst 1 1 Aug. 1629"; "Olason, Erasmus, in Collasetter in the Isle of Unst 4 July 1631 See also Jamesdochter, Breta." Also "Marinson, Antonius, in CoUaseitter in the Isle of Unst 19 July 1627".
+- Bigton / Bighton: "Enorson, Nicoll, in Bigton, Isle of Unst 19 July 1627"; "Olason, Ewen, in Bigdone in Unst 7 July 161 3"; "Schewartson, Andrew, in Bigtoun in Unst 11 Aug. 1629".
+- Westing, Newgord and Greenfield: **no entries found**.
+- Not claimed as the family farms, but similar in spelling: Stutoft / Scutoft / Stutope ("Androisdochter, Sinnivo, spouse to Mathew Nisbet, in Scutoft in Unst 3 July 1613"; "Androsson, Magnus, in Scutoft in Unst 6 July 161 3"; "Nisbet, Mathew, in Stutoft in Unst. See Androsdochter, Sinnivo."; the Smyth Christian entry above), and Langaskoill / Langascoill / Langaschoill ("Skowison, Mathow, in Langaskoill in Unst 5 July 1613", and others).
+
+(c) Patronymics in Unst:
+- Magnusdochter / Mansdochter and Manson / Magnusson: many Unst entries, for example "Magnusdochter or Mansdochter, Guneild, spouse to John Magnusson, m Westerhouse in Unst 6 July 1613". They are marked in the table.
+- Johnson / Johnsdochter / Johnstone: "Johnsdochter, Brita, spouse to Erasmus Nicolson, in Daill in Unst 3 Sept. 1635"; "Johnsdochter, Marion ... in Watquhy" (above); "Johnsdochter, Sinevo, spouse to Matches OUason, in Clibberswick, Isle of Unst 8 Mar. 1624"; Johnson entries at Quhailgarthe, Burroford, Widwick, Gairdie benorth, Sandaw, Watquhy, Langhouse, Bodon and Bowdun; "Johnstone, John, in Langhouse in Unst 27 Aug. 1648"; "Symondsdochter, Brita, spouse to Nicoll Johanson, in Mowlay in Unst 22 July 161 5"; "Thomasdochter, Gotherum, spouse to Magnus Johnson, in Widwick in Unst 7 July 1613".
+- Donaldson or Gilbertson: **none in Unst**. Elsewhere in Shetland: "Donaldson, Finla, in Burraland, par. of Northmaven"; "Christopher, Gilbertson, in Elvister in Walls"; "Sara, spouse to Malcolm Gilbertson, in Hamnasetter, par. of Quhalsay".
+
+(d) Ogilvie: **none** in the Shetland index.
+
+(e) Jack: **none** anywhere in the Shetland index. No Yell entries at Vatster or Aywick were found.
+
+**Assessment:** The index shows Smiths (Smyths) in Unst in 1613–1648, at Skegga, Stravald, Scrawald and Stutope, but none at Stove, Stoiff, Langhouse or Watquhy. Langhouse was occupied by Williamsons, a Mowat and Johnsons/Johnstones, and Watquhy by Nicoll Johnson and his wife Marion. These are same-farm or same-name contexts only. Nothing here gives a real lead that carries into the 1700s, because there are no records between 1649 and the 1776 start of Unst baptisms in this source. The Johnsons at Watquhy and Langhouse are a weak name link to Martha "Johnsdaughter / Johnson", worth keeping in mind but unproven.
+
+### All Unst entries
+
+| # | Printed entry (as indexed) | Flags |
+|---|---|---|
+| 1 | Aickla or Aclay, Isobel, spouse of John Olasone, in Ronan, Isle of Unst II Aug. 1629 |  |
+| 2 | Aickla or Aclay, Nicoll, in Howgoland in Unst 7 July 1613 |  |
+| 3 | Alexandersdochter, Marion, in Soitland, Isle of Unst 11 Aug. 1629 |  |
+| 4 | Anderson, Laurence, in Houll, Isle of Unst. See Hay, Katherine. | cross-reference |
+| 5 | Androisdochter, Brita, spouse to Erasmus Skowisone, in Hamer, Isle of Unst 3 Aug. 1619 |  |
+| 6 | Androisdochter, Bryde, spouse to Erasmus Peterson, in Setter in Harraldswick in Unst 6 July 1613 | (b) Haroldswick |
+| 7 | Androisdochter, Marion, spouse to Lawrence Olawson, in Gardatoun, Isle of Unst 20 July 1615 |  |
+| 8 | Androisdochter, Marion, spouse to Erasmus Nicolson, in Daill, Isle of Unst 3 Aug. 1619 |  |
+| 9 | Androisdochter, Sinnevo, spouse to Magnus Williamson, in Langhous in Unst 6 July 1613 | (b) Langhous(e) |
+| 10 | Androisdochter, Sinnivo, spouse to Mathew Nisbet, in Scutoft in Unst 3 July 1613 | Stutoft/Scutoft (not claimed as Stove) |
+| 11 | Androsson, Andro, in Cliff, Isle of Unst 11 Aug. 1629 |  |
+| 12 | Androsson, Herauld, in Sindder-quoy in Unst 8 July 1613 |  |
+| 13 | Androsson, Magnus, in Scutoft in Unst 6 July 161 3 | Stutoft/Scutoft (not claimed as Stove) |
+| 14 | Androsson, William, of Virss, Isle of Unst. See Neber, Janet. | cross-reference |
+| 15 | Antoninsdochter, Agnes, in Colasetter, Isle of Unst 11 Aug. 1629 | (b) Collaster |
+| 16 | Antoninsdochter, Margaret, spouse to Nicoll Williamson, in Skae, Isle of Unst 17 July 1630 |  |
+| 17 | Antoninsdochter, Margaret, spouse to Andrew Steill, in Huggaland in Unst 25 Aug. 1648 |  |
+| 18 | Antoniusson, James, in Vinboith in Unst 8 July 1613 |  |
+| 19 | Arnoldson, Antony, in Wadebuster in Unst 8 July 1613 |  |
+| 20 | Baltisone, Magnus, in the Isle of Mewhouse in Unst 29 Aug. 1633 |  |
+| 21 | Benedictson, John, in Glaslow in Unst 6 July 1613 |  |
+| 22 | Bernardson, Magnus, in Vigga in Unst 26 Aug. 1648 |  |
+| 23 | Bruce, Lawrence, of Cultmalyndies, indweller in Mowanes, par. of Unst 16 Sept. 1620 |  |
+| 24 | Brabister, Ingagarth, spouse to Thomas Gray, in Kirkawms in Norwick in Unst 8 Mar. 1624 |  |
+| 25 | Coupland, Christianus, alias Williamson, in Row, Isle of Unst 4 July 1631 |  |
+| 26 | Coupland, Henrie, in Ska, Isle of Unst 17 July 1630 See also Farquhar, Marion. | cross-reference |
+| 27 | Coupland, John, in Skae in Unst 6 July 1613 |  |
+| 28 | Coupland, John, in Ska in Unst 19 Oct. 1621 |  |
+| 29 | Coupland, Thomas, in Skae in Unst 6 July 1613 |  |
+| 30 | Coutts, Andrew, in Balzeasta in Unst 6 July 1613 |  |
+| 31 | Coutts, Lawrence, in Balzesta, Isle of Unst 5 July 1613 |  |
+| 32 | Coutts, Magnus, in Balzesta in Unst 29 Aug. 1634 |  |
+| 33 | Coutts, Margaret, spouse to Walter. Gray, in Cliff, Isle of Unst 20 Sept. 1625 |  |
+| 34 | Duncan, Andrew, in UnderhouU in Unst. See Thomasdochter, Marion. | cross-reference |
+| 35 | Enorson, Nicoll, in Bigton, Isle of Unst 19 July 1627 | (b) Bigton |
+| 36 | Erasmusdochter, Helgo, spouse to Magnus Coutts, in Brugh, Isle of Unst 20 July 161 5 |  |
+| 37 | [E]rasmusdochter, Margaret, spouse to John Mathisson, in Uphouse, Isle of Unst 17 July 1630 |  |
+| 38 | [Erasmusson,] James, in Under Hammer, Isle of Unst 17 July 1630 |  |
+| 39 | [Erasmusson,] Ola, in Collasetter, Isle of Unst 20 July 161 5 | (b) Collaster |
+| 40 | [Erasmusson,] Ola, in Belzea, Isle of Unst 19 July 1627 |  |
+| 41 | Farquhar, George, in Scarpo in Unst 6 July 161 3 |  |
+| 42 | Farquhar, Marion, relict of Henrie Coupland, in Skae in the Isle of Unst 17 July 1630 |  |
+| 43 | Fowler (Foullere), Christian, spouse to Francis Nicolson, in Hamagirth in Unst 23 Aug. 1648 |  |
+| 44 | Fowler (Foullere), David, in Howland in Unst 18 Aug. 1628 |  |
+| 45 | Fowler (Foullere), Magdalen, and Andrew Thomasson, spouses, in Gairdegarth. Isle of Unst 17 July 1630 |  |
+| 46 | Eraser (Frissar), Brita, spouse to Laurence Olasone, in Scat, Isle of Unst 19 July 1627 |  |
+| 47 | Eraser (Frissar), Nicoll, in Scae, Isle of Unst 4 July 1631 |  |
+| 48 | Eraser (Frissar), Sinevo, spouse to Symond Gray, in Clivocast in Unst 8 Mar. 1624 |  |
+| 49 | Gray, Agnes, spouse to James Silvesterson, in Hoverstay, Isle of Unst 20 July 161 5 |  |
+| 50 | Gray, Magnus, in Clovocast in Unst 7 July 1613 |  |
+| 51 | Gray, Symond, in Clivocast in Unst. See Fraser, Sinevo. | cross-reference |
+| 52 | Gray, Thomas, in Murasetter, Isle of Unst 20 Sept. 1625 |  |
+| 53 | Gray, Thomas, in Kirkatoun, Isle of Unst 23 July 1627 |  |
+| 54 | Gray, William, in Cliff in Unst 3 Sept. 1635 |  |
+| 55 | Guthrumson, Swannie, in Moull, par. of Unst 20 Sept. 1625 |  |
+| 56 | Hay, Agnes, in Wailzie, Isle of Unst 17 July 1630 |  |
+| 57 | Hay, Henrie, in Colvadaill in Unst 7 July 1613 |  |
+| 58 | Hay, James, in Houll in the Isle of Unst 11 Aug. 1629 |  |
+| 59 | Hay, Katherine, spouse to Lawrence Anderson, in Houll, Isle of Unst 17 July 1630 |  |
+| 60 | Henderson, John, in Gairdie in Unst 6 July 161 3 |  |
+| 61 | Henriesdochter, Agnes, spouse to John M'Ritchie, in Howsden in Unst 27 Aug. 1648 |  |
+| 62 | Isakisone, Henry, in Huie in Unst 27 Aug. 1648 |  |
+| 63 | Jacobson, NicoU, in Newhouse in Unst 5 July 1613 |  |
+| 64 | Jacobson, NicoU, in Manager, Isle of Unst 3 Aug. 1619 |  |
+| 65 | Jamesdochter, Brita, spouse to Erasmus Olasone, in Colasetter, Isle of Unst 11 Aug. 1629 | (b) Collaster |
+| 66 | Johanson, Nicol, in Mowlay in Unst. See Symonsdochter, Brita. | (c) John- name; cross-reference |
+| 67 | Johnsdochter, Brita, spouse to Erasmus Nicolson, in Daill in Unst 3 Sept. 1635 | (c) John- name |
+| 68 | Johnsdochter, Marion, spouse to NicoU Johnssone, in Watquhy, Isle of Unst 17 July 1630 | (b) Watquhy; (c) John- name |
+| 69 | Johnsdochter, Sinevo, spouse to Matches OUason, in Clibberswick, Isle of Unst 8 Mar. 1624 | (c) John- name |
+| 70 | Johnson, Erasmus, in Quhailgarthe in Unst 6 July 1613 | (c) John- name |
+| 71 | Johnson, Magnus, in Burroford, Isle of Unst 8 Mar. 1624 | (c) John- name |
+| 72 | Johnson, Magnus, in Widwick in Unst. See Thomasdochter, Gotherum. | (c) John- name; cross-reference |
+| 73 | Johnson, Mans, in Gairdie benorth. Isle of Unst 18 Aug. 1628 | (c) John- name |
+| 74 | Johnson, Nicoll, in Sandaw, Isle of Unst 29 Aug. 1634 | (c) John- name |
+| 75 | Johnson, Nicoll, in Watquhy. See Johnsdochter, Marion. | (b) Watquhy; (c) John- name; cross-reference |
+| 76 | Johnson, Ola, in Gairdie benorth, Isle of Unst 3 Sept. 162 1 | (c) John- name |
+| 77 | Johnson, Olaus, in Langhouse, Isle of Unst 17 July 1630 | (b) Langhous(e); (c) John- name |
+| 78 | Johnson, Philip, in Bodon in Unst 20 July 161 5 | (c) John- name |
+| 79 | Johnson, Schewart, in Bowdun in Unst 11 Aug. 1629 | (c) John- name |
+| 80 | Johnstone, John, in Langhouse in Unst 27 Aug. 1648 | (b) Langhous(e); (c) John- name |
+| 81 | Laurencedochter, Isobel, spouse to Thomas Coutlie, in Hundagarth in the Isle of Unst 17 July 1630 |  |
+| 82 | Laurenceson or Laurenson, Anthonie, in Howie in Unst 27 Aug. 1648 |  |
+| 83 | Laurenceson or Laurenson, James, in Houle in Unst 27 Aug. 1648 |  |
+| 84 | Laurenceson or Laurenson, Ola, in Under Hamber in Unst 7 July 1613 |  |
+| 85 | Laurenceson or Laurenson, Symon, in Daill in Unst. See Thomasdochter, Marion. | cross-reference |
+| 86 | Louttitt, James, in Sleina in Unst 6 July 161 3 |  |
+| 87 | Magnusdochter or Mansdochter, Bryde, spouse to William Nicollson, in Clivocast in Unst 8 July 1613 | (c) Magnus- patronymic |
+| 88 | Magnusdochter or Mansdochter, Bryde, spouse to NicoU Symondson, in Wallisgarthe, Isle of Unst 20 July 161 5 | (c) Magnus- patronymic |
+| 89 | Magnusdochter or Mansdochter, Christian, in Soitland, Isle of Unst 17 July 1630 | (c) Magnus- patronymic |
+| 90 | Magnusdochter or Mansdochter, Guneild, spouse to John Magnusson, m Westerhouse in Unst 6 July 1613 | (c) Magnus- patronymic |
+| 91 | Magnusdochter or Mansdochter, Helgo, in Gou in Unst 29 Aug. 1634 | (c) Magnus- patronymic |
+| 92 | Magnusdochter or Mansdochter, Ingagarth, spouse to Walter Corisone, in P^anggord, Isle of Unst 10 July 1632 | (c) Magnus- patronymic |
+| 93 | Magnusdochter or Mansdochter, Katherine, spouse to Olay Stephanson, in Clowgone in Unst 6 July 161 3 | (c) Magnus- patronymic |
+| 94 | Manson or Magnusson, Andrew, in Burrafirth, Isle of Unst 20 July 161 5 | (c) Magnus- patronymic |
+| 95 | Manson or Magnusson, Andrew, in Hammer, Isle of Unst 18 Aug. 1628 | (c) Magnus- patronymic |
+| 96 | Manson or Magnusson, Andrew, in Toft of Burrowfirth in Unst 27 Aug. 1648 | (c) Magnus- patronymic |
+| 97 | Manson or Magnusson, Bartilmo, in Soitland, Isle of Unst 18 Aug. 1628 | (c) Magnus- patronymic |
+| 98 | Manson or Magnusson, Erasmus, in Urgarth, and Agnes Williamsdochter, his spouse, in Unst 6 July 1613 | (c) Magnus- patronymic |
+| 99 | Manson or Magnusson, John, in Westerhouse in Unst. See Magnusdochter, Guneild. | (c) Magnus- patronymic; cross-reference |
+| 100 | Manson or Magnusson, Laurance, in Setter, Isle of Unst 19 July 1627 | (c) Magnus- patronymic |
+| 101 | Manson or Magnusson, Magnus, in Sandwick in Unst 8 July 161 3 | (c) Magnus- patronymic |
+| 102 | Manson or Magnusson, Magnus, in Clivakir in Unst 31 Aug. 1648 | (c) Magnus- patronymic |
+| 103 | Manson or Magnusson, Mans, in Vigga in the Isle of Unst 28 Oct. 1628 | (c) Magnus- patronymic |
+| 104 | Manson or Magnusson, Ola, in Row in Unst 5 July 1613 | (c) Magnus- patronymic |
+| 105 | Manson or Magnusson, Ola, of Ronone, Isle of Unst 8 Mar. 1624 | (c) Magnus- patronymic |
+| 106 | Manson or Magnusson, Steven, in Stutope in Unst 24 Aug. 1648 See also Smyth, Christian. | (a) Smyth; (c) Magnus- patronymic; cross-reference |
+| 107 | [Manson or Magnusson,] Thomas, in Bodoin in Unst 6 July 16 13 | (c) Magnus- patronymic |
+| 108 | [Manson or Magnusson,] Walter, in Langascoill, Isle of Unst 19 July 1627 See also Olasdochter, Marion. | Langaskoill (not claimed as Langhouse); (c) Magnus- patronymic; cross-reference |
+| 109 | [Manson or Magnusson,] Walter, in Snawburgh in Unst. See Spence, Marion. | (c) Magnus- patronymic; cross-reference |
+| 110 | [Manson or Magnusson,] William, in Mailland, Isle of Unst 11 Aug. 1629 | (c) Magnus- patronymic |
+| 111 | Marcussone, Antonius, in Coliesetter in Unst. See Matchesdochter, Sinevo. | (b) Collaster; cross-reference |
+| 112 | Marinson, Antonius, in CoUaseitter in the Isle of Unst 19 July 1627 |  |
+| 113 | Matchesdochter, Marion, in Burrafirth, Isle of Unst 20 Sept. 1625 |  |
+| 114 | Matchesdochter, Sinevo, relict to Antonius Marcussone, in Coliesetter in Unst 1 1 Aug. 1629 | (b) Collaster |
+| 115 | Matcheson, Magnus, in Westhous in the Isle of Unst 17 July 1630 |  |
+| 116 | Mowat, Agnes, in Cliff in Unst 6 July 1613 |  |
+| 117 | Mowat, Cristian, in Gardine, benorth, Isle of Unst 16 Sept. 1622 |  |
+| 118 | Mowat, Gilbert, in Clisbow, Isle of Unst 20 July 1615 |  |
+| 119 | Mowat, John, in Langhouse in Unst 6 July 1613 | (b) Langhous(e) |
+| 120 | Mowat, Malcolm, in Wadbuster, Isle of Unst 20 July 1615 |  |
+| 121 | Muresone, Walter, in Still in Unst. See Nicolsdochter, Margaret. | cross-reference |
+| 122 | Neber, Janet, spouse to William Andrason, of Virss, in the Isle of Unst 20 Sept. 1625 |  |
+| 123 | Nicolsdochter, Magdalen, spouse to Thomas Couttis, in Balzesta, Isle of Unst 20 July 1615 |  |
+| 124 | Nicolsdochter, Margaret, spouse to Walter Mureson, in Still in Unst 8 July 161 3 |  |
+| 125 | Nicolson, Francis, in Hamagirth in Unst. See Fowler, Christian. | cross-reference |
+| 126 | Nicolson, James, in Watlie in Unst 29 Aug. 1634 |  |
+| 127 | Nicolson, John, in Mewis in Ballista, in Unst 27 Aug. 1648 |  |
+| 128 | Nicolson, Magnus, par. of Uyeasound 29 Aug. 1634 | (b) Uyeasound |
+| 129 | Nicolson, William, in Clevocast in Unst. See Magnusdochter, Bryde. | (c) Magnus- patronymic; cross-reference |
+| 130 | Nisbet, Mathew, in Stutoft in Unst. See Androsdochter, Sinnivo. | Stutoft/Scutoft (not claimed as Stove); cross-reference |
+| 131 | Norsk, Magnus, minister in the Isle of Unst 29 Aug. 1633 |  |
+| 132 | Oisit, James, in Snarravo in the Isle of Unst 16 Aug. 1628 |  |
+| 133 | Olasdochter or Olausdochter, Barbara, spouse to Edmond Smyth, in Scrawald in Unst 17 July 1630 | (a) Smyth |
+| 134 | Olasdochter or Olausdochter, Ingagord, spouse to Magnus Peterson, in Sotland in Unst 6 July 1613 |  |
+| 135 | Olasdochter or Olausdochter, Marion, relict of Walter Manssone in Langaschoill, Isle of Unst 17 July 1630 | Langaskoill (not claimed as Langhouse) |
+| 136 | Olason, Andrew, in Burrafirth in Unst 6 July 1613 |  |
+| 137 | Olason, Andrew, in Rue, Isle of Unst 8 Mar. 1624 |  |
+| 138 | Olason, Erasmus, in Collasetter in the Isle of Unst 4 July 1631 See also Jamesdochter, Breta. | (b) Collaster; cross-reference |
+| 139 | Olason, Ewen, in Bigdone in Unst 7 July 161 3 | (b) Bigton |
+| 140 | Olason, James, in Gairdie, Isle of Unst 29 Aug. 1634 |  |
+| 141 | Olason, Laurence, in Utterska in Unst 24 Aug. 1648 |  |
+| 142 | Olason, Manss, in Umbuth in Unst 16 Sept. 1632 See also Johnsdochter, Katherine. | (c) John- name; cross-reference |
+| 143 | Olason, Matches, in Uphouse, par. of Unst 29 Aug. 1634 |  |
+| 144 | Petersdochter, Gairthrow, relict of Shewart Henriesone, in Clisbo in the Isle of Unst 17 July 1630 |  |
+| 145 | Peterson, Andrew, in Ordaill, Isle of Unst 4 July 163 1 |  |
+| 146 | Peterson, Erasmus, in Setter in Harraldswick, in Unst. See Androsdochter, Bryde. | (b) Haroldswick; cross-reference |
+| 147 | Peterson, Magnus, in Sotland in Unst 6 July 1613 |  |
+| 148 | Pitcairne, David, of Scarpo, Isle of Unst 18 Aug. 1628 |  |
+| 149 | Poison, Andrew in Virss in Unst 20 July 161 5 |  |
+| 150 | Pount, Agnes, spouse to Laurance Anderson, in Soitland in Unst 3 Sept. 1635 |  |
+| 151 | Punt, Robert, in Skegga in Unst 3 Sept. 1635 |  |
+| 152 | Schewartson, Andrew, in Bigtoun in Unst 11 Aug. 1629 |  |
+| 153 | [Schewartson,] Andrew, in Maill, Isle of Unst 10 July 1632 |  |
+| 154 | [Schewartson,] Joseph, in Stoiff, Isle of Unst 3 Aug. 1619 | (b) Stoiff/Stoist |
+| 155 | [Schewartson,] Ola, Isle of Unst 8 Mar. 1624 |  |
+| 156 | Scott, Alexander, in Gairdoun in Unst 20 July 161 5 |  |
+| 157 | Silvesterson, Erasmus, in Male in Unst 7 July 1613 |  |
+| 158 | Silvesterson, Gotherum, in Sandwick in Unst 8 July 1613 |  |
+| 159 | Silvesterson, James, in Hoversta, Isle of Unst 18 Aug. 1628 See also Gray, Agnes. | cross-reference |
+| 160 | Silvesterson, Thomas, in Colvadale, Isle of Unst 19 July 1627 |  |
+| 161 | Sinclair, James, of Crosbuster in Unst 5 Aug. 161 5 |  |
+| 162 | Sinclair, James, indweller at Baltasound 25 Aug. 1648 |  |
+| 163 | Skowison, Mathow, in Langaskoill in Unst 5 July 1613 | Langaskoill (not claimed as Langhouse) |
+| 164 | Smittoune, Erasmus, in Snarravo in Unst 8 July 1613 |  |
+| 165 | Smyth, Andrew, in Skegga in Unst 20 July 161 5 | (a) Smyth |
+| 166 | Smyth, Christian, spouse to Steven Manson, in Stutope in Isle of Unst 24 Aug. 1648 | (a) Smyth |
+| 167 | Smyth, William, in Stravald in Unst, and Sinnevo Johnsdochter, his spouse 5 July 1613 | (a) Smyth; (c) John- name |
+| 168 | Spence or Spens, Marion, spouse to Walter Magnusson, in Snawburgh in Unst 20 July 161 5 | (c) Magnus- patronymic |
+| 169 | Spence or Spens, Ola, in Gairdie in Unst 29 Aug. 1634 |  |
+| 170 | Steill, Andrew, in Huggaland in Unst. See Anthonsdochter, Margaret. | cross-reference |
+| 171 | Stepheuison, Olay, in Clowgone in Unst. See Magnusdochter, Katherine. | (c) Magnus- patronymic; cross-reference |
+| 172 | Strang, Andrew, in Burrafirth, Isle of Unst 29 Aug. 1634 |  |
+| 173 | Strang, Bartilmo, of Voesgarth, Isle of Unst 20 Sept. 161 5 |  |
+| 174 | Strang, Cristiane, in Voesgarthe, Isle of Unst 17 July 1630 |  |
+| 175 | Strang, James, of Voesgarth, Isle of Unst 20 July 1615 |  |
+| 176 | Strang, James, of Voesgarth, Isle of Unst 29 Aug. 1633 |  |
+| 177 | Swanneson or Swanson, Silvester, in Frangoird in Unst 8 July 161 3 |  |
+| 178 | Symondsdochter, Brita, spouse to Nicoll Johanson, in Mowlay in Unst 22 July 161 5 | (c) John- name |
+| 179 | Symondsdochter, Brita, relict of umquhile Robert Williamson, in Hamer, Isle of Unst 10 July 1632 |  |
+| 180 | Symondson, Nicoll, in Wallisgart, Isle of Unst 3 Sept. 1621 See also Magnusdochter, Bryde. | (c) Magnus- patronymic; cross-reference |
+| 181 | Thomasdochter, Gotherum, spouse to Magnus Johnson, in Widwick in Unst 7 July 1613 | (c) John- name |
+| 182 | Thomasdochter, Marion, spouse to Symon Laurenson, in Daill in Unst 3 Sept. 162 1 |  |
+| 183 | Thomasdochter, Marion, relict of Andrew Duncan, in Underhoull, Isle of Unst 18 Aug. 1628 |  |
+| 184 | Thomasson, Katherine, spouse to Thomas Couttis, in Bailziesla in Unst |  |
+| 185 | Thomasson, Magnus, in Rowland in Unst |  |
+| 186 | Thomasson, Magnus, in Bodun, Isle of Unst |  |
+| 187 | Thomson, James, in Petersetter in Unst |  |
+| 188 | Williamsdochter, Annie, spouse to Mans Williamson, in Langhouse in the Isle of Unst 19 July 1627 | (b) Langhous(e) |
+| 189 | Williamsdochter, Margaret, spouse to Robert Duncan, in Undlehous in the Isle of Unst 29 Aug. 1633 |  |
+| 190 | Williamson, Henrie, in Stoist in Unst 6 July 1613 | (b) Stoiff/Stoist |
+| 191 | Williamson, James, in Vigga in Unst 26 Aug, 1648 |  |
+| 192 | Williamson, Magnus, in Quoyhous in Unst 5 July 161 3 |  |
+| 193 | Williamson, Magnus, in Langhouse in Unst. See Androsdochter, Sinnevo, and Williamson, Annie. | (b) Langhous(e); cross-reference |
+| 194 | Williamson, Nicoll, in Maland in Unst 8 Mar. 1624 |  |
+| 195 | Williamson, Skow, in Hammer in Unst 5 July 161 3 |  |
+
+**Correction (24 Dec 2026):** The "Apl 15 … a Daughter" entry just above Thomas on Unst OPR 011/10 p.14 is almost certainly Ursula, 15 Apr 1780, as the ScotlandsPeople index has it. So there is no evidence of two Magnus Smiths in Unst.
