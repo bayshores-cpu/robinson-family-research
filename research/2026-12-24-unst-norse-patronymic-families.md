@@ -494,3 +494,18 @@ Glyn approved viewing the two register images. 6 ScotlandsPeople credits were us
 - **Grade: PROBABLE.** The identification of this child as Martha Johnsdaughter (married Thomas Smith in 1817) is strengthened, but it is not CONFIRMED and has not been added to the tree.
 - **Next step:** look for the baptism and marriage of John Jameson of Greenfield, about 1750–1770.
 - Image crop: kept on the research box at /workspace/martha/martha_entry_zoom.png. It was not uploaded, because the GitHub connector takes text content only.
+
+## John Jameson of Greenfield search, 24 Dec 2026 (free SP index + Findmypast transcripts, no credits)
+
+- **Martha's siblings:** Martha Joan is the only father-John baptism with residence Greenfield (Findmypast OPR 11/3 p.8). Other father-John Jameson baptisms in Unst point to several men:
+  - Uyeasound/Gardie: John 1793, Ann 1793, Sutherland 1799, Archibald 1802
+  - Scarpo: John Ross 1798, James Ross 1801
+  - Hundigarth/Still: James 1806, Peter 1806/1809, Ann 1806, Ursula 1808, Jacobina 1809
+  - Baliasta: Agnes 1803
+  - Midgarth: James Thomas 1777
+  - There were none in Yell or Fetlar.
+- **Marriages:** there is no John Jameson marriage in Unst between 1765 and 1795. The only Unst one is John to Janet Bernson, 12/08/1798 (ref 10/77). POSSIBLE candidate: John Jamison to Jannet Williamsdaughter, Mid & South Yell, 27/11/1781 (ref 10/253). Nothing links that couple to Greenfield. Other Shetland John Jameson marriages were in Delting, Tingwall and Sandsting.
+- **John's own baptism:** none found in the north isles between 1735 and 1770. The hits are all in Delting, Tingwall, Lerwick and Dunrossness.
+- **Burials:** Unst Jameson burials run from 1834 to 1853, including Margery 1834, Ursula 1834, John 1845, John 1850, Magnus aged 70 in 1851 and William aged 90 in 1851. None can be identified as Martha's father.
+- **Possible relatives on the same page as Martha:** Williamina, daughter of Thomas Jameson, 04 Dec 1790, residence Mailand. James, son of Walter Jameson, 28 Nov 1790, residence Houstin.
+- **Conclusion:** Martha's mother is still unknown, and no Jameson generation is added. The identification stays PROBABLE.
