@@ -246,3 +246,9 @@ Ancestry 9932 (Durham Bishops' Transcripts) covers Kelloe to 1852, Chester-le-St
 ### Access caveats (24 Dec 2026, batch 33)
 - **FreeBMD:** opening a marriage "Info" page (to see the other party on a GRO index page) can trigger an ALTCHA browser-verification challenge. Plain index search works, but Info-page confirmation of the spouse may be blocked. Fall back to ordering the GRO certificate to confirm the pairing.
 - **Ancestry 1841 census (collection 8978):** the place/registration-district filter is unreliable for "Chester-le-Street" (returned zero exact matches). Use Findmypast's district search, or scan Ancestry's full result list instead.
+
+### Access caveats (24 Dec 2026, afternoon batch 35)
+- **Ancestry collection 9933 (Durham Marriage Bonds & Allegations):** the in-collection search form is broken ("technical difficulties"/form errors). Work around it with the Browse dropdowns (pick the year range), then read the printed alphabetical index images by hand. (Note: a marriage by banns has no bond, so absence here is not disproof.)
+- **Ancestry image downloads:** in the image viewer, Tools menu → Download gives the full-resolution JPG. Files are very large; crop with Pillow to read individual entries.
+- **National Library of Wales wills (library.wales):** the page passes through a Cloudflare check that clears by itself; the search is a Primo catalogue search titled "St. David's Probate Records". The index (names, dates, parish, references) is free; opening a will image may cost money, so index-only unless Glyn approves a purchase.
+- **ADM 27 allotment images (Findmypast / TNA):** each is a two-page spread and the rows on the right page do not line up with the left — match the row number carefully before reading the allottee.
