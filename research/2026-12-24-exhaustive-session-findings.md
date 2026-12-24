@@ -624,3 +624,20 @@ All children below born before 1903; privacy rule flags no one. Records only; no
 7. Joseph Marcus, 1891 Q1 Birkenhead (PROBABLE; mmn & district match, born after 1891 census)
 
 No tree edits, no spending, no contact. Credits spent: 0.
+
+---
+
+## Batch 26 (Dec 24, ~1:26 PM ET) — Shetland sibling sets (free ScotlandsPeople index only; 0 credits)
+
+Baptism index usually names only the father, so most are PROBABLE unless the mother is named or a death with matching mmn fits.
+
+**1. Thomas Smith × Martha (Johnsdaughter/Johnson), m. Unst 1817 (011/10/91) — children at Unst 1817–1837:**
+Thomas Edmondstone 11 May 1817 (011/10/69, POSSIBLE/PROBABLE); **Catharine 3 Jul 1818 (011/10/71, CONFIRMED)**; **Magnus 16 Nov 1822 (011/20/9, CONFIRMED)**; Joanna 7 Mar 1825 (011/20/14, PROBABLE); James Ogilvy 19 Sep 1827 (011/20/18, PROBABLE); William 13 Sep 1829 (011/20/23, PROBABLE); John 27 Nov 1830 (011/30/90, POSSIBLE); John 24 Jan 1832 (011/20/28, POSSIBLE — two Johns ~14 months apart, one may be a different family/replacement); Thomas 3 Aug 1832 (011/20/28, PROBABLE); James Lawrence 1 Apr 1834 (011/20/32, PROBABLE); **John Ogilvy 30 May 1836 (011/20/36, CONFIRMED — index names mother Martha Johnson)**; Gilbert 19 Feb 1837 (011/20/39, PROBABLE). Excluded: Andrew 28 Mar 1836 (011/30/103, parents Thomas Smith × Williamina Sinclair — different couple). **This confirms Catharine (1818) and Magnus (1822) as siblings in the Thomas × Martha family, strengthening the batch-22 conclusion that Williamina (Catharine's daughter) was Magnus's niece and Matilda descends from Thomas × Martha on both sides.**
+
+**2. John Edwardson × Catherine Smith, m. Unst 1839 — children:**
+Thamar 8 Dec 1839 (011/30/115, PROBABLE; poss. Thomasina d.1855 aged 12, 011/7); **Robert 25 Dec 1840 (011/20/44, CONFIRMED; d.1920 aged 79 Unst 011/6 mmn Smith, PROBABLE)**; Tamar 15 Feb 1843 (011/30/127, CONFIRMED, mother named); Magnus 1 Aug 1847 (011/20/55, CONFIRMED, mother named; d.1855 aged 7, 011/4, PROBABLE); **Williamina Jemima 16 Sep 1849 (011/20/57, CONFIRMED)**; Martha 20 Jun 1852 (011/20/60, CONFIRMED; d.1855 aged 3, 011/9, PROBABLE). Civil-register births (matched on mmn Smith, Unst — PROBABLE): Magnus John 1855 (011/64); Martha Thomasina 1857 (011/42); Mary Ann 1860 (011/1); **Henry Charles 1866 (011/61) — this is "the Henry" (likely d.1946 aged 79 Bonhill 493/37, PROBABLE)**; Laurence David 1868 (011/37). NOTE: the Henry Edwardson who d.1928 Unst (011/11, aged 74, mmn Millar) is NOT this family (son of Christopher Edwardson × Sarah Miller).
+
+**3. Edward Donaldson × Bretta Jack, m. Yell 1778 (006/10/235) — children:**
+Willamina 13 Aug 1780 (Yell 006/10/162, PROBABLE); Henry 2 May 1790 (Yell 006/10/172, PROBABLE); **Daniel: NIL in index** (checked Donaldson/Danielson, all Shetland 1778–1805, no Daniel with father Edward — his baptism may be missing or indexed otherwise).
+
+No tree edits, no spending, no contact. Credits spent: 0 (balance still 18).
