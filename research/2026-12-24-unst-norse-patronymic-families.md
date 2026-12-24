@@ -191,3 +191,15 @@ Checked 24 Dec 2026 from catalogue entries and published descriptions only. No i
 | Grant, *Commissariot Record of Orkney and Shetland: Register of Testaments* (SRS, 1904) | Printed index; the Shetland part covers 1611–1649 | Published | Free on Internet Archive | https://archive.org/details/scottishrecordso11scotuoft | Yes: many Unst entries give the farm, for example "in Watquhy, Isle of Unst" (1630), "in Langhous in Unst" (1613), and "Barbara, spouse to Edmond Smyth, in Scrawald in Unst" (1630) |
 
 Not verified: the Shetland Archives online catalogue showed a JavaScript check page to this box, and the Discovery catalogue pages were read from Wayback Machine copies. The Yell kirk session records catalogued at NRS (Mid Yell CH2/1074 from 1781, North Yell CH2/1076 from 1825) start after 1776. No Mouat of Garth or Belmont estate collection was found as a catalogue entry; the Mouat papers are known here only through the Wills thesis.
+
+## 2026-12-24 register image readings (approved by Glyn)
+
+Glyn approved viewing the two register images. 6 ScotlandsPeople credits were used, leaving a balance of 18. Deceased people only. No tree edit.
+
+1. **[SP image] Unst OPR 011/10 p.14.** The page is headed "Dates of Baptism of Children who are not given in to the Register in due time & therefore set here...", so these are late entries. The entry reads: "1784 Apl 28th Magnus Smith a Son Thomas". The entry just before it reads: "1784 Apl 15 Magnus Smith [?] a Daugh[te]r [?]", with the same father named 13 days earlier. This suggests either two Magnus Smiths in Unst, or a copying quirk. Neither entry names the mother or a farm. This image reading dates the neighbouring entry to 15 Apr **1784**, while the index row above gives URSULA 15/04/1780; the difference is not resolved here.
+2. **[SP image] Dunrossness OPR 003/20 p.142.** The entry reads: "Novr 2d { Magnus Smith was Married to / Kath: MansDr both in this Parish". So in 1772 both parties were of Dunrossness parish.
+
+**Assessment after the images:**
+- Linking the 1772 Dunrossness couple to the Unst father Magnus Smith (children 1777–1802) is **UNPROVEN, and even doubtful**, because the 1772 entry says both were "both in this Parish" (Dunrossness). Bayanne's join of the 1772 marriage to the Unst Magnus is unsourced.
+- The 1784 baptism names only the father, Magnus Smith, and no mother or farm, so it does not link the 1784 Thomas to the Thomas who married Martha in 1817. That link stays **unproven**.
+- The late-entry page and the neighbouring "Magnus Smith" entry mean it is not certain there was only one Magnus Smith having children in Unst at this time.
