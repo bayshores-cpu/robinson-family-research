@@ -641,3 +641,23 @@ Thamar 8 Dec 1839 (011/30/115, PROBABLE; poss. Thomasina d.1855 aged 12, 011/7);
 Willamina 13 Aug 1780 (Yell 006/10/162, PROBABLE); Henry 2 May 1790 (Yell 006/10/172, PROBABLE); **Daniel: NIL in index** (checked Donaldson/Danielson, all Shetland 1778–1805, no Daniel with father Edward — his baptism may be missing or indexed otherwise).
 
 No tree edits, no spending, no contact. Credits spent: 0 (balance still 18).
+
+---
+
+## Batch 27 (Dec 24, ~1:37 PM ET) — Mom's-side sibling sets (free GRO index + census; 0 credits, 0 spend)
+
+All GRO references from the online index (FreeBMD records mmn only from Sep 1911). Siblings' marriages/deaths not yet traced.
+
+**FAM-Y3 — Benjamin Yates (b.1839 Dinton) × Emma Batt (m.1862): 7 children** (1881 Wrexham census RG11/5518 f87 p5; Benjamin b. "Cranbon/Cranborne, Dorset"):
+Sarah 1863 Q2 Oswestry 6a/701; William Joseph 1865 Q3 Oswestry 6a/666; **Benjamin 1870 Q3 Oswestry 6a/699 (b. Chirk — the direct line)**; Hugh Batt 1872 Q2 Oswestry 6a/759; Samuel John ("John") 1874 Q3 Oswestry 6a/714; Samuel (indexed "James" in 1881) 1876 Q2 Oswestry 6a/771; Sarah Jane ("Susan J.") 1880 Q1 Wrexham 11b/274. All CONFIRMED. 1871 census not located. (So the "1891 household with John and Susan J." belongs to THIS family, not FAM-Y2.)
+
+**FAM-Y2 — Benjamin Yates (b.1870) × Florence Cargill: 7 children** (1901 RG13/3392 f113; 1911 RG14/22046 Birkenhead, Benjamin a police sergeant; all b. Birkenhead vol 8a):
+Florence Emma 1895 Q1/538; Hannah Dorothy 1897 Q4/466; **Benjamin Cargill 1899 Q2/498 (Glyn's maternal grandfather)**; Agatha Sarah 1901 Q1/449 (absent 1911, poss. d. infancy, POSSIBLE); Winifred 1902 Q4/459; Mary Kathleen 1904 Q3/524; Susan Alice 1906 Q3/532. All CONFIRMED (all b. 1895–1906, none living today).
+
+**FAM-C2 — David Cargill × Emma Lewis: 5 children** (1871 census RG10/3752 f167, Claughton; all b. Birkenhead/West Derby):
+**Florence 1870 Q3 Birkenhead 8a/483 (the direct line)**; Arthur 1871 Q4 Birkenhead 8a/467; Agatha 1873 Q1 Birkenhead 8a/547; Charles Lewis 1875 Q1 West Derby 8b/516; William Edward 1876 Q2 West Derby 8b/588. All CONFIRMED. Emma (Lewis) Cargill apparently d. before 1881 (David indexed a widower in Bootle, PROBABLE); orphaned Florence lived with Joseph & Hannah Dutton, Birkenhead (RG11/3575 f92, PROBABLE), brothers boarded with the Duttons by 1891.
+
+**FAM-T2 — Charles Thompson × Esther Shelley (m. Croxton 1867): 9 children** (1871 RG10/3745 f164; 1881 RG11/3577 f53 Birkenhead, Charles a grocer; all b. Birkenhead vol 8a):
+Charles 1868 Q1/429 (absent 1871, poss. d. infancy, POSSIBLE); Frances Charlotta Claretta 1869 Q3/433; **Albert James 1871 Q2/490 (Glyn's great-grandfather)**; Lizzie Mary 1872 Q4/479; Annie Maria 1874 Q1/493; Joseph Bateman 1875 Q4/476; Ellie Shelley 1877 Q3/489 ("Esther G." in 1881); Frederick Charles 1879 Q2/503; Hugh Owen 1883 Q4/436. All CONFIRMED.
+
+No tree edits, no spending, no contact. Credits spent: 0.
