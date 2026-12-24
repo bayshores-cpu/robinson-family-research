@@ -41,3 +41,52 @@ All from Ancestry.com censuses, read through the index. Images not yet checked u
 
 ## Session note
 - Browser runs paused from 05:05 to 07:40 ET while approval cards expired. They resumed at 07:40.
+
+## Batch 2 (07:40–07:43 ET): R1 resolved in favour of Batley
+
+### 1911 census image (rg14_29994_0491_03)
+- John's birthplace is written **"Yorkshire, Chapel-Fold"**. The index reading "Chapel-sold" is wrong.
+- Chapel Fold is a street in Batley (Staincliffe, WF17). Checked by web search on 24 Dec.
+- Married 29 years; 8 children born alive, 6 living, 2 died.
+- Occupation: limestone quarryman (rockman).
+- George is shown born at Coxhoe, Durham, and Arkless at Wingate.
+
+### 1891 census image
+- John's birthplace is written just "Yorkshire". Occupation: general labourer.
+
+### 1861 census
+- Danby, Guisbrough RD, RG9/3656 f.22 p.4, schedule 21. https://www.ancestry.com/search/collections/8767/records/12185056
+- John 42, head, born Nun Monkton. Jane 42, wife, born York.
+- Children:
+  - William, born Rawcliffe. The index shows "48", which is probably 18.
+  - Henry 16, born Rawcliffe.
+  - James 10, born Fangfoss.
+  - Ann 8, born Gildersome.
+  - **John 3, born Batley.**
+  - George 2 months, born Castleton, Yorks.
+
+### 1871 census
+- Tollerton, Alne parish, Great Ouseburn RD, RG10/4282 f.6 p.3, schedule 10. https://www.ancestry.com/search/collections/7619/records/25404754
+- John 52, born Nun Monkton. Jane 52, born York.
+- Children: William 28, James 20, Ann 18, **John 13 (born Batley)**, George 10 (born Castleton).
+
+### 1881 census
+- Cornforth Lane, Cornforth, RG11/4902 f.42 p.11. https://www.ancestry.com/search/collections/7572/records/3916422
+- Henry 36, head, coke filler, born "Ricall" (Riccall). Margaret H 36, wife, born Fishburn.
+- **John 23, brother, born "Chapplefold", Yorks**, coke filler.
+- George 20, brother, born Castleton.
+- John H Oliver 10, nephew, born Garmondsway.
+
+### Assessment
+The chain is supported by six censuses:
+- John, born in Batley about 1858, son of John (born Nun Monkton about 1819) and Jane (born York), appears in 1861 and 1871.
+- He is in Cornforth in 1881, Coxhoe (Cornforth parish) in 1891, Castle Eden in 1901 and Wingate in 1911.
+- The 1911 fertility figures (8 born, 29 years married) match the 1882 marriage and the 8 children found in the indexes.
+- The 1901 "Coxhoe" birthplace is treated as an enumerator error.
+
+Grade: **PROBABLE (strong)**. The 1882 marriage certificate, already ordered and posted, should make it CONFIRMED by naming John's father.
+
+Differences from the queue's sibling list:
+- No Mary (c1840) appears in 1861.
+- Ann (c1853, born Gildersome) is new.
+- The GRO John entry, Mar 1858, Dewsbury 09B/409 (mother's maiden name WADE), fits a Batley birth, because Batley lay in Dewsbury registration district.
