@@ -535,3 +535,12 @@ Notes and 12 screenshots are in /workspace/batch9/.
   - Children, PROBABLE: Isaac 1770, Thomas 1773, Joseph 1776 (died 1776), Ann 1782, plus Mary 1778 (batch 19). Martha 1768 is only POSSIBLE.
   - Burials, PROBABLE: Ann, 8 May 1784; Josiah, 22 Jan 1815, aged 69.
 - **Bromfield Bowcock:** the burial page is confirmed (Nantwich St Mary, p.248, aged 65). His baptism is still only the PROBABLE one: Chester St Oswald, 1 Sep 1767, son of William. The wider search was incomplete because of a FamilySearch 429.
+
+## Batch 21 (12:06–12:25 ET) — Thomas Smith of Unst, Williamina, Matilda's siblings
+- **Thomas Smith (in Longhouse) × Martha JOHNSDAUGHTER (Johnson), 26 Jan 1817, Unst (OPR 011/10/91, image read). CONFIRMED.** These are Magnus's parents. The 1822 baptism gives "Thomas Smith, Stove".
+  - Children, PROBABLE: Catharine 1818 (OPR 10/71), Magnus 1822, Johanna 1825, Thomas 1832, John Ogilvy 1836 (mother indexed Martha Johnson). POSSIBLE: James Ogilvy 1827, William 1829.
+  - The Thomas Smith × Williamina Sinclair family (John 1830, Andrew 1836) belongs to a different Thomas.
+  - Thomas died before 1841: Martha is a widow at Watquoy in 1841, and "Martha Smith, widow, 62, mother" is in Magnus's Aberdeen household in 1851, which puts her birth at about 1789. Thomas's death is NIL in statutory records; the 1874 Unst death of Thomas Smith, aged 70, is a seaman and is REJECTED.
+- **Williamina Jemima Edwardson: born 8 Jun 1849, baptised 16 Sep 1849, Unst (OPR 011/20/57, image read), daughter of John Edwardson × Catherine Smith. CONFIRMED.** Her census ages (46/56/65) understate her age; she is the only Edwardson candidate in Scotland 1835–55.
+- **Matilda: GRO Mar qtr 1883, Toxteth Park 8b/240, MMN EDWARDSON. CONFIRMED.** Thomas Sinclair: Jun qtr 1890, Birkenhead 8a/585, MMN indexed "Edwards" (PROBABLE). James (1885) and William (1886): no GRO match with MMN Edwardson or Edwards, so their births are NIL. There are no further children 1882–92 (both sexes searched).
+- **Hypothesis to test (analyst): Catherine Smith, wife of John Edwardson, may be Catharine (born 1818), daughter of Thomas Smith × Martha.** If so, Williamina was Magnus's niece. The earlier note says "Catherine's 1890 death names parents Thomas & Martha", so it must be checked which Catherine that refers to. POSSIBLE; next batch.
