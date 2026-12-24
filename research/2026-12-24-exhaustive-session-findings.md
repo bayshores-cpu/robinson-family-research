@@ -708,3 +708,17 @@ The candidate "James Carr son of Ralph Carr × Mary Forster" baptism at Penshaw 
 James Bowker **buried Nantwich St Mary 25 Jan 1835 aged 58 → b. c.1777** (Ancestry Cheshire burials 62259/2740396, 5016073), fitting the **1778 Acton baptism (son of William & Jane)** and ruling out the 1785 baptism. He is absent from the census because he had died; in 1841 widow Catherine "Bonker" 60 is at Nantwich with G. Bowker 20, and in 1851 Catherine 72 (b. Acton) lives with son George 36. So James Bowker's parents = **William & Jane Bowker (Acton)**, PROBABLE.
 
 No tree edits, no spending, no contact. Credits spent: 0.
+
+---
+
+## Batch 30 (Dec 24, ~2:11 PM ET) — James Carr & Jane Kennedy origins, Cole/Holmes parents (view-only; 0 credits, 0 spend)
+
+**1. James CARR's origin: POSSIBLE** — James Carr bap. 30 Apr 1780 Chester-le-Street, son of Joseph & Ann Carr (FMP R_956250312; Ancestry 9841/88863412). Age ~25 at 1805 marriage fits; Chester-le-Street parish includes Birtley (="Burtley" in 1851). Stays POSSIBLE: index-only, no residence/occupation, nothing yet ties it to Pittington/Penshaw. DISPROVEN: James Carr bap. 1787 Sunderland (would be ~17 at 1805, fails census ages).
+
+**2. Jane KENNEDY's parents: POSSIBLE** — Jane "Kenneby" bap. 2 Apr 1786 Lamesley, dau of William, of Boghole (FMP DURHAM/BT/BAP/0191640); a Mary dau of William & Jane Kennedy bap. Lamesley 1794 (also Bogglehole) → parents probably **William & Jane Kennedy**. No clean parents' marriage (nearest George "Kennaday"×Jane Oliver 1781 Lamesley, wrong groom name, left unlinked). NEW: the 1805 witness **Adam Kenedy was bap. 14/16 Apr 1805 Penshaw, son of Jane Kennedy "single woman"** (b. Feb 1804/05, ~10 weeks before the Carr marriage) — likely Jane's illegitimate son, not her father (DURHAM/BT/BAP/0559045). DISPROVEN as parents: Thomas Kenady×Jane Harrison 1786 Durham (too late).
+
+**3. John COLE's parents: NIL on the marriage** — 1816 baptism confirmed (George recorded "House Keeper" at Newbottle; a sister Isabella bap. 1821 East Rainton has George as "Horsekeeper" → "housekeeper" likely a misread colliery job). No George Cole × Margaret marriage found in Durham 1802–22 (FMP/Ancestry/FS). DISPROVEN: George Cole × Mary Tinkler 1803 Washington (wrong bride). Margaret's maiden name still unknown.
+
+**4. Mary HOLMES's parents: PROBABLE, maiden name GREEN** — **William Holmes × Mary GREEN m. by banns 30 Mar 1816 Houghton-le-Spring**, both of the parish; witnesses Wm Davison & Ralph Green (possibly Mary's kin) (FMP DURHAM/BT/MAR/0081745/1, DDR/EA/PBT/2/141; N&D FHS GBPRS/M/356064837/1). Marriage 4 yrs before Mary's 1820 baptism — fits. Not yet CONFIRMED (no sibling baptism naming the mother's maiden name checked).
+
+No tree edits, no spending, no contact. Credits spent: 0.
