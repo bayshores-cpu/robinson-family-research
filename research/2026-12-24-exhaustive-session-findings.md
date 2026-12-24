@@ -465,3 +465,19 @@ Notes and 12 screenshots are in /workspace/batch9/.
   - Deaths: James, PROBABLE, Durham district Jun quarter 1862, 10a/157. Jane, POSSIBLE, Durham district Jun quarter 1865, 10a/191.
   - Baptism: James, born 23 Sep 1785, Spittal (United Presbyterian), parents Thomas and Mary. POSSIBLE; it conflicts with the Birtley birthplace and his census ages.
 - Files: /workspace/batch16/.
+
+## Batch 17 (11:20–11:27 ET) — searching for Durham register images
+- **Kelloe marriage, 16 Dec 1861 (Carr × Cole): image NIL on every source Glyn has.**
+  - FamilySearch: DGS 7566806 is locked.
+  - Ancestry 9932 (Durham Bishops' Transcripts): Kelloe only goes to 1852.
+  - Ancestry 9934: bonds only.
+  - Findmypast: index only (R_856403265, R_845237395).
+  - FreeREG: NIL.
+  - The groom's father "George Dobson", the occupations and the witnesses stay unverified. Added to the For Glyn list: the GRO certificate (paid), or a copy from Durham County Record Office (EP/Ke), which needs an approved contact.
+- **Joseph Carr's baptism, 19 Aug 1842, Chester-le-Street, father blank, mother Elizabeth Carr: CONFIRMED (Findmypast transcript GBPRS/B/303614292/1).** That this is our Joseph is PROBABLE: there is no other Joseph Carr baptism found at Pittington or Sherburn for 1841–44. Taken with the 1851 household (Joseph living with grandparents James and Jane, mother remarried), it is PROBABLE that Joseph was born to Elizabeth before her marriage. The Ancestry 9932 BT images stop before 1842.
+- **Elizabeth Carr marriage candidates:**
+  - Pittington, 20 Dec 1840, to John Anderson, both of Sherburn Hill (FMP GBPRS/M/356091272/3; GRO Durham Dec 1840 24/91). Probably NOT ours: in the 1841 census she is still "Elizabeth Carr", 20, in her father's home. POSSIBLE at most.
+  - Durham St Oswald, 24 Nov 1841, to Robert Blakey/"Blaker" (GRO 24/71). POSSIBLE.
+  - Houghton, 23 Jun 1845, to Christopher Homan: her father was Andrew Carr, so REJECTED.
+  - No Dobson appears in any of them. The 1851 "widow" description is still unexplained.
+- **Note for the source playbook:** Ancestry 9932 Durham Bishops' Transcripts cover Kelloe to 1852, Chester-le-Street to 1837, Pittington to 1833 and Sherburn to 1835. Durham register images after those dates are not on Ancestry, Findmypast or FamilySearch (locked), so Durham Records Online or the record office is the remaining route.

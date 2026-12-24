@@ -84,6 +84,7 @@ FreeCEN: county filters did not narrow results; Cargill 1871 returned no Cheshir
 FreeBMD: scripted requests returned the search form, not results. Treat FreeBMD as BROWSER.
 
 ## For Glyn when back
+- **(11:27 ET) 1861 Kelloe marriage of Joseph Carr × Isabella Cole (GRO Easington Dec 1861, 10a/465).** The index gives the groom's father as "George Dobson", which may mean Joseph was born before his mother married. Sources tried: FamilySearch (film locked), Ancestry 9932/9934 (coverage stops at 1852), Findmypast (index only) and FreeREG. What's left is a paid GRO certificate, or a Durham Record Office copy, which would mean contacting the office (needs approval). Low priority; it doesn't affect the direct line through Mary Jane.
 
 - Dorothy's GRO birth PDF (COL844553), due about 30 Dec 2026: I will download and back it up.
 - Posted certificates: 1882 Robinson–Carr marriage (COL773041) and the others listed in the private status note. Photos when they arrive would help.
