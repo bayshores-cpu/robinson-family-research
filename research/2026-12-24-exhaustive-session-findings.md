@@ -396,3 +396,15 @@ Notes and 12 screenshots are in /workspace/batch9/.
   - **Death: CONFIRMED (index),** Mar quarter 1862, West Derby 8b/364, William Robert Harris Warlow. **Burial: CONFIRMED,** Liverpool Necropolis (Low Hill), died 5 Jan 1862, buried 10 Jan 1862, age 61, 352 CEM 2/2/4.
   - Rejected: Ancestry's suggestion of an 1861 William Warlow in Northfleet, Kent.
 - Files: /workspace/batch11/ (notes plus 13 screenshots).
+
+## Batch 12 (10:28–10:39 ET) — Warlow (Hampshire), Oliver nephew, Hibbert/Yates, Esther Shelley
+- **James Warlow × Frances BATTS: CONFIRMED (transcript).** Married 28 Sep 1795, Milford, Hampshire (Findmypast HGS GBPRS/M/810069918/1). So William's middle name Harris isn't his mother's maiden name (no support found for Harris).
+  - Children baptised at Lymington (CONFIRMED, transcripts): Richard (b. 13 Apr, bap 19 Aug 1798); William Robert Harris (b. 6 Dec 1800, bap 12 Jan 1802); Elizabeth Brown (b. 22 Jan, bap 27 Mar 1803); Ann (b. 29 Jul 1805, bap 10 Mar 1806); James (b. 1 Aug, bap 4 Nov 1810).
+  - James Warlow buried Lymington 18 Nov 1810 (GBPRS/D/805358380/1): PROBABLE the father. Child burials: Elizabeth 1797 (aged 0) and Ann 1811 (aged 8). Frances's burial NIL.
+- **Oliver nephew explained: through Henry's wife, not a Robinson sister.** John Oliver × Frances STEWART, 14 May 1870, Sedgefield (FamilySearch NL87-MMB; GRO Stockton Jun quarter 1870, 10a 122). Frances was born at Fishburn, like Henry's wife Margaret Hannah Stewart, so she is PROBABLY Margaret's sister. John Henry Oliver: birth Sep quarter 1870, Stockton 10a 140; in 1871 at Hutton Henry, born Garmondsway. In 1881 Frances is a widow at Fishburn (RG11/4901 f.62). The Robinson–Oliver lead is CLOSED, and John Sr and Jane are not with the Olivers.
+- **Jane Hibbert:** married 28 Jun 1826 at Dinton, both of Dinton, by banns (FamilySearch 6D3K-2V6C), CONFIRMED (index). Baptism PROBABLE: Jane Hibberd, Jan 1802, Barford St Martin, parents Charles and Christian (FamilySearch 6DSR-94JR). The 1841 ages are rounded down, so 35 fits.
+  - **1841: CONFIRMED.** Dinton, HO107/1187 f.6: Joseph 35, Jane 35, Charles 12, Sarah 10, Emma 8, Samuel 5, James 3, Benjamin 1. This puts Benjamin (bap 1839) in the household.
+  - **1851: PROBABLE.** "Joseph Geats", 48, born Dinton, at Cranborne, Dorset (HO107/1854 f.192 p.4; Ancestry 5539570), with Jane, Samuel and Benjamin (Jane's age given as 40, which conflicts).
+  - Note: Charles is 12 in 1841, so born c1828–29. That clears the earlier six-month-gap worry over a 1827 Charles.
+- **Esther Shelley's baptism: NIL** (FreeREG; Findmypast Staffordshire). There is a GRO birth for SHELLEY Esther, Stone, Sep quarter 1842, 17/181, but she was 21 in 1861 and 27 at her 1867 marriage, both pointing to c1840. A different surname on the same index page proves nothing, so this is POSSIBLE only.
+- Files: /workspace/batch12/.
