@@ -231,3 +231,41 @@ Sources: Findmypast and the ScotlandsPeople index. Notes and screenshots are in 
 - John, son of Daniel Edwardson: CONFIRMED (index). Baptised 10 Jul 1814, Unst, ref 10/64.
 - John Edwardson × Catharine Smith: CONFIRMED. Married 21 Feb 1839, Unst, ref 011/30/212. The image had already been paid for on the account.
 - Daniel's baptism (son of Edward, 1778–88) under both Edwardson and Donaldson: NIL in Yell, North Yell & Fetlar, Unst and Northmavine. A lead still to check: an unnamed Donaldson son of Gilbert, 1786, Yell 10/167.
+
+## Batch 5: back-lines for Warlow, Shelley, Carr and Yates (9:21 AM ET)
+Notes and 20 screenshots are in /workspace/batch5/.
+
+**Warlow**
+- Joseph Warlow × Mary Ann Bowker (her father was George Bowker): CONFIRMED. Married Jun quarter 1868, Nantwich 8a/437; newspapers give Ebenezer Chapel.
+- Joseph's birth: PROBABLE. Sep quarter 1844, West Derby XX/922, mother's maiden name DAVENPORT (Liverpool/Walton).
+- 1881 census: CONFIRMED. Indexed as "Harlow", RG11/3651 f.72, Toxteth Park.
+- 1901 census: CONFIRMED. RG13/3396, Tranmere.
+- Children:
+  - George Picton, 1869 (8a/467)
+  - Edgar Percy, 1871 (8a/527)
+  - Harry Vaughan, 1873 (8a/490)
+  - Margaret Josephine, 1875 (8a/545)
+  - Lilian Grace, 1877 (West Derby 8b/289)
+  - Catherine E E, 1883 (Nantwich 8a/368), CONFIRMED
+  - Joseph Marcus, about 1891 (in the 1901 census)
+  - Harold Thomas and Frank: POSSIBLE
+- Joseph's parents: not found yet.
+
+**Shelley**
+- 1851 census: HO107/2000 f.463. Joseph Sr was buried 8 Nov 1854.
+- 1861 census: Hannah, 64, widow, with son Joseph, miller, at Croxton Mill (RG09/1913 f.26).
+- Baptisms at Eccleshall, CONFIRMED: Ann and Frances 1824, Joseph 1826, Martha 1827, Elizabeth 1830, Henry 1834.
+- Still missing: baptisms for Thomas, John and Esther, and the parents' own baptisms.
+
+**Carr**
+- 1871 census: CONFIRMED. RG10/4990, Witton Gilbert. Mary J 9, born Wingate, with Elizabeth, William and Joseph.
+- 1881 census: CONFIRMED. RG11/4980 f.30, Waldridge, with seven younger children; Mary Jane was a servant at Sherburn House (RG11/4964). FamilySearch has attached this family to the wrong tree person.
+- Births, PROBABLE: Mary Jane Mar quarter 1861 (Stockton 10a/81), Elizabeth 1862, William 1864, Joseph 1867.
+- John Robinson × Mary Carr: PROBABLE. GRO page 10a/469 holds only those two names. The parish entry, which would name her father, is still needed.
+
+**Yates**
+- Benjamin's baptism, 24 Nov 1839: CONFIRMED in the Teffont Magna register, family of Dinton.
+- Benjamin × Emma Batt: Jun 1862, Taunton 5c/649.
+- Children, all Oswestry district: Sarah, Christiana, William, Benjamin and Hugh Batt are PROBABLE; John, James and Susan are POSSIBLE.
+- Joseph "Yeats" × Jane Hibbert, 28 Jun 1826, Dinton: POSSIBLE to PROBABLE.
+- Joseph and Jane in 1841 and 1851: not found.
