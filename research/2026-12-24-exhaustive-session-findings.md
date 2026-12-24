@@ -383,3 +383,16 @@ Notes and 12 screenshots are in /workspace/batch9/.
 - **1840 marriage, FamilySearch 1:1:66GH-XCD7 (index):** both parties of full age, John living in Lawrence St, his father William, her father Henry Ward.
 - **Henry Ward(e): NIL so far.** The only marriage hit is Scrayingham 1816 (probably not him). No adult York burial of the right age 1833–83. FamilySearch returned HTTP 429 (rate limit), so retry later.
 - Files: /workspace/batch10/ (not pushed; screenshots only).
+
+## Batch 11 (10:21–10:27 ET) — Edwardson and Warlow
+- **Daniel Edwardson, death: CONFIRMED (index).** ScotlandsPeople statutory deaths: EDWARDSON DANIEL, 1861, Unst 011/16, age 80, mother's maiden name JACK, so born c1780–81. That fits his being a son of Bretta Jack. FamilySearch tree LVT6-7HH (b. Jun 1782 Yell, d. 4 May 1861 Haroldswick) is POSSIBLE only.
+- **Daniel's baptism: NIL** (ScotlandsPeople OPR Shetland 1779–95, Donaldson and Edwardson; FamilySearch). The lead at Yell 10/167 (1786) is a son of GILBERT Donaldson, so it is REJECTED. Edward Donaldson's indexed children are Willamina 1780 and Henry 1790 only.
+- **Daniel × Elizabeth Jack marriage: NIL** (ScotlandsPeople Shetland marriages 1795–1820). Married by about 1808. Children (Unst): Johanna 4 Dec 1808 (10/54), Henry 1810, Margaret 1812, John 1814, twins Andrew & Samuel 1818, Anderina 1824.
+- **John Edwardson's 1891 death record** (FamilySearch 1:1:XS7Z-PDCR) names his parents as Daniel and Elizabeth Jack. CONFIRMED. This strengthens the Daniel → John link.
+- **Children of John Edwardson × Catharine Smith (Unst):** Thamar 8 Dec 1839 (30/115, PROBABLE); Robert 25 Dec 1840 (20/44, PROBABLE); Tamar 15 Feb 1843 (30/127); Magnus 1 Aug 1847 (20/55); Williamina Jemima 16 Sep 1849 (20/57); Martha 20 Jun 1852 (20/60). The last four are CONFIRMED (index).
+- **Joseph Warlow's baptism: NIL** (Findmypast, FamilySearch, Ancestry). Civil birth registration only; his 1861 birthplace is Walton.
+- **William Warlow is from Hampshire, not Pembrokeshire.** 1851 census (Ancestry 12976192, HO107/2187 f.440 p.12, Toxteth Park): William 50, born Portsmouth, Hampshire, with Frances 18, James 8 and Joseph 6. That puts Joseph in William's household and makes Joseph-as-son PROBABLE (strong). Pembrokeshire lead DROPPED.
+  - **Baptism: record CONFIRMED, identity PROBABLE.** "Willm Robt Harris Warlow", born 6 Dec 1800, baptised 12 Jan 1802, Lymington, Hampshire; parents James and Frances; bishops' transcripts 21M65/F8/166/1 (Ancestry 1725572). The children's names Frances and James repeat the grandparents'.
+  - **Death: CONFIRMED (index),** Mar quarter 1862, West Derby 8b/364, William Robert Harris Warlow. **Burial: CONFIRMED,** Liverpool Necropolis (Low Hill), died 5 Jan 1862, buried 10 Jan 1862, age 61, 352 CEM 2/2/4.
+  - Rejected: Ancestry's suggestion of an 1861 William Warlow in Northfleet, Kent.
+- Files: /workspace/batch11/ (notes plus 13 screenshots).
