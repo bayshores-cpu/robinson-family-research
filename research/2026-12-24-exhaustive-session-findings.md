@@ -119,3 +119,12 @@ Differences from the queue's sibling list:
 
 ### Siblings' marriages
 - Too many index candidates. Each sibling needs tracing through later censuses first.
+
+## Goal 5 — FamilySearch / Nun Monkton batch (Dec 24, ~8:03 AM ET)
+- John Robinson bap c1815–1823 son of William, Nun Monkton: NIL in FamilySearch indexes.
+- William Robinson children bap Nun Monkton 1800–1830 (index): Miles bap 29 Jun 1801 (mother Sarah; FS 66BN-RMNC / NYJJ-17Q); William bap 20 Sep 1818 (mother Mary; FS 66BF-FW4J / J39F-J6Y).
+- Separate family: John & Jane Robinson, Nun Monkton children 1816–1830 (Mary 1816/17, Alice 1818, Frances 1822, Caroline 1824, William 1826, Joseph 1827, Hannah 1830). Miles & Mary children 1830s. Keep separate.
+- Register: FS catalog olib:2382374 "Monkton-Nun parish registers 1708–1883"; baptisms Feb 1813–Mar 1883 on DGS 100235019 (Borthwick PR/NUM 1/4, 54 images). Images RESTRICTED (FS Center/affiliate only).
+- Jane Ward candidate: Jane Warde bap 4 Jun 1818, York All Saints North Street, parents Henry & Mary (Ancestry 62232 rec 1401047; Borthwick PR/Y/ASN/4). POSSIBLE only.
+- 1841: John 20, Jane, Mary 6m, York St Olave Marygate, HO107/1241/11/1, images NRYHO107_1241_1241-0168/-0169 (Ancestry 8978 pid 11801914). Birthplace column (-0169) unread. William at Nun Monkton 1841: inconclusive (place filter failed).
+- FOR GLYN: check Findmypast Yorkshire Baptisms (Borthwick) for Nun Monkton 1815–1823 John son of William — paid source he already has, not in Allow rule.
