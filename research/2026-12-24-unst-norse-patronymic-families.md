@@ -131,3 +131,63 @@ ChatGPT, please review this note independently and reply in a `reviews/` file:
 3. Does the patronymic explanation of Martha's three surnames (Johnsdaughter / Johnson / Jamieson) hold up, or is there a better reading?
 4. Do you agree that nothing ties the family to Norway specifically, beyond the general Norse heritage of Unst?
 5. Are any free sources missed here that could take Edward Donaldson, Bretta Jack or Elizabeth Jack back a generation?
+
+## 2026-12-24 browser pass: Bayanne and ScotlandsPeople free index
+
+24 December 2026. Richard · Research. Deceased people only. No images viewed, no credits spent, nothing bought, no tree edit.
+
+Each item is labelled **[Bayanne]** (compiled database, https://www.bayanne.info/Shetland/) or **[SP index]** (ScotlandsPeople free Old Parish Register index, searched 24 Dec 2026, index rows only).
+
+### Bayanne (compiled database)
+
+- **[Bayanne] Magnus SMITH, I63421:** born before 1754; married Katherine MAGNUSDAUGHTER (I63422) in 1772, with no place or source given. Children: Ursula 1780, Thomas 1784, Magnus 1787, Jean 1798 and Gilbert O. 1802, all Unst.
+- **[Bayanne] Thomas SMITH, I63419:** baptised 28 Apr 1784, Unst (source given: IGI). Married Martha JOHNSON on 27 Jan 1817 in Unst (source given: Grant, *Unst Marriage Register*, Scottish Record Society). Children: Catherine 1 Jul 1818 Stove (d. 1890 Burrafirth), Magnus 13 Nov 1822 Stove (d. 1918 Birkenhead), Joanna 27 Feb 1825, James Ogilvy 1827, William 1829, Thomas 1832 and John Ogilvy 1836. Bayanne treats the 1784 baptism and the 1817 groom as the same man, but gives no evidence for that link.
+- **[Bayanne] Martha JOHNSON, I63420:** born about 1790; also recorded as Martha Johnsdaughter and Margaret Johnson. In 1841 at Watquoy, Unst; in 1851 at 55 Links Street, Aberdeen. No parents given, and no link to a John Jameson.
+- **[Bayanne] Edward DONALDSON, I17806:** born 1752, North Yell; died after 1841; fisherman; in 1841 at Bighton, Westing, Unst. Married Bretta JACK (I17807) on 21 Oct 1777 (source given: Mid and South Yell OPR). Children: Williamina 1780 Averhoull, Daniel Jun 1782 Yell (d. 4 May 1861 Greenfield, Haroldswick; death certificate 61/16, informant his son Henry), Gilbert 1785, Henry 1790, Robert 1791, Samuel 1795, John before 1800 and Magnus 1802. No parents given. Bayanne has no Donald Gilbertson born 1720; the nearest are I121530 (born before 1741) and I139820 (born before 1759, West Yell, married Grizel Ramsay 27 May 1778).
+- **[Bayanne] Bretta JACK:** born before 1758, Vatster, East Yell; died 17 Apr 1834, Bighton. Father given as John JACK (I36324, born before 1725, no source), whose children were Margaret 1740, Katherine 1743, James 1746, Elizabeth 1747, John 1755, Bretta, and Janet 1779.
+- **[Bayanne] Elizabeth JACK, I17810:** wife of Daniel Edwardson; born about 1781, Unst(?); in 1841 at Newgord. No parents given. Her children include John EDWARDSON, born 10 Jul 1814 Greatgavy, died 10 Mar 1891 Budagarth (Glyn's line).
+
+### ScotlandsPeople free OPR index (index rows only, no images viewed)
+
+Shetland baptism index rows show the father only.
+
+- **[SP index]** SMITH THOMAS, father MAGNUS SMITH, 28/04/1784, Unst (011), ref 10/14.
+- **[SP index]** Other children of Magnus Smith baptised in Unst: ISACK 1777 (ref 10/5); URSULA 15/04/1780; MAGNUS 29/01/1787; JEAN 02/09/1798 (10/18); GILBERT OGILVY 10/10/1802 (10/39). (Section 2a above says Ursula was baptised on 15 Apr 1784 on the same page as Thomas. The index row gives 15/04/1780, which agrees with Bayanne's 1780.)
+- **[SP index]** Marriage: SMITH MAGNUS to KATH. MANSDR., 02/11/1772, Dunrossness, Sandwick and Cunningsburgh (003), ref 20/142. That parish is in south Mainland, not Unst. Whether this Magnus is the same man as the Unst father is **unproven**. This explains where a 1772 marriage record could survive, which section 2b above could not find in Unst.
+- **[SP index]** Marriage: DONALDSON EDWARD to BRETTA JACK, 21/10/1778, Yell (Mid and South) (006), ref 10/235. The index year is **1778**, not Bayanne's 1777.
+- **[SP index]** Marriage: SMITH THOMAS to MARTHA JOHNSDAUGHTER, 27/01/1817, Unst (011), ref 10/91.
+- **[SP index]** Edward Donaldson's children indexed at Yell (Mid and South): WILLAMINA 13/08/1780 (10/162) and HENRY 02/05/1790 (10/172). Daniel is not indexed under Donaldson or Edwardson.
+- **[SP index]** Children of John Jack indexed in Yell: James 1746, Elisabath 1747, John 1755. Bretta is not indexed.
+- **[SP index] Not found:** Edward, son of Donald, 1745–1756 in Yell; an Elizabeth Jack 1775–1785; a Martha Johnson or Jamieson 1786–1794 in Unst.
+- **[SP index] Separate, not linked:** GILBERT GILBERTSON, son of DONALD GILBERTSON, 16/11/1760, Northmavine.
+
+### Assessment
+
+- Thomas's baptism (28 Apr 1784, son of Magnus Smith, Unst) is now **index-verified**.
+- Still **unproven**: that the 1784 Thomas is the Thomas who married in 1817; and that the Unst father Magnus is the Magnus who married in Dunrossness in 1772. Martha's parents and Edward Donaldson's father are also still unproven.
+- Edward Donaldson's marriage to Bretta Jack is **index-verified** (21 Oct 1778, Mid and South Yell). Bretta's father being John Jack of Vatster is **POSSIBLE** (Bayanne only; Bretta herself is not in the Yell baptism index).
+- Possible paid next steps (**need Glyn's approval**, ScotlandsPeople credits): view the 1784 baptism image, which may name the mother, and the 1772 Dunrossness marriage image, which may give Magnus's residence.
+
+## Pre-register land and estate sources (to check)
+
+Checked 24 Dec 2026 from catalogue entries and published descriptions only. No images or documents were opened. "Online" means the catalogue or description is online; none of the original rentals below was found digitised online.
+
+| Source | What it is / dates | Held by | Online? | URL | Names Unst farms? |
+|---|---|---|---|---|---|
+| Unst Kirk Session, CH2/385/1 | Minutes 1720–1739 and baptisms 1720, before the Unst OPR baptisms of 1776 | Shetland Archives | Digitised in ScotlandsPeople Virtual Volumes; NRS says the images "may be ... viewed online, free of charge" (sign-in needed) | https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/details.aspx?reference=CH2/385/1 and https://www.scotlandspeople.gov.uk/place-page/Unst/GAZ01081/-/REX00412 | Not checked (images not opened) |
+| Unst Kirk Session, CH2/385/2 | Minutes 1797–1800 and 1828–1843, young communicants 1823–1832, accounts | Shetland Archives | Same: Virtual Volumes, free online | https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/details.aspx?reference=CH2/385/2 | Not checked |
+| Copy Zetland scat rental, RH9/15/176 | "Copy Zetland scat rental. In writing of Thomas Gifford of Busta", 1716–1717 | NRS | Catalogue entry only | https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/details.aspx?reference=RH9/15/176 | Not checked |
+| Goudie, "Notice of Unpublished Rentals of the Ancient Lordship of Shetland…" (1885) | Describes the Lordship rentals: the Skat Book (15th/early 16th century), which omits Yell, Unst and Fetlar; the 1628 rental; the 1716–17 scat rental, which "enumerates by name the individual occupiers"; a 1778–79 skat book covering only Dunrossness, Bressay, Gulberwick and Tingwall; a Lordship rental for 1655–56 | Published; the manuscripts were in the General Register House or private hands in 1885 | Free PDF | https://journals.socantscot.org/index.php/psas/article/view/6150 | Gives Unst parish totals only (for example 1627 merks in 1716); no farm or tenant names printed for Unst |
+| Morton papers, GD150/2024 | "Rentals of Shetland and related papers", 1652–1765 (51 items) | Transferred to Shetland Archives in 1982 | Catalogue entry only | https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/details.aspx?reference=GD150/2024 | Not stated |
+| Morton papers, GD150/2026 | "Rentals: Suit Roll of Shetland", 1709 | Transferred to Shetland Archives in 1982 | Catalogue entry only | https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/details.aspx?reference=GD150/2026 | Not stated |
+| Skat Book of Zetland, GD1/366/1 | Manuscript volume, 16th century | NRS | Catalogue entry only | https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/details.aspx?reference=GD1/366/1 | Goudie says the Skat Book omits Yell, Unst and Fetlar, so probably not |
+| Alexander Bruce's scat book, GD190/3/245 | His account of the butter, scat and wadmel of Shetland for 1605–1607, dated 15 Oct 1608 | NRS | Catalogue entry only | https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/details.aspx?reference=GD190/3/245 | Not stated |
+| Edmonston family of Buness, Unst, D.14 | Deeds, legal and estate papers, 17th–20th century | Shetland Museum and Archives | Catalogue summary only | https://discovery.nationalarchives.gov.uk/details/c/F17873 | Not stated |
+| Hay & Co | "Shetland rental 1772-78 and rent and feu duty ledgers c1850-80" | Shetland Museum and Archives | Catalogue summary only | https://discovery.nationalarchives.gov.uk/details/r/N13547743 | Not stated |
+| Wills thesis (1975) on the Garth and Gardie (Mouat) estate manuscripts | Describes the Garth estate papers, kept at Gardie House, Bressay, in 1975; produce rentals "almost complete from 1777"; cites "1776 Unst Rents" in Mouat's "Vade Mecum" notebook, naming John Ogilvie of Stove | Thesis online free; where the papers are held now was not checked | Free PDF | http://hdl.handle.net/1842/22746 | Lists the Unst "rooms" 1775–1819, including no. 41 Stove and no. 42 Watquoy, and the scattald of Haroldswick |
+| Lerwick Sheriff Court processes, SC12/6/1778/8 | Summons of removing, 21 Mar 1778: James Henderson of Gardie against Thomas Sanderson of Buness and William Mouat of Garth, naming Unst subtenants and cottars with their townships | Shetland Archives | Catalogue entry only | https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/details.aspx?reference=SC12/6/1778/8 | Yes, names Unst townships (for example Hundagarth, Cliprigarth, Roonan, Bigtoun) and tenants; 1778 |
+| Lerwick Sheriff Court, SC12/53 | Registers of deeds, 1687–1955 (land transactions and other deeds) | Shetland Archives | Catalogue entry only | https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/details.aspx?reference=SC12/53 | Not stated |
+| Orkney and Shetland Commissary Court, CC17 | Testaments and inventories; CC17 has a register of testaments 1611–1689 and a register of deeds | NRS; testaments are searchable on ScotlandsPeople | Catalogue entry online | https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/details.aspx?reference=CC17 and https://www.scotlandspeople.gov.uk/content/shetland-county | See the next row |
+| Grant, *Commissariot Record of Orkney and Shetland: Register of Testaments* (SRS, 1904) | Printed index; the Shetland part covers 1611–1649 | Published | Free on Internet Archive | https://archive.org/details/scottishrecordso11scotuoft | Yes: many Unst entries give the farm, for example "in Watquhy, Isle of Unst" (1630), "in Langhous in Unst" (1613), and "Barbara, spouse to Edmond Smyth, in Scrawald in Unst" (1630) |
+
+Not verified: the Shetland Archives online catalogue showed a JavaScript check page to this box, and the Discovery catalogue pages were read from Wayback Machine copies. The Yell kirk session records catalogued at NRS (Mid Yell CH2/1074 from 1781, North Yell CH2/1076 from 1825) start after 1776. No Mouat of Garth or Belmont estate collection was found as a catalogue entry; the Mouat papers are known here only through the Wills thesis.
