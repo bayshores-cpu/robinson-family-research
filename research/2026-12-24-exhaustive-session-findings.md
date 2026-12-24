@@ -347,3 +347,30 @@ Notes are in /workspace/batch8/.
 **Bowcock**
 - Margaret Bowcock was baptised 18 Oct 1813 at Nantwich, daughter of Bromfield and Mary (CONFIRMED).
 - Her sister Mary Bowcock, 45, daughter of Bromfield, married Charles Hollowood on 16 Apr 1848 at Nantwich (CONFIRMED). That explains the sister-in-law "Mary Hollowood" in the 1871 census.
+
+## Batch 9: John Robinson Sr and Jane Ward (10:04 AM ET)
+Notes and 12 screenshots are in /workspace/batch9/.
+
+**John Sr and Jane in the censuses (CONFIRMED)**
+
+| Year | Ref | John | Jane |
+|---|---|---|---|
+| 1841 | HO107/1241/11 p.16, sched 602 (Rawcliffe, St Olave) | 20, Yorkshire | 20, Yorkshire |
+| 1851 | HO107/2320 f.1105 p.9 (Leeds) | 32, "Nonmonkton" | 32, York |
+| 1861 | RG9/3656 f.22 p.4 (Danby) | 42, Nun Monkton | 42, York |
+| 1871 | RG10/4282 f.6 p.3 (Tollerton) | 52, Nun Monkton | 52, York |
+
+- John was born about 1818–19 at Nun Monkton, and Jane about 1818–19 in York. Mary (b. 1840) is listed in 1851 as born in Rawcliff.
+- **Correction:** the 1881 Cornforth Lane entry (RG11/4902 f.42 p.11) is Henry Robinson's household, not his parents'. Henry is head, aged 36 and born in Riccall, living with his brothers John (23, born "Chapplefold") and George (20, born Castleton). That leaves John Sr and Jane in 1881 not yet found, and their deaths are still to search.
+- **John Sr's baptism: NIL in the indexes as well.** That covers FreeREG, FamilySearch and Findmypast for 1814–24, on top of the earlier search of the register images (PR/NUM 1/3 and 1/4).
+  - Next: the Nun Monkton bishop's transcripts, nonconformist registers (RG4), and an adult or late baptism.
+  - The age fits a birth close to William's 20 Sep 1818 baptism (mother Mary) too closely for them to be siblings, unless they were twins or the ages are off.
+
+**Jane Warde, baptised 1818: PROBABLE identification**
+- For: York birthplace, matching age, father Henry, and her marriage took place in the next parish.
+- Against: she signed "Ward" rather than "Warde", and the father's occupation may differ between records.
+- Henry and Mary Ward(e) in 1841 and 1851, and Henry's burial: NIL.
+
+**WADE versus WARD**
+- The GRO index itself gives the mother's maiden name as WADE for John's 1858 birth (BMD/B/1858/1/LS/001028/015). It's the only John Robinson born in Dewsbury that quarter.
+- Reading WADE as a variant of WARD is PROBABLE.
