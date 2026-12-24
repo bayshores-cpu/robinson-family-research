@@ -2,19 +2,30 @@
 
 **Rule (Dec 24, 2026):** Before any record is called locked, unavailable, or "for later", work down this playbook. Try every source Glyn subscribes to, then the free ones. A record goes on Glyn's list only if all of them fail, and the entry must name every source that was tried. When a new workaround works, add it here in the same commit as the finding.
 
-Sign-ins use Glyn's saved logins in the Grok Bot vault. No passwords or IDs appear in this public file. Viewing records is covered by Glyn's standing rules. Spending (credits, certificates) still needs his Pay tap.
+Sign-ins use Glyn's saved logins in the Grok Bot vault. No passwords or IDs appear in this public file. Viewing records is covered by Glyn's standing rules. Spending (credits, certificates) still needs his Pay tap. The browser session signed in to findmypast.co.uk is Glyn's Findmypast subscription and is fine to use.
+
+**Resource audit:** [UK ancestry research resources: audit checklist](../reviews/2026-12-24-uk-resources-audit-checklist.md) (Claude's 21-page checklist of Dec 24, 2026, answered and corrected in 52c94b4). It records, resource by resource, what has been used and how (image, transcript or index). The catalogue at the end of this file adds every resource that audit marks **Not used** or **Not yet checked**, with a cost label, so none is forgotten when a record looks blocked. Read the audit alongside this playbook; it is not repeated here.
+
+## Cost labels
+
+- **FREE**: no payment. Some need a free sign-in.
+- **SUBSCRIBED**: Glyn already pays (Ancestry.com, Findmypast, British Newspaper Archive). No new spending.
+- **CREDITS**: ScotlandsPeople. The index is free; images cost credits, which need Glyn's approval.
+- **PAID-NEW**: a subscription, membership, fee or copy Glyn does not already have. Needs his approval.
+- **OFFLINE/ARCHIVE**: not online. Reaching it needs an archive visit or enquiry, which needs Glyn's approval, and only after the online sources fail.
 
 ## Order to try when a record or image is blocked
 
-1. **Findmypast** (paid subscription). Parish register images that FamilySearch locks, especially Staffordshire, Cheshire, Yorkshire (Borthwick), Durham and Wiltshire.
-2. **Ancestry.com** (paid; never ancestry.co.uk). Borthwick York collections, West Yorkshire, censuses 1841–1921, the 1921 census index, and GRO-linked indexes.
-3. **British Newspaper Archive** (paid). Notices, obituaries, inquests, Shetland titles.
-4. **FamilySearch** (free sign-in). Indexes, catalog and film numbers, and images where they aren't restricted. Its Scotland births/deaths indexes often name parents for free.
-5. **GRO online index** (free with sign-in). Mother's maiden name for births, and death ages. PDFs and certificates cost money, so they need an order card.
-6. **FreeBMD** (free). Quarter, district, volume and page. Spouse matching works from 1912 on.
-7. **ScotlandsPeople** (credits). The index search is free. Images cost credits, which need Glyn's approval.
-8. **Free transcriptions.** FreeREG, FreeCEN (1841–1891, patchy), Durham Records Online free search, GENUKI, OPC sites, Find a Grave, Internet Archive, archive catalogues (TNA Discovery, Borthwick, Shetland Archives).
-9. Only after 1–8 fail: put it on Glyn's list with what was tried. The options left there are an in-person FamilySearch Center visit, an archive enquiry, or spending.
+1. **Findmypast** (SUBSCRIBED). Parish register images that FamilySearch locks, especially Staffordshire, Cheshire, Yorkshire (Borthwick), Durham and Wiltshire. Also the 1921 census, Welsh parish registers, and the Scotland OPR transcripts.
+2. **Ancestry.com** (SUBSCRIBED; never ancestry.co.uk). Borthwick York collections, West Yorkshire, censuses 1841–1921, the 1921 census index, and GRO-linked indexes.
+3. **British Newspaper Archive** (SUBSCRIBED). Notices, obituaries, inquests, and the Shetland titles (Shetland Times, Shetland News).
+4. **FamilySearch** (FREE sign-in). Indexes, catalog and film numbers, images where they aren't restricted, and full-text search. Its Scotland births/deaths indexes often name parents for free.
+5. **GRO online index** (FREE sign-in). Mother's maiden name for births, and death ages. PDFs and certificates cost money (PAID-NEW), so they need an order card.
+6. **FreeBMD** (FREE). Quarter, district, volume and page. Spouse matching works from 1912 on.
+7. **ScotlandsPeople** (CREDITS). The index search and Virtual Volumes are free. Images cost credits, which need Glyn's approval.
+8. **Free transcriptions and catalogues.** FreeREG, FreeCEN (1841–1891, patchy), Durham Records Online free search, GENUKI, OPC sites, Find a Grave, Internet Archive, archive catalogues (TNA Discovery, Borthwick, NRS, Shetland Archives).
+9. **The resource catalogue below, by region and record type.** Pick the group that fits the record (Shetland, Scotland, Wales, maritime, newspapers, land, and so on) and try its FREE and SUBSCRIBED entries before calling the record unavailable.
+10. Only after 1–9 fail: put it on Glyn's list with what was tried. The options left there are CREDITS, PAID-NEW sources, an OFFLINE/ARCHIVE enquiry, or an in-person FamilySearch Center visit, and each needs Glyn's approval.
 
 ## Workarounds that have worked
 
@@ -23,16 +34,193 @@ Sign-ins use Glyn's saved logins in the Grok Bot vault. No passwords or IDs appe
 | Dec 12, 2026 | FamilySearch images for Staffordshire parishes (Church Eaton, Standon) | Findmypast register images | 1754 Shelley–Tildesley licence marriage at Church Eaton; 1724 Standon baptism "Robert and Jane Shelley of Chatcull" |
 | Dec 22, 2026 | FamilySearch-locked Ashley register (Staffs) | Findmypast images, Staffordshire Record Office **D3173/1/1** | Read the 1643 baptism, the 1679 Robertus baptism, and the 1691 burial of Mary, wife of Robert of Chatcull |
 | Dec 22, 2026 | Eccleshall register (Staffs) | Findmypast images | Read the Hannah and Jane lines and checked the "Chatcull" wording |
-| Dec 24, 2026 | Nun Monkton registers, FamilySearch DGS 100235019 (Borthwick PR/NUM 1/4), restricted to FamilySearch Centers | Findmypast Yorkshire Baptisms / Borthwick parish records (search in progress) | Result will be added when the search finishes |
+| Dec 24, 2026 | Nun Monkton and York registers, restricted on FamilySearch (Nun Monkton DGS 100235019, Borthwick PR/NUM 1/4, FamilySearch Centers only) | Findmypast Yorkshire Baptisms (Borthwick parish records) | **Index:** PR/NUM 1/3 and 1/4, every Robinson baptism 1800–1830 checked; no John son of William. **Image:** Borthwick PR Y-ASN-4 p.23, the Jane Warde baptism of 4 Jun 1818 (daughter of Henry and Mary Warde, Wellington Row, joiner). Findmypast's England Marriages 1538–1973 index also gave the fathers' names for the 1868 Sedgefield Robinson–Stewart marriage (groom's father John Robinson, bride's father John Stewart). Browser signed in at findmypast.co.uk. |
 | Dec 24, 2026 | 1840 York St Lawrence marriage, which FreeREG doesn't cover | Ancestry collection 62233 (Borthwick PR/Y/L/19) | Groom's father named: William Robinson |
 | Dec 24, 2026 | Census birthplace "Chapel Fold" was unclear | WebSearch | Chapel Fold is a street in Batley (WF17), which fits John's birth registration in Dewsbury |
+| Dec 24, 2026 | ScotlandsPlaces could not be read; it no longer serves the OS Name Books | ScotlandsPeople Virtual Volumes (FREE browse) | Unst and Yell OS Name Books OS1/31/21, OS1/31/23 and OS1/31/13 read there |
 | Dec 2026 | Maiden names not shown in the FreeBMD birth index before 1911 | GRO online index | Mother's maiden name given for each child (WARD, WADE, CARR, LEWIS, WARLOW) |
 
 ## What each source has turned out to hold (Glyn's lines)
 
-- **Findmypast:** register images for Staffordshire (Ashley, Eccleshall, Standon, Church Eaton), Cheshire and Wiltshire, and Borthwick Yorkshire records; the 1921 census; Staffordshire wills.
+- **Findmypast:** register images for Staffordshire (Ashley, Eccleshall, Standon, Church Eaton), Cheshire and Wiltshire, and Borthwick Yorkshire records including Nun Monkton and York; the England Marriages index with fathers' names; the 1921 census; Staffordshire wills.
 - **Ancestry:** censuses 1841–1911 with images; Borthwick York city parish registers (62231/62232/62233/62236); FreeBMD/GRO-style indexes; Scotland OPR index (60144).
-- **ScotlandsPeople:** Unst and Yell OPR images, and statutory records from 1855. Credits are needed for images.
+- **ScotlandsPeople:** Unst and Yell OPR images, and statutory records from 1855. Credits are needed for images. Virtual Volumes hold the Unst kirk session books and the OS Name Books.
 - **FamilySearch:** catalog film numbers; Yell and Unst OPR indexes; Nun Monkton baptism index (images restricted).
 - **FreeCEN:** useful for 1841–1871 Shetland, Yorkshire and Durham where it's transcribed; no 1851 Shetland.
-- **BNA:** Shetland News (for example Henry Edwardson's 1928 death notice).
+- **BNA:** Liverpool and Birkenhead titles, and Shetland News (for example Henry Edwardson's 1928 death notice).
+
+## Resource catalogue: every resource the audit marks Not used or Not yet checked
+
+Audit status is as recorded in the linked audit (52c94b4). Where a later commit shows the resource was used, a **Later** note says so. Contact-based resources are listed for completeness only; no one is contacted without Glyn's approval.
+
+### Shetland and Unst
+
+| Resource | Cost | Audit status | Use it for |
+|---|---|---|---|
+| Shetland Times and Shetland News (BNA) | SUBSCRIBED | Not used | Births, marriages, deaths, drownings, emigration and croft notices from the 1870s. **Later:** searched 24 Dec (eadd13a); Henry Edwardson 1928 notice found. |
+| Truck Commission evidence, 1872 | FREE (Internet Archive, Shetland history sites) | Not used | Sworn testimony of named Shetland fishermen, knitters and merchants |
+| Napier Commission evidence, 1883 | FREE | Not used | Crofters' testimony, including Unst sittings |
+| Shetland's Roll of Honour and Roll of Service (1920) | FREE (NLS, Internet Archive) | Not used | Shetlanders who served or died in WWI, by parish |
+| Statistical Accounts of Scotland (Unst, 1790s and 1840s) | FREE | Not used | Parish context: landowners, fishing, population |
+| Shetland Museum photo archive | FREE | Not used | Photographs by place and surname, Unst crofts, boats, crews |
+| Tobar an Dualchais | FREE | Not used | Oral history naming families and crofts |
+| Shetland Museum and Archives catalogue | FREE catalogue; copies PAID-NEW | Used, catalogue only | Kirk session, estate, sheriff court and rental holdings (already in step 8) |
+| Shetland surname DNA project (FamilyTreeDNA) | FREE to browse results; test PAID-NEW | Not used | Y-DNA and mtDNA grouped by Shetland surname |
+| Unst Heritage Centre and Unst Heritage Trust | OFFLINE/ARCHIVE (enquiry = outside contact) | Not used | Local family files and croft histories; needs Glyn's approval |
+
+### Scotland: core records, indexes and catalogues
+
+| Resource | Cost | Audit status | Use it for |
+|---|---|---|---|
+| ScotlandsPeople Virtual Volumes (kirk session, presbytery, OS Name Books) | FREE browse (sign-in) | Used | Unindexed page images, read page by page |
+| ScotlandsPeople valuation rolls 1855–1940 | CREDITS (2 per image); index FREE | Not used | Owner, tenant and occupier of each croft between censuses |
+| ScotlandsPeople other sets (Catholic, other churches, lightkeepers, soldiers' wills, military tribunals, HIES lists) | CREDITS; index FREE | Not yet checked | Non-OPR Scottish records |
+| ScotlandsPlaces | FREE | Not used (unreadable from the research box) | OS Name Books and historic tax rolls. **Later:** Name Books read in Virtual Volumes instead (eadd13a). |
+| Scottish Indexes | FREE index; copies PAID-NEW | Not yet checked | Sasines, sheriff court paternity decrees, prisons, asylums, non-OPR church registers |
+| Old Scottish | FREE index; copies PAID-NEW | Not used | Kirk session illegitimacy cases, asylum admissions, sheriff court |
+| Your Scottish Archives | FREE | Not used | Combined catalogue of Scottish local archives |
+| National Library of Scotland digital resources | FREE | Not used | Directories, army and navy lists, Fasti Ecclesiae Scoticanae, published histories |
+| Registers of Scotland (sasines) | PAID-NEW | Not used | Land transfers from 1617, for ancestors who owned land |
+
+### England and Wales: core and Welsh records
+
+| Resource | Cost | Audit status | Use it for |
+|---|---|---|---|
+| BMD Registers | FREE index; images PAID-NEW (same data on Ancestry, SUBSCRIBED) | Not yet checked | Nonconformist and non-parochial registers (RG 4–RG 8) |
+| Old Bailey Online and Digital Panopticon | FREE | Not used | London trials 1674–1913 and convict lives |
+| British History Online | FREE (mostly) | Cannot access (challenge page) | Victoria County History parish histories |
+| Welsh parish registers | SUBSCRIBED (Findmypast, Ancestry) | Not yet checked | Welsh baptisms, marriages, burials |
+| Welsh Newspapers Online | FREE | Not yet checked | Welsh titles to 1919: obituaries, inquests, shipping, courts |
+| Welsh Journals | FREE | Not yet checked | Chapel obituaries and local history |
+| National Library of Wales wills before 1858 | FREE | Not yet checked | Welsh church-court wills |
+| Places of Wales (tithe) | FREE | Not yet checked | 1840s owners and occupiers |
+| National Library of Wales catalogue and Crime and Punishment | FREE | Not yet checked | Great Sessions gaol files, estates, manorial records |
+| Archives Wales | FREE | Not yet checked | Welsh county archives, including Pembrokeshire |
+| Nonconformist chapel registers (Wales) | FREE index (FamilySearch); images CREDITS/PAID-NEW by site | Not yet checked | Chapel families missing from parish registers |
+| Welsh Mariners Index | FREE | Not used | Welsh masters, mates and seamen 1800–1945 |
+| People's Collection Wales | FREE | Not used | Community photographs and documents |
+| Dictionary of Welsh Biography | FREE | Not used | Notable families |
+| Welsh county family history societies | PAID-NEW membership | Not used | Monumental inscriptions, chapel records |
+
+### Northern Ireland and Ireland
+
+No Irish connection is recorded for these lines; try these only if one appears.
+
+| Resource | Cost | Audit status |
+|---|---|---|
+| PRONI | FREE | Not used |
+| GRONI | CREDITS-style paid images (PAID-NEW); index FREE | Not used |
+| IrishGenealogy.ie | FREE | Not used |
+| National Archives of Ireland genealogy | FREE | Not used |
+| Griffith's Valuation (Ask About Ireland) | FREE | Not used |
+| RootsIreland | PAID-NEW | Not used |
+| Ulster Historical Foundation | PAID-NEW | Not used |
+
+### Subscription sites not yet used
+
+| Resource | Cost | Audit status | Use it for |
+|---|---|---|---|
+| MyHeritage | PAID-NEW | Not yet checked | Records and DNA matches outside Ancestry |
+| TheGenealogist | PAID-NEW | Not used | Tithe maps, Lloyd George Domesday, nonconformist registers |
+| Forces War Records and Fold3 | PAID-NEW | Not used | Military transcripts and images |
+
+### Free UK-wide indexes and aggregators
+
+| Resource | Cost | Audit status | Use it for |
+|---|---|---|---|
+| FamilySearch Research Wiki | FREE | Not yet checked | Record guides by county and parish |
+| Cyndi's List | FREE | Not yet checked | Link directory, including a Shetland page |
+| Historical directories (University of Leicester) | FREE | Not yet checked | Trade and street directories 1760s–1910s |
+| Gravestone Photographic Resource | FREE | Not used | Headstone photographs |
+| A Vision of Britain through Time | FREE | Not used | Parish boundaries, gazetteers, census statistics |
+| Connected Histories | FREE | Not used | One search across British history sources 1500–1900 |
+| LostCousins | FREE | Not used | Other researchers sharing a census household |
+| Electric Scotland | FREE | Not used | Transcribed Scottish histories |
+
+### Newspapers
+
+| Resource | Cost | Audit status |
+|---|---|---|
+| Welsh Newspapers Online | FREE | Not yet checked |
+| Chronicling America (US) | FREE | Not yet checked |
+| Papers Past (New Zealand) | FREE | Not used |
+| Trove (Australia) | FREE | Not used |
+| Google News Archive | FREE | Not used |
+| Newspapers.com | PAID-NEW | Not yet checked |
+| The Scotsman digital archive | PAID-NEW | Not used |
+| The Times digital archive | PAID-NEW (free in some libraries) | Not yet checked |
+
+### Maritime, military and occupational records
+
+| Resource | Cost | Audit status | Use it for |
+|---|---|---|---|
+| 1915 Crew Lists | FREE | Not yet checked | Merchant seamen on British ships in 1915 |
+| Maritime History Archive, Memorial University (crew agreements) | FREE index; copies PAID-NEW | Not yet checked | Crew agreements once a ship and year are known (via CLIP) |
+| TNA Royal Naval Reserve (BT 164, BT 377) | FREE or PAID-NEW download | Not used | RNR service cards |
+| TNA Royal Navy ratings (ADM 139, ADM 188) | FREE with TNA registration | Not used | Service records 1853–1928 |
+| Deaths at sea registers | SUBSCRIBED (Findmypast, Ancestry); Scottish Marine Register CREDITS | Not yet checked | Deaths aboard British ships |
+| Lives of the First World War | FREE | Not yet checked | Life-story pages |
+| First World War service, pension and medal records | SUBSCRIBED (Ancestry, Findmypast) | Not yet checked | WO 363/364/372 |
+| Scottish National War Memorial | FREE | Not used | Scots killed in both world wars |
+| Hudson's Bay Company Archives | FREE | Not used | Employees from Orkney and Shetland |
+| Northern Lighthouse Board and lightkeepers' registers | CREDITS | Not used | Lighthouse keepers, including Muckle Flugga |
+| Customs, excise, coastguard and fishery board records | FREE catalogue | Not yet checked | Staff and fishing-boat registers |
+| Second World War service records | PAID-NEW application; OFFLINE/ARCHIVE | Not used | Not online |
+
+### Emigration and passenger records
+
+| Resource | Cost | Audit status |
+|---|---|---|
+| Outbound UK passenger lists 1890–1960 | SUBSCRIBED (Findmypast, Ancestry) | Not yet checked |
+| Inbound UK passenger lists 1878–1960 | SUBSCRIBED (Ancestry) | Not yet checked |
+| Statue of Liberty and Ellis Island Foundation | FREE | Not yet checked |
+| Castle Garden | FREE | Not yet checked |
+| US naturalisation, census and border crossings | FREE (FamilySearch); SUBSCRIBED (Ancestry) | Not yet checked |
+| Library and Archives Canada | FREE | Not yet checked |
+| Australian state archives | FREE | Not yet checked |
+| Consular and overseas British BMD | SUBSCRIBED / PAID-NEW | Not yet checked |
+| Highland and Island Emigration Society lists | FREE index (ScotlandsPeople) | Not used |
+| New Zealand Archives and NZ passenger lists | FREE | Not used |
+| Scottish Emigration Database (Aberdeen) | FREE | Not used |
+
+### Maps, gazetteers and land records
+
+| Resource | Cost | Audit status | Use it for |
+|---|---|---|---|
+| National Library of Scotland maps | FREE | Not yet checked | OS six-inch and 25-inch maps, Unst croft houses |
+| Manorial Documents Register (TNA Discovery) | FREE | Not yet checked | Where manor court rolls are held |
+| Estate rentals and tacks | FREE catalogue; documents OFFLINE/ARCHIVE | Used, catalogue only | Tenant lists before 1855 |
+| trove.scot | FREE | Not used | Buildings, ruins, sites |
+| Crofters Commission and Scottish Land Court | FREE catalogue; files OFFLINE/ARCHIVE | Not used | Fair rent applications from 1886 |
+| Know Your Place and county map portals | FREE | Not used | Historic map layers, England |
+| Historic England and Coflein | FREE | Not used | Building and site records |
+| Lloyd George Domesday 1910 | PAID-NEW (TheGenealogist) | Not used | Owners and occupiers, England and Wales |
+
+### DNA
+
+DNA data and match details stay in the private repo. Any new test or upload needs Glyn's approval.
+
+| Resource | Cost | Audit status |
+|---|---|---|
+| MyHeritage DNA | PAID-NEW | Not yet checked |
+| DNA Painter | FREE; paid tier PAID-NEW | Not yet checked |
+| FamilyTreeDNA | PAID-NEW | Not used |
+| 23andMe | PAID-NEW | Not used |
+| Living DNA | PAID-NEW | Not used |
+| GEDmatch | FREE; paid tier PAID-NEW | Not used |
+
+### Societies, archives, forums and people
+
+Outside contact needs Glyn's approval. Reading public pages is fine.
+
+| Resource | Cost | Audit status |
+|---|---|---|
+| Scottish Association of Family History Societies | FREE | Not used |
+| Family History Federation | FREE | Not used |
+| RootsChat (public threads) | FREE | Not used |
+| Facebook groups for Shetland and Unst (public posts) | FREE | Not used |
+| Scottish Genealogy Society | PAID-NEW | Not used |
+| Society of Genealogists | PAID-NEW | Not used |
+| Shetland Museum and Archives enquiry service | OFFLINE/ARCHIVE (contact) | Not used (no contact) |
+| Ancestry, MyHeritage and WikiTree messaging | FREE with account (contact; not used, by Glyn's rule) | Not used |
+| ASGRA and AGRA professional researchers | PAID-NEW | Not used |
