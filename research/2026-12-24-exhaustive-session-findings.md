@@ -321,3 +321,29 @@ Notes and screenshots are in /workspace/batch7/.
   - 1841: HO107/929 f.17, Curry Mallet.
   - 1851: HO107/1926 f.600. William farming 80 acres, 10 children, Emma 13.
   - 1861: RG09/1613 f.41, the Foundry at Otterford. William is a millwright, which fits "engine maker" at the 1862 marriage.
+
+## Batch 8: Yates, Batt, Warlow and Bowcock (9:53 AM ET)
+Notes are in /workspace/batch8/.
+
+**Yates**
+- Joseph and Jane's children, all baptised at Dinton & Teffont Magna (CONFIRMED from the index): Samuel Thomas (28 Jan 1827), Charles (23 Jul 1827), Ann (1829), Emma (1832), Samuel (1834), James (1836) and Benjamin (24 Nov 1839).
+- The Samuel Thomas and Charles baptisms are six months apart. One of them may be a late or private baptism, so check the images.
+- Joseph's baptism: PROBABLE. 11 Mar 1803, Dinton & Teffont Magna, son of Samuel and Anne (backed by the bishop's transcript). His first son was named Samuel.
+- Jane Hibbert's baptism: NIL.
+- 1841 and 1851 censuses: NIL. The first Dinton candidate for 1841 turned out to be a different family (Thomas and Jane Yates), so I've withdrawn it.
+
+**Batt**
+- William Batt was born in Staple Fitzpaine (1851 census).
+- His baptism: PROBABLE. 17 Jan 1802, Staple Fitzpaine, son of William and Hannah.
+- His marriage: PROBABLE. Q4 1837, Langport 10/589, to Christian POOLE (index only).
+- Children baptised at Curry Mallet (CONFIRMED): Emma 1838, Anne 1841, John Collins 1844, Elisabeth 1845, Susanna 1847 and Emily 1851.
+
+**Warlow**
+- The 1841 household (CONFIRMED): Mary 13, William 11, Francis 9, Hannah 6, Catherine 4, John 2 and Thomas 1.
+- Lancashire OPC shows baptisms at St Peter for Hannah (1835), Catherine (1837) and John (1840), and the burial of James in 1835.
+- Joseph's baptism: NIL.
+- William Sr's birthplace and death: NIL. One lead is a nonconformist baptism in Pembrokeshire around 1802, which I haven't checked.
+
+**Bowcock**
+- Margaret Bowcock was baptised 18 Oct 1813 at Nantwich, daughter of Bromfield and Mary (CONFIRMED).
+- Her sister Mary Bowcock, 45, daughter of Bromfield, married Charles Hollowood on 16 Apr 1848 at Nantwich (CONFIRMED). That explains the sister-in-law "Mary Hollowood" in the 1871 census.
