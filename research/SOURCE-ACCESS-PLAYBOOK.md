@@ -242,3 +242,7 @@ Ancestry 9932 (Durham Bishops' Transcripts) covers Kelloe to 1852, Chester-le-St
 - The statutory deaths search page is the `stat_deaths` form; the `statutory-deaths` URL returns 403.
 - The county filter on statutory deaths does not narrow results. Search all of Scotland and filter by district by hand.
 - The GRO online index (England & Wales) can misread an unusual maiden name: Edwardson was indexed as "Edwards" for 1884–1890 Toxteth/Birkenhead births. Search shortened forms of the maiden name.
+
+### Access caveats (24 Dec 2026, batch 33)
+- **FreeBMD:** opening a marriage "Info" page (to see the other party on a GRO index page) can trigger an ALTCHA browser-verification challenge. Plain index search works, but Info-page confirmation of the spouse may be blocked. Fall back to ordering the GRO certificate to confirm the pairing.
+- **Ancestry 1841 census (collection 8978):** the place/registration-district filter is unreliable for "Chester-le-Street" (returned zero exact matches). Use Findmypast's district search, or scan Ancestry's full result list instead.

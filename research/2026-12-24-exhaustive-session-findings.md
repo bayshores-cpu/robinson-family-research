@@ -791,3 +791,34 @@ Sources: FreeREG and FreeCEN, scripted, no login. Findmypast/Ancestry/FamilySear
 **Playbook note:** FreeREG's Durham bishop's-transcript baptisms often give the mother's maiden surname, the abode, and "native of …" notes. This pass used them to upgrade the Cole and Carr lines without a subscription site.
 
 No tree edits, no spending, no contact. Credits spent: 0.
+
+
+## Batch 33 — signed-in index lookups, 24 Dec 2026
+
+Signed-in index searches on Ancestry, Findmypast, the ScotlandsPeople index and FreeBMD. Index searches only: no ScotlandsPeople image opened, no credits spent, nothing bought. No tree edits, no contact.
+
+**1. George DOBSON, 1841 census, County Durham (Ancestry collection 8978 + Findmypast 1841 census): still UNRESOLVED, now checked.**
+- Searched: George Dobson in County Durham / Chester-le-Street registration district.
+- Result: **no adult George Dobson indexed in the Chester-le-Street district** (which includes Birtley and Lamesley).
+- Only two boys named George in that district:
+  - (a) **Oxclose Stables, Washington** (sub-district Harraton), HO107/299/13 f.21 p.1 sch.2190, Findmypast GBC/1841/0012935604. George aged 14, in the household of Robert 40, Ann 35, William 12, John 5 and Robert 2. No Elizabeth or Carr in the household.
+  - (b) **Great Lumley, Chester-le-Street parish**, HO107/311/2 f.34 p.19 sch.311, Findmypast GBC/1841/0013066642. George aged 3, with John 30 and Elizabeth 30 (parents), Mary 10 and Thomas 7, plus Thomas Hudson 35 and John Hudson 25. No Carr.
+- Nearest adult George Dobsons are in neighbouring districts: Gateshead/Whickham (b. ~1796 and ~1806), Houghton-le-Spring (b. ~1816), South Shields/Jarrow, and Durham & Lanchester/Pittington & St Oswald.
+- **Conclusion:** the "George Dobson" named as Joseph Carr's father on the 1861 marriage index stays **UNRESOLVED** from the 1841 census. The paid Carr–Cole certificate (GRO COL853468/2026, due ~5 Jan 2027) is expected to settle Joseph Carr's father directly. Status unchanged (UNRESOLVED); recorded as checked.
+
+**2. Martha (SMITH) death, Unst, Shetland (ScotlandsPeople INDEX search only, no image opened): NIL / POSSIBLE.**
+- Statutory deaths, Smith / Mar*, Unst 1855–1910: one Martha. **Unst 1903, Martha Smith, aged 75, female, mother's maiden name Anderson, ref 011/33.** Implied birth ~1828, which is somewhat late for the 1817 marriage of Thomas Smith × Martha, so this is a **POSSIBLE** match only, not confirmed.
+- Also: Martha Ann Smith, 1906, Unst, aged 31 (011/25). Too young.
+- OPR deaths/burials, Unst, Mar*, from 1817 (27 hits): **no Martha Smith** (only a Margaret Smith, 31/08/1833, 011/20/191).
+- Shetland-wide Martha Smith 1855–1900: 5 hits, all outside Unst.
+- Martha's death stays **NIL/POSSIBLE**. The Unst 1903 record (011/33) costs 6 ScotlandsPeople credits to view; parked in the Paid queue as P10 (needs Glyn's approval).
+
+**3. WOOLLISCROFT marriage (FreeBMD): bride still NIL; strongest lead Wrexham, Jun qtr 1856.**
+- Spouse surname **Woodfine** (Sep 1837–1900): **no Woolliscroft match**. The Woodfine marriages found were in Wirral, Holywell, Bolton and Whitchurch.
+- **John Woolliscroft** marriages, Mar 1850–Dec 1875 (14 hits). Strongest lead: **Jun quarter 1856, Wrexham, vol 11b page 531**, which fits the Denbighshire link found in batch 32. The bride's name is not yet confirmed: the FreeBMD "Info" page was blocked by an ALTCHA browser-verification page.
+- Other hits, for the record: 1856 Sep Manchester 8d/123; 1859 Sep Cheadle 6b/347; 1859 Dec Manchester 8d/327; 1861 Dec Cheadle 6b/359; 1863 Mar Macclesfield 8a/163; 1870 Mar Belper 7b/623; 1870 Mar Chester 8a/485; 1870 Jun Chester 8a/553; 1871 Jun Ashborne 7b/939; 1872 Mar Stoke T. 6b/208; 1873 Jun Manchester 8d/242; 1874 Mar Ashborne 7b/741; 1874 Dec (John Alfred) W. Bromwich 6b/1193.
+- Confirming the Wrexham 1856 bride needs the GRO marriage certificate; parked in the Paid queue as P11.
+
+**Playbook notes (added to SOURCE-ACCESS-PLAYBOOK.md in this commit):** FreeBMD Info-page ALTCHA challenge; Ancestry 1841 census district filter unreliable for Chester-le-Street.
+
+No tree edits, no spending, no contact. Credits spent: 0.
