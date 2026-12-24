@@ -590,3 +590,37 @@ No tree edits, no spending, no contact. Credits spent: 0.
 ### For Glyn / Paid-queue candidates from batch 24
 - **Shadforth burial/marriage register (film 1894217, DGS 7565335):** locked from home on FamilySearch; holds the 1851 Bulmer–Carr marriage image (confirms Elizabeth = widow) and possibly John Anderson's burial. Not on Findmypast Durham Burials. → For Glyn (FamilySearch access / Durham Record Office), not a straight purchase.
 - **GRO death cert, John Anderson, Dec qtr 1850 Durham 24/62 (£12.50):** would confirm he died before Elizabeth's 1851 remarriage and give age/cause. Settles whether Joseph was born before or outside the Anderson marriage. → Paid queue candidate (low priority; Joseph stays a Carr regardless).
+
+---
+
+## Batch 25 (Dec 24, ~1:21 PM ET) — Direct-adjacent sibling sets (great-aunts/uncles)
+
+All children below born before 1903; privacy rule flags no one. Records only; no spouses/descendants researched.
+
+**FAM-R1 — John Robinson × Mary Jane Carr (Glyn's great-grandparents): 10 children.** Census households 1891 Cornforth/Coxhoe (RG12/4055 f.142), 1901 Castle Eden (RG13/4685 f.108), 1911 Wingate (RG14/29994; John's birthplace "Chapel-sold, Yorks" = Chapel Fold).
+1. Jane Ann, 1883 Q2 Stockton (CONFIRMED)
+2. Thomas William, 1885 Q2 Stockton (CONFIRMED)
+3. Frederick, 1887 Q2 Stockton 10a/70 (CONFIRMED; not in 1891 census, death NIL)
+4. Mary, 1888 Q4 Stockton 10a/103 (CONFIRMED; d. infancy PROBABLE, FreeBMD Jun 1889 Stockton 10a/51 age 0)
+5. Henry "Harry", 1892 Q1 Stockton (CONFIRMED)
+6. **George** (Glyn's grandfather), 1894 Q3 Easington 10a/435 (CONFIRMED)
+7. Arkless, 1897 Q3 Easington 10a/444 (CONFIRMED; d. 1962 PROBABLE)
+8–9. John & Norman (twins), 1900 Q1 Easington 10a/474 (CONFIRMED; Norman d. aged 1 PROBABLE, FreeBMD Jun 1901 Easington 10a/243)
+- Excluded: a Margaret Beatrice (b. 1885 Easington, same mmn) not in any census household → NIL for this family.
+
+**FAM-T1 — Albert James Thompson × Margaret Josephine Warlow (Glyn's great-grandparents): 3 children.**
+1. **Dorothy Esther** (Glyn's grandmother), 1895 Q1 Birkenhead (CONFIRMED; 1901 with paternal grandparents Charles & Esther, RG13/3389 f.187)
+2. Charles Albert J, 1896 Q1 Birkenhead (CONFIRMED; 1901 with parents RG13/3388 f.147; marriage/death NIL)
+3. Irene Bateman, 1902 Q3 Birkenhead (CONFIRMED; 1911 with mother at Meols RG14/21948, Margaret head "married", Albert absent; marriage/death NIL)
+- Albert's death POSSIBLE only (Mar 1925 Chester 8a/539 age 45 — age mismatch, he was b. ~1871).
+
+**FAM-W1 — Joseph Warlow × Mary Ann Bowker (Glyn's gg-grandparents): 7 children.** 1871 parents at Church Terrace, Tranmere; 1891 Joseph head at Oxton (no wife listed). 1881 household NIL (not found on Ancestry/Findmypast — family possibly abroad, unconfirmed).
+1. George Picton, 1869 Q2 Birkenhead (CONFIRMED; 1871 with Bowker grandparents, Nantwich)
+2. Edgar Percy, 1871 Q2 Birkenhead (CONFIRMED; absent 1891, no E&W death — fate unknown)
+3. Harry Vaughan, 1873 Q3 Birkenhead (CONFIRMED)
+4. **Margaret Josephine** (Glyn's great-grandmother), 1875 Q2 Birkenhead (CONFIRMED)
+5. Lilian Grace, 1877 Q2 West Derby (CONFIRMED)
+6. Catherine Elizabeth E, 1883 Q1 Nantwich (CONFIRMED)
+7. Joseph Marcus, 1891 Q1 Birkenhead (PROBABLE; mmn & district match, born after 1891 census)
+
+No tree edits, no spending, no contact. Credits spent: 0.
