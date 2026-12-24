@@ -690,3 +690,21 @@ All pre-1900 ancestors → public repo. No tree edits.
 - **Catharine JOHNSON baptism POSSIBLE:** 19 Oct 1777 Acton nr Nantwich, dau Thos Johnson (GBPRS/B/766040461/1); mother not given, other Johnson families possible.
 
 No tree edits, no spending, no contact. Credits spent: 0. (Image note: today the FMP Durham BT images, FamilySearch-hosted, opened in both viewers — not locked.)
+
+---
+
+## Batch 29 (Dec 24, ~2:03 PM ET) — Penshaw years, Cole/Holmes baptisms, Bowker parentage (view-only; 0 credits, 0 spend)
+
+**1. Carr line — IMPORTANT CORRECTION to batch 28.**
+The candidate "James Carr son of Ralph Carr × Mary Forster" baptism at Penshaw now reads a YEAR: **28 Oct 1827** (NDFHS parish-register transcript GBPRS/B/303457304/1; BT DURHAM/BT/BAP/0560801 img 401 No.124). But our James Carr **married Jane Kennedy in 1805** — he cannot have been baptised in 1827. Further, Ralph Carr × Mary Forster married only **11 May 1812, Washington** ("Car"×Mary Foster, GBPRS/M/356160435/1) — after our James's own 1805 marriage. **Therefore Ralph Carr × Mary Forster are DISPROVEN as James Carr's parents** (the 1827 James is a different/later Carr of Wapping). James Carr's (b.~1782) and Jane Kennedy's own parentage remain OPEN/UNRESOLVED.
+- Still solid: James Carr × Jane "Kenedy" marriage **CONFIRMED 29 Jun 1805 Penshaw** (GBPRS/M/356089007/3). No Kennedy marriage in Penshaw indexes pre-1801 → Jane's parents' marriage was likely in another parish. 1851 census gives James's birthplace Burtley; 1841 at Pittington — leads for his own origin.
+- (Adam Kennedy bap. 15 Oct 1815 Penshaw, son of John Kennedy × Margaret Coatman — confirmed year, but a generation too late to be Jane's father; more likely a nephew.)
+
+**2. Cole/Holmes baptisms (both in Houghton-le-Spring parish):**
+- **John COLE bap. PROBABLE: 24 Nov 1816 Houghton-le-Spring**, family at Newbottle, parents **George (housekeeper) × Margaret** (GBPRS/B/303518333/1; BT DURHAM/BT/BAP/0423654). Slightly later than the ~1813 expected; nothing found in 1813. Check against his census ages / 1843 marriage age.
+- **Mary HOLMES bap. PROBABLE: 20 Feb 1820 Houghton-le-Spring**, family at West Rainton, parents **William (pitman) × Mary** (DURHAM/BT/BAP/0424625; Ancestry 9841/139055252). Alternative POSSIBLE: 10 Oct 1819 Newbottle, parents Ralph (pitman) × Barbara (DURHAM/BT/BAP/0426383).
+
+**3. Bowker parentage — settled: Candidate A, PROBABLE (now well-supported).**
+James Bowker **buried Nantwich St Mary 25 Jan 1835 aged 58 → b. c.1777** (Ancestry Cheshire burials 62259/2740396, 5016073), fitting the **1778 Acton baptism (son of William & Jane)** and ruling out the 1785 baptism. He is absent from the census because he had died; in 1841 widow Catherine "Bonker" 60 is at Nantwich with G. Bowker 20, and in 1851 Catherine 72 (b. Acton) lives with son George 36. So James Bowker's parents = **William & Jane Bowker (Acton)**, PROBABLE.
+
+No tree edits, no spending, no contact. Credits spent: 0.
