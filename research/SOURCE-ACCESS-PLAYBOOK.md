@@ -224,3 +224,15 @@ Outside contact needs Glyn's approval. Reading public pages is fine.
 | Shetland Museum and Archives enquiry service | OFFLINE/ARCHIVE (contact) | Not used (no contact) |
 | Ancestry, MyHeritage and WikiTree messaging | FREE with account (contact; not used, by Glyn's rule) | Not used |
 | ASGRA and AGRA professional researchers | PAID-NEW | Not used |
+
+
+## Paid queue rule (Glyn, 24 Dec 2026, 12:03 PM ET)
+When a paid record, credit, certificate or new site would take the research further, do not stop. Add a row to the "Paid queue" in research/2026-12-24-master-free-research-queue.md with:
+- the site and exact record (reference, URL or search terms, image number)
+- the cost in credits or pounds/dollars
+- which person or question it settles, and the current evidence
+- the next step once bought
+Keep the running total current, and keep working free sources. Glyn approves the batch at the end of the day; the queue must be ready to buy and continue from cold. Every subscribed source in this playbook must be tried first, as before.
+
+### Coverage note (24 Dec 2026)
+Ancestry 9932 (Durham Bishops' Transcripts) covers Kelloe to 1852, Chester-le-Street to 1837, Pittington to 1833 and Sherburn to 1835. Findmypast Durham Marriages has no Kelloe images. For later Durham register images, try Durham Records Online, then the Paid queue (GRO certificate).
