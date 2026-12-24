@@ -291,3 +291,33 @@ Notes and screenshots are in /workspace/batch6/.
 - 1861 (RG09/2619 f.93): the same household, with Mary Ann now 10 and her sister Ellen, 7.
 - 1871 (RG10/3713 f.81): George, now a toy dealer, with his sister-in-law Mary Hollowood and his grandson George Picton Warlow, aged 1.
 - Margaret's maiden name is still unknown. Hollowood is a possible clue.
+
+## Batch 7: Shelley, Warlow, Bowker and Batt parents (9:41 AM ET)
+Notes and screenshots are in /workspace/batch7/.
+
+**Shelley and Lowe**
+- **Joseph Shelley × Hannah Lowe, 11 May 1820, Eccleshall: CONFIRMED from the image.** Married by banns, both "of this parish" (D3767/1/10 p.66, entry 198; banns D4979/1/9). The witnesses appear to be William Smith and ? Smith.
+- **1851 (HO107/2000 f.463), Woodwall Green.** Joseph 57, maltster and farmer of 30 acres; Hannah 54. Both born in Eccleshall parish. With them are Thomas 19, Henry 17 and John 15.
+- **Joseph's baptism: PROBABLE.** 25 Dec 1793, Eccleshall, son of James and Mary (D3767/1/9).
+- **Hannah's baptism: PROBABLE.** Born 14 Mar 1797, baptised 17 May 1798, Eccleshall, daughter of Thomas and Ann Lowe.
+- **Esther in 1861 (FreeCEN, RG09/1913).** Aged 21, a dressmaker, living with her brother John, a miller, at Croxton.
+- **Baptisms of Thomas, John and Esther: NIL.** FreeREG has no Eccleshall coverage for them.
+
+**Warlow**
+- **William Warlow × Mary Davenport, 31 Aug 1824, Liverpool St Peter, Church St: CONFIRMED from the transcript.** Married by banns. William was an upholsterer. The witnesses were Eliza Smith and Thomas Wynne (LRO 283-PET-3-14; FamilySearch NKJL-XMT).
+- **1841: PROBABLE.** HO107/567 f.37, Newton St, Toxteth Park. William 40, Mary 39, and seven children aged 13 down to 1.
+- **Catherine's baptism, 1 Dec 1837, St Peter.** Her parents are William, upholsterer, and Mary, which ties the 1824 couple to this family.
+- **Joseph's own baptism: NIL so far.** So Joseph is a son of William and Mary only at PROBABLE, resting on the Davenport maiden name and the Liverpool location.
+
+**Bowker**
+- **George Bowker × Margaret BOWCOCK, 31 Oct 1847, Nantwich: CONFIRMED.** Parish item 6 p.183; GRO Dec quarter 1847, 19/196.
+- **Mary Ann's birth: CONFIRMED.** Nantwich, Dec quarter 1850, 19/157, mother's maiden name Bowcock.
+- **George's baptism: PROBABLE.** 30 Sep 1814, Nantwich, son of James. The 72-year-old widow Catherine (born Acton) living with them in 1851 is probably his mother.
+- **Mary Hollowood in 1871** was probably Margaret's married sister. That's still to be checked.
+
+**Batt**
+- **Emma's baptism, 1 Jul 1838, Curry Mallet: CONFIRMED.** Father William, wheelwright; mother Christian or Catherine (D/P/CUR M 2/1/5 p.50).
+- **Censuses:**
+  - 1841: HO107/929 f.17, Curry Mallet.
+  - 1851: HO107/1926 f.600. William farming 80 acres, 10 children, Emma 13.
+  - 1861: RG09/1613 f.41, the Foundry at Otterford. William is a millwright, which fits "engine maker" at the 1862 marriage.
