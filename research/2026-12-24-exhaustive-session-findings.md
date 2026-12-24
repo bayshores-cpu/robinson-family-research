@@ -822,3 +822,34 @@ Signed-in index searches on Ancestry, Findmypast, the ScotlandsPeople index and 
 **Playbook notes (added to SOURCE-ACCESS-PLAYBOOK.md in this commit):** FreeBMD Info-page ALTCHA challenge; Ancestry 1841 census district filter unreliable for Chester-le-Street.
 
 No tree edits, no spending, no contact. Credits spent: 0.
+
+
+## Batch 34 — signed-in record lookups, 24 Dec 2026
+
+Signed-in record searches on Findmypast and Ancestry, plus FreeREG and FamilySearch checks. Subscription images viewed free where noted; nothing bought, no credits spent. No tree edits, no contact.
+
+**1. Jane KENNEDY baptism: her parents upgraded POSSIBLE → PROBABLE (William & Jane Kennedy of Boghole, Lamesley).**
+- Findmypast, Durham Baptisms (Bishop's Transcripts): Jane "Kenneby" baptised **2 Apr 1786 at Lamesley**, father **William**, residence **Boghole**, no mother named. Archive ref Durham University Library **DDR/EA/PBT/2/163**; transcript id **DURHAM/BT/BAP/0191640**.
+- Supporting sibling, same source: **Mary Kennedy** baptised **14 Sep 1794 at Lamesley**, daughter of **William & Jane**, residence "Bogglehole"; transcript id **DURHAM/BT/BAP/0189620**.
+- Why upgraded: the 1786 date, Lamesley parish, father William and Boghole abode all match, and a sibling baptism tying William & Jane to Boghole corroborates the couple as Jane's parents.
+- Caveat: the surname is indexed as "Kenneby". The original register image was not opened, so the spelling still needs image confirmation (the image is free on the Findmypast subscription).
+- Negatives: FreeREG (Durham + all counties, 1770–1795) had no matching Jane with father William; the only Jane found was an irrelevant Darlington Jane, dau of Thomas (weaver), 1791. FamilySearch and Ancestry found no Durham Jane with father William in this window.
+- Stays PROBABLE, not CONFIRMED, pending the register image.
+
+**2. James CARR (b. 1780) and his parents' marriage: stays PROBABLE, now independently corroborated in the parish registers (FreeREG).**
+- (a) FreeREG baptism: **James Carr, 30 Apr 1780, Chester-le-Street St Mary & St Cuthbert** (Bishop's Transcript), father **Joseph**, mother **Ann**, abode **Birtley**, father's occupation "Pitn" (pitman). Record https://www.freereg.org.uk/search_records/6833796b865574fb7a21d8ad . It was the only James Carr baptism in Durham 1778–82.
+- (b) FreeREG marriage: **Joseph Carr & Ann Loftus, 19 Aug 1776, Chester-le-Street St Mary & St Cuthbert**. Record https://www.freereg.org.uk/search_records/68337ebc865574fb7a243320 . The only other Joseph Carr marriages in Durham 1774–78 were to different brides (Lanchester 1777, Darlington 1778).
+- These match the batch 32 findings (James's origin PROBABLE; Joseph Carr × Ann Loftus PROBABLE). Not yet cross-checked on Ancestry/Findmypast.
+
+**3. Frances BATTS baptism: baptism CONFIRMED; mother still unproven (Hannah Bays stays PROBABLE by inference).**
+- **Frances Batts, 5 Oct 1774, Lymington**, father **Richard**, no mother recorded.
+- Ancestry "Hampshire, England, Church of England Baptisms, Marriages and Burials, 1536-1812", record **62421/232341**; Hampshire Archives ref **75042/1/3 p.25** (register image opened free on the subscription).
+- Findmypast Hampshire Baptisms (Hampshire Genealogical Society) transcript **GBPRS/B/800289597/1**.
+- The mother's name could not be read (very faint Oct 1774 ink), so the baptism alone does not prove Hannah Bays.
+- Supporting: two younger children of Richard & Hannah baptised at Lymington **29 Dec 1784** (born 30 Oct): **Elizabeth**, transcript **GBPRS/B/800290189/1**; **Mary**, transcript **GBPRS/B/800290190/1**.
+- Next step to confirm the mother: the register images, or a Richard Batts × Hannah Bays marriage record.
+- FreeREG had no Hampshire Batt/Batts 1770–78; FamilySearch returned HTTP 429 before Batts could be searched.
+
+**Net grading change:** one upgrade — Jane Kennedy's parents POSSIBLE → PROBABLE. James Carr and his parents' marriage unchanged (PROBABLE, corroborated). Frances Batts's baptism CONFIRMED as a record; her mother Hannah Bays unchanged (PROBABLE by inference).
+
+No tree edits, no spending, no contact. Credits spent: 0.
