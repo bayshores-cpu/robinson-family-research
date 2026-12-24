@@ -481,3 +481,24 @@ Notes and 12 screenshots are in /workspace/batch9/.
   - Houghton, 23 Jun 1845, to Christopher Homan: her father was Andrew Carr, so REJECTED.
   - No Dobson appears in any of them. The 1851 "widow" description is still unexplained.
 - **Note for the source playbook:** Ancestry 9932 Durham Bishops' Transcripts cover Kelloe to 1852, Chester-le-Street to 1837, Pittington to 1833 and Sherburn to 1835. Durham register images after those dates are not on Ancestry, Findmypast or FamilySearch (locked), so Durham Records Online or the record office is the remaining route.
+
+## Batch 18 (11:28–11:44 ET) — Woolliscroft, the Edwardson/Jack question, Cole, Ainsworth
+- **Magnus Henderson Smith × Ann Wolliscroft: CONFIRMED index, Mar qtr 1895, Wirral 8a 594 (Ancestry 8913/26721807).**
+  - Magnus: born 2 Jul 1858, Aberdeen; died 12 Apr 1937 (obituary in the Liverpool Daily Post, 14 Apr 1937, names his wife Annie).
+  - 1921 census: 8 Curzon Rd, Waterloo, marine engineer. Wife Anne is 57; sons Magnus R (24) and William B (22).
+  - Ann's birth: PROBABLE, Dec qtr 1863, Wirral 8a 383. She is at Grange, West Kirby, in 1871 (RG10/3743 f66 p22), 1881 (RG11/3572 f86 p24) and 1891 (RG12/2876 f33 p2).
+  - Her mother Emma was a widow, POSSIBLY née Davies. Her father, PROBABLE: John Woolliscroft, died Dec qtr 1870, Wirral 8a 287, aged 42.
+  - **Open question (analyst):** the 1882 West Derby 8b 630 marriage of Magnus Smith × Willamina Jemima Edwardson is our Shetland couple. Whether Magnus Henderson Smith (born Aberdeen 1858) is the same man remarried is UNRESOLVED. Do not merge them.
+- **Correction on the Edwardson/Jack line.** Daniel Edwardson died in 1861 (Unst 011/16); his statutory death record gives his MOTHER's maiden name as JACK, and Magnus Edwardson (died 1856, Unst 011/33, MMN Jack) is a probable brother. This fits Daniel being the son of Edward Donaldson × Bretta Jack (PROBABLE).
+  - Daniel's wife was probably **Elizabeth ISBISTER** (PROBABLE). The evidence is Elizabeth Edwardson's death, aged 90, in 1871 (Unst 011/10, MMN Isbister). In 1841 she is at Newgord, aged 60, with Daniel (FMP GBC/1841/0016190991).
+  - BUT Daniel is a widower in 1851 (GBC/1851/0019724133, Greenfield, born Yell) and in 1861 (GBC/1861/0024518178, Kitchen). If those are right, the woman who died in 1871 was not his wife. So his wife is PROBABLE Elizabeth, maiden name UNRESOLVED.
+  - The informant on John Edwardson's 1891 death (which gives parents "Daniel and Elizabeth Jack") may have merged the grandmother's surname. Whether Elizabeth's maiden name was Jack or Isbister is UNRESOLVED.
+  - Shetland OPR: no Elizabeth Jack baptism 1775–95 (NIL), and no Edwardson marriage 1800–15 (NIL).
+- **John Cole:** born at Colliery Row, Houghton-le-Spring (1861 RG9/3750 f86 p27). Mary was born at West Rainton.
+  - 1871: John is at Ferryhill (RG10/4911 f37 p12).
+  - Isabel's birth registered Mar qtr 1844, Houghton 24/175.
+  - Marriage: POSSIBLE, Mar qtr 1843, Sunderland 24/200 (the possible brides on that page are Frost, Holmes and Rutledge). But Mary Jane was born about 1841, so this is doubtful. The 1838 Stockton marriage to Mary Simpson is REJECTED.
+- **Ellen Jane Carr × Jonathan Ainsworth: CONFIRMED.** Married 30 Aug 1857 at Shadforth (GRO Durham Sep 1857 10a 305; Ancestry 9852/13803544).
+  - In 1861 Ellen Jane is at Sherburn Hill with James (79) and Jane (77) Carr. She is a daughter of James Carr (PROBABLE), which makes her an aunt or great-aunt of Joseph Carr.
+  - Jonathan was born at Denholme, Yorkshire.
+  - Their daughters: Ann C (5), Elizabeth (3) and Mary (2).
