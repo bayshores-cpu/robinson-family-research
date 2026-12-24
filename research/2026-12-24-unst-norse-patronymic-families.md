@@ -462,3 +462,21 @@ Glyn approved viewing the two register images. 6 ScotlandsPeople credits were us
 - The Shetland rows are mostly Lerwick merchants and tradesmen, which is typical. Few north-isles tenants left testaments.
 - **Conclusion:** the free online sources for the pre-1776 Unst and Yell generations are exhausted. The next sources are the Mouat (Garth and Gardie) estate rentals from 1777 and the 1716–17 scat rental (RH9/15/176), both offline and held in archives. Contacting the archives needs Glyn's approval.
 - ScotlandsPeople credits are unchanged at 18.
+
+## Ancestry and Findmypast check, 24 Dec 2026 (paid subscriptions already held, no extra cost)
+
+- **Coverage:** both sites mostly repeat the FamilySearch and ScotlandsPeople OPR (Old Parish Register) indexes: Ancestry 60143 and 60144, Findmypast R_ and SCOT/OPR. No Shetland-only collection was found.
+- **NEW LEAD, PROBABLE, not yet confirmed:** Martha Joan Jameson, baptised 27 Feb 1791, Unst, residence Greenfield, father John Jameson. Sources:
+  - Findmypast SCOT/OPR/BAP/0974251 (OPR 11/3 p.8), and a duplicate, SCOT/OPR/BAP/0969799 (OPR 11/1)
+  - Ancestry 60143, record 11826832
+  - This fits Martha Johnsdaughter ("daughter of John", born about 1790), who married Thomas Smith on 27 Jan 1817. Daniel Edwardson also died at Greenfield.
+  - The register image is needed to confirm this and to look for a mother's name. Not added to the tree.
+- **POSSIBLE:** Bretta Jack, died 17 Apr 1834, buried 19 Apr 1834, Unst, residence Bighton Westing (Findmypast SCOT/OPR/BUR/0537652, OPR 11/2).
+- **Marriage year, Edward Donaldson and Bretta:** their banns were called on 9 Oct 1777 in Mid & South Yell (Findmypast SCOT/OPR/MAR/1479161/1). Findmypast dates the marriage 21 Oct 1777, while Ancestry 60144 record 3551692 dates it 1778. This explains why Bayanne gives 1777.
+- **Not found on either site:**
+  - a baptism for Magnus Smith (about 1740–55); the near misses were Dunrossness 1750 and Bressay 1756
+  - a baptism for Edward Donaldson
+  - a baptism for Bretta Jack
+  - Daniel Edwardson, Jun 1782; the only near hit was Donald Donaldson, 29 Sep 1782, Houll, Yell, father Adam, a different family
+  - a baptism for Elizabeth Jack, about 1785
+- The Isack 1777 and Ursula 1780 baptisms are not in Ancestry's index.
