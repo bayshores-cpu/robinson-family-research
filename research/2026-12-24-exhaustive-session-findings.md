@@ -156,3 +156,21 @@ Differences from the queue's sibling list:
 - Y2: 1893 marriage, Holy Trinity Birkenhead, entry 203, 14 Jun 1893, banns (FMP Cheshire Diocese marriages GBPRS/M/770523607/2; image GBPRS/CHS/4018951/00364). Benjamin Yates 22 bachelor Police Constable, father Benjamin Yates, Gamekeeper; Florence Cargill 22, father David Cargill, Gardener. CONFIRMED (image).
 - Y3: 1862 marriage, Otterford, Somerset, 11 Apr 1862 by licence (Somerset Archives D/P/OTT 2/1/7 p.54; FMP GBPRS/SOMERSET/MAR/000712643/1; transcript only). Benjamin Yates 33 bachelor game keeper of "Christ, Devon" (Christow?), father Joseph Yates, Game Keeper; Emma Batt 23, father William Batt, Engine Maker. CONFIRMED (transcript).
   - CONFLICT: age 33 in 1862 → b. c1829, vs the 1839 Dinton baptism previously linked. Y3 identity link must be rechecked (1851/1861 censuses, alternative c1828–29 baptisms of Benjamin son of Joseph).
+
+## Batch: Shetland gaps (8:27 AM ET)
+No credits spent (balance 18). Notes and screenshots: /workspace/shetland/.
+- **CH2/385/2 images 13–14 (Unst kirk session): NIL.** These aren't on ScotlandsPeople. A request for image 13 or 14 opens image 15. The volume contents go from "Rolls 1823-1833" (from image 7) to "Accounts" (from image 15), so the pages look like missing scans, not locked ones. They can't be checked online. PLAYBOOK: missing scan, not access.
+- **OS Name Book, CONFIRMED.** Greatgavy is listed as "Gritguoy" or "Gritquoy" in OS1/31/23 (Unst, vol. 23), image 210, sheet 8 plan 5. The tenant's name ends "…Jameson". The informants include someone at Uyeasound and a Mr Sanderson, but the handwriting is hard to read.
+- **Yell OPR index (parish 006):**
+  - Marriage of Bretta Jack and Edward Donaldson, 21 Oct 1778, ref 10/235. CONFIRMED from the index, and the year is corrected to 1778.
+  - Baptisms with father Edward Donaldson: Willamina, 13 Aug 1780, ref 10/162; Henry, 2 May 1790, ref 10/172. Both CONFIRMED from the index.
+  - Daniel 1782: not indexed under Donaldson. Next, search Edwardson and the neighbouring parishes.
+  - Jack marriages 1735–1760: nil, so John Jack's wife is still unknown.
+  - Death of Bretta Jack, Unst 011, 17 Apr 1834, ref 20/193. PROBABLE, up from POSSIBLE.
+  - Edward Donaldson's death: nil for Yell, North Yell and Unst, 1770–1855.
+- **BNA, snippets only:**
+  - Henry Edwardson, bird watcher at Hermaness, died 9 Jul 1928 at Burrafirth, aged 74. Sources: Shetland News 2 Aug 1928 p4 and 9 Aug 1928 p6; Shetland Times 4 Aug 1928 p5 and 13 Oct 1928 p5.
+  - Mary Ann, daughter of John Edwardson, fisherman, Burrafirth, married in 1890 (Shetland News 2 Aug 1890 p4). PROBABLE family link.
+  - James T. Edwardson RNR, son of Robert Edwardson, Haroldswick, lost 10 Apr 1918.
+  - Other Unst Edwardson death notices from 1885, 1906, 1928 and 1929 are in /workspace/shetland/notes.md.
+- **For Glyn (paid):** the four OPR images (the marriage, two baptisms and Bretta's death) cost 6 credits each, 24 in total, against a balance of 18. The index entries already settle the facts, so these images are optional.
