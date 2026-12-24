@@ -520,3 +520,18 @@ Notes and 12 screenshots are in /workspace/batch9/.
 - **Mary Allecock: baptised 10 Jun 1778, Nantwich, daughter of Josiah × Ann. PROBABLE** (FMP GBPRS/B/771208706/1 and the bishop's transcript GBPRS/B/741902496/1). Her age at burial in 1849 (71) fits.
   - Josiah Allecock × Ann Davis married 27 Jan 1766 (FS 1:1:F3R9-DM1).
   - Will of Mary Bowcock, widow, Nantwich, 1849 (FMP GBPRS/CHS/748063955): PROBABLE that it is hers.
+
+## Batch 20 (11:57–12:05 ET) — Magnus Smith Sr, Allecock, Bowcock
+- **Magnus Smith (Matilda's father) was born at Harolds Wick, Unst** (1911 RG14/22022 sch 49: "Shetland Unst Harleswick"). In 1891 his birthplace is just "Scotland" and in 1901 "Shetland".
+  - Baptism, PROBABLE: born 13 Nov 1822, baptised 16 Nov 1822 at Unst, father Thomas Smith (OPR 011/20/9; FS 1:1:VQQK-S5T). This fits the 1882 marriage register, which names his father as Thomas Smith, gardener.
+- **The 1882 marriage (St Catherine, Edge Hill, 24 May 1882, entry 470; Ancestry 2197/1775095, image read): the groom is a WIDOWER, shipwright, father Thomas Smith. CONFIRMED.**
+- **First marriage: Magnus Smith × Ann Margaret HENDERSON, 28 Dec 1843, Unst (SP 011/30/216; FS 1:1:XY7Q-42H). CONFIRMED (index).**
+  - 1861, Toxteth Park: Magnus 39, labourer, with wife Ann, son Magnus 3, and Ann's mother Isabella Henderson (FS 1:1:M7RF-TKX).
+  - 1871: shipwright, with son Magnus H 12 (FS 1:1:VBNS-TPY).
+  - 1881: widower, with children born in Aberdeen (FS 1:1:Q27L-WTK1).
+  - Ann Margaret's death, PROBABLE: West Derby, Dec qtr 1877, 8b 197, aged 56.
+- **Analyst conclusion (Richard): Magnus Henderson Smith (b. 1858, Aberdeen) is Matilda's HALF-BROTHER. PROBABLE (strong):** same father's name, occupation and household continuity from 1861 to 1871. The Henderson surname comes from the first wife, so **Matilda is NOT a Henderson descendant.** Her mother is Willamina Jemima Edwardson. This changes the premise of RR-27 (the Shetland Smith/Henderson DNA link). The 1895 Smith–Wolliscroft marriage (GRO order COL775172) is the half-brother's.
+- **Josiah Allecock:** marriage bond 26 Jan 1766, aged 20, bachelor, of Nantwich (FS 1:1:F18L-ZJB), so born about 1745–46. His baptism is NIL (FS and Ancestry Cheshire, 1735–50).
+  - Children, PROBABLE: Isaac 1770, Thomas 1773, Joseph 1776 (died 1776), Ann 1782, plus Mary 1778 (batch 19). Martha 1768 is only POSSIBLE.
+  - Burials, PROBABLE: Ann, 8 May 1784; Josiah, 22 Jan 1815, aged 69.
+- **Bromfield Bowcock:** the burial page is confirmed (Nantwich St Mary, p.248, aged 65). His baptism is still only the PROBABLE one: Chester St Oswald, 1 Sep 1767, son of William. The wider search was incomplete because of a FamilySearch 429.
