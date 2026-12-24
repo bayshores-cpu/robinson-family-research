@@ -449,3 +449,19 @@ Notes and 12 screenshots are in /workspace/batch9/.
 - 1861 Bulmer household reference corrected to RG09/3740 f.88 p.16. It also includes Bulmer children Isabella 8, Elizabeth 6, Benjamin 4 and Jane 2.
 - Joseph's baptism: NIL in the indexed Durham baptisms for 1841–45 (Pittington, Sherburn and Shadforth may not be indexed). Civil birth candidates to check: Durham Dec quarter 1844, 24/60, and Easington Sep quarter 1844, 24/129.
 - Files: /workspace/batch15/.
+
+## Batch 16 (11:14–11:19 ET) — Kelloe 1861 image, Dobson, Cole, James Carr
+- **Kelloe 1861 marriage image:** locked on FamilySearch (Kelloe PR marriages 1858–1905, film 1514663, DGS 007566806, padlocked). Findmypast Durham Marriages has no Kelloe entries; FreeREG NIL. Ancestry's Durham collections are next to try, per the playbook. The groom's father "George Dobson" is still unresolved.
+- **Joseph Carr's christening, 19 Aug 1842, Chester-le-Street**, mother only, Elizabeth Carr (FamilySearch 1:1:NT54-TXH): CONFIRMED (index). That he is our Joseph is POSSIBLE–PROBABLE (the year fits; the place is about 6 miles from Pittington).
+- **Elizabeth Carr:** 1841 Pittington, aged 20, with James and Jane (HO107/314 bk 9 f.29 p.10). In 1851 she is Elizabeth Bulmer, 32, born Wapping (?). Three Durham-district Elizabeth Carr marriages to check for spouses: Dec quarter 1840 24/91, Dec quarter 1841 24/71, Houghton Jun quarter 1845 24/164.
+- **Dobson:** George Dobsons in 1841 at Pittington (born c1791 and c1816) and at Kelloe (c1821 and c1840), POSSIBLE, not yet opened.
+- **Isabella Cole:** born 31 Aug 1843, baptised 4 Feb 1844 at Houghton-le-Spring, parents John and Mary (FHL 893831 p.202; Ancestry 9841/28305941), PROBABLE.
+  - 1851, Shadforth (HO107/2391 f.521 p.45): John 38, Mary 32, Mary Jane 10, Isabella 7 (born Houghton-le-Spring), John 4, William 1. CONFIRMED (index).
+  - 1861, Wingate, indexed "Coel" (RG9/3750 f.86 p.27): John 48, Mary 43, Isabell 17 (born Colliery Row), John 13, William 11, Margaret 8, Ellen 5. CONFIRMED (index). The family was living at Wingate when Mary Jane was born there in early 1861.
+- **James Carr and Jane:**
+  - 1841, Pittington (HO107/314 bk 9 f.29 p.10), PROBABLE: James 55, Jane 55, Elizabeth 20, William 15, Mary 15, James 5, Elenor 5.
+  - Birthplace: Birtley, Durham in 1851; Northumberland in 1861.
+  - 1861, Sherburn Hill (RG9/3745 f.13 p.19): James 79 and Jane 77, living with son-in-law Jonathan Ainsworth. CONFIRMED (index).
+  - Deaths: James, PROBABLE, Durham district Jun quarter 1862, 10a/157. Jane, POSSIBLE, Durham district Jun quarter 1865, 10a/191.
+  - Baptism: James, born 23 Sep 1785, Spittal (United Presbyterian), parents Thomas and Mary. POSSIBLE; it conflicts with the Birtley birthplace and his census ages.
+- Files: /workspace/batch16/.
