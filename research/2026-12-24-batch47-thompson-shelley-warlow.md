@@ -1,10 +1,12 @@
+> **CORRECTION (24 Dec 2026, Richard):** The "Margaret died 1899" conclusion below is WRONG. Margaret Josephine (Warlow) Thompson appears alive in the 1901 (aged 25), 1911 and 1921 censuses and died in 1947 (confirmed in Ancestry tree 73996324). The 1899 Birkenhead 8a 308 death (aged 33) is a DIFFERENT Margaret Thompson. The "niece" census entries for Dorothy have a mundane enumerator explanation, not an early maternal death. Not entered into the tree. Treat the death/ "niece-mystery" lines below as retracted; the marriage, parentage and census-trail facts stand.
+
 # RR-115 Batch 47 — Thompson / Shelley–Warlow maternal branch (Ancestry + FreeBMD + FreeCEN, 0 spend)
 
 Research date: 24 Dec 2026. Index/transcription pages only — no census or register images read; no tree edits; no payments.
 
 ## Albert James Thompson × Margaret Josephine Warlow
 - **Marriage: Sep quarter 1894, Birkenhead, GRO 8a 860.** FreeBMD + Ancestry index (record 8913/28627139) both name Albert James Thompson and Margaret Josephine Warlow together. **CONFIRMED.** Fathers' names still need the marriage certificate/register image (next step: FreeREG or Cheshire parish image).
-- **Margaret Josephine (Warlow) Thompson died Dec quarter 1899, Birkenhead, GRO 8a 308, aged 33** (FreeBMD + Ancestry death index) — fits her 1875 birth. This is why Dorothy later lived with her father's parents ("granddaughter"/"niece" entries).
+- ~~Margaret Josephine (Warlow) Thompson died Dec quarter 1899, Birkenhead, GRO 8a 308, aged 33~~ **[RETRACTED — different Margaret; she died 1947, see correction at top]** (FreeBMD + Ancestry death index) — fits her 1875 birth. This is why Dorothy later lived with her father's parents ("granddaughter"/"niece" entries).
 
 ### Children
 - **Dorothy Esther Thompson, b.1895/96 — CONFIRMED** as their daughter (Glyn's line).
