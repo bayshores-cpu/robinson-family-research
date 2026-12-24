@@ -137,3 +137,10 @@ Differences from the queue's sibling list:
 - Mary (b.1840): death candidates only (Selby Jun1843 23/396 etc.). POSSIBLE.
 - Parents' 1881 household not located.
 - Next: Henry 1916 death / Margaret maiden name; GRO marriage index images; 1881 siblings without birthplace filter; George marriage (c1884–85 Durham, Elizabeth Em).
+
+## Findmypast batch (Dec 24, ~8:18 AM ET) — playbook route worked
+- Nun Monkton: every Robinson baptism 1800–1830 read in FMP Yorkshire Baptisms (PR/NUM 1/3, 1/4): no John son of William. Kirk Hammerton, Moor Monkton, Skelton nil; Green Hammerton, Nether Poppleton no Robinsons; Whixley John bap 1827 (b.1826, too late). Sources tried: FamilySearch, Findmypast, Ancestry 62236/9841/62231, FreeREG. John Sr baptism remains NOT FOUND.
+- William's children at Nun Monkton: Miles 29 Jun 1801 (mother Sarah, FMP 600154786); William 20 Sep 1818 (mother Mary, PR/NUM 1/4 p.8, FMP 600154980).
+- Jane Warde bap 4 Jun 1818 York All Saints North Street, entry 178: "Jane Daughter of Henry & Mary Warde, Wellington Row, Joiner", officiant Mason (Rector). Borthwick PR Y-ASN-4 p.23 (FMP GBPRS/YORKSHIRE/BAP/302562029; BT 203528549). Record CONFIRMED (image read); identity with Jane m.1840 POSSIBLE. Image: evidence/2026-12-24-jane-warde-1818-baptism-crop.jpg.b64.
+- Siblings: Thomas Ward 16 Jul 1820 same parish p.31 PROBABLE; John Warde 10 Jul 1825 and Henry Ward 1827 York St Maurice (PR Y/MAUR 4 p.33) POSSIBLE.
+- Henry Robinson × Margaret Hannah Stewart, 16 May 1868 Sedgefield; groom 23, father John Robinson; bride 21 (b. c1847), father John Stewart. FMP England Marriages R_860216306 / R_850747884; GRO Stockton Q2 1868 10A/103. PROBABLE (Fishburn birthplace unchecked).
