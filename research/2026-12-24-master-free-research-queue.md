@@ -87,5 +87,6 @@ FreeBMD: scripted requests returned the search form, not results. Treat FreeBMD 
 
 - Dorothy's GRO birth PDF (COL844553), due about 30 Dec 2026: I will download and back it up.
 - Posted certificates: 1882 Robinson–Carr marriage (COL773041) and the others listed in the private status note. Photos when they arrive would help.
-- Any ScotlandsPeople image credits (for example statutory deaths of Martha's children) need his approval.
+- ScotlandsPeople image credits: only if the playbook route fails. Moved back to the queue on Dec 24: try the free FamilySearch Scotland death indexes (parents are often named) and the Ancestry Scotland indexes first for the deaths of Martha's children.
+- Playbook re-check, Dec 24: Nun Monkton baptisms moved off this list and are being searched on Findmypast now. The certificate items above are waiting on the post. Archive enquiries still need approval, and are listed only after Findmypast, Ancestry, BNA, FamilySearch and the free sites all fail.
 - Offline archive rentals would need an archive enquiry, which needs his approval.

@@ -127,7 +127,7 @@ Differences from the queue's sibling list:
 - Register: FS catalog olib:2382374 "Monkton-Nun parish registers 1708–1883"; baptisms Feb 1813–Mar 1883 on DGS 100235019 (Borthwick PR/NUM 1/4, 54 images). Images RESTRICTED (FS Center/affiliate only).
 - Jane Ward candidate: Jane Warde bap 4 Jun 1818, York All Saints North Street, parents Henry & Mary (Ancestry 62232 rec 1401047; Borthwick PR/Y/ASN/4). POSSIBLE only.
 - 1841: John 20, Jane, Mary 6m, York St Olave Marygate, HO107/1241/11/1, images NRYHO107_1241_1241-0168/-0169 (Ancestry 8978 pid 11801914). Birthplace column (-0169) unread. William at Nun Monkton 1841: inconclusive (place filter failed).
-- FOR GLYN: check Findmypast Yorkshire Baptisms (Borthwick) for Nun Monkton 1815–1823 John son of William — paid source he already has, not in Allow rule.
+- Nun Monkton: moved OFF Glyn's list; Findmypast Borthwick search launched 8:10 AM ET (playbook route).
 
 ## FAM-R0 — John Sr's other children (Dec 24, ~8:10 AM ET)
 - Henry (b.1844 Riccall): 1891 RG12/4055 f.135 p.6 Cornforth (Coxhoe) — Henry 46, Margaret H 44, no children. CONFIRMED. 1901 RG13/4632 f.94 p.37 Cornforth Lane — Henry 56, Margaret H 54 b. Fishburn, nieces Ethel A 13, Sarah J 10 (George's daughters). CONFIRMED. 1911 RG14/29691 ED10 Cornforth Lane, West Cornforth — Henry 66 b. "York", coke yard labourer; Margaret H 64. CONFIRMED. Death PROBABLE: Mar q 1916 Sedgefield 10a/244 age 71. Marriage NOT FOUND; Margaret's maiden name unknown (FreeBMD candidates Teesdale Dec1866 10a/349; Auckland Jun1867 10a/251, Jun1873 10a/361, Mar1876 10a/231; Stockton Jun1868 10a/103; Durham Dec1873 10a/602).
