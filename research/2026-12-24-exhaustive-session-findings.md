@@ -722,3 +722,22 @@ No tree edits, no spending, no contact. Credits spent: 0.
 **4. Mary HOLMES's parents: PROBABLE, maiden name GREEN** — **William Holmes × Mary GREEN m. by banns 30 Mar 1816 Houghton-le-Spring**, both of the parish; witnesses Wm Davison & Ralph Green (possibly Mary's kin) (FMP DURHAM/BT/MAR/0081745/1, DDR/EA/PBT/2/141; N&D FHS GBPRS/M/356064837/1). Marriage 4 yrs before Mary's 1820 baptism — fits. Not yet CONFIRMED (no sibling baptism naming the mother's maiden name checked).
 
 No tree edits, no spending, no contact. Credits spent: 0.
+
+---
+
+## Batch 31 (Dec 24, ~2:13 PM ET) — ScotlandsPeople image review (NO credits spent; both images already owned)
+
+Both approved ScotlandsPeople images turned out to be ALREADY PURCHASED in earlier sessions (saved 12 Dec and 30 Nov), so they were downloaded for free and NO credits were spent. Balance unchanged: **18 credits** (expire 12 Dec 2028). Glyn's approved 12-credit spend was therefore not needed.
+
+### P4 RESOLVED (CONFIRMED) — Daniel EDWARDSON, statutory death 1861, Unst, 011/16
+Image: certificates/scotlandspeople/edwardson-1861-death.jpg (private repo). Entry no.16, p.6 of the Unst register.
+- Daniel Edwardson, Retired Fisherman, **widower of Elizabeth JACK**.
+- Died 9 May 1861, 9 a.m., Greenfield, Parish of Unst; male, **80 years** (so b. ~1780–81).
+- **Father: Edward Donaldson, Fisherman (deceased). Mother: Britta Donaldson, maiden surname JACK (deceased).**
+- Cause: "Stomach Complaint, confined to bed 4 months, no medical attendant." Informant: Henry Edwardson, son, present. Registrar Geo. Robertson.
+- **This CONFIRMS the deep Shetland line:** Daniel's wife = Elizabeth JACK (settles the earlier Jack-vs-Isbister question → JACK), and Daniel's parents = **Edward Donaldson × Bretta/Britta Jack**, matching the 1778 Yell marriage already on file. So the Edwardson → Donaldson × Jack chain is now documented by a statutory record, not index-only. (Note: both Daniel's wife and mother are surnamed Jack — two separate Jacks.)
+
+### P8 — Magnus SMITH OPR baptism image (011/20, p.9): does NOT confirm the mother
+Image: certificates/scotlandspeople/magnus-smith-1822-baptism.jpg (private repo). This page is the Unst baptism **index** for 1822 (columns: birth date | baptism date | entry), not a full register entry, so it carries no mother's name, occupation or witnesses. The only "Magnus" on the page is dated **25 Dec** with a father reading like "Thomas Clark in Valyord," not Thomas Smith, and the expected 13/16 Nov dates don't appear. Reading is faint/uncertain. **Conclusion: this image does not confirm Magnus Smith's mother.** Magnus's parentage (Thomas Smith × Martha Johnson/Johnsdaughter) still stands on the independent evidence already logged — the 1817 Unst marriage and Catherine (Smith) Edwardson's 1890 death naming Thomas Smith × Martha Jamieson. P8 removed from the buy list (no value added; image already owned).
+
+No tree edits, no spending, no contact.
