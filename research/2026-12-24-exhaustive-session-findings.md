@@ -555,3 +555,17 @@ Notes and 12 screenshots are in /workspace/batch9/.
 - **William Smith:** GRO PROBABLE, Dec qtr 1886, Toxteth Park 8B/254, MMN "Edwards". Baptism NIL.
 - **1891 census: CONFIRMED.** Seacombe (RG12/2897 f.115 p.47; Ancestry 6598/3272539–44).
 - Playbook note: ScotlandsPeople's county filter on statutory deaths does not narrow results, so search all of Scotland and filter by hand. The "/statutory-deaths" URL returns 403; use "stat_deaths".
+
+---
+
+## Batch 23 (Dec 24, ~12:35 PM ET) — Thomas Smith/Martha Jameson parents, Robert Edwardson, Magnus's later sons
+
+**1. John Jameson (Martha's father):** marriage/wife NIL — Unst OPR marriage index only begins 1798; no Shetland John Jameson/Jamieson/Jamison marriage found 1775–96. Children of a "John Jameson" baptised at Unst that are POSSIBLE siblings of Martha (no mother in index): Martha Joan 27 Feb 1791 (10/10), John Ross 8 Dec 1798 (10/20), Sutherland 10 Nov 1799 (10/21). James Thomas 1777 (10/5) too early; the many post-1800 entries are probably other men of the same name. So the Jameson line is a dead end upward on free sources for now.
+
+**2. Thomas Smith's baptism (b. ~1790–96):** NIL at Unst 1785–98 (Smith and Smyth), and none at Yell/Fetlar 1780–1800. The only Thomas in all Unst Smith births 1770–1800 is a son of Magnus Smith, 28 Apr 1784 (011/10/14) — 6–12 yrs too early, POSSIBLE only if his age was overstated. Thomas Smith's parentage stays UNRESOLVED on free sources.
+
+**3. Robert Edwardson (b. ~1840/41, Williamina's eldest brother) — collateral:** bap. 25 Dec 1840 Unst 011/20/44 (PROBABLE). 1861 ordinary seaman aboard *Imogine* (CONFIRMED, Ancestry 1080/2955409); 1871 unmarried fisherman with parents at Budagarth (CONFIRMED, 1104/2725184); marriage 1874 Unst 011/6 to Christina Janet Bruce (PROBABLE); 1881 Burnside head/fisherman w/ Christina + 3 children (CONFIRMED, 1119/252580); 1901 Budagarth crofter/fisherman + 4 children (CONFIRMED, 1101/8902); 1891 & 1911 index only (011/2/14, 011/2/2, images cost credits). Death 1920 Unst 011/6 age 79 MMN Smith (PROBABLE strong). No emigration — stayed on Unst. His son James T. Edwardson RNR lost at sea 10 Apr 1918 (Shetland Times).
+
+**4. Magnus & Williamina's later sons:** Thomas Sinclair Smith m. 12 Apr 1917 Birkenhead St Paul, bachelor 26, father Magnus Smith, to Elsie McLean (CONFIRMED, Ancestry 62258/5814798; FreeBMD Jun 1917 Birkenhead 8a/835); his death PROBABLE Mar qtr 1949 Birkenhead 10a/113 age 58. James Nicholson Smith marriage PROBABLE Jun qtr 1907 Birkenhead 8a/1050 (spouse possibly Alice Bennett); his death NIL (candidates Sep 1927 Liverpool age 42, or Mar 1952 too young). WWI service not yet checked for either. No descendants researched (privacy).
+
+Credits spent: 0. No tree edits, no spending, no contact.
