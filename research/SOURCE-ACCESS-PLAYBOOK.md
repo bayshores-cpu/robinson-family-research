@@ -236,3 +236,8 @@ Keep the running total current, and keep working free sources. Glyn approves the
 
 ### Coverage note (24 Dec 2026)
 Ancestry 9932 (Durham Bishops' Transcripts) covers Kelloe to 1852, Chester-le-Street to 1837, Pittington to 1833 and Sherburn to 1835. Findmypast Durham Marriages has no Kelloe images. For later Durham register images, try Durham Records Online, then the Paid queue (GRO certificate).
+
+### ScotlandsPeople search tips (24 Dec 2026)
+- The statutory deaths search page is the `stat_deaths` form; the `statutory-deaths` URL returns 403.
+- The county filter on statutory deaths does not narrow results. Search all of Scotland and filter by district by hand.
+- The GRO online index (England & Wales) can misread an unusual maiden name: Edwardson was indexed as "Edwards" for 1884–1890 Toxteth/Birkenhead births. Search shortened forms of the maiden name.
