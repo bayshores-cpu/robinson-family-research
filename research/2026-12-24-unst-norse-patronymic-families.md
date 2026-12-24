@@ -480,3 +480,17 @@ Glyn approved viewing the two register images. 6 ScotlandsPeople credits were us
   - Daniel Edwardson, Jun 1782; the only near hit was Donald Donaldson, 29 Sep 1782, Houll, Yell, father Adam, a different family
   - a baptism for Elizabeth Jack, about 1785
 - The Isack 1777 and Ursula 1780 baptisms are not in Ancestry's index.
+
+## 1791 baptism image read, 24 Dec 2026
+
+- **Source:** ScotlandsPeople OPR 011 Unst, Births, ref 10/10, image page 10 of 98, file OPR011_000_0010_0010Z.jpg. Generated 24 Dec 2026 08:05 UK time. The credit balance still showed 18 afterwards.
+- **Entry, verbatim:** "Do [27] Martha Joan Daughter to John Jameson Greenfield", under a Feb 1791 heading.
+- **Neighbouring entries:** "Kathrine daughter to Hugh Sutherland Sandwich" is above it, and "March 6 Janet daughr to Edward Brown Crosbester" is below.
+- **What's missing:** no mother and no witnesses. The page is in a compact list format, probably a later copy or digest register.
+- **Other Jameson entries on the page:**
+  - 29 Dec 1789: "John son to Thomas Jamison Milland"
+  - 1790: "James son to Walter Jameson in Howbleen [?]"
+- There are no Smith, Edwardson, Donaldson or Jack entries on the page.
+- **Grade: PROBABLE.** The identification of this child as Martha Johnsdaughter (married Thomas Smith in 1817) is strengthened, but it is not CONFIRMED and has not been added to the tree.
+- **Next step:** look for the baptism and marriage of John Jameson of Greenfield, about 1750–1770.
+- Image crop: kept on the research box at /workspace/martha/martha_entry_zoom.png. It was not uploaded, because the GitHub connector takes text content only.
