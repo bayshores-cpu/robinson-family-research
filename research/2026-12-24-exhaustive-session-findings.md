@@ -374,3 +374,12 @@ Notes and 12 screenshots are in /workspace/batch9/.
 **WADE versus WARD**
 - The GRO index itself gives the mother's maiden name as WADE for John's 1858 birth (BMD/B/1858/1/LS/001028/015). It's the only John Robinson born in Dewsbury that quarter.
 - Reading WADE as a variant of WARD is PROBABLE.
+
+## Batch 10 (10:04–10:20 ET) — John Sr & Jane (Ward) Robinson after 1871
+- **1881 census, John Sr & Jane: NIL.** Findmypast found 35 Johns born 1816–22 with a wife Jane, and the Yorkshire-born ones don't match. The Findmypast birthplace text filter failed a control search (1871 "Nun" returned 0), so zero-result birthplace searches there are INCONCLUSIVE. FreeCEN has no 1881 Durham/Yorkshire coverage. Ancestry's top results had no birthplace match.
+- **1881 sons' household: CONFIRMED (transcript).** Findmypast GBC/1881/0022863313, RG11/4902 f.42 p.11, Cornforth Lane: Henry 36 (coke filler, b. Riccall), Margaret H 34 (b. Fishburn), brothers John 23 and George 20 (b. Castleton), nephew John H Oliver 10 (b. Garmondsway). No parent in the household. Lead: the Oliver nephew points to a married sister (Mary b.1840 or Ann?), so check a Robinson–Oliver marriage.
+- **Deaths 1871–1900 (FreeBMD + Findmypast): POSSIBLE candidates only.** Best fit on place is John, Jun 1874, Stockton, age 58, 10a 28. Also John, Dec 1885, Easington, 67, 10a 210. Jane: Mar 1872 Stockton 52 10a 55; Jun 1874 Stockton 55 10a 39; Mar 1882 Stockton 63 10a 52; Sep 1899 Sedgefield 63 10a 71. To decide, we'd need the death certificates (paid, so FOR GLYN) or the Sedgefield/Cornforth burial registers (FreeREG doesn't cover them; Durham Records Online wouldn't load).
+- **John Sr's baptism: still NIL.** Searched Findmypast, FreeREG 1814–25 and FamilySearch late baptisms. POSSIBLE only: Little Ouseburn, 29 Oct 1816, John son of William & Hannah (different mother). RG4 nonconformist images not yet browsed.
+- **1840 marriage, FamilySearch 1:1:66GH-XCD7 (index):** both parties of full age, John living in Lawrence St, his father William, her father Henry Ward.
+- **Henry Ward(e): NIL so far.** The only marriage hit is Scrayingham 1816 (probably not him). No adult York burial of the right age 1833–83. FamilySearch returned HTTP 429 (rate limit), so retry later.
+- Files: /workspace/batch10/ (not pushed; screenshots only).
