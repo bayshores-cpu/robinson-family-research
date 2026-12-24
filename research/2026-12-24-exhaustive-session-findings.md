@@ -439,3 +439,13 @@ Notes and 12 screenshots are in /workspace/batch9/.
 - **Mary Allecock:** her burial in 1849 (born 1778) is CONFIRMED. Her baptism is NIL at Nantwich. POSSIBLE candidates: Wybunbury, 4 Feb 1781 (mother Jane), and Sandbach, 29 Nov 1778 (father Cyrus). Lead: a Josiah and Ann Allecock family at Nantwich, 1773–82.
 - **Lowe × Hayward 1777 belongs to Worcester (All Saints), not Eccleshall. REJECTED** for Hannah Lowe's parents. Thomas and Ann's marriage is back to NIL.
 - Files: /workspace/batch14/.
+
+## Batch 15 (11:07–11:13 ET) — Carr marriage and the Sherburn Hill family
+- **Joseph Carr × Isabella COLE, 16 Dec 1861, Kelloe: CONFIRMED (index/transcript).** GRO Easington Dec quarter 1861, 10a/465; FamilySearch 1:1:NKXC-YRJ; Findmypast R_845237395 and R_856403265. Both were 19 and of Kelloe. Bride's father: John Cole. Groom's father is indexed as **"George Dobson"**, which needs the register image. Batch 14 wrongly REJECTED this marriage; that rejection is now reversed.
+  - Hypothesis (POSSIBLE): Joseph was the illegitimate son of Elizabeth Carr by a George Dobson. Support: Elizabeth Carr's 1851 remarriage gives her father as James Carr, so Carr was her maiden name. There is also a 19 Aug 1842 christening at Chester-le-Street naming only the mother, Elizabeth Carr (FamilySearch 1:1:NT54-TXH, weak).
+- **Mary Jane:** born Mar quarter 1861 (Stockton 10a/81), about 9 months before her parents' marriage. CONFIRMED as dates; that this is her birth entry is PROBABLE. In 1881 she was a servant aged 19, born Wingate, at Sherburn House, Byers Garth, household of John Sanderson (RG11/4964 f.95 p.5; Ancestry 4219436), CONFIRMED (index). REJECTED: the Mary Jane Carr baptised 30 Sep 1861 at Shadforth (parents James and Mary).
+- **Elizabeth Carr, "widow", × Emanuel Bulmer (father William), 2 Feb 1851, Shadforth: CONFIRMED (index).** Her father was James Carr (Findmypast GBPRS/M/356279517/1).
+- **1851, Sherburn Hill: CONFIRMED (index).** HO107/2391 f.327 p.11, schedule 45 (FMP GBC/1851/0015937522). James Carr 69 and Jane 65, with William 24, grandson James 16, daughter Elizabeth 13; Joseph 8 and Andrew 4 (listed as "Son", PROBABLY grandsons); grandson William 1. Emanuel and Elizabeth Bulmer were there as visitors. So James Carr (born c1782) and Jane are PROBABLY Joseph's grandparents.
+- 1861 Bulmer household reference corrected to RG09/3740 f.88 p.16. It also includes Bulmer children Isabella 8, Elizabeth 6, Benjamin 4 and Jane 2.
+- Joseph's baptism: NIL in the indexed Durham baptisms for 1841–45 (Pittington, Sherburn and Shadforth may not be indexed). Civil birth candidates to check: Durham Dec quarter 1844, 24/60, and Easington Sep quarter 1844, 24/129.
+- Files: /workspace/batch15/.
