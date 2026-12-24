@@ -144,3 +144,15 @@ Differences from the queue's sibling list:
 - Jane Warde bap 4 Jun 1818 York All Saints North Street, entry 178: "Jane Daughter of Henry & Mary Warde, Wellington Row, Joiner", officiant Mason (Rector). Borthwick PR Y-ASN-4 p.23 (FMP GBPRS/YORKSHIRE/BAP/302562029; BT 203528549). Record CONFIRMED (image read); identity with Jane m.1840 POSSIBLE. Image: evidence/2026-12-24-jane-warde-1818-baptism-crop.jpg.b64.
 - Siblings: Thomas Ward 16 Jul 1820 same parish p.31 PROBABLE; John Warde 10 Jul 1825 and Henry Ward 1827 York St Maurice (PR Y/MAUR 4 p.33) POSSIBLE.
 - Henry Robinson × Margaret Hannah Stewart, 16 May 1868 Sedgefield; groom 23, father John Robinson; bride 21 (b. c1847), father John Stewart. FMP England Marriages R_860216306 / R_850747884; GRO Stockton Q2 1868 10A/103. PROBABLE (Fishburn birthplace unchecked).
+
+## Findmypast batch 2 (Dec 24, ~8:22 AM ET) — T1, C1, Y2, Y3
+- T1 Dorothy Esther Thompson: birth Mar q 1895 Birkenhead 8A/564 mmn Warlow (FMP BMD/B/1895/1/AZ/000604/074).
+  - 1901 RG13/3389 f.187 p.34 sch.205, Mission Hall, Hemingford St, Birkenhead: Charles Thompson 58 missionary b. London, Esther 60, children Lilly 28, Ettie 24, Bateman 26, Hugh 17, Annie 27; Dorothy 6 "Grand daughter" b. Birkenhead. (FMP GBC/1901/0020838550)
+  - 1901 RG13/3388 f.147 p.35 sch.203, 44 Hamilton St: Albert J Thompson 30 produce merchant, Margaret J 25 b. Rock Ferry, son Charles A J 5 b. Tranmere. Dorothy not present. (GBC/1901/0020826191)
+  - 1911 RG14/21970 sch.120, 2 Hemingford St: Esther Thompson widow 70 head; Dorothy 15 "Niece". Albert & Margaret 1911: nil.
+  - 1921 RG15/17152 sch.379, 2 Hemingford St: head Annie Nicol Thompson; Dorothy Esther Shelley Thompson 25y6m "Niece", typist clerk (G F Leeds, solicitor).
+  - Assessment: "granddaughter" of Charles & Esther + mmn Warlow + Albert J × Margaret J (Warlow) = strong support that Albert is the father (T1 → PROBABLE, strong). GRO PDF (COL844553) to confirm. Caution: a Chester-born Dorothy b.1895 is a different person.
+- C1 Florence Cargill: birth Sep q 1870 Birkenhead 8A/483 mmn Lewis. 1871 RG10/3752 f.167 p.96 sch.326, Shrewsbury Road (Lodge), Claughton cum Grange: David Cargill 29 gardener b. Scotland, Emma 28 b. Flintshire, Florence 0 b. Bidston. CONFIRMED. Baptism nil.
+- Y2: 1893 marriage, Holy Trinity Birkenhead, entry 203, 14 Jun 1893, banns (FMP Cheshire Diocese marriages GBPRS/M/770523607/2; image GBPRS/CHS/4018951/00364). Benjamin Yates 22 bachelor Police Constable, father Benjamin Yates, Gamekeeper; Florence Cargill 22, father David Cargill, Gardener. CONFIRMED (image).
+- Y3: 1862 marriage, Otterford, Somerset, 11 Apr 1862 by licence (Somerset Archives D/P/OTT 2/1/7 p.54; FMP GBPRS/SOMERSET/MAR/000712643/1; transcript only). Benjamin Yates 33 bachelor game keeper of "Christ, Devon" (Christow?), father Joseph Yates, Game Keeper; Emma Batt 23, father William Batt, Engine Maker. CONFIRMED (transcript).
+  - CONFLICT: age 33 in 1862 → b. c1829, vs the 1839 Dinton baptism previously linked. Y3 identity link must be rechecked (1851/1861 censuses, alternative c1828–29 baptisms of Benjamin son of Joseph).
