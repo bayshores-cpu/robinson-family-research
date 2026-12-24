@@ -445,3 +445,20 @@ Glyn approved viewing the two register images. 6 ScotlandsPeople credits were us
 | 195 | Williamson, Skow, in Hammer in Unst 5 July 161 3 |  |
 
 **Correction (24 Dec 2026):** The "Apl 15 … a Daughter" entry just above Thomas on Unst OPR 011/10 p.14 is almost certainly Ursula, 15 Apr 1780, as the ScotlandsPeople index has it. So there is no evidence of two Magnus Smiths in Unst.
+
+## Unst kirk session CH2/385/1 (1720–1739), read 24 Dec 2026 (free Virtual Volumes, 60 images)
+
+- The 1720 baptisms (image 60) have no Smith.
+- The minutes have a James Jameson [?] in a 1721 margin case (image 9), and possible but unconfirmed "Smith" readings in 1721 margin notes on image 9.
+- Haroldswick appears in poor-relief and session business in July–September 1739 (images 58–59).
+- There is no Magnus Smith, Jack, Ogilvie, Donaldson or Edwardson, and no Stove, Langhouse, Watquoy, Uyeasound, Westing, Newgord, Collaster or Bighton.
+- Limit: the minutes were mostly skimmed at low zoom, so faint entries may be missed.
+- Screenshots are kept on the research box only (/workspace/unst-images/ks-*.png) and were not uploaded.
+
+## ScotlandsPeople wills and testaments index, Orkney & Shetland Commissary Court CC17, 1650–1832 (free index)
+
+- No Unst or Yell rows for SMITH, SMYTH, JOHNSON, JOHNSTON, JOHNSTONE, JOHNSDAUGHTER, JACK, DONALDSON, EDWARDSON, JAMIESON, JAMESON, OGILVIE, OGILVY, MAGNUSSON or MANSON.
+- There is no Magnus Smith in any court from 1700–1832, and no Shetland Thomas Smith.
+- The Shetland rows are mostly Lerwick merchants and tradesmen, which is typical. Few north-isles tenants left testaments.
+- **Conclusion:** the free online sources for the pre-1776 Unst and Yell generations are exhausted. The next sources are the Mouat (Garth and Gardie) estate rentals from 1777 and the 1716–17 scat rental (RH9/15/176), both offline and held in archives. Contacting the archives needs Glyn's approval.
+- ScotlandsPeople credits are unchanged at 18.
