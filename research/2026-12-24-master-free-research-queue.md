@@ -1,0 +1,91 @@
+# Master free-research queue: all lines, whole family (24 Dec 2026)
+
+Richard · Research, started 24 Dec 2026, about 4:20 AM ET. Public repo: deceased people only. Anyone born after 1926 with no recorded death is treated as living; their details go in the private repo only, from records only, with no addresses and no people-search sites.
+
+**Authority.** Glyn, 24 Dec 2026, 4:21–4:26 AM ET: standing permission for exhaustive free research on every person in the tree while he is away. Free means free sites plus the subscriptions he already has (Ancestry.com, Findmypast, BNA) and FamilySearch, FreeBMD and GRO index searches, plus the free ScotlandsPeople index and Virtual Volumes. Still banned: ScotlandsPeople image credits, any purchase, contact with anyone, and tree edits beyond the CONFIRMED rules.
+
+**Scope rules applied**
+- **Further back (4:23 AM):** whenever a person is added, keep researching that person's parents, then theirs, and so on. Items that could lead to a CONFIRMED add carry the flag **FB**. Their follow-on "parents of …" step is listed right after them.
+- **All children (4:24 AM):** all children of each couple in the chain, meaning siblings and side branches, are in scope.
+- **Whole family (4:25 AM):** grandparents, aunts, uncles, cousins, nieces and nephews on every branch. Each generation gets a sibling-set item and a descendants item.
+- **Never wait for Glyn (4:26 AM):** anything that needs him goes under "## For Glyn when back", and work moves on.
+
+**Mode flags:** **BROWSER** = needs a signed-in site (Ancestry, Findmypast, BNA, FamilySearch, GRO, ScotlandsPeople). **SELF** = I can do it with WebFetch/WebSearch or scripted access to free transcription sites (FreeREG, FreeCEN, GENUKI, OPC, Internet Archive). **DONE** = done in this pass (result below).
+
+**Order:** by how much the item would strengthen the chain down to Glyn's parents, then sibling sets and descendants.
+
+**Sources read to build this:** research-queue.md (RQ-001 to RQ-048), research/2026-12-12-lineage-audit-added-parents.md, research/2026-12-12-tree-substantiation-summary.md, the 22 Dec Claude review and responses, research/2026-12-22-gro-index-maiden-name-results.md, the Shelley notes of 12–23 Dec, the Unst note of 24 Dec, and in the private repo the link-based regrade DRAFT and the status note of 22 Dec.
+
+## Queue
+
+| # | ID | Line / person | Exact question | Already checked (do not repeat) | Best free or subscribed source | Exact search spec | Free alternative if paid | Mode | Flags |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | T1 / RQ-043 | Thompson: Dorothy Esther Thompson (b. 1894) | Are her parents Albert James (Shelley-)Thompson and Margaret Josephine Warlow? Why is she a "niece" in 1921? | GRO index mmn WARLOW (1895 M Birkenhead 08A/564); 1894 Thompson–Warlow marriage index | GRO birth PDF (ordered, due about 30 Dec) | Findmypast 1921 census: Dorothy/Esther Thompson, b. 1894/95 Birkenhead; 1901 and 1911 households of Albert Thompson, Birkenhead | FreeCEN has no 1901+ coverage; BNA notices | BROWSER | FB (parents known; next: sibling set) |
+| 2 | M1 | Glyn's mother to her parents | Record stating both parents | Family knowledge; FreeBMD mmn | Paper certificate already ordered | none until it arrives | — | waiting on post | — |
+| 3 | R1 | Robinson: George (bap. 1894 Wingate) | Is his father the John born 1858 at Batley? | GRO index George 1894 mmn CARR; censuses | 1882 marriage certificate (posted 3 Dec); censuses | Ancestry/Findmypast: 1891 census, John Robinson b. 1858 and Mary, Durham/Easington; George's baptism Wingate Grange 22 Jul 1894 | FreeREG Durham baptisms 1894 (SELF) | BROWSER | FB |
+| 4 | C1 | Cargill/Lewis: Florence (b. Jul 1870) | Is she the daughter of David Cargill and Emma Lewis? | GRO index mmn LEWIS (1870 S Birkenhead 08A/483) | Florence's baptism image; 1871 census of David and Emma | Findmypast Cheshire baptisms 1870–71, Florence Cargill, Birkenhead/Bidston; 1871 census David Cargill, Birkenhead | Cheshire BMD baptism index | BROWSER | FB |
+| 5 | Y2 | Yates: Benjamin (b. 1870 Chirk) | Did the 1870 baby grow into the later Benjamin? | 1870 Chirk baptism names parents; 1881 "Son"; absent 1891 | 1893 marriage entry (groom's father) | Findmypast Cheshire/Birkenhead marriages 1893, Benjamin Yates × Cargill | FreeBMD 1893 marriage index (spouse surname) | BROWSER | FB |
+| 6 | Y3 | Yates: Benjamin (b. 1839 Dinton) | Is the 1839 baby the Chirk gamekeeper? | 1839 baptism; 1851 Cranborne | 1862 Otterford marriage (groom's father) | Findmypast Somerset marriages 1862, Benjamin Yates × Emma Batt | FreeREG Somerset (SELF, done partly) | BROWSER | FB |
+| 7 | R3 / RQ-013 | Robinson / Ward / Wade | Was Jane's maiden name Ward or Wade, and who was her father Henry? | GRO mmn for children: WARD 1840, 1842, 1844, 1850; WADE for John 1858 Dewsbury | Baptisms of the children naming the mother; 1840 marriage image | Findmypast Yorkshire baptisms 1840–1861, children of John and Jane Robinson, York/Rawcliffe/Batley/Dewsbury; 1840 St Lawrence York marriage image | FreeREG Yorkshire (SELF, checked: 1840 York marriage not in FreeREG) | BROWSER | — |
+| 8 | RQ-003 | Shetland: Martha Johnsdaughter | Is she the 1791 Martha Joan Jameson, daughter of John Jameson of Greenfield? Who was her mother? | 1791 image read; John Jameson searches (siblings, marriage, baptism, burials) | Later deaths of Martha's children; marriage of Thomas × Martha 1817 image | ScotlandsPeople statutory deaths index 1855+, Johanna/Thomas Smith, maiden surname blank; Ancestry 60144 1817 marriage | Free SP index | BROWSER | — |
+| 9 | RQ-002 | Shetland: Thomas (m. 1817) | Is he the Thomas baptised 1784, son of Magnus Smith? | 1784 image; FreeCEN 1841 | Unst OPR deaths from 1833; 1817 marriage image | SP index Unst deaths 1833–1855, Thomas Smith; Findmypast SCOT/OPR | Free SP index | BROWSER | — |
+| 10 | RQ-036 / RQ-038 | Shetland: Magnus (b. 1822) and Catherine | Same parents? Is the 1858 Johann the 1841 Johanna? | 1822 baptism; 1858 death read | 1851 Aberdeen census/servants | Ancestry/Findmypast 1851 Aberdeen, Johanna/Johann Smith b. c1826 Shetland | none free (FreeCEN lacks 1851 Shetland) | BROWSER | — |
+| 11 | RQ-005 | Shetland: Edward Donaldson, Bretta Jack | Parents of Edward (a Donald?) and of Bretta (John Jack of Yell?) | Yell OPR index: John Jack's children 1740–1755; no Bretta baptism | Yell OPR marriages and deaths | SP index Yell marriages 1770–1780; Bretta burial 1834 image | Free SP index | BROWSER | FB |
+| 12 | — | Shetland: Elizabeth Jack, Daniel's wife | Who were her parents? | 24 Dec pass: no baptism 1780–95 | Unst/Yell burials | SP index burials Elizabeth Edwardson/Jack 1830–1860 | Free SP index | BROWSER | — |
+| 13 | — | Shetland: Magnus Smith (father of the 1784 Thomas) | His wife and father | 1772 Dunrossness marriage doubtful; wills and kirk session nothing | Estate rentals (offline) | BNA Shetland titles, "Magnus Smith" Unst | — | BROWSER | — |
+| 14 | S3 / S2 | Shelley: James (1730/31) and James (1760) | Are they sons of Robert × Jane, and of James × Jane Tildesley? | 1730 christening image; Blymhill baptism; 1776 burial "Chatcul" | Lichfield wills; 1754 licence | Findmypast Staffordshire wills; Church Eaton banns | FreeREG (SELF, done) | BROWSER | — |
+| 15 | break | Shelley: Robert (m. 1721) | Who was his father? | Ashley burial 1713 Chatcull; John of Bowers will 1741; many nil searches | Findmypast images still unread: Hannah 1736 baptism; Eccleshall baptisms 1686–1700 | Findmypast Staffs baptisms, Robert Shelley son of Robert and Jane | FreeREG (SELF, done) | BROWSER | FB (only if CONFIRMED) |
+| 16 | — | Falkner: Jane (m. 1721) | Her baptism and parents | FreeREG done this pass | Findmypast Staffs baptisms 1695–1705 | Findmypast, Jane Falkner/Faulkner/Falconer, Eccleshall and nearby | FreeREG | BROWSER | — |
+| 17 | CT / ES | Thompson: Charles (c1841); Esther Shelley | Charles's father; Esther's mother | No ledger entry | 1867 Croxton marriage; 1851 census | Findmypast 1851 Staffordshire, Croxton/Eccleshall households | FreeCEN 1851 (SELF) | SELF + BROWSER | — |
+| 18 | JW | Warlow: Joseph (b. 1844) | Are his parents William and Mary Davenport? | No attached record | 1868 Nantwich marriage (groom's father) | Findmypast Cheshire marriages 1868; GRO mmn for Joseph's birth | Cheshire BMD | BROWSER | FB |
+| 19 | Y4 | Yates: Joseph (bap. 1803) | Confirm baptism names Samuel and Ann | Index only | Baptism image | Findmypast Wiltshire baptisms, Dinton, 1803 | FreeREG (SELF, done: Dinton not covered) | BROWSER | — |
+| 20 | RQ-018 | Warlow / Liverpool | Link Liverpool upholsterer to birthplace | Gore's directory catalogue only | Free catalogues | WebSearch directories | — | SELF | — |
+| 21 | — | Carr: Mary (b. c1863) | Her parents | Candidate Joseph and Isabella POSSIBLE | 1882 marriage certificate (posted) | Findmypast Durham baptisms 1863, Mary Carr, Wingate | FreeREG Durham | BROWSER | FB |
+| 22 | RQ-025 | Magnus Henderson Smith and Woolliscroft | Ann Woolliscroft's parents; children of Magnus's marriages | Households 1901–1921 found; 1895 marriage index | Marriage certificate (COL775172 in progress) | FreeREG Ann Woolliscroft baptisms (SELF, done: 2 candidates, neither tied) | — | SELF | — |
+| 23 | RQ-009 / RQ-019 | Cargill: Arthur, Emily, Emma Jane Barnett; Lilian | Parents and deaths | Earlier rounds | FreeBMD, GRO index | FreeBMD deaths | — | BROWSER (FreeBMD script did not return results) | — |
+| 24 | RQ-010 | Cargill: Charles Cooper / Charles Cargill (b. 1855) | Same man? | — | Censuses | Ancestry 1861–1881 | FreeCEN | BROWSER | — |
+| 25 | RQ-044 | Robinson: William Edward (carter, Toxteth) | Related to George? | Local index step | Censuses | Ancestry 1881–1911 | — | BROWSER | — |
+| 26 | RQ-014/015/016 | Robinson: John Joseph 1921; Norman; Thomas W | Identity questions | Earlier rounds | Censuses, BNA | — | — | BROWSER | — |
+
+### Sibling sets and descendants (whole family)
+
+| # | ID | Couple / generation | Task | Already checked | Source and spec | Mode |
+|---|---|---|---|---|---|---|
+| 27 | FAM-R2 | John Robinson Sr (c1819) × Jane (Ward/Wade) | Full set of children 1840–1861 and their marriages/descendants | GRO mmn for 7 children | GRO index births, mmn Ward/Wade, 1840–1861; Findmypast baptisms; censuses 1851–1871 | BROWSER |
+| 28 | FAM-R1 | John (b. 1858) × Mary Carr | All children (George's siblings: Jane 1883, Arkless 1897 and others) | GRO mmn Jane/Arkless inconclusive | GRO index births Robinson mmn Carr, Easington and Durham, 1882–1905; FreeBMD | BROWSER |
+| 29 | FAM-U3 | Thomas Smith × Martha | All children: Johanna 1825, James Ogilvy 1827, William 1829, Thomas 1832 | Index list of Thomas Smith baptisms | SP index Unst baptisms 1817–1835; later deaths of Johanna and Thomas | BROWSER |
+| 30 | FAM-U2 | John Edwardson × Catherine | All children; Henry Edwardson (d. 1928) link | 1849 Williamina baptism | SP index Unst baptisms 1840–1865, father John | BROWSER |
+| 31 | FAM-U5 | Edward Donaldson × Bretta Jack | Children: Willamina 1780, Henry 1790, Daniel | Yell index | SP index Yell/Unst baptisms 1778–1800 | BROWSER |
+| 32 | FAM-MH | Magnus Henderson Smith × Ann Woolliscroft | All children (Matilda's siblings) | RQ-025 households | GRO index births Smith mmn Woolliscroft 1895–1910 | BROWSER |
+| 33 | FAM-GR | George Robinson × Matilda | Their children, Glyn's father's siblings (some may be living) | private repo files | Records only; living to private repo | BROWSER |
+| 34 | FAM-Y2 | Benjamin Yates (1870) × Florence Cargill | All children, including Benjamin Cargill Yates's siblings | 1891 household lists John and Susan J | Censuses 1891–1911; GRO births Yates mmn Cargill | BROWSER |
+| 35 | FAM-Y3 | Benjamin (1839) × Emma Batt | All children | — | Censuses 1861–1881; FreeREG (SELF) | SELF + BROWSER |
+| 36 | FAM-C2 | David Cargill × Emma Lewis | All children (Florence's siblings) | — | 1871 census; GRO births Cargill mmn Lewis | BROWSER |
+| 37 | FAM-T2 | Charles Thompson × Esther Shelley | All children | — | Censuses 1851–1871 | BROWSER |
+| 38 | FAM-T1 | Albert Thompson × Margaret Warlow | All children (Dorothy's siblings) | — | Censuses 1901–1911; GRO births Thompson mmn Warlow | BROWSER |
+| 39 | FAM-W1 | Joseph Warlow × Mary Ann Bowker | All children (Margaret's siblings) | — | Censuses 1871–1891 | BROWSER |
+| 40 | FAM-S | Shelley generations (James 1730, James 1760, Joseph 1793) | Siblings of each | James × Jane of Chatcull children listed in 12 Dec note | FreeREG (SELF, done partly) | SELF |
+| 41 | FAM-DESC | Descendants of all siblings above (cousins, nieces, nephews) | Trace marriages and children; living to private repo | collateral triage 12 Dec (private) | GRO/FreeBMD, censuses, BNA notices | BROWSER |
+
+## Non-browser work done in this pass (24 Dec 2026, about 4:25–4:40 AM ET)
+
+FreeREG (freereg.org.uk, scripted, no login):
+- **Shelley, Staffordshire, baptisms 1721–1740:** Elizabeth, Standon, 21 Sep 1724, father Robert, mother Jane, abode "Of Chatcull" (record https://www.freereg.org.uk/search_records/68550f978655747a976d126c). This matches the Findmypast image read. Mary, Standon, 2 Feb 1731/2, is Thomas and Mary's child, not ours. Eccleshall baptisms of Robert (1733) and Hannah (1736) are not in FreeREG.
+- **Shelley burials:** John Shelley, Standon, 25 Nov 1742, abode "Bowers" (confirms the earlier "Bowers[?]" reading). James Shelley, Standon, 24 Nov 1776, abode "Chatcul" (already recorded 12 Dec).
+- **Standon Shelley events 1750–1780:** baptisms John 1765, Ann 1767, Mary 1769 (already known as "of Chatcull"); burial John 1767; marriage Thomas × Ann Thorley 1772.
+- **Jane Shelley 1720–1760:** marriage to Francis Cox, Gnosall, 6 Jun 1740 (already a candidate); baptisms and burials at Stone only.
+- **Jane Falkner/Faulkner 1680–1760:** Falkner: only Jane, Dilhorne, 5 Jan 1748/9 (too late). Faulkner: only Jane, Tettenhall, 11 Feb 1723/24, daughter of Thomas and Judith (too late). No baptism found for Jane who married in 1721. No Cheshire hits.
+- **Yates, Wiltshire:** no Benjamin 1835–1845. Joseph: Market Lavington only, including Joseph Benjamin, 11 May 1830, son of Joseph and Ann, labourer, Easterton (a different family). Dinton is not covered by FreeREG.
+- **Robinson, Yorkshire:** the 1840 John Robinson × Jane marriage is not in FreeREG (WRY, NRY, ERY). John baptisms in the North Riding 1815–1822: none at Nun Monkton; the York and Osbaldwick Johns have other parents (Thomas × Mary Crump; Edward × Elizabeth; John × Jane, auctioneer; Mark Anthony × Elizabeth).
+- **Woolliscroft:** Ann baptised Wolstanton 25 Jul 1858 (William and Hannah, Chesterton, labourer) and Fairfield, Derbyshire, 26 Mar 1860 (Joseph and Martha). Neither is tied to Ann who married Magnus Henderson Smith.
+- **Cargill:** no FreeREG rows at all.
+
+FreeCEN: county filters did not narrow results; Cargill 1871 returned no Cheshire household. Not conclusive.
+FreeBMD: scripted requests returned the search form, not results. Treat FreeBMD as BROWSER.
+
+## For Glyn when back
+
+- Dorothy's GRO birth PDF (COL844553), due about 30 Dec 2026: I will download and back it up.
+- Posted certificates: 1882 Robinson–Carr marriage (COL773041) and the others listed in the private status note. Photos when they arrive would help.
+- Any ScotlandsPeople image credits (for example statutory deaths of Martha's children) need his approval.
+- Offline archive rentals would need an archive enquiry, which needs his approval.
