@@ -38,3 +38,12 @@ Tonight's ScotlandsPeople-only sweep was too narrow. Our EARLIER held records al
 
 ## REVISED VERDICT (mother of Magnus = Martha Jamieson): effectively CONFIRMED / PROBABLE (VERY STRONG)
 By convergence: the 1841 Watquoy household (Magnus with widow Martha + siblings Johanna & Thomas) + TWO independent sibling death certificates naming the parents as Thomas Smith × Martha (maiden Jamieson) — Johanna 1858 Aberdeen and Catherine 1890 Unst. The one residual: no single record names Martha as Magnus's own mother in words (his baptism names only the father; the 1851-Aberdeen "mother" line is unverified). Airtight proof would be an 1851 census (relationship column) or a record naming Magnus's mother directly. SP credits held in reserve (12).
+
+## RESOLVED (Dec 24 ~8:00 PM ET, via Chief of Staff) — the 1851 Aberdeen census IS held; gap CLOSED
+The disputed 1851 entry was in the repo all along:
+**sources/2026-12-09-magnus-smith-census-1851-1871-transcriptions.txt** — Findmypast **GBC/1851/0018561160**, **4 Link Street, Aberdeen, Enum. Dist. 2, schedule 255** (piece/folio/page not indexed):
+> Magnus Smith, Head, Mar, 28, Lab, b. Shetland Islands | Ann Smith, Wife, 29, b. Shetland | Ann, dau, 6, b. Aberdeen | Jemima, dau, 4, b. Aberdeen | Johanna, dau, 0, b. Aberdeen | **Martha Smith, Mother, Widow, 62, Lab, b. Shetland** | Nicholas Mair, Visitor, Widower, 36, Seaman, b. Shetland
+
+The **relationship-to-head column directly names Martha as Magnus's mother** (age 62 → b.~1789, b. Shetland; Magnus 28 → b.~1823, matches the 1822 Unst baptism; wife Ann = Ann Henderson; infant daughter Johanna). Why tonight's ScotlandsPeople sweep missed it: this is a **Findmypast** image with piece/folio/page not indexed, so an SP index search for "Magnus Smith, 1851, Aberdeen" did not surface it. We already held it.
+
+**FINAL VERDICT — Magnus Smith's mother = Martha (née Jamieson): CONFIRMED.** Direct relationship statement (1851 Aberdeen census, "Mother") + maiden surname Jamieson named independently on TWO sibling death certificates (Johanna 1858 Aberdeen; Catherine 1890 Unst 011/26). English 1851 search cancelled as unnecessary. 12 SP credits held in reserve. Remains OUT of the tree per Glyn.
