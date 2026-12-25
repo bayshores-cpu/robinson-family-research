@@ -260,3 +260,10 @@ FreeBMD can be searched from the box without a browser. GET https://www.freebmd.
 - **FreeREG & FreeCEN can be searched from the box over plain HTTP, no login, nothing spent** (public search forms; no JavaScript blocker). Use before assuming a Scottish/English parish or census is unavailable.
 - **FreeREG coverage is partial per parish — check the place page before concluding "no record".** Kelloe St Helen (Durham) has NO marriages transcribed for 1840–1859 (baptisms/burials only), so the 1852 Carr–Arkless marriage is simply not there; that is a transcription gap, not disproof. Fall back to Findmypast England Marriages / GRO index for Durham marriages of this era.
 - **FreeCEN Dumfriesshire covers 1841 and 1861 ONLY — there is no 1851 data.** 1841 Scottish census lists married women under their MAIDEN surname (e.g. Agnes Byers, not Henderson), so search the maiden name too. Record URLs take the form https://www.freereg.org.uk/search_records/<id> and are free to view.
+
+### England & Wales civil registration indexes 1997–2007 via subscriptions (25 Dec 2026, batch 73)
+Before parking a 1997–2007 birth/marriage/death as "blocked on the GRO online index browser form", search the subscription civil-registration indexes first — they cover the whole window and, on Ancestry, the mother's maiden name is a real search FILTER (unlike the GRO online form, where the MMN box only highlights, and which jammed on a scripted/browser pass on 25 Dec):
+- Ancestry.com (use .com, not .co.uk): "England & Wales, Civil Registration Birth Index, 1916–2007" (coll. 8782), "Marriage Index, 1916–2005" (8753), "Death Index, 1916–2007" (7579). The death index shows the exact date of birth and age, which lets you match a death to a person's known birth quarter — including deaths after 1999 that FreeBMD (which runs only to ~1999) misses.
+- Findmypast: England & Wales Births 1837–2006, Marriages 1837–2005, Deaths 1837–2007.
+- BNA for birth/marriage/death notices.
+Only genuinely post-2007 births (e.g. ~2010+ great-grandchildren) still need the GRO online index.
