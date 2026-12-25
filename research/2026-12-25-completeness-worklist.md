@@ -150,3 +150,17 @@ Open conflicts on other lines from the log (Parts 17, 19, 26): Davenport mother 
 - Winifred Dorothy Cargill × Patrick Laurence McKeown (1936).
 - John Bell Henderson × Jane Ann Bentham (1939), per batch 59 undo log.
 Not candidates yet (PROBABLE): Hugh Owen × Lydia Browne; John Alfred × Ivy S White; Thomas W Robinson × Mary Elizabeth Snowdon (identity PROBABLE strong). Shetland Smith line: keep out of the tree.
+
+---
+
+## E. LIVING RELATIVES (added 25 Dec 2026 per Glyn — finding living relatives is now a main goal)
+**Policy:** Add CONFIRMED living relatives to Ancestry tree 73996324 (Ancestry auto-hides living people as "Private" to non-owners). Mark PROBABLE people unverified; keep each off the tree until at least one record ties them to the family. Trace descendants toward the present with PUBLIC sources only (GRO/BMD indexes, obituaries, public family trees, Ancestry DNA matches). NO data-broker/people-search sites, NO home addresses or phone numbers, NO contact with anyone. Living details stay OUT of the public repo — private repo robinson-dna-research-private only.
+
+| Person | Tie record needed | Status | Next |
+|---|---|---|---|
+| Anthony E Henderson (b.1942) — child of John Bell Henderson × Jane Ann Bentham | GRO birth index MMN=Bentham, Durham Eastern ~1942 | TO CONFIRM | GRO free-index MMN check, then add to tree if MMN=Bentham |
+| Merle Henderson (b.1944) — child of John Bell Henderson × Jane Ann Bentham | GRO birth index MMN=Bentham, Durham Eastern ~1944 | TO CONFIRM | same |
+| John B Henderson (b.1957?) — possible child of the same couple | a record tying him to the couple | PROBABLE/HOLD | leave off tree until a record ties him; may be living with no public record |
+| (descendants of each, toward present) | indexes/obituaries/public trees/DNA | PENDING | work after the three children above are settled |
+
+Progress to Chief of Staff as each family's living descendants are worked.
