@@ -164,3 +164,11 @@ These were found during the evening free sweep. Each would upgrade a PROBABLE li
 - **Carr–Cole cert COL853468 (P1, already PAID, due ~5 Jan) confirmed MIS-TARGETED** — it belongs to Joseph Carr × Isabella Cole, whose daughter was Mary *Jane* Carr of Witton Gilbert, a DIFFERENT person. Sunk cost; it will still arrive; do not apply it to Mary Carr's line.
 - New back-further leads (index-only, PROBABLE, HOLD off tree): Aaron Carr's father Robert Carr; Ann Arkless's father Thomas Arkless × Jane (Ann bap. 14 Jul 1833 Auckland St Andrew, BT film 434938).
 - George Robinson 1921 census tie on Findmypast = UNRESOLVED (nearest: George b.1890 Littletown, Chilton, RG15/24403/12; parents not shown). Ancestry record remains George's source.
+
+## UPDATE 25 Dec 2026 (~11:20 AM ET) — FreeREG/FreeCEN checks (batch 71); SP Jan-5 queue unchanged but corroborated
+- **Aaron Carr's parents = Robert Carr (tailor) × Mary Whitaker — STRONGLY PROBABLE, free BT found** (Kelloe baptism 2 Jun 1826, father Robert Carr tailor, matches the 1852 marriage record's groom-father). HOLD off tree pending independent second assessment (ChatGPT). No purchase needed — the baptism is a free record. If second assessment confirms, accept the existing "Robert Carr / Mary Whitacar" hints on Aaron Carr (id 262824975470).
+- **SP Jan-5 images now census-corroborated (keep in queue, buy after SP reopens 5 Jan, spend from the 12 on-hand credits, image=6cr):**
+  - 818/5 — 1861 Dalton marriage of Jane Bell's parents: FreeCEN 1861 puts John Bell (b.Middlebie) × Helen (b.Cummertrees) + dau Jane 21 (b.Annan) in Dalton piece 818 — same district as 818/5, so the image is correctly targeted. Priority.
+  - 840 30/118 — OPR birth David Henderson: 1841+1861 censuses confirm David Henderson × Agnes Byers of Lochmaben with son David (1 in 1841, 20 in 1861).
+  - 813/B 10/8 — OPR birth Jane Bell, Brydekirk.
+- FreeCEN has no 1851 Dumfriesshire coverage; FreeREG has no Kelloe marriages 1840–59 (logged to playbook). No new paid items this batch.

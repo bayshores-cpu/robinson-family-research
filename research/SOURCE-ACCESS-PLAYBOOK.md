@@ -255,3 +255,8 @@ Ancestry 9932 (Durham Bishops' Transcripts) covers Kelloe to 1852, Chester-le-St
 
 ### FreeBMD scripted access (24 Dec 2026, batch 58)
 FreeBMD can be searched from the box without a browser. GET https://www.freebmd.org.uk/search to pick up the hidden `db` and `v` form fields, then POST them with `type` (Births/Deaths/Marriages), `surname`, `given`, `start`, `end`, `sq`=1, `eq`=4 and `find.x`/`find.y` to https://www.freebmd.org.uk/cgi/search.pl. Death ages and marriage spouse surnames come back in the results. This replaces the earlier note that scripted FreeBMD requests only returned the search form.
+
+### FreeREG / FreeCEN coverage & scripted access (25 Dec 2026, batch 71)
+- **FreeREG & FreeCEN can be searched from the box over plain HTTP, no login, nothing spent** (public search forms; no JavaScript blocker). Use before assuming a Scottish/English parish or census is unavailable.
+- **FreeREG coverage is partial per parish — check the place page before concluding "no record".** Kelloe St Helen (Durham) has NO marriages transcribed for 1840–1859 (baptisms/burials only), so the 1852 Carr–Arkless marriage is simply not there; that is a transcription gap, not disproof. Fall back to Findmypast England Marriages / GRO index for Durham marriages of this era.
+- **FreeCEN Dumfriesshire covers 1841 and 1861 ONLY — there is no 1851 data.** 1841 Scottish census lists married women under their MAIDEN surname (e.g. Agnes Byers, not Henderson), so search the maiden name too. Record URLs take the form https://www.freereg.org.uk/search_records/<id> and are free to view.
