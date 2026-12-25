@@ -6,7 +6,7 @@ Richard · Research, RR-115 exhaustive free sweep. Sources: FreeREG and FreeBMD,
 
 Chain down to Glyn's father: Richard Cole × Isabella → George Cole (bap. 1773) → John Cole (bap. 1816) → Isabella Cole (b. 1844) → Mary Carr (b. c1863) → George Robinson (1894) → John Robinson (1923) → Glyn. The links from John Cole down were graded in batches 28–32. The new link is the top one.
 
-### George Cole (horsekeeper, b. c1773): parents PROBABLE = Richard Cole (horsekeeper) × Isabella
+### George Cole (horsekeeper, b. c1773): father PROBABLE = Richard Cole (horsekeeper); mother PROBABLE = Isabella
 - **Baptism:** George, 4 Sep 1773, Washington Holy Trinity, father **RICHARD COLE**, abode **North Biddick**, father's occupation **Horsekeeper**. Mother not named. FreeREG 6833eea9865574fb7a5116ba.
 - **Ties to the adult George:**
   - His son Richard's 1802 Horton baptism says the father George was "native of **North Biddick**" (FreeREG 684d763586557455d4678700).
@@ -44,7 +44,7 @@ Children of Richard (horsekeeper) × Isabella, abode Fatfield, Chester-le-Street
 
 ## 2. Infant deaths among the great-grandparents' siblings (mom's side)
 
-- **Agatha Sarah Yates** (b. Mar q 1901, Birkenhead 8a 449), daughter of Benjamin Yates × Florence Cargill and sister of Benjamin Cargill Yates: **died Dec q 1903, Birkenhead 8a 321, aged 3** (FreeBMD). This is the only Agatha Sarah Yates birth and the only Agatha Sarah Yates death in the index for 1899–1920. Batch 27 had her death as POSSIBLE (she was absent in 1911). Upgraded to **PROBABLE (strong)**. It is not CONFIRMED because the index gives no parents.
+- **Agatha Sarah Yates** (b. Mar q 1901, Birkenhead 8a 449; tree gives b. 3 Dec 1900), daughter of Benjamin Yates × Florence Cargill: died Dec q 1903, Birkenhead 8a 321, aged 3 (FreeBMD). **Not a new finding.** Her death on 3 Dec 1903 was already established on 2 Dec (family-research.md, and helper Q423) and is already in the tree. Batch 27 had overlooked it when it called the death POSSIBLE. This is a correction to batch 27 only.
 - **Charles Thompson** (b. Mar q 1868, Birkenhead 8a 429), son of Charles Thompson × Esther Shelley and brother of Albert James: **died Mar q 1868, Birkenhead 8a 293, aged 0** (FreeBMD). He is the only Charles Thompson birth in Birkenhead 1867–69, and there is no later Birkenhead death of a Charles Thompson aged 1–3 (1871–1881 checked). Batch 27 had this as POSSIBLE. Upgraded to **PROBABLE**.
 - Checked with no result: Frederick Robinson (b. 1887), son of John Robinson × Mary Carr. No matching infant death in Stockton or Easington 1887–1891. Stays NIL.
 
@@ -53,3 +53,11 @@ FreeBMD now answers scripted searches from the box. A GET of https://www.freebmd
 
 ## Tree
 Nothing here is proposed for the tree in this run. The Cole findings are PROBABLE. The two infant deaths are facts about siblings, for Richard to weigh under the CONFIRMED-only rule.
+
+## 4. Holmes collateral (Mary Holmes, wife of John Cole)
+- New sibling, PROBABLE: **William**, baptised 31 Aug 1817, Houghton-le-Spring, son of William (pitman) × Mary, abode **West Rainton** (FreeREG 6833a98b865574fb7a367e32). Same parents, abode and trade as Mary's Feb 1820 baptism.
+- Mary Holmes, aged 33, of West Rainton, was buried at Houghton-le-Spring on 31 Aug 1823 (FreeREG 5cfebb94f493fdb71129680c). She is POSSIBLE as the mother, but nothing states the relationship.
+- The mother's maiden name GREEN stays PROBABLE. The sibling baptism does not name the mother's maiden surname.
+
+## Correction (24 Dec 2026, ~11:45 PM ET)
+The Agatha Sarah Yates item in section 2 is not new. See the revised bullet.
