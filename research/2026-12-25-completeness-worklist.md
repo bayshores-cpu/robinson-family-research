@@ -153,14 +153,12 @@ Not candidates yet (PROBABLE): Hugh Owen × Lydia Browne; John Alfred × Ivy S W
 
 ---
 
-## E. LIVING RELATIVES (added 25 Dec 2026 per Glyn — finding living relatives is now a main goal)
-**Policy:** Add CONFIRMED living relatives to Ancestry tree 73996324 (Ancestry auto-hides living people as "Private" to non-owners). Mark PROBABLE people unverified; keep each off the tree until at least one record ties them to the family. Trace descendants toward the present with PUBLIC sources only (GRO/BMD indexes, obituaries, public family trees, Ancestry DNA matches). NO data-broker/people-search sites, NO home addresses or phone numbers, NO contact with anyone. Living details stay OUT of the public repo — private repo robinson-dna-research-private only.
+## E. LIVING RELATIVES (added 25 Dec 2026 per Glyn — now a main goal, all lines; mother's/Yates side prioritised)
+**Policy:** Add CONFIRMED living relatives to Ancestry tree 73996324 (Ancestry auto-hides living people as "Private" to non-owners). Mark PROBABLE people unverified and keep each off the tree until a record ties them. Trace descendants toward the present with PUBLIC sources only (GRO/BMD indexes, obituaries, public trees, Ancestry DNA matches). NO data brokers, NO addresses/phone numbers, NO contact.
 
-| Person | Tie record needed | Status | Next |
-|---|---|---|---|
-| Anthony E Henderson (b.1942) — child of John Bell Henderson × Jane Ann Bentham | GRO birth index MMN=Bentham, Durham Eastern ~1942 | TO CONFIRM | GRO free-index MMN check, then add to tree if MMN=Bentham |
-| Merle Henderson (b.1944) — child of John Bell Henderson × Jane Ann Bentham | GRO birth index MMN=Bentham, Durham Eastern ~1944 | TO CONFIRM | same |
-| John B Henderson (b.1957?) — possible child of the same couple | a record tying him to the couple | PROBABLE/HOLD | leave off tree until a record ties him; may be living with no public record |
-| (descendants of each, toward present) | indexes/obituaries/public trees/DNA | PENDING | work after the three children above are settled |
+**Living people's names and details are kept in the PRIVATE repo only** (robinson-dna-research-private/living-relatives/), never in this public repo. This section tracks only policy and status.
 
-Progress to Chief of Staff as each family's living descendants are worked.
+Status 25 Dec 2026:
+- Henderson descendant line WORKED — confirmed living relatives found and recorded privately (see private repo file dated 25 Dec); being added to the tree as Private. One confirmed child died in infancy (1942); one probable grandchild held off the tree.
+- Mother's side (Yates/Thompson/Cargill) — in progress.
+- Each confirmed living relative's name sent to Chief of Staff to pass to Glyn (not written here).
