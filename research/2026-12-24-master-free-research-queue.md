@@ -155,3 +155,12 @@ These were found during the evening free sweep. Each would upgrade a PROBABLE li
 - Joseph Carr (Birtley) parents NIL; Ann Loftus family POSSIBLE lead only (James Loftus of Birtley buried 1777).
 - Paid queue: no new paid items this batch. Last item remains P17.
 - Batch 58 correction (~11:45 PM ET): Agatha Sarah Yates death is not a new upgrade. Holmes collateral: sibling William bap. 31 Aug 1817 West Rainton (PROBABLE).
+
+---
+
+## UPDATE 25 Dec 2026 (~11:10 AM ET) — Carr line settled on FREE sources
+- **Mary Carr's parents (queue row 21) RESOLVED → Aaron Carr × Ann Arkless, CONFIRMED** (batches 62/63/69/70): 1871 RG10/4966 + 1881 RG11/4960 Coxhoe households show Mary (b.1863 Coxhoe) as their daughter; GRO birth index 1863 Durham 10A/351 MMN = ARKLESS (sole match, no Cole); marriage 2 Feb 1852 Kelloe (Findmypast R_845225671 names groom's father Robert Carr, bride's father Thomas Arkless; GRO 1852 Easington 10A/267; FamilySearch 1:1:NKXW-PXS). Couple also named a son "Arkless." → ADDING to tree.
+- **GRO 1852 Aaron Carr × Ann Arkless marriage cert — REMOVED from ready-to-buy** (settled free; a paper cert would add only witnesses/occupations, not needed).
+- **Carr–Cole cert COL853468 (P1, already PAID, due ~5 Jan) confirmed MIS-TARGETED** — it belongs to Joseph Carr × Isabella Cole, whose daughter was Mary *Jane* Carr of Witton Gilbert, a DIFFERENT person. Sunk cost; it will still arrive; do not apply it to Mary Carr's line.
+- New back-further leads (index-only, PROBABLE, HOLD off tree): Aaron Carr's father Robert Carr; Ann Arkless's father Thomas Arkless × Jane (Ann bap. 14 Jul 1833 Auckland St Andrew, BT film 434938).
+- George Robinson 1921 census tie on Findmypast = UNRESOLVED (nearest: George b.1890 Littletown, Chilton, RG15/24403/12; parents not shown). Ancestry record remains George's source.
