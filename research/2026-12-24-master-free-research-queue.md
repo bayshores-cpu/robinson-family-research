@@ -151,6 +151,7 @@ These were found during the evening free sweep. Each would upgrade a PROBABLE li
 ## Batch 58 update (24 Dec 2026, ~11:30 PM ET) — see research/2026-12-24-batch58-cole-back-and-infant-deaths.md
 - Cole line one generation back: George Cole (bap. 1773 Washington, North Biddick, father Richard Cole, horsekeeper) → parents **PROBABLE** Richard Cole (horsekeeper) × Isabella of Fatfield. Siblings Thomas 1775, Sarah 1777, Richard 1780, John 1783, Isabella 1785.
 - Margaret Reed's birthplace narrowed to Brocksfield (Embleton parish), Northumberland. Her baptism is NIL on FreeREG because Embleton is not covered.
-- Agatha Sarah Yates died Dec q 1903 Birkenhead aged 3: POSSIBLE → **PROBABLE (strong)**. Charles Thompson (b. 1868) died Mar q 1868 Birkenhead aged 0: POSSIBLE → **PROBABLE**.
+- Agatha Sarah Yates d. 3 Dec 1903: NOT new (already established 2 Dec and in the tree; batch 27 had overlooked it). Charles Thompson (b. 1868) died Mar q 1868 Birkenhead aged 0: POSSIBLE → **PROBABLE**.
 - Joseph Carr (Birtley) parents NIL; Ann Loftus family POSSIBLE lead only (James Loftus of Birtley buried 1777).
 - Paid queue: no new paid items this batch. Last item remains P17.
+- Batch 58 correction (~11:45 PM ET): Agatha Sarah Yates death is not a new upgrade. Holmes collateral: sibling William bap. 31 Aug 1817 West Rainton (PROBABLE).
