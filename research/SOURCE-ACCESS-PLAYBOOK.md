@@ -252,3 +252,6 @@ Ancestry 9932 (Durham Bishops' Transcripts) covers Kelloe to 1852, Chester-le-St
 - **Ancestry image downloads:** in the image viewer, Tools menu → Download gives the full-resolution JPG. Files are very large; crop with Pillow to read individual entries.
 - **National Library of Wales wills (library.wales):** the page passes through a Cloudflare check that clears by itself; the search is a Primo catalogue search titled "St. David's Probate Records". The index (names, dates, parish, references) is free; opening a will image may cost money, so index-only unless Glyn approves a purchase.
 - **ADM 27 allotment images (Findmypast / TNA):** each is a two-page spread and the rows on the right page do not line up with the left — match the row number carefully before reading the allottee.
+
+### FreeBMD scripted access (24 Dec 2026, batch 58)
+FreeBMD can be searched from the box without a browser. GET https://www.freebmd.org.uk/search to pick up the hidden `db` and `v` form fields, then POST them with `type` (Births/Deaths/Marriages), `surname`, `given`, `start`, `end`, `sq`=1, `eq`=4 and `find.x`/`find.y` to https://www.freebmd.org.uk/cgi/search.pl. Death ages and marriage spouse surnames come back in the results. This replaces the earlier note that scripted FreeBMD requests only returned the search form.
