@@ -18,8 +18,14 @@ Four OPR register images saved to /workspace/scotlandspeople-images/ and backed 
 
 Queue items resolved: P13 (Cargill-Ley 1795 + Robertson-Peter 1796 images) DONE; P16 (1839 Edwardson-Smith marriage image) DONE; Wilhelmina 1849 baptism image DONE.
 
-## Still open in the paid batch
-- **1837 BATT × POOLE (or PALFREY) marriage** (Isle Abbots/Langport, Somerset, ~7 Nov 1837): GRO vol/page still being found on FreeBMD (GRO online index does not search marriages). If found, paper cert £12.50 — to raise to Glyn.
+## GRO order COL854079/2026 — PAID £12.50 (Dec 24, 2026, ~7:22 PM ET)
+- **Item:** E/W Marriage Certificate — William BATT x Christian POOLE, 1837 Dec quarter, Langport registration district, GRO vol 10, page 589 (paper certificate, Post 2nd Class / Airmail).
+- **Why:** Settles the long-standing Batt-Poole / Batt-Palfrey marriage conflict (FreeBMD index confirmed Poole, not Palfrey; coverage ">99%", read off the results list).
+- **Payment:** £12.50 GBP, shipping £0.00, Visa ending 8789. Worldpay ref 28029810, AUTHORISED, no 3-D Secure.
+- **Despatch:** estimated 05 Jan 2027, to Coeur d'Alene. GRO recorded order 25 Dec 2026 00:22 UK time.
+
+## Batch totals / still open
+- **Tonight's batch total new cash:** £40.50 (GRO COL854049 £20.50 + COL854079 £12.50 + ScotlandsPeople 3249044 £7.50).
 - 30 ScotlandsPeople credits remain for further worthwhile images.
 
 Readings of handwriting are approximate; verify against the saved images.
