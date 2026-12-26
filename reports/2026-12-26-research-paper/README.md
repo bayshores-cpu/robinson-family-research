@@ -1,6 +1,6 @@
 # The Robinson–Yates Family History Project: Results, Documentary Evidence, and Critical Evaluation (November–December 2026)
 
-**Version:** Version 4 (public/redacted) — 26 December 2026  
+**Version:** Version 5 (public/redacted) — 26 December 2026  
 **Prepared for:** Family & Academic Peer Review (and Cross-Evaluation by ChatGPT and Claude)  
 **Project Scope:** Ancestry of the proband — Paternal (Robinson / Smith / Edwardson / Carr) and Maternal (Yates / Cargill / Thompson / Shelley / Warlow / Batt) Lines  
 **Baseline Data:** GEDCOM export `robinson-tree-latest.ged` (commit `d78d740`, 26 December 2026; pre-edit baseline `95df3d2`)  
@@ -168,16 +168,16 @@ Across the 402-person Robinson–Yates dataset, the top **15 recorded county/pla
 | Cheshire, England | 62 | Birkenhead, Tranmere, Bidston, Claughton, Nantwich, Chester |
 | Lancashire, England | 38 | Liverpool, Toxteth Park, West Derby, Rochdale |
 | Yorkshire, England | 20 | Nun Monkton, York, Batley, Selby, Halifax, Keighley |
-| Durham, England | 16 | Wingate, Coxhoe, Kelloe, Castle Eden, Gateshead, Pelaw, Shildon |
 | Flintshire, Wales | 16 | Mold, Bistre, Kinnerton, Holywell, Hawarden |
+| Durham, England | 16 | Wingate, Coxhoe, Kelloe, Castle Eden, Gateshead, Pelaw, Shildon |
 | Merseyside, England | 12 | Birkenhead, Wallasey, Liverpool |
 | Denbighshire, Wales | 10 | Chirk, Esclusham Above |
 | Shetland, Scotland | 8 | Unst (Stove, Longhouse, Watquoy, Burrafirth, Northdale), Yell |
 | England, United Kingdom | 8 | — |
 | Liverpool | 8 | — |
+| Croxton, Staffordshire. | 7 | — |
 | Staffordshire, United Kingdom | 7 | — |
 | Angus, Scotland | 7 | Guthrie, St Vigeans, Oathlaw |
-| Croxton, Staffordshire. | 7 | — |
 | Somerset, England | 6 | Curry Mallett, Staple Fitzpaine, Langport, Taunton, Muchelney |
 
 ### 2.5 Dataset & Project Counts (GEDCOM `d78d740`, 26 Dec 2026)
@@ -260,7 +260,7 @@ The project drew on a structured stack of UK and international repositories docu
 |---|---|---|---|
 | **John Robinson (1923–2016)** = son of George Robinson × Matilda Smith (R0) | Family knowledge; Birkenhead birth/baptism & GRO index (MMN Smith); George's 1954 death | Oral source / Secondary (or Undetermined) information (family knowledge) + Derivative / Direct (GRO index) + Original / Direct (1954 death) | **CONFIRMED** |
 | **George Robinson (1894–1954)** = son of John Robinson (b. 1858) × Mary Carr (R1) | GRO online birth index 1894 S Easington 10A/435 (MMN Carr); 1901/1911 Wingate censuses (batch 62) | Derivative + Original / Direct & Indirect | **STRONGLY PROBABLE** *(awaiting 1882 marriage cert (GRO certificate) paper item, posted 3 Dec 2026, overdue in international post)* |
-| **John Robinson (b. 25 Feb 1858, Batley)** = son of John Robinson (bricklayer) × Jane "formerly Wade" (R2) | GRO birth certificate (GRO certificate) PDF item, read 6 Dec 2026 — one of two items in 30 Nov order (GRO certificate) | Original / Direct | **CONFIRMED** |
+| **John Robinson (b. 25 Feb 1858, Batley)** = son of John Robinson (bricklayer) × Jane "formerly Wade" (R2) | GRO birth certificate (GRO certificate) PDF item — ordered 30 Nov, read 6 Dec, archived 9 Dec 2026; one of two items in 30 Nov order (GRO certificate) | Original / Direct | **CONFIRMED** |
 | **John Robinson (b. c. 1819, Nun Monkton)** × **Jane Ward/Wade** = couple married 20 Jan 1840 St Lawrence, York; father **William Robinson** (R3) | 1840 York marriage register; 1851–1871 censuses; GRO MMN checks showing WARD on 4 earlier children (1840–1850) vs. WADE on John (1858) | Original + Derivative / Indirect | **PROBABLE (leaning Ward)** *(negative marriage search for 1837–1858 not yet performed; William Robinson remains BLUE)* |
 | **Mary Carr (b. c. 1863, Coxhoe)** = daughter of **Aaron Carr × Ann Arkless** (m. 2 Feb 1852 Kelloe) | 1871 RG10/4966 & 1881 RG11/4960 Coxhoe censuses; GRO birth 1863 Durham 10A/351 (MMN Arkless); 1852 Kelloe marriage transcript (FMP R_845225671) | Original + Derivative / Direct | **STRONGLY PROBABLE** *(0 GEDCOM sources attached; 1882 Robinson–Carr marriage cert unread; replaces erroneous Joseph Carr × Isabella Cole)* |
 | **Aaron Carr (b. 1826, Kelloe)** = son of **Robert Carr (tailor) × Mary Whitaker** | 1852 marriage names father Robert Carr; Kelloe BT baptism 2 Jun 1826 (batch 71) | Derivative / Indirect | **STRONGLY PROBABLE** *(held off tree pending second review)* |
@@ -274,8 +274,15 @@ The project drew on a structured stack of UK and international repositories docu
 | **Williamina Jemima Edwardson (bap. 16 Sep 1849, Unst)** = daughter of **John Edwardson × Catherine Smith** | ScotlandsPeople OPR Births image (Unst 011, p. 57, ref 20/57, obtained 24 Dec 2026) | Original / Direct | **CONFIRMED** |
 | **John Edwardson × Catherine Smith (of Stove)** married 21 Feb 1839, Unst | ScotlandsPeople OPR Marriages image (Unst 011, p. 212, ref 30/212, obtained 24 Dec 2026) | Original / Direct | **CONFIRMED** |
 | **Catherine Smith (c. 1817–1890)** = daughter of **Thomas Smith × Martha Jamieson** (U3) | 1890 Unst statutory death image (011/26, informant son Magnus J. Edwardson); 1818 Longhouse OPR baptism (011 10/71) | Original / Direct *(death = secondary informant)* | **CONFIRMED** |
-| **Magnus Smith Sr (bap. 1822, Stove)** = son of **Thomas Smith × Martha Jamieson** — underlying **1882 uncle–niece sibling relationship** | 1822 Unst OPR baptism (011 20/9, father Thomas Smith of Stove); 1841 Watquoy census (FreeCEN 11/7/10); **1851 Aberdeen census** (FMP GBC/1851/0018561160: Martha Smith, 62, "Mother, Widow"); sibling deaths (Johanna 1858 Aberdeen & Catherine 1890 Unst) naming Martha's maiden surname Jamieson | Original / Direct & Indirect | **STRONGLY PROBABLE** *(NOT proven: no single primary record gives Magnus's mother's maiden name or explicitly states Magnus and Catherine were siblings; held off Ancestry tree by owner's preference)* |
+| **Magnus Smith Sr (bap. 1822, Stove)** = son of **Thomas Smith × Martha Jamieson** — underlying **1882 uncle–niece sibling relationship** | 1822 Unst OPR baptism (011 20/9, father Thomas Smith of Stove — mother not named); 1841 Watquoy census (FreeCEN 11/7/10); **1851 Aberdeen census** (FMP GBC/1851/0018561160: Martha Smith, mother, widow, 62, b. Shetland); sibling deaths (Johanna 1858 Aberdeen & Catherine 1890 Unst) naming Thomas Smith × Martha m.s. Jamieson | Original / Direct & Indirect | **STRONGLY PROBABLE** *(effectively proven by correlated evidence, pending a completeness sweep; held off Ancestry tree by owner's preference — see Proof Argument below)* |
 | **John Edwardson (b. c. 1815)** = son of **Daniel Edwardson (d. 4 May 1861, Unst)** × **Elizabeth Jack**; Daniel = son of **Edward Donaldson × Bretta Jack** | 1861 Unst statutory death image (011/16, downloaded 24 Dec 2026: Daniel, widower of Elizabeth Jack, parents Edward Donaldson × Britta Jack) | Original / Direct *(secondary informant on death)* | **DOCUMENTED** *(single-record informant proof; Bretta's previously attributed 17 Apr 1834 burial proved to be a 17-year-old—death date unresolved)* |
+
+#### Written Proof Argument: Magnus Smith Sr (bap. 1822) & Catherine Smith (c. 1817–1890) Sibling Link
+
+- **Grade:** **Strongly probable / effectively proven by correlated evidence, pending a completeness sweep.**
+- **Primary-record limitation:** Magnus Smith's c. 1822 Unst baptism (ScotlandsPeople OPR image, Unst 011, 20/9, father Thomas Smith of Stove) **does not name the mother**.
+- **Correlated indirect evidence:** The sibling relationship (Magnus Smith Sr and Catherine Smith as children of **Thomas Smith × Martha Jamieson**) rests on converging indirect evidence across four primary records: (1) the **1851 Aberdeen census** (4 Link Street, Findmypast `GBC/1851/0018561160`) names *"Martha Smith, mother, widow, 62, b. Shetland"* in Magnus's household; (2) the **1841 Unst census** (Watquoy, FreeCEN 11/7/10) places widow Martha with Magnus; and (3–4) two sibling statutory death certificates — **Johanna Smith** (1858 Aberdeen) and **Catherine (Smith) Edwardson** (1890 Unst, `011/26`) — both name parents **Thomas Smith × Martha m.s. Jamieson**.
+- **Open completeness gap & to-do:** Only Unst Magnus Smith baptisms for **1818–1826** were swept (finding Magnus 1822, father Thomas, and a different Magnus 1819, father Magnus); the **1815–1817** and **1827–1830** tails were **not** searched, and another Unst Thomas Smith had children in 1811/1817. **Flagged to-do (post-5 Jan 2027 ScotlandsPeople reopening):** execute an explicit ScotlandsPeople OPR Unst **1815–1830 negative-search sweep**, and reconcile an 1817 *"Johnsdaughter"* patronymic against *"Jamieson"*.
 
 ### 6.3 Maternal: Yates and Batt/Poole (Wiltshire, Somerset & Denbighshire)
 
@@ -284,7 +291,7 @@ The project drew on a structured stack of UK and international repositories docu
 | **Maternal parent (M1)** = daughter of **Benjamin Cargill Yates (1899–1987)** × **Dorothy Esther Thompson (1894–1971)** | Family knowledge & civil index; full birth certificate ordered 22 Dec (`COL844553`, est. despatch 30 Dec 2026) | Oral source / Secondary (or Undetermined) information (family knowledge) + Derivative / Direct (civil index) | **PROBABLE / PENDING CERT** *(blocks maternal GREEN under Whole-Chain Rule)* |
 | **Benjamin Yates (b. 24 Jul 1870, Chirk)** × **Florence Cargill** married 14 Jun 1893 | Marriage register read (father's name matches); 1870 Chirk baptism names parents Benjamin Yates & Emma Batt (Y2) | Original / Direct | **CONFIRMED** |
 | **Samuel Yates (11 May 1876 – Aug 1882)** = son of Benjamin Yates × Emma Batt (probable match to "James" in 1881 census) | Findmypast Denbighshire parish images: Chirk baptism p. 185 no. 1476 & Esclusham burial p. 5 no. 36 (batch 79) | Original / Direct *(baptism & burial)* + Indirect *(census correlation)* | **PROBABLE / PARTIALLY CLARIFIED** *(parish events confirmed; identification with 1881 "James" is not conclusive while three overlapping child entries remain in GEDCOM — see Section 11.1)* |
-| **Emma Yates (17 Mar 1867 – Aug 1868)** = infant daughter of Benjamin Yates × Emma Batt | FreeREG Chirk baptism & burial + GRO index (batch 74) | Derivative / Direct | **CONFIRMED** *(added 26 Dec)* |
+| **Emma Yates (17 Mar 1867 – Aug 1868)** = infant daughter of Benjamin Yates × Emma Batt | FreeREG Chirk baptism & burial transcripts + GRO indexes (batch 74; no original register image viewed — unlike her brother Samuel, whose parish image was read) | Derivative / Direct | **STRONGLY PROBABLE** *(downgraded from Confirmed: transcript/index-only, no original register image viewed; added 26 Dec)* |
 | **Benjamin Yates (1839–1909, Dinton)** = son of **Joseph Yates (1803–1875)** × **Jane Hibbert** | Wiltshire census & baptismal correlation (24 Dec) | Original + Derivative / Direct | **CONFIRMED** |
 | **Joseph Yates (b. 1803)** = son of **Samuel Yates (1761–1832)** × **Ann Foster (1758–1833)** | 1793 marriage confirmed; no direct record tying Joseph 1803 to Samuel × Ann | Derivative / Indirect | **PROBABLE** *(William Foster & Elizabeth above are YELLOW/unsourced)* |
 | **Emma Batt (1838–1922, Curry Mallett)** = daughter of **William Batt (c. 1801–1879)** × **Christian Poole** (m. Dec q 1837 Langport 10/589) | Censuses + FreeBMD 1837 marriage index (>99% coverage confirms Poole, not Palfrey); GRO cert COL854079 ordered 24 Dec | Derivative / Indirect *(Original pending)* | **PROBABLE (Strong)** *(GEDCOM still wrongly shows "Christaina Palfrey")* |
@@ -328,7 +335,7 @@ Genetic genealogy formed a parallel private research track intended to test docu
 At an aggregate methodological level:
 
 - **Regional signal without individual proof:** Autosomal clustering on the paternal side shows a tight mutual cluster with Shetland-associated surnames and one collateral match whose member tree connects to a documented daughter of Thomas Smith and Martha (née Jamieson) of Unst (Catherine Edwardson, d. 1890). This supports regional Shetland/Unst ancestry as a hypothesis, **not** as proof of any single parent–child link.
-- **Unresolved genetic-genealogy gaps & theoretical kinship note:** The current DNA review lacks longest-segment lengths, unweighted (pre-Timber) shared totals, chromosome-level segment triangulation, and a complete shared-match matrix. An Edwardson × Catherine Smith descendant at the proband's generation is a **3rd cousin (3C)**—and **doubly related (3C + 3C1R)** under the strongly probable 1882 full-sibling uncle–niece marriage (giving Matilda an inbreeding coefficient of *F* = 1/8 under full-sibling uncle–niece, or *F* = 1/16 if half-siblings or a cousin marriage). **No verified measured DNA match to the proband confirming this link is held**—these are standard theoretical expectations only, and endogamy on Unst cannot be separated from pedigree collapse using total shared DNA alone.
+- **Unresolved genetic-genealogy gaps & theoretical kinship note:** The current DNA review lacks longest-segment lengths, unweighted (pre-Timber) shared totals, chromosome-level segment triangulation, and a complete shared-match matrix. An Edwardson × Catherine Smith descendant at the proband's generation is a **3rd cousin (3C)**—and **doubly related (3C + 3C1R)** under the strongly probable 1882 full-sibling uncle–niece marriage (giving Matilda an inbreeding coefficient of *F* = 1/8 under full-sibling uncle–niece, or *F* = 1/16 if half-siblings or a cousin marriage). The collateral match whose member tree connects to Catherine (Smith) Edwardson is consistent with a single third cousin and sits within the plausible range of the double relationship; on DNA alone it **neither confirms nor refutes** the double link, and that match's tree still requires independent verification. Endogamy on Unst cannot be separated from pedigree collapse using total shared DNA alone.
 - **Independent sibling testing:** A second family kit exists but was properly excluded from analysis because no recorded owner authorization was on file.
 - **Maternal DNA:** Preliminary maternal match clustering shows member-tree hints converging on Benjamin Yates × Emma Batt, David Cargill × Emma Lewis, William & Mary Lewis, and William Robert Harris Warlow × Mary Davenport, plus one unexplained maternal cluster requiring tree reconstruction.
 
@@ -340,7 +347,7 @@ A hallmark of rigorous genealogy is exposing and resolving conflicting evidence 
 
 1. **Samuel vs. James Yates (b. 1876, Chirk) — CLARIFIED (25 Dec, Batch 79; residual tree duplicates remain):** The 1881 Esclusham Above census (RG11/5518 f.87 p.5) listed a 5-year-old son "James Yates" (b. Chirk) in Benjamin and Emma Yates's household, conflicting with birth/burial records for a "Samuel Yates." Original Findmypast Denbighshire parish register images strongly support identifying the census child with Samuel: Chirk baptism entry 1476 records **Samuel** (b. 11 May 1876, bap. 11 June 1876, abode Cherry Orchard, father gamekeeper), and Esclusham burial entry 36 records **Samuel Yates** buried 21 August 1882, aged 6, of Llwyn Einion. Although the "James" entry was corrected in-place in GEDCOM `d78d740`, three overlapping child entries (`Samuel Yates 1876–1882`, `John Yates b. 1875`, and `Samuel J. Yates b. abt 1876, d. 1922`) remain in the live tree and still require cleanup (see Section 11.1).
 2. **Mary Carr's Parents (Aaron Carr × Ann Arkless vs. Joseph Carr × Isabella Cole) — STRONGLY PROBABLE (25 Dec, Batch 62; pending 1882 marriage certificate):** An earlier hypothesis pointed to Joseph Carr × Isabella Cole of Wingate, leading to a paid GRO certificate order (`COL853468`, £12.50, 24 Dec). The very next day, 1871 (RG10/4966) and 1881 (RG11/4960) Coxhoe censuses, the sole matching 1863 Durham birth entry (10A/351, MMN **Arkless**), and the 2 February 1852 Kelloe marriage (Aaron Carr × Ann Arkless) showed Joseph × Isabella's daughter was a different *Mary Jane Carr* of Witton Gilbert and strongly identify **Aaron Carr × Ann Arkless** as Mary Carr's parents (**Strongly probable** pending the unread 1882 marriage certificate and GEDCOM source attachment; added 25 Dec; `COL853468` logged as a sunk cost).
-3. **Martha's Maiden Surname (Jamieson vs. Johnsdaughter/Johnson) — RESOLVED (24 Dec, Batches 55–57):** Early notes wavered between *Johnsdaughter/Johnson* (from an 1841 FreeCEN reading) and *Jamieson*. Two independent statutory death certificates for her daughters—Johanna Smith (1858 Aberdeen) and Catherine Edwardson (1890 Unst, 011/26)—explicitly record her maiden surname as **Jamieson/Jameson**, while the 1851 Aberdeen census (4 Link Street, Findmypast GBC/1851/0018561160) directly identifies **Martha Smith (62, widow, b. Shetland)** as Magnus Smith's **Mother**. (The 1841 "Johnson" reading reflects Shetland patronymic/transcription overlap—e.g., *John's daughter* / *James's son*.)
+3. **Martha's Maiden Surname (Jamieson vs. Johnsdaughter/Johnson) — LARGELY RESOLVED (24 Dec, Batches 55–57; 1817 patronymic reconciliation open):** Early notes wavered between *Johnsdaughter/Johnson* and *Jamieson*. Two independent statutory death certificates for her daughters—Johanna Smith (1858 Aberdeen) and Catherine Edwardson (1890 Unst, 011/26)—explicitly record her maiden surname as **Jamieson/Jameson**, while the 1851 Aberdeen census (4 Link Street, Findmypast GBC/1851/0018561160) names *"Martha Smith, mother, widow, 62, b. Shetland"* in Magnus Smith's household (and the 1841 Unst census places widow Martha with Magnus). Reconciling an 1817 *"Johnsdaughter"* patronymic against *"Jamieson"* remains flagged as a post-5 Jan 2027 to-do alongside the Unst 1815–1830 OPR negative-search sweep (see Section 6.2).
 4. **The Sussex Shelley / Sackville Nobility Graft — RESOLVED (25 Dec, Batch 60):** Ancestry member trees grafted ordinary Staffordshire yeoman **William Shelley** (b. 1576, Charnes/Eccleshall) onto **Henry Shelley** (1554–1623, Warminghurst, Sussex) and **Barbara Cromer**, climbing to the Sackville earls. Independent checks against Sussex parish registers (*The Weald*) and Berry's *Sussex Genealogies* proved Henry and Barbara did not marry until 16 September 1578, and their actual son William (bap. 1585/86) died in infancy—making a 1576 Staffordshire son chronologically and genealogically impossible. The 49 unverified/fabricated entries above James Shelley (1730) were deleted directly from the master Ancestry family tree (together with 52 unrelated disconnected duplicates, totaling 101 removals on 25 December).
 5. **Daniel Edwardson's Wife (Elizabeth Jack vs. Isbister) — RESOLVED (24 Dec, Batch 31):** An 1871 Unst death for an Elizabeth Edwardson (age 90, MMN Isbister) created ambiguity. Daniel Edwardson's 1861 statutory death image (Unst 011/16) explicitly names him "widower of **Elizabeth Jack**" and parents **Edward Donaldson × Britta Jack**, settling the wife's surname.
 6. **Matilda Smith's Birth Year (1883 vs. 1893) — RESOLVED (9 Dec; father's identity settled by 1882/1911/1918 records):** Early oral/tree notes gave 1893 (making Matilda ~30 at John Robinson's 1923 birth and prompting searches for Magnus Henderson Smith b. 1858 as her father). GRO birth certificate (GRO certificate) proved Matilda was born **26 January 1883** at Upper Stanhope Street, Toxteth Park, to **Magnus Smith** and **Williamina Jemima Edwardson** (meaning Matilda was 40 at John's 1923 birth), but did not by itself distinguish which Magnus Smith was her father; pinning him as **Magnus Smith Sr** (b. c. 1822) rather than his son Magnus Henderson Smith (b. 1858) rests on the **1882 St Catharine, Edge Hill marriage register** (widower, father Thomas Smith), the **1911 census** (aged 88, born Unst, with daughter Matilda), and the **1918 death certificate** (GRO certificate), aged 96, informant Matilda).
@@ -375,7 +382,7 @@ Any rigorous evaluation must spotlight where the chain is thinnest:
 | **1** | **M1 (Maternal parent's birth link)** | Oral family knowledge (Secondary/Undetermined information) & civil index | Without the full birth certificate, the entire maternal side sits at **BLUE** under the Whole-Chain Rule. |
 | **2** | **T1 (Dorothy Esther Thompson's parentage)** | 1895 M Birkenhead GRO MMN Warlow + 1894 marriage + family tradition | No single record yet read names *both* Albert James Shelley-Thompson and Margaret Warlow as her parents (`COL844553` PDF ordered 22 Dec, est. despatch 30 Dec 2026). |
 | **3** | **R1 & R3 (George Robinson 1894 → John 1858 → John c.1819 → William Robinson)** | GRO MMN Carr + 1901/1911 censuses (R1); 1840 York marriage + Ward/Wade MMN pattern (R3) | 1882 Robinson–Carr marriage cert (GRO certificate) paper item, posted 3 Dec 2026, overdue in international post) still unread; Ward vs. Wade (**Probable, leaning Ward**; negative marriage search for 1837–1858 not yet performed) and 1861 birthplace variance keep William Robinson **BLUE/PROBABLE**. |
-| **4** | **Magnus Smith Sr × Williamina Edwardson (1882 marriage & uncle–niece sibling link)** | 1882 St Catharine, Edge Hill parish register (p. 235, entry 470) + 1911 census (age 88, b. Unst, w/ daughter Matilda 28) + 1918 death cert (GRO certificate), age 96, informant Matilda) + 1883 Matilda birth cert | Three primary records firmly pin the 1882 groom and Matilda's father as **Magnus Smith Sr (b. 1822)**—ruling out his son Magnus Henderson Smith (b. 1858, marine engineer, father Magnus Smith). However, the underlying **uncle–niece sibling relationship** (Magnus b. 1822 and Catherine b. c. 1817 sharing Thomas Smith × Martha Jamieson) remains **Strongly Probable, not proven** (no single primary record gives Magnus's mother's maiden name or explicitly states they were siblings). Note that an uncle–niece marriage was **legally void in England in 1882** (Marriage Act 1835), though parish clergy had no civil check to detect undisclosed kinship between a groom named Smith and a bride named Edwardson. Only the separate GRO paper certificate (`COL854049`, est. ~5 Jan 2027) remains uninspected. |
+| **4** | **Magnus Smith Sr × Williamina Edwardson (1882 marriage & uncle–niece sibling link)** | 1882 St Catharine, Edge Hill parish register (p. 235, entry 470) + 1911 census (age 88, b. Unst, w/ daughter Matilda 28) + 1918 death cert (GRO certificate), age 96, informant Matilda) + 1883 Matilda birth cert | Three primary records firmly pin the 1882 groom and Matilda's father as **Magnus Smith Sr (b. 1822)**—ruling out his son Magnus Henderson Smith (b. 1858, marine engineer, father Magnus Smith). The underlying **uncle–niece sibling relationship** (Magnus b. 1822 and Catherine b. c. 1817 as children of Thomas Smith × Martha Jamieson) is graded **Strongly probable / effectively proven by correlated evidence, pending a completeness sweep**: Magnus's c. 1822 Unst OPR baptism does not name the mother, and while the 1851 Aberdeen census, 1841 Unst census, and Johanna (1858) & Catherine (1890) death certificates converge tightly, only Unst Magnus Smith baptisms 1818–1826 were swept (leaving the 1815–1817 and 1827–1830 tails unsearched, another Unst Thomas Smith with children in 1811/1817, and an 1817 "Johnsdaughter" patronymic to reconcile against "Jamieson"). Note that an uncle–niece marriage was **legally void in England in 1882** (Marriage Act 1835), though parish clergy had no civil check to detect undisclosed kinship between a groom named Smith and a bride named Edwardson. Only the separate GRO paper certificate (`COL854049`, est. ~5 Jan 2027) remains uninspected. |
 | **5** | **GEDCOM vs. Research Drift** | Research notes vs. `robinson-tree-latest.ged` | Live GEDCOM still shows `Christaina Palfrey` (not Poole), `sours=0` on newly added `Aaron Carr` & `Ann Arkless`, and `Mary Ann.. Bowker*`. |
 | **6** | **Zero-Source Upper Maternal Tips** | `William Bateman`, `Elizabeth Benn`, `George Davenport`, `John Batt`, `Elizabeth [Foster]`, `Mary Davenport` | All carry **`sours=0`** in the live GEDCOM (`d78d740`), yet remain attached on the proband's direct Ahnentafel pedigree (Gens 7–9). |
 | **7** | **Single-Informant Scottish Deaths** | Daniel Edwardson (1861) → Edward Donaldson × Bretta Jack | Relies on a single retrospective death entry; informant's knowledge of parents born in the 1700s is secondary information. |
@@ -430,8 +437,15 @@ Lead researcher Richard independently committed a candid self-assessment (`repor
 | **ScotlandsPeople `3248864` & `3249044`** | Two 30-credit top-up packs (£7.50 each) | £15.00 | Paid 24 Dec; **12 credits remaining** (~£3.00 nominal) | Funded 24 Dec Unst/Angus OPR & statutory death downloads |
 | **24 Dec Total** | **4 GRO orders (£90.00) + 2 SP packs (£15.00)** | **£105.00** | **£97.00 net** if £8.00 duplicate refunded (**~£84.50** excl. Carr–Cole) | *Reconciled 26 Dec 2026* |
 | **Pre-24 Dec: `COL844553` (M1 & T1)** | Maternal parent full birth cert (M1, paper) & Dorothy Esther Thompson birth PDF (T1, 1895 M Birkenhead 08A/564) | *(22 Dec order)* | Ordered 22 Dec; est. despatch **30 Dec 2026** | Required under Whole-Chain Rule to upgrade maternal line from BLUE to GREEN |
-| **Pre-24 Dec: 30 Nov two-item order (R1/R3)** | Two-item 30 Nov GRO order: (1) 1858 John Robinson birth PDF (**read 6 Dec 2026**); (2) 1882 John Robinson × Mary Carr marriage paper cert | *(30 Nov order)* | Paper marriage cert **posted 3 Dec 2026** (overdue in international post) | Single two-item order; paper cert needed to confirm R1/R3 and Mary Carr's parentage |
+| **Pre-24 Dec: 30 Nov two-item order (R1/R3)** | Two-item 30 Nov GRO order: (1) 1858 John Robinson birth PDF (**ordered 30 Nov, read 6 Dec, archived 9 Dec 2026**); (2) 1882 John Robinson × Mary Carr marriage paper cert | *(30 Nov order)* | Paper marriage cert **posted 3 Dec 2026** (overdue in international post) | Single two-item order; paper cert needed to confirm R1/R3 and Mary Carr's parentage |
 | **Collateral Marriage Certs (Held)** | 1924/1928 County Durham marriage records (three County Durham collateral marriages) | *(parked)* | Deferred; held off tree | Required to confirm father's name before adding 5 held batch-82 descendants |
+
+**Rationale for `COL853602` & Parked Queue Items:**
+- **Esther Shelley (`COL853602`, £8 PDF):** Born 1839 is correct (she appears in the June 1841 Eccleshall census). The Sep q 1842 Stone birth PDF (`17/181`) was ordered as a speculative test because no baptism has been found, and is likely **not** her.
+- **John Anderson (`COL853602`, £8 PDF):** First husband of Elizabeth Carr (m. 1840 Pittington), ordered while Joseph Carr was still a candidate for Mary Carr's father; now superseded by **Aaron Carr × Ann Arkless**.
+- **John Woolliscroft (`COL853602`, £12.50 paper cert):** Father of Ann Woolliscroft (m. Magnus Henderson Smith, 1895), ordered to obtain Ann's mother's maiden name.
+- **William Lock (parked, NOT ordered):** Probable son of Emily Batt × William Lock (1909 Taunton); since Emily Batt was shown not to be Christiana Batt's daughter, this item is low-priority and likely out of line.
+- **Henry Robinson (parked, NOT ordered, £12.50):** The proband's paternal great-uncle (b. ~1892 Coxhoe, son of John Robinson b. 1858 × Mary Carr, elder brother of George Robinson b. 1894); parked to verify his death.
 
 *Note:* The exact price paid for the earlier Warlow PDF (`COL814312`, created 16 Dec, downloaded 18 Dec) is not recorded in the project notes; a standard GRO PDF costs £8.00.
 
@@ -441,13 +455,14 @@ Lead researcher Richard independently committed a candid self-assessment (`repor
 3. **Attach missing GEDCOM citations:** Add primary source citations to `Aaron Carr`, `Ann Arkless`, and clean residual display artifacts (`Mary Ann.. Bowker*`, HTML entities, emoji suffix on George Bentley).
 4. **Regenerate `people-status.json`:** Replace the stale 12 December 2026 status file with a link-based, Whole-Chain-Rule evaluation covering all 580 individuals.
 5. **Complete free GRO online index lookups (post-1911 & 1969+):** Verify Russell P. Warlow (1914), Daisy Teggins Batt (1904), and post-1999 survival of living-era collateral relatives (private track only).
-6. **DNA follow-up (private track):** Capture unweighted shared-DNA totals and longest segments for key paternal matches, read the unread high-sharing English-surname paternal trees, and test key shared-match pairs directly (private track only).
+6. **ScotlandsPeople Unst completeness sweep (post-5 Jan 2027):** Execute an explicit OPR Unst 1815–1830 negative-search sweep for Magnus Smith baptisms and Thomas Smith households (closing the 1815–1817 and 1827–1830 gaps), and reconcile the 1817 "Johnsdaughter" patronymic against "Jamieson".
+7. **DNA follow-up (private track):** Capture unweighted shared-DNA totals and longest segments for key paternal matches, read the unread high-sharing English-surname paternal trees, and test key shared-match pairs directly (private track only).
 
 ---
 
 ## Appendix A: Complete Direct Ancestor Pedigree (Ahnentafel Generations 1–9)
 
-Generated from `robinson-tree-latest.ged` (commit `d78d740`, 26 December 2026) and then **manually edited** for place-name corrections (some of which are pending record verification) and to flag Bretta Jack's disproved 1834 death date. All **82 filled ancestor slots** are listed below alongside their live GEDCOM source counts (`sours=0` highlights profiles requiring immediate citation attachment or verification).
+Generated from `robinson-tree-latest.ged` (commit `d78d740`, 26 December 2026) and then **manually edited** for three **record-verified** place-name corrections — Charles Thompson (#56: `Seal / Farnham, Surrey`, replacing GEDCOM OCR error "Harnham, Surrey"; 1851 census & daughter Clara's 1836 baptism read Farnham, while 1861 and 1871 censuses read Seal, Surrey in Farnham registration district), Christiana Batt / "Christaina Palfrey" (#51: `Beercrocombe, Somerset`, census-verified across 1851/1871/1891, baptism not yet found), and Hannah Gillard (#101: `Muchelney, Somerset`, fixing GEDCOM typo "Mulchelney", directly confirmed by Somerset parish registers / her own baptism) — and to flag Bretta Jack's disproved 1834 death date. All **82 filled ancestor slots** are listed below alongside their live GEDCOM source counts (`sours=0` highlights profiles requiring immediate citation attachment or verification).
 
 | Ahnentafel # | Gen | Name | Birth | Birthplace | Death | GEDCOM Sources |
 |---:|---:|---|---|---|---|---:|
@@ -493,7 +508,7 @@ Generated from `robinson-tree-latest.ged` (commit `d78d740`, 26 December 2026) a
 | 53 | 6 | Barbara Robertson | about 1802 | Guthrie, Angus, Scotland | 24 Jun 1877 | 7 |
 | 54 | 6 | William Lewis | abt 1810 | Kinerton, Flintshire, Wales | December 1880 | 7 |
 | 55 | 6 | Mary Lewis | 1818 | Mold, Flintshire, Wales | — | 8 |
-| 56 | 6 | Charles Thompson | abt 1809 | Farnham, Surrey, England | January 1876 | 9 |
+| 56 | 6 | Charles Thompson | abt 1809 | Seal / Farnham, Surrey, England | January 1876 | 9 |
 | 57 | 6 | Sarah Bateman | abt 1812-1819 | Selby, Yorkshire, England | — | 7 |
 | 58 | 6 | Joseph Shelley | 26 Jun 1793 | Eccleshall, Staffordshire, England | October 1854 | 11 |
 | 59 | 6 | Hannah Lowe | 14 Mar 1797 | Woodwall Green, Croxton, Staffordshire. | July 1882 | 14 |
@@ -549,26 +564,26 @@ Generated from `robinson-tree-latest.ged` (commit `d78d740`, 26 December 2026) a
 | Yates | 23 | Wiltshire (Dinton, Barford St Martin), Denbighshire (Chirk), Cheshire (Birkenhead) |
 | Cargill | 14 | Angus (Guthrie, St Vigeans), Perthshire, Cheshire (Bidston, Claughton) |
 | Smith | 13 | Unst (Shetland), Aberdeen, Liverpool (Toxteth Park), Cheshire |
-| Henderson | 11 | County Durham (Wingate, Castle Eden, Easington), Unst (Shetland) |
 | Lewis | 11 | Flintshire (Mold, Bistre, Kinnerton), Cheshire |
-| Webberley | 10 | Staffordshire |
-| Thompson | 10 | Surrey (Farnham), London, Cheshire (Birkenhead) |
+| Henderson | 11 | County Durham (Wingate, Castle Eden, Easington), Unst (Shetland) |
 | Shelley-Thompson | 10 | Cheshire (Birkenhead), Kent (Thanet) |
+| Thompson | 10 | Surrey (Seal / Farnham), London, Cheshire (Birkenhead) |
+| Webberley | 10 | Staffordshire |
 | Johnston | 8 | Unst (Shetland), Liverpool |
 | Griffiths | 7 | Flintshire (Hawarden), Cheshire |
-| Jones | 5 | England / Scotland / Wales |
 | Johnson | 5 | England / Scotland / Wales |
+| Jones | 5 | England / Scotland / Wales |
 | Davenport | 4 | Cheshire (Baddiley, Acton) |
-| Green | 3 | England / Scotland / Wales |
-| Shawcross | 3 | England / Scotland / Wales |
 | Williams | 3 | England / Scotland / Wales |
-| Batt | 3 | Somerset (Curry Mallett, Staple Fitzpaine, Langport, Taunton) |
-| Johnstone | 3 | England / Scotland / Wales |
+| Edwardson | 3 | Unst & Yell (Shetland), Liverpool |
 | Warlow | 3 | Pembrokeshire, Hampshire (Lymington), Liverpool, Cheshire (Tranmere) |
 | Gledhill | 3 | England / Scotland / Wales |
-| Edwardson | 3 | Unst & Yell (Shetland), Liverpool |
-| Jack | 2 | England / Scotland / Wales |
+| Batt | 3 | Somerset (Curry Mallett, Staple Fitzpaine, Langport, Taunton) |
+| Johnstone | 3 | England / Scotland / Wales |
+| Green | 3 | England / Scotland / Wales |
+| Shawcross | 3 | England / Scotland / Wales |
 | Furber | 2 | England / Scotland / Wales |
+| Wootton | 2 | England / Scotland / Wales |
 
 ### B.2 Major Geographic Regions
 
@@ -578,16 +593,16 @@ Generated from `robinson-tree-latest.ged` (commit `d78d740`, 26 December 2026) a
 | Cheshire, England | 62 | Birkenhead, Tranmere, Bidston, Claughton, Nantwich, Chester |
 | Lancashire, England | 38 | Liverpool, Toxteth Park, West Derby, Rochdale |
 | Yorkshire, England | 20 | Nun Monkton, York, Batley, Selby, Halifax, Keighley |
-| Durham, England | 16 | Wingate, Coxhoe, Kelloe, Castle Eden, Gateshead, Pelaw, Shildon |
 | Flintshire, Wales | 16 | Mold, Bistre, Kinnerton, Holywell, Hawarden |
+| Durham, England | 16 | Wingate, Coxhoe, Kelloe, Castle Eden, Gateshead, Pelaw, Shildon |
 | Merseyside, England | 12 | Birkenhead, Wallasey, Liverpool |
 | Denbighshire, Wales | 10 | Chirk, Esclusham Above |
 | Shetland, Scotland | 8 | Unst (Stove, Longhouse, Watquoy, Burrafirth, Northdale), Yell |
 | England, United Kingdom | 8 | — |
 | Liverpool | 8 | — |
+| Croxton, Staffordshire. | 7 | — |
 | Staffordshire, United Kingdom | 7 | — |
 | Angus, Scotland | 7 | Guthrie, St Vigeans, Oathlaw |
-| Croxton, Staffordshire. | 7 | — |
 | Somerset, England | 6 | Curry Mallett, Staple Fitzpaine, Langport, Taunton, Muchelney |
 
 ---
