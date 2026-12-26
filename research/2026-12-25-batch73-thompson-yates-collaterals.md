@@ -54,7 +54,7 @@ John Yates (b. 1875 Chirk) is the son aged 16 in the same 1891 household. Samuel
 ## 4. FreeBMD access
 From about 9:05 PM ET, FreeBMD search posts returned HTTP 429 "Access blocked … rate-limit". A long letter-by-letter sweep of a common surname was running at the time. The sweep was stopped. FreeCEN and FreeREG continued to answer. FreeBMD checks still outstanding (births and marriages of Christiana's children, Sarah Yates × Evans marriage index, Thanet Thompson births) are deferred until the block lifts. No attempt was made to get around the block.
 
-## CONFIRMED — ready to add to tree 73996324
+## CONFIRMED — ready to add to the tree
 - None new in this batch.
 
 ## Parked (signed-in subscription, no new spend)
