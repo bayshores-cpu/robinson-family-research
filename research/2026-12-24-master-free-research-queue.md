@@ -199,3 +199,11 @@ Parked for the signed-in subscription pass (no new spend):
 - 1881 census image, Esclusham Above, Benjamin Yates household. Settles whether the son transcribed as "James" (about 1876) is Samuel, born May 1876. Current evidence: no James Yates birth in Oswestry or baptism in Denbighshire; Samuel born 1876 and buried 1882.
 - 1939 Register, Somerset, Daisy Batt or Daisy under a married surname. Settles Daisy's married surname. Free indexes show no Somerset marriage for her.
 - Durham marriage register image, Agnes Ellen Henderson, Jun q 1886, Easington, 10a/523 (Findmypast, subscribed), or GRO certificate. Settles the groom, expected Charles Goldsworthy. Current evidence: Charles Goldsworthy on the same register page; grandson John W Goldsworthy in David Henderson's 1901 household. PROBABLE (strong).
+
+## UPDATE 25 Dec 2026 (~11:30 PM ET) — batch 77
+Parked for the signed-in subscription pass (no new spend):
+- 1881, 1891, 1901 and 1911 census images for William Robinson (b. about 1843, Rawcliffe), James (b. about 1851, Fangfoss), Ann (b. about 1853, Gildersome) and Mary (b. about 1841, Rawcliffe). Settles whether each married and had children. Current evidence: William, James and Ann were unmarried in the parents' 1871 Tollerton household; Mary is absent after 1851; 1881 searches on 24 Dec were nil.
+- 1901 and 1911 census images for the daughters of George Robinson (b. 1861): Dora, Ethel Annie and Sarah Jane, and widow Elizabeth Emily. Settles married surnames. Current evidence: Ethel Annie Robinson m. Jun q 1904 Pontefract 9c/253 POSSIBLE; Sarah Jane Robinson m. Jun q 1907 Hemsworth 9c/245 POSSIBLE.
+- 1911 or 1921 census, or the 1939 Register, for Harry Robinson × Elizabeth Snowdon (m. Sep q 1921 Easington 10a/941). Settles whether this Harry is George's brother, born about 1892, Coxhoe.
+- Wirral / Birkenhead census households, 1871–1911, of John Scarratt × Rosetta Thompson. Settles which Wirral Scarratt births are their children. Current evidence: Joseph Thompson Scarratt, Mar q 1868 Wirral 8a/401, PROBABLE son; other births POSSIBLE.
+- 1881–1911 census images and Durham marriage images for Henderson siblings David, James, William, Joseph and Jane E. Settles spouses. FreeCEN has only the 1871 household, and the Easington marriage pages do not print spouse surnames before 1912.
