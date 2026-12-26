@@ -177,14 +177,14 @@ These were found during the evening free sweep. Each would upgrade a PROBABLE li
 - **Correction:** SP 818/5 = 1861 Dalton marriage of David Henderson × Jane Bell (their own marriage), not Jane Bell's parents' marriage. Note above corrected.
 - Mother's-side collaterals: Warlow line advanced (George Picton Warlow's marriages 1899/1907 both on pages listing a Cater bride; a 1914 son with MMN Cater named "Russell Picton" in the London Gazette 1947). PROBABLE; living-era descendants logged privately. No new CONFIRMED living relative.
 - Parked for signed-in pass (no new spend proposed):
-  - GRO online index (FREE sign-in), birth: WARLOW, Russell P, Sep q 1914, Birkenhead, 8a/958. Settles: father's name (expected George Picton Warlow). Current evidence: MMN Cater; both George Picton Warlow marriage pages (1899 8a/910, 1907 8a/1072) list a Cater bride; middle name Picton in London Gazette 38137 suppl. p.5703. Next: if the index names the father, upgrade; if silent, GRO birth certificate PDF (£8) / certificate (£12.50).
-  - Cheshire marriage register images (Findmypast, subscribed): George Picton WARLOW marriages, Jun q 1899 Birkenhead 8a/910 and Dec q 1907 Birkenhead 8a/1072. Settles: which bride (Eva Cater / Bella Robins Cater) and fathers. Cost: subscription (no new money).
+  - GRO online index (FREE sign-in; route to signed-in desktop worker), birth: WARLOW, Russell P, Sep q 1914, Birkenhead, 8a/958. Settles: father's name (expected George Picton Warlow). Current evidence: MMN Cater; both George Picton Warlow marriage pages (1899 8a/910, 1907 8a/1072) list a Cater bride; middle name Picton in London Gazette 38137 suppl. p.5703. Next: if the index names the father, upgrade; if silent, GRO birth certificate PDF (£8) / certificate (£12.50).
+  - **DONE 26 Dec 2026.** Cheshire marriage register images (Findmypast, subscribed): George Picton WARLOW marriages, Jun q 1899 Birkenhead 8a/910 and Dec q 1907 Birkenhead 8a/1072. CONFIRMED: Eva Cater (1899) and her sister Bella Robina Cater (1907; previously written Bella Robins Cater). See research/2026-12-26-findmypast-warlow-batt-shelley-thompson.md.
 
 ## UPDATE 25 Dec 2026 (~9:20 PM ET) — batch 73
 Parked for the signed-in subscription pass (no new spend):
-- 1939 Register, Thanet: Charles Albert J Shelley-Thompson (b. 14 Feb 1895) and Lilian Doris J Shelley-Thompson (b. 30 Nov 1896), both died Thanet (1977 and 1983). Settles whether Lilian was his wife and who else was in the household. Current evidence: same double surname and same district. PROBABLE (strong).
+- **SEARCHED 26 Dec 2026, not found** (all spellings and places; see research/2026-12-26-findmypast-warlow-batt-shelley-thompson.md). 1939 Register, Thanet: Charles Albert J Shelley-Thompson (b. 14 Feb 1895) and Lilian Doris J Shelley-Thompson (b. 30 Nov 1896), both died Thanet (1977 and 1983). Settles whether Lilian was his wife and who else was in the household. Current evidence: same double surname and same district. PROBABLE (strong).
 - Birth index mother's maiden name, or certificates, for Emily Batt (b. ~1892 Otterford), Robert Batt (b. ~1901 Bridgwater), Daisy Batt (b. ~1905 Creech St Michael) and Emma Yates (Mar q 1890 Taunton 5c/311). Settles the mother, and whether Emma (1891, aged 1, great-granddaughter in the Batt household) is the same child as Emily.
-- Marriage index, Christiana Yates or Christiana Batt, 1891–1911, Taunton / Bridgwater districts. Settles whether the 1911 widow Christiana Batt (b. Chirk) married, and to whom.
+- Marriage index, Christiana Yates or Christiana Batt, 1891–1911, Taunton / Bridgwater districts (FreeBMD retried 26 Dec 2026; no marriage tied). Settles whether the 1911 widow Christiana Batt (b. Chirk) married, and to whom.
 - FreeBMD itself returned HTTP 429 rate-limit from ~9:05 PM ET; retry the free index checks after it clears before treating any of these as needing a subscription.
 
 ## UPDATE 25 Dec 2026 (~10:15 PM ET) — batch 74
@@ -221,3 +221,13 @@ Removed the two generic GRO marriage certificates added in batch 85, because nei
 
 ## UPDATE 26 Dec 2026 (~11:00 AM ET) — free index retry, Warlow and Batt/Yates
 - FreeBMD is working again. Russell P Warlow, Sep q 1914, Birkenhead, 8a/958, MMN Cater, and Daisy Teggins Batt, Mar q 1904, Taunton, 5c/269, rechecked. New lead: Robert Yates, Dec q 1900, Bridgwater, 5c/315, POSSIBLE as Christiana's son Robert Batt. No marriage tied to Christiana. GRO online index still needs a free signed-in browser pass. No BNA corroborating snippet found. See research/2026-12-26-warlow-batt-yates-free-index-retry.md. No new paid items; no tree edits.
+
+## UPDATE 26 Dec 2026 (~11:00 AM ET) — Findmypast subscription findings folded in
+
+**GRO online index routing (26 Dec 2026):** The GRO online index UI requires a browser sign-in, and the background executor has no browser. Route all future GRO online index checks to the signed-in desktop worker.
+
+- George Picton Warlow's marriages to Eva Cater (20 Apr 1899) and Bella Robina Cater (8 Dec 1907) are **CONFIRMED**. Russell P Warlow (1914) is **STRONGLY PROBABLE**, not CONFIRMED, as George's son, because the birth index does not name the father.
+- 1911 census corroborates Christiana Batt, widow, born Chirk, with Emily, Robert and Daisy. Daisy → Christiana → Yates chain: **STRONGLY PROBABLE**. Robert Yates, Dec q 1900, Bridgwater, 5c/315, remains **POSSIBLE** as Robert Batt's birth registration.
+- 1939 Register, Thanet, for Charles and Lilian Shelley-Thompson: not found. Their deaths and Charles's 1921 census entry are recorded. Next for Charles and Lilian, if pursued: marriage index or Ancestry 1939 Register (subscription, no new money).
+- Still open, routed to the signed-in desktop worker: GRO online index for Russell P Warlow (1914, Birkenhead, 8A/958), Daisy Teggins Batt (1904, Taunton, 5c/269), Emma Yates (1890, Taunton, 5c/311) and Robert Yates (1900, Bridgwater, 5c/315).
+- See research/2026-12-26-findmypast-warlow-batt-shelley-thompson.md. No new paid items; no tree edits.
