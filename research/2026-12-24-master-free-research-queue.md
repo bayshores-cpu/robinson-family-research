@@ -193,3 +193,9 @@ Parked for the signed-in subscription pass (no new spend):
 ## UPDATE 25 Dec 2026 (~10:25 PM ET) — batch 75
 - The batch 74 reason for the 1909 image is partly superseded: Maynard births with mother's maiden name Hartnell show the other couple on the page, so Emily Batt × William Lock is now a CONFIRMED pairing. The image is still worth seeing for a different reason: the bride's age and father's name would show which Emily Batt she was. Free evidence now says she is not Christiana's daughter (that Emily was unmarried in April 1911) and is PROBABLE (strong) Emily Batt born Dec q 1886, Taunton.
 - New parked item (paid certificate, GRO): death of William Lock, Sep q 1926, Taunton, 5c/295, aged 14. Cost: GRO certificate, standard fee, not ordered. Settles: whether this is William T Lock born Jun q 1912, Taunton, mother's maiden name Batt, by naming his parents. Current evidence: age fits; only one Lock on the death page; PROBABLE. Next step once bought: if the parents are William and Emily (Batt), the 1942 William T Lock × Bessie Langford marriage is a different man.
+
+## UPDATE 25 Dec 2026 (~10:40 PM ET) — batch 76
+Parked for the signed-in subscription pass (no new spend):
+- 1881 census image, Esclusham Above, Benjamin Yates household. Settles whether the son transcribed as "James" (about 1876) is Samuel, born May 1876. Current evidence: no James Yates birth in Oswestry or baptism in Denbighshire; Samuel born 1876 and buried 1882.
+- 1939 Register, Somerset, Daisy Batt or Daisy under a married surname. Settles Daisy's married surname. Free indexes show no Somerset marriage for her.
+- Durham marriage register image, Agnes Ellen Henderson, Jun q 1886, Easington, 10a/523 (Findmypast, subscribed), or GRO certificate. Settles the groom, expected Charles Goldsworthy. Current evidence: Charles Goldsworthy on the same register page; grandson John W Goldsworthy in David Henderson's 1901 household. PROBABLE (strong).
