@@ -278,3 +278,6 @@ Clicking a page number in FreeBMD opens the other entries on that register page 
 ### FreeCEN common-surname searches (25 Dec 2026, batch 77)
 - A FreeCEN search on a common surname (for example Robinson) with no county can return "more than 1000 results" and then show almost no rows, so a birthplace match can be missed. Limit the search to one county (chapman code, for example NRY, WRY, DUR) and a narrow birth-year range, then filter the rows by birthplace.
 - FreeBMD results laid out one field per line are missed by the older parser, which then reports NO RESULTS even though the page lists entries. Read the result text field by field before recording a nil. This is a parsing issue, not a block.
+
+### 1939 Register later-surname annotations (25 Dec 2026, batch 78)
+- A later surname written in blue or red above a 1939 Register name can be misread (B read as A, so Barons was read as Aarons). Enlarge the annotation, then check FreeBMD for a marriage of the original surname to the annotated surname. From 1912 the FreeBMD marriage page prints the spouse surname, so the pairing can be confirmed on the free index. Daisy Batt, Tavistock, 1939, annotation BARONS: Daisy Batt × Gilbert Barons, Jun q 1950, Tavistock, 7a/1629.
