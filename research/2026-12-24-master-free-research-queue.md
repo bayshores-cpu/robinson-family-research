@@ -186,3 +186,6 @@ Parked for the signed-in subscription pass (no new spend):
 - Birth index mother's maiden name, or certificates, for Emily Batt (b. ~1892 Otterford), Robert Batt (b. ~1901 Bridgwater), Daisy Batt (b. ~1905 Creech St Michael) and Emma Yates (Mar q 1890 Taunton 5c/311). Settles the mother, and whether Emma (1891, aged 1, great-granddaughter in the Batt household) is the same child as Emily.
 - Marriage index, Christiana Yates or Christiana Batt, 1891–1911, Taunton / Bridgwater districts. Settles whether the 1911 widow Christiana Batt (b. Chirk) married, and to whom.
 - FreeBMD itself returned HTTP 429 rate-limit from ~9:05 PM ET; retry the free index checks after it clears before treating any of these as needing a subscription.
+
+## UPDATE 25 Dec 2026 (~10:15 PM ET) — batch 74
+- Parked for signed-in pass (subscription, no new spend): Taunton marriage register image, Jun q 1909, 5c/576, Emily Batt. The FreeBMD page lists Lock, William, and also Hartnell and Maynard. The image would name Emily's husband. Current evidence: Lock births in Taunton with mother's maiden name Batt in 1912, 1913 and 1915. PROBABLE Emily Batt × William Lock.
