@@ -267,3 +267,6 @@ Before parking a 1997–2007 birth/marriage/death as "blocked on the GRO online 
 - Findmypast: England & Wales Births 1837–2006, Marriages 1837–2005, Deaths 1837–2007.
 - BNA for birth/marriage/death notices.
 Only genuinely post-2007 births (e.g. ~2010+ great-grandchildren) still need the GRO online index.
+
+### FreeBMD register-page views (25 Dec 2026, batch 72)
+Clicking a page number in FreeBMD opens the other entries on that register page (marriage spouse pairings from 1912; before 1912 the other brides and grooms on the page). The rows are drawn by JavaScript, so the stripped page text looks empty. The entries are in the HTML source as `var searchData = new Array (...)` (URL-encoded, semicolon-separated). Read that array. The page link must be fetched in the same session, with the `db` and `v` values from the search result.
