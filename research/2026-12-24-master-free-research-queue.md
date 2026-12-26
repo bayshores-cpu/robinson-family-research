@@ -189,3 +189,7 @@ Parked for the signed-in subscription pass (no new spend):
 
 ## UPDATE 25 Dec 2026 (~10:15 PM ET) — batch 74
 - Parked for signed-in pass (subscription, no new spend): Taunton marriage register image, Jun q 1909, 5c/576, Emily Batt. The FreeBMD page lists Lock, William, and also Hartnell and Maynard. The image would name Emily's husband. Current evidence: Lock births in Taunton with mother's maiden name Batt in 1912, 1913 and 1915. PROBABLE Emily Batt × William Lock.
+
+## UPDATE 25 Dec 2026 (~10:25 PM ET) — batch 75
+- The batch 74 reason for the 1909 image is partly superseded: Maynard births with mother's maiden name Hartnell show the other couple on the page, so Emily Batt × William Lock is now a CONFIRMED pairing. The image is still worth seeing for a different reason: the bride's age and father's name would show which Emily Batt she was. Free evidence now says she is not Christiana's daughter (that Emily was unmarried in April 1911) and is PROBABLE (strong) Emily Batt born Dec q 1886, Taunton.
+- New parked item (paid certificate, GRO): death of William Lock, Sep q 1926, Taunton, 5c/295, aged 14. Cost: GRO certificate, standard fee, not ordered. Settles: whether this is William T Lock born Jun q 1912, Taunton, mother's maiden name Batt, by naming his parents. Current evidence: age fits; only one Lock on the death page; PROBABLE. Next step once bought: if the parents are William and Emily (Batt), the 1942 William T Lock × Bessie Langford marriage is a different man.
