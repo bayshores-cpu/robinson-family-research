@@ -1,6 +1,6 @@
 # The Robinson–Yates Family History Project: Results, Documentary Evidence, and Critical Evaluation (November–December 2026)
 
-**Date:** 26 December 2026  
+**Version:** Version 4 (public/redacted) — 26 December 2026  
 **Prepared for:** Family & Academic Peer Review (and Cross-Evaluation by ChatGPT and Claude)  
 **Project Scope:** Ancestry of the proband — Paternal (Robinson / Smith / Edwardson / Carr) and Maternal (Yates / Cargill / Thompson / Shelley / Warlow / Batt) Lines  
 **Baseline Data:** GEDCOM export `robinson-tree-latest.ged` (commit `d78d740`, 26 December 2026; pre-edit baseline `95df3d2`)  
@@ -14,9 +14,9 @@
 
 Between 29 November and 26 December 2026, an intensive, multi-agent, AI-assisted genealogical investigation was conducted into the paternal (Robinson, Carr, Smith, Edwardson, Jamieson) and maternal (Yates, Batt, Cargill, Lewis, Thompson, Shelley, Warlow, Bowker) ancestry of the project owner, together with a parallel search for living collateral relatives in the United Kingdom. As of 26 December 2026, the working family tree contains **580 individuals** and **182 families** backed by **307 source records**; excluding the spouse's family (178 individuals: the spouse plus 177 relatives), the in-scope Robinson–Yates dataset comprises **402 individuals** (or 403 including the spouse) spanning **82 filled direct ancestor slots across 9 generations**.
 
-Major documented achievements include: (1) tracing the paternal Shetland line through primary Scottish Old Parish Registers (OPRs), statutory death certificates, and censuses to **Thomas Smith** and **Martha Jamieson** (b. c. 1790, Unst, Shetland) and **Edward Donaldson** and **Bretta Jack** (Unst; a previously attributed 17 April 1834 death date was disproved by the purchased burial image, which proved to be a 17-year-old, leaving her death date unresolved), while documenting the 24 May 1882 Liverpool marriage of **Magnus Smith Sr** (b. 1822, pinned as the groom by the 1882 marriage register, 1911 census, and 1918 death certificate, ruling out his son Magnus Henderson Smith) and **Williamina Jemima Edwardson**, with the underlying uncle–niece sibling relationship graded **strongly probable** rather than proven (noting such a marriage was legally void in England in 1882); (2) identifying **Mary Carr's** County Durham parents (**Aaron Carr × Ann Arkless**, m. 1852 Kelloe) as **strongly probable** from censuses, GRO birth index, and marriage transcript (pending the unread 1882 marriage certificate and GEDCOM source attachment), and correcting an earlier mis-targeted certificate order; (3) auditing the maternal Staffordshire **Shelley** line back to **James Shelley** (b. 1730, Eccleshall) and removing **101 entries** from the master Ancestry family tree—49 unverified/fabricated Shelley-branch entries (including a spurious graft onto the Sussex gentry Shelleys and Sackville earls) plus 52 unrelated disconnected duplicates; (4) clarifying the 1876 **Samuel vs. James Yates** child discrepancy in Chirk/Esclusham via original Welsh parish register images (with residual overlapping Yates child entries still to be cleaned up in the tree); and (5) tracking **49 individuals** on the project's Living List across UK and US branches (with newly discovered UK collateral cousins graded as **strongly probable / probable links** and survival status **unknown / possibly living**).
+Principal findings include: (1) tracing the paternal Shetland line through primary Scottish Old Parish Registers (OPRs), statutory death certificates, and censuses to **Thomas Smith** and **Martha Jamieson** (b. c. 1790, Unst, Shetland) and **Edward Donaldson** and **Bretta Jack** (Unst; Bretta's death date remains unresolved), while documenting the 24 May 1882 Liverpool marriage of **Magnus Smith Sr** (b. 1822, identified by the 1882 parish marriage register, 1911 census, and 1918 death certificate) and **Williamina Jemima Edwardson**, with their underlying uncle–niece sibling connection graded **strongly probable** (an uncle–niece marriage was legally void in England in 1882); (2) identifying **Mary Carr's** County Durham parents (**Aaron Carr × Ann Arkless**, m. 1852 Kelloe) as **strongly probable** from censuses, civil birth index, and marriage transcript pending the 1882 marriage certificate; (3) verifying the maternal Staffordshire **Shelley** line back to **James Shelley** (b. 1730, Eccleshall) and removing **101 entries** from the master Ancestry family tree (49 unverified or spurious Shelley-branch entries, including a false graft onto the Sussex Shelleys and Sackville earls, plus 52 disconnected duplicates); (4) documenting the 1876 baptism and 1882 burial of **Samuel Yates** in Chirk and Esclusham from original Welsh parish images (while flagging three overlapping Yates child entries still requiring tree cleanup); and (5) tracking **49 individuals** on the project's Living List across UK and US branches (with newly traced UK collateral cousins graded as **strongly probable** or **probable** links and **unknown / possibly living** survival status).
 
-Evaluated critically against the **Genealogical Proof Standard (GPS)** and informed by an independent 20-page review by Claude (22 December 2026) and a cross-assessment by ChatGPT/Codex (22 December 2026), the project exhibits real documentary strength at its core alongside concrete, unresolved methodological weaknesses. Several foundational generational links remain pending primary GRO certificates on staggered despatch schedules: **M1** and **T1** (`COL844553`) were ordered 22 December (est. despatch **30 December 2026**), the 1882 Robinson–Carr marriage certificate (**R1/R3**, (GRO certificate) paper item) was **posted 3 December 2026** and is overdue in international post, and only the four **24 December GRO orders** (including the 1837 **Batt × Poole** marriage) are due for despatch around **~5 January 2027**; automated grading initially conflated *person-level source counts* with *link-level genealogical proof*; several upper-generation tips remain unsourced in the GEDCOM; and post-1999 survival of living-era UK cousins has not been independently verified. This paper presents both the family history achieved to date and a frank critical audit designed to withstand rigorous academic scrutiny.
+Evaluated critically against the **Genealogical Proof Standard (GPS)** and informed by an independent 20-page review by Claude (22 December 2026) and a cross-assessment by ChatGPT/Codex (22 December 2026), the project exhibits real documentary strength at its core alongside concrete, unresolved methodological weaknesses. Several foundational generational links remain pending primary GRO certificates across three ordering cohorts: **M1** and **T1** (`COL844553`, ordered 22 December, estimated despatch **30 December 2026**), the 1882 Robinson–Carr marriage certificate (**R1/R3**, (GRO certificate) paper item, **posted 3 December 2026** and overdue in international post), and four orders placed on 24 December (including the 1837 **Batt × Poole** marriage, estimated despatch **~5 January 2027**; total 24 December cash expenditure **£105.00** across GRO and ScotlandsPeople); automated grading initially conflated *person-level source counts* with *link-level genealogical proof*; several upper-generation tips remain unsourced in the GEDCOM; and post-1999 survival of living-era UK cousins has not been independently verified. This paper presents both the family history achieved to date and a frank critical audit designed to withstand rigorous academic scrutiny.
 
 ---
 
@@ -96,6 +96,16 @@ flowchart LR
   SH1 --> SH2["James Shelley 1760–1838 & Mary Furber"]
   SH2 --> SH3["James Shelley 1730–1776 & Jane Tyldesley"]
   SH3 -. "CUT Dec 25<br/>(49 Shelley entries; 101 total w/ 52 duplicates)" .-> CUT["Unproven Staffs &<br/>Fabricated Sussex/Sackville"]
+  classDef living fill:#f3e5f5,stroke:#6a1b9a,stroke-width:1.5px
+  classDef green fill:#e8f5e9,stroke:#2e7d32,stroke-width:1.5px
+  classDef blue fill:#e3f2fd,stroke:#1565c0,stroke-width:1.5px
+  classDef amber fill:#fff8e1,stroke:#f57f17,stroke-width:1.5px
+  classDef cut fill:#ffebee,stroke:#c62828,stroke-dasharray: 5 5,color:#b71c1c
+  class P,M living
+  class F,FF,FM,FMF,FMM,FMMP1,FMMP2 green
+  class FFF,FFM,FFFF,MF,MM,MFF,MFM,MFFP blue
+  class FFFFF,FFMP,MMF,MMM,SH1,SH2,SH3 amber
+  class CUT cut
 ```
 
 ### 2.2 Narrative Family History (Generation by Generation)
@@ -165,9 +175,9 @@ Across the 402-person Robinson–Yates dataset, the top **15 recorded county/pla
 | Shetland, Scotland | 8 | Unst (Stove, Longhouse, Watquoy, Burrafirth, Northdale), Yell |
 | England, United Kingdom | 8 | — |
 | Liverpool | 8 | — |
-| Croxton, Staffordshire. | 7 | — |
 | Staffordshire, United Kingdom | 7 | — |
 | Angus, Scotland | 7 | Guthrie, St Vigeans, Oathlaw |
+| Croxton, Staffordshire. | 7 | — |
 | Somerset, England | 6 | Curry Mallett, Staple Fitzpaine, Langport, Taunton, Muchelney |
 
 ### 2.5 Dataset & Project Counts (GEDCOM `d78d740`, 26 Dec 2026)
@@ -202,7 +212,7 @@ A major stated goal of the project was identifying living collateral cousins in 
 | **Phase 3: First GRO Certificates & Substantiation Audit** (9–15 Dec 2026) | On 9 Dec, nine GRO PDFs (including Matilda Smith's 1883 birth and Magnus Smith's death) were downloaded and backed up. On 12 Dec, a full-tree substantiation audit (`robinson-tree-substantiation-2026-12-12`) graded every person GREEN/BLUE/YELLOW/RED/GREY and removed unconnected junk. On 15 Dec, an automated date-sweep (`analysis/date-sweep-2026-12-15/`) flagged and fixed timeline anomalies. On 18 Dec, Margaret Josephine Warlow's 1875 birth certificate arrived, proving W1. |
 | **Phase 4: Claude & ChatGPT Cross-Reviews** (21–22 Dec 2026) | A comprehensive review packet was compiled and pasted into a Claude project. On 22 Dec (initiated 21 Dec PT), **Claude** delivered a rigorous 20-page independent critique exposing a major flaw: the 12 Dec audit had graded *person-level sources* rather than *generational links*, inflating GREEN counts (37 claimed vs. 13–15 under the Whole-Chain Rule). **ChatGPT/Codex** independently reviewed Claude's critique the same day and largely sided with Claude. Richard responded point-by-point, ran free GRO online MMN index checks (supporting T1 Warlow, C1 Lewis, R1 Carr, and Ward=Wade), and drafted a link-based regrade. |
 | **Phase 5: Resource Audit, Paid Orders & Shetland Breakthroughs** (24 Dec 2026) | Claude's 21-page, 149-source UK resources checklist was folded into `research/SOURCE-ACCESS-PLAYBOOK.md`. With approval, new GRO certificate orders (Batt × Poole 1837, Magnus Smith × Williamina Edwardson 1882, Warlow 1875, Robinson deaths, and—unfortunately—Carr × Cole 1861) and ScotlandsPeople credit packs were executed on 24 December (reconciled 24 Dec cash spend: **£105.00** — £90.00 across four GRO orders plus £15.00 for two 30-credit ScotlandsPeople packs; net £97.00 if the £8.00 duplicate Warlow PDF is refunded, or ~£84.50 excluding the £12.50 mis-targeted Carr × Cole cert; see Section 12.1). Primary OPR and statutory death images confirmed the 1839 Edwardson–Smith marriage, 1849 Williamina baptism, 1861 Daniel Edwardson death, the **strongly probable 1882 uncle–niece sibling link** (batch 55), and **Martha Jamieson** as Magnus's mother via the held 1851 Aberdeen census (batch 57). |
-| **Phase 6: Shelley Purge, Living Relatives & Sync** (25–26 Dec 2026) | On 25 Dec, batch 60 audited the Shelley line and proved the Sussex/Sackville nobility graft impossible (Henry Shelley × Barbara Cromer married 1578; their real William b. 1585 died in infancy). the project owner insisted the master Ancestry family tree itself be cleaned, not just local notes: Richard deleted **101 entries** (49 unverified/fabricated Shelley-branch entries plus 52 unrelated disconnected duplicates, bringing the tree from 665 to 564 individuals). Meanwhile, batch 62 corrected Mary Carr's parents to **Aaron Carr × Ann Arkless**; batch 79 resolved Samuel vs. James Yates (1876–1882) from Chirk/Esclusham register images; and batches 72–85 uncovered living UK collateral cousins across paternal and maternal lines (details restricted to private repo). On 26 Dec, 16 verified additions and 1 correction were pushed to Ancestry and exported as `robinson-tree-latest.ged` (`d78d740`, 580 individuals). |
+| **Phase 6: Shelley Purge, Living Relatives & Sync** (25–26 Dec 2026) | On 25 Dec, batch 60 audited the Shelley line and proved the Sussex/Sackville nobility graft impossible (Henry Shelley × Barbara Cromer married 1578; their real William b. 1585 died in infancy). the project owner insisted the master Ancestry family tree itself be cleaned, not just local notes: Richard deleted **101 entries** (49 unverified/fabricated Shelley-branch entries plus 52 unrelated disconnected duplicates, bringing the tree from 665 to 564 individuals). Meanwhile, batch 62 corrected Mary Carr's parents to **Aaron Carr × Ann Arkless**; batch 79 clarified Samuel Yates's 1876 baptism and 1882 burial from Chirk/Esclusham register images (though three overlapping Yates child entries remain unresolved in the live tree; see Section 11.1); and batches 72–85 uncovered living UK collateral cousins across paternal and maternal lines (details restricted to private repo). On 26 Dec, 16 verified additions and 1 correction were pushed to Ancestry and exported as `robinson-tree-latest.ged` (`d78d740`, 580 individuals). |
 
 ---
 
@@ -240,7 +250,7 @@ The project drew on a structured stack of UK and international repositories docu
 
 **Definitions of Grading Scales Used in This Paper:**
 
-- **GPS Source & Evidence Taxonomy** *(Section 6 tables, column 3)*: **Original** (created at or near the event, or a digital image thereof) vs. **Derivative** (index, transcript, compiled database); **Direct** (explicitly states the claimed relationship/fact) vs. **Indirect** (requires correlation across records).
+- **GPS Source & Evidence Taxonomy** *(Section 6 tables, column 3)*: **Sources** are *Original* (created at or near the event, or a digital image thereof), *Derivative* (index, transcript, compiled database), or *Authored / Oral* (personal/family accounts and compiled narratives); **Information** is *Primary* (eyewitness), *Secondary* (secondhand/reported), or *Undetermined*; **Evidence** is *Direct* (explicitly states the claimed relationship/fact) or *Indirect* (requires correlation across records).
 - **Evidence Confidence Scale** *(Section 6 tables, column 4)*: **CONFIRMED** (supported by primary/corroborated records under project criteria; see Section 11 for caveats on index-level entries), **DOCUMENTED** (explicitly attested by an original record image, though an inferred link or secondary informant may remain), **STRONGLY PROBABLE / PROBABLE** (supported by converging indirect or derivative evidence with an open gap or pending certificate), and **WRONG / FABRICATED** (disproved by contrary primary evidence).
 - **Whole-Chain Color Scale** *(Figures 1a–1b & project status tracking)*: **GREEN** (unbroken primary-source-backed chain from the proband), **BLUE** (person documented, but a parent–child or upstream link remains pending primary certificate verification), **YELLOW/AMBER** (probable / index-only / requires verification), and **RED** (disproved / cut).
 
@@ -248,7 +258,7 @@ The project drew on a structured stack of UK and international repositories docu
 
 | Claim | Primary / Key Source(s) | Evidence Type | Confidence |
 |---|---|---|---|
-| **John Robinson (1923–2016)** = son of George Robinson × Matilda Smith (R0) | Family knowledge; Birkenhead birth/baptism & GRO index (MMN Smith); George's 1954 death | Secondary / Personal (family knowledge) + Derivative / Direct (GRO index) + Original / Direct (1954 death) | **CONFIRMED** |
+| **John Robinson (1923–2016)** = son of George Robinson × Matilda Smith (R0) | Family knowledge; Birkenhead birth/baptism & GRO index (MMN Smith); George's 1954 death | Oral source / Secondary (or Undetermined) information (family knowledge) + Derivative / Direct (GRO index) + Original / Direct (1954 death) | **CONFIRMED** |
 | **George Robinson (1894–1954)** = son of John Robinson (b. 1858) × Mary Carr (R1) | GRO online birth index 1894 S Easington 10A/435 (MMN Carr); 1901/1911 Wingate censuses (batch 62) | Derivative + Original / Direct & Indirect | **STRONGLY PROBABLE** *(awaiting 1882 marriage cert (GRO certificate) paper item, posted 3 Dec 2026, overdue in international post)* |
 | **John Robinson (b. 25 Feb 1858, Batley)** = son of John Robinson (bricklayer) × Jane "formerly Wade" (R2) | GRO birth certificate (GRO certificate) PDF item, read 6 Dec 2026 — one of two items in 30 Nov order (GRO certificate) | Original / Direct | **CONFIRMED** |
 | **John Robinson (b. c. 1819, Nun Monkton)** × **Jane Ward/Wade** = couple married 20 Jan 1840 St Lawrence, York; father **William Robinson** (R3) | 1840 York marriage register; 1851–1871 censuses; GRO MMN checks showing WARD on 4 earlier children (1840–1850) vs. WADE on John (1858) | Original + Derivative / Indirect | **PROBABLE (leaning Ward)** *(negative marriage search for 1837–1858 not yet performed; William Robinson remains BLUE)* |
@@ -271,9 +281,9 @@ The project drew on a structured stack of UK and international repositories docu
 
 | Claim | Primary / Key Source(s) | Evidence Type | Confidence |
 |---|---|---|---|
-| **Maternal parent (M1)** = daughter of **Benjamin Cargill Yates (1899–1987)** × **Dorothy Esther Thompson (1894–1971)** | Family knowledge & civil index; full birth certificate ordered 22 Dec (`COL844553`, est. despatch 30 Dec 2026) | Secondary / Personal (family knowledge) + Derivative / Direct (civil index) | **PROBABLE / PENDING CERT** *(blocks maternal GREEN under Whole-Chain Rule)* |
+| **Maternal parent (M1)** = daughter of **Benjamin Cargill Yates (1899–1987)** × **Dorothy Esther Thompson (1894–1971)** | Family knowledge & civil index; full birth certificate ordered 22 Dec (`COL844553`, est. despatch 30 Dec 2026) | Oral source / Secondary (or Undetermined) information (family knowledge) + Derivative / Direct (civil index) | **PROBABLE / PENDING CERT** *(blocks maternal GREEN under Whole-Chain Rule)* |
 | **Benjamin Yates (b. 24 Jul 1870, Chirk)** × **Florence Cargill** married 14 Jun 1893 | Marriage register read (father's name matches); 1870 Chirk baptism names parents Benjamin Yates & Emma Batt (Y2) | Original / Direct | **CONFIRMED** |
-| **Samuel Yates (11 May 1876 – Aug 1882)** = son of Benjamin Yates × Emma Batt ("James" in 1881 census = same child) | Findmypast Denbighshire parish images: Chirk baptism p. 185 no. 1476 & Esclusham burial p. 5 no. 36 (batch 79) | Original / Direct | **CONFIRMED** *(corrected in GEDCOM 26 Dec)* |
+| **Samuel Yates (11 May 1876 – Aug 1882)** = son of Benjamin Yates × Emma Batt (probable match to "James" in 1881 census) | Findmypast Denbighshire parish images: Chirk baptism p. 185 no. 1476 & Esclusham burial p. 5 no. 36 (batch 79) | Original / Direct *(baptism & burial)* + Indirect *(census correlation)* | **PROBABLE / PARTIALLY CLARIFIED** *(parish events confirmed; identification with 1881 "James" is not conclusive while three overlapping child entries remain in GEDCOM — see Section 11.1)* |
 | **Emma Yates (17 Mar 1867 – Aug 1868)** = infant daughter of Benjamin Yates × Emma Batt | FreeREG Chirk baptism & burial + GRO index (batch 74) | Derivative / Direct | **CONFIRMED** *(added 26 Dec)* |
 | **Benjamin Yates (1839–1909, Dinton)** = son of **Joseph Yates (1803–1875)** × **Jane Hibbert** | Wiltshire census & baptismal correlation (24 Dec) | Original + Derivative / Direct | **CONFIRMED** |
 | **Joseph Yates (b. 1803)** = son of **Samuel Yates (1761–1832)** × **Ann Foster (1758–1833)** | 1793 marriage confirmed; no direct record tying Joseph 1803 to Samuel × Ann | Derivative / Indirect | **PROBABLE** *(William Foster & Elizabeth above are YELLOW/unsourced)* |
@@ -293,7 +303,7 @@ The project drew on a structured stack of UK and international repositories docu
 
 | Claim | Primary / Key Source(s) | Evidence Type | Confidence |
 |---|---|---|---|
-| **Dorothy Esther Thompson (1894–1971)** = daughter of **Albert James Shelley-Thompson (1871–1925)** × **Margaret Josephine Warlow (1875–1947)** (T1) | GRO birth index 1895 M Birkenhead 08A/564 (MMN Warlow); 1894 Thompson–Warlow marriage; family account; birth PDF (`COL844553`, ordered 22 Dec, est. despatch 30 Dec 2026) | Derivative / Indirect + Secondary / Personal (family account) *(Original pending)* | **PROBABLE** *(Claude: POSSIBLE; upgraded after 22 Dec GRO MMN check)* |
+| **Dorothy Esther Thompson (1894–1971)** = daughter of **Albert James Shelley-Thompson (1871–1925)** × **Margaret Josephine Warlow (1875–1947)** (T1) | GRO birth index 1895 M Birkenhead 08A/564 (MMN Warlow); 1894 Thompson–Warlow marriage; family account; birth PDF (`COL844553`, ordered 22 Dec, est. despatch 30 Dec 2026) | Derivative / Indirect + Oral source / Secondary (or Undetermined) information (family account) *(Original pending)* | **PROBABLE** *(Claude: POSSIBLE; upgraded after 22 Dec GRO MMN check)* |
 | **Albert James Shelley-Thompson (b. 1871)** = son of **Charles Thompson (c. 1841–1903, London)** × **Esther Shelley (1839–1916, Croxton, Staffs)** | 1871–1911 censuses; Birkenhead records; Esther's 10 primary records | Original / Direct | **CONFIRMED** |
 | **Esther Shelley (1839–1916)** = daughter of **Joseph Shelley (1793–1854)** × **Hannah Lowe (1797–1882)** | 1841 Woodwall Green, Eccleshall census (HO107/988/12 — no relationships recorded); Staffs baptism & 1820 Eccleshall marriage registers; Tithe Map | Original / Indirect *(1841 Eccleshall census)* + Original / Direct *(baptism & marriage registers)* | **CONFIRMED** |
 | **Joseph Shelley (1793–1854)** = son of **James Shelley (1760–1838)** × **Mary Furber (1760–1831)** | Staffs parish registers 1538–1812 (bap. Blymhill; m. 22 Jun 1780 Eccleshall); Lichfield probate | Original / Direct | **CONFIRMED** |
@@ -329,11 +339,11 @@ At an aggregate methodological level:
 A hallmark of rigorous genealogy is exposing and resolving conflicting evidence rather than smoothing it over. Eight major conflicts arose during this project:
 
 1. **Samuel vs. James Yates (b. 1876, Chirk) — CLARIFIED (25 Dec, Batch 79; residual tree duplicates remain):** The 1881 Esclusham Above census (RG11/5518 f.87 p.5) listed a 5-year-old son "James Yates" (b. Chirk) in Benjamin and Emma Yates's household, conflicting with birth/burial records for a "Samuel Yates." Original Findmypast Denbighshire parish register images strongly support identifying the census child with Samuel: Chirk baptism entry 1476 records **Samuel** (b. 11 May 1876, bap. 11 June 1876, abode Cherry Orchard, father gamekeeper), and Esclusham burial entry 36 records **Samuel Yates** buried 21 August 1882, aged 6, of Llwyn Einion. Although the "James" entry was corrected in-place in GEDCOM `d78d740`, three overlapping child entries (`Samuel Yates 1876–1882`, `John Yates b. 1875`, and `Samuel J. Yates b. abt 1876, d. 1922`) remain in the live tree and still require cleanup (see Section 11.1).
-2. **Mary Carr's Parents (Aaron Carr × Ann Arkless vs. Joseph Carr × Isabella Cole) — RESOLVED (25 Dec, Batch 62):** An earlier hypothesis pointed to Joseph Carr × Isabella Cole of Wingate, leading to a paid GRO certificate order (`COL853468`, £12.50, 24 Dec). The very next day, 1871 (RG10/4966) and 1881 (RG11/4960) Coxhoe censuses, the sole matching 1863 Durham birth entry (10A/351, MMN **Arkless**), and the 2 February 1852 Kelloe marriage (Aaron Carr × Ann Arkless) showed Joseph × Isabella's daughter was a different *Mary Jane Carr* of Witton Gilbert and strongly identify **Aaron Carr × Ann Arkless** as Mary Carr's parents (**Strongly probable** pending the unread 1882 marriage certificate and GEDCOM source attachment; added 25 Dec; `COL853468` logged as a sunk cost).
+2. **Mary Carr's Parents (Aaron Carr × Ann Arkless vs. Joseph Carr × Isabella Cole) — STRONGLY PROBABLE (25 Dec, Batch 62; pending 1882 marriage certificate):** An earlier hypothesis pointed to Joseph Carr × Isabella Cole of Wingate, leading to a paid GRO certificate order (`COL853468`, £12.50, 24 Dec). The very next day, 1871 (RG10/4966) and 1881 (RG11/4960) Coxhoe censuses, the sole matching 1863 Durham birth entry (10A/351, MMN **Arkless**), and the 2 February 1852 Kelloe marriage (Aaron Carr × Ann Arkless) showed Joseph × Isabella's daughter was a different *Mary Jane Carr* of Witton Gilbert and strongly identify **Aaron Carr × Ann Arkless** as Mary Carr's parents (**Strongly probable** pending the unread 1882 marriage certificate and GEDCOM source attachment; added 25 Dec; `COL853468` logged as a sunk cost).
 3. **Martha's Maiden Surname (Jamieson vs. Johnsdaughter/Johnson) — RESOLVED (24 Dec, Batches 55–57):** Early notes wavered between *Johnsdaughter/Johnson* (from an 1841 FreeCEN reading) and *Jamieson*. Two independent statutory death certificates for her daughters—Johanna Smith (1858 Aberdeen) and Catherine Edwardson (1890 Unst, 011/26)—explicitly record her maiden surname as **Jamieson/Jameson**, while the 1851 Aberdeen census (4 Link Street, Findmypast GBC/1851/0018561160) directly identifies **Martha Smith (62, widow, b. Shetland)** as Magnus Smith's **Mother**. (The 1841 "Johnson" reading reflects Shetland patronymic/transcription overlap—e.g., *John's daughter* / *James's son*.)
 4. **The Sussex Shelley / Sackville Nobility Graft — RESOLVED (25 Dec, Batch 60):** Ancestry member trees grafted ordinary Staffordshire yeoman **William Shelley** (b. 1576, Charnes/Eccleshall) onto **Henry Shelley** (1554–1623, Warminghurst, Sussex) and **Barbara Cromer**, climbing to the Sackville earls. Independent checks against Sussex parish registers (*The Weald*) and Berry's *Sussex Genealogies* proved Henry and Barbara did not marry until 16 September 1578, and their actual son William (bap. 1585/86) died in infancy—making a 1576 Staffordshire son chronologically and genealogically impossible. The 49 unverified/fabricated entries above James Shelley (1730) were deleted directly from the master Ancestry family tree (together with 52 unrelated disconnected duplicates, totaling 101 removals on 25 December).
 5. **Daniel Edwardson's Wife (Elizabeth Jack vs. Isbister) — RESOLVED (24 Dec, Batch 31):** An 1871 Unst death for an Elizabeth Edwardson (age 90, MMN Isbister) created ambiguity. Daniel Edwardson's 1861 statutory death image (Unst 011/16) explicitly names him "widower of **Elizabeth Jack**" and parents **Edward Donaldson × Britta Jack**, settling the wife's surname.
-6. **Matilda Smith's Birth Year (1883 vs. 1893) — RESOLVED (9 Dec):** Early oral/tree notes gave 1893 (making Matilda ~30 at John Robinson's 1923 birth and prompting searches for Magnus Henderson Smith b. 1858 as her father). GRO birth certificate (GRO certificate) proved Matilda was born **26 January 1883** at Upper Stanhope Street, Toxteth Park, daughter of **Magnus Smith** (b. c. 1822) and **Williamina Jemima Edwardson** (meaning Matilda was 40 at John's 1923 birth).
+6. **Matilda Smith's Birth Year (1883 vs. 1893) — RESOLVED (9 Dec; father's identity settled by 1882/1911/1918 records):** Early oral/tree notes gave 1893 (making Matilda ~30 at John Robinson's 1923 birth and prompting searches for Magnus Henderson Smith b. 1858 as her father). GRO birth certificate (GRO certificate) proved Matilda was born **26 January 1883** at Upper Stanhope Street, Toxteth Park, to **Magnus Smith** and **Williamina Jemima Edwardson** (meaning Matilda was 40 at John's 1923 birth), but did not by itself distinguish which Magnus Smith was her father; pinning him as **Magnus Smith Sr** (b. c. 1822) rather than his son Magnus Henderson Smith (b. 1858) rests on the **1882 St Catharine, Edge Hill marriage register** (widower, father Thomas Smith), the **1911 census** (aged 88, born Unst, with daughter Matilda), and the **1918 death certificate** (GRO certificate), aged 96, informant Matilda).
 7. **William Batt × Christian Poole vs. Christaina Palfrey (1837) — IN PROGRESS:** FreeBMD's Dec q 1837 Langport marriage index (vol 10 p. 589, >99% coverage) confirms the bride's surname as **Poole**, not *Palfrey*. GRO certificate `COL854079` (£12.50, ordered 24 Dec, due 5 Jan 2027) will provide the original image to update the GEDCOM, which still displays `Christaina Palfrey`.
 8. **Jane Ward vs. "Jane formerly Wade" (1840–1858) — PROBABLE (LEANING WARD):** The 1840 York marriage names bride **Jane Ward** (father Henry Ward), whereas John Robinson's 1858 Batley birth certificate names mother **Jane formerly Wade**. Free GRO online MMN checks (22 Dec) across four earlier children born 1840–1850 (Mary, William, Henry, James) in matching Yorkshire districts all show **WARD**, leaning toward *Wade* as a single-entry registrar/informant variant on the 1858 registration; however, **a negative marriage search for 1837–1858 has not yet been performed** to rule out a second marriage to a Jane Wade between 1850 and 1858.
 
@@ -362,7 +372,7 @@ Any rigorous evaluation must spotlight where the chain is thinnest:
 
 | # | Weak Link / Assumption | Current Evidence | Why It Is Vulnerable |
 |---|---|---|---|
-| **1** | **M1 (Maternal parent's birth link)** | Family knowledge & civil index | Without the full birth certificate, the entire maternal side sits at **BLUE** under the Whole-Chain Rule. |
+| **1** | **M1 (Maternal parent's birth link)** | Oral family knowledge (Secondary/Undetermined information) & civil index | Without the full birth certificate, the entire maternal side sits at **BLUE** under the Whole-Chain Rule. |
 | **2** | **T1 (Dorothy Esther Thompson's parentage)** | 1895 M Birkenhead GRO MMN Warlow + 1894 marriage + family tradition | No single record yet read names *both* Albert James Shelley-Thompson and Margaret Warlow as her parents (`COL844553` PDF ordered 22 Dec, est. despatch 30 Dec 2026). |
 | **3** | **R1 & R3 (George Robinson 1894 → John 1858 → John c.1819 → William Robinson)** | GRO MMN Carr + 1901/1911 censuses (R1); 1840 York marriage + Ward/Wade MMN pattern (R3) | 1882 Robinson–Carr marriage cert (GRO certificate) paper item, posted 3 Dec 2026, overdue in international post) still unread; Ward vs. Wade (**Probable, leaning Ward**; negative marriage search for 1837–1858 not yet performed) and 1861 birthplace variance keep William Robinson **BLUE/PROBABLE**. |
 | **4** | **Magnus Smith Sr × Williamina Edwardson (1882 marriage & uncle–niece sibling link)** | 1882 St Catharine, Edge Hill parish register (p. 235, entry 470) + 1911 census (age 88, b. Unst, w/ daughter Matilda 28) + 1918 death cert (GRO certificate), age 96, informant Matilda) + 1883 Matilda birth cert | Three primary records firmly pin the 1882 groom and Matilda's father as **Magnus Smith Sr (b. 1822)**—ruling out his son Magnus Henderson Smith (b. 1858, marine engineer, father Magnus Smith). However, the underlying **uncle–niece sibling relationship** (Magnus b. 1822 and Catherine b. c. 1817 sharing Thomas Smith × Martha Jamieson) remains **Strongly Probable, not proven** (no single primary record gives Magnus's mother's maiden name or explicitly states they were siblings). Note that an uncle–niece marriage was **legally void in England in 1882** (Marriage Act 1835), though parish clergy had no civil check to detect undisclosed kinship between a groom named Smith and a bride named Edwardson. Only the separate GRO paper certificate (`COL854049`, est. ~5 Jan 2027) remains uninspected. |
@@ -419,11 +429,11 @@ Lead researcher Richard independently committed a candid self-assessment (`repor
 | **GRO `COL854079`** | William Batt × Christian Poole marriage, Dec q 1837, Langport 10/589 (paper cert) | £12.50 | Ordered 24 Dec; est. despatch **~5 Jan 2027** | Settles Batt × Poole vs. Palfrey conflict; names fathers & witnesses |
 | **ScotlandsPeople `3248864` & `3249044`** | Two 30-credit top-up packs (£7.50 each) | £15.00 | Paid 24 Dec; **12 credits remaining** (~£3.00 nominal) | Funded 24 Dec Unst/Angus OPR & statutory death downloads |
 | **24 Dec Total** | **4 GRO orders (£90.00) + 2 SP packs (£15.00)** | **£105.00** | **£97.00 net** if £8.00 duplicate refunded (**~£84.50** excl. Carr–Cole) | *Reconciled 26 Dec 2026* |
-| **Pre-24 Dec: `COL844553` (M1 & T1)** | Maternal parent full birth cert (M1, paper) & Dorothy Esther Thompson birth PDF (T1, 1895 M Birkenhead 08A/564) | *(22 Dec order)* | Ordered 22 Dec; est. despatch **30 Dec 2026** (NOT 5 Jan) | Required under Whole-Chain Rule to upgrade maternal line from BLUE to GREEN |
-| **Pre-24 Dec: 30 Nov two-item order (R1/R3)** | Two-item 30 Nov GRO order: (1) 1858 John Robinson birth PDF (**read 6 Dec 2026**); (2) 1882 John Robinson × Mary Carr marriage paper cert | *(30 Nov order)* | Paper marriage cert **posted 3 Dec 2026** (overdue in international post; NOT due 5 Jan) | Needed to confirm R1/R3 and Mary Carr's parentage; no reference collision (single two-item order) |
+| **Pre-24 Dec: `COL844553` (M1 & T1)** | Maternal parent full birth cert (M1, paper) & Dorothy Esther Thompson birth PDF (T1, 1895 M Birkenhead 08A/564) | *(22 Dec order)* | Ordered 22 Dec; est. despatch **30 Dec 2026** | Required under Whole-Chain Rule to upgrade maternal line from BLUE to GREEN |
+| **Pre-24 Dec: 30 Nov two-item order (R1/R3)** | Two-item 30 Nov GRO order: (1) 1858 John Robinson birth PDF (**read 6 Dec 2026**); (2) 1882 John Robinson × Mary Carr marriage paper cert | *(30 Nov order)* | Paper marriage cert **posted 3 Dec 2026** (overdue in international post) | Single two-item order; paper cert needed to confirm R1/R3 and Mary Carr's parentage |
 | **Collateral Marriage Certs (Held)** | 1924/1928 County Durham marriage records (three County Durham collateral marriages) | *(parked)* | Deferred; held off tree | Required to confirm father's name before adding 5 held batch-82 descendants |
 
-*Reconciliation footnote:* Earlier drafts cited two incomplete figures: **£40.50** was the evening 24 Dec batch only (`COL854049` £20.50 + `COL854079` £12.50 + ScotlandsPeople `3249044` £7.50); **£69.00** came from summing an earlier §12.1 table that understated `COL853602` by £28.50 (£16.00 vs. £44.50) and omitted one £7.50 credit pack (`3248864`). The exact price paid for the earlier Warlow PDF (`COL814312`, created 16 Dec, downloaded 18 Dec) is not recorded in the project notes; a standard GRO PDF costs £8.00.
+*Note:* The exact price paid for the earlier Warlow PDF (`COL814312`, created 16 Dec, downloaded 18 Dec) is not recorded in the project notes; a standard GRO PDF costs £8.00.
 
 ### 12.2 Priority Next Steps (Late December 2026 – Post-5 January 2027)
 1. **Request £8.00 GRO refund & chase overdue post:** Contact GRO before ~5 Jan 2027 despatch to cancel/refund the £8.00 duplicate Warlow birth PDF (Item 1 of `COL854049`), and follow up on the 1882 Robinson–Carr marriage certificate posted 3 Dec 2026 if still undelivered.
@@ -437,7 +447,7 @@ Lead researcher Richard independently committed a candid self-assessment (`repor
 
 ## Appendix A: Complete Direct Ancestor Pedigree (Ahnentafel Generations 1–9)
 
-Generated directly from `robinson-tree-latest.ged` (commit `d78d740`, 26 December 2026). All **82 filled ancestor slots** are listed below alongside their live GEDCOM source counts (`sours=0` highlights profiles requiring immediate citation attachment or verification).
+Generated from `robinson-tree-latest.ged` (commit `d78d740`, 26 December 2026) and then **manually edited** for place-name corrections (some of which are pending record verification) and to flag Bretta Jack's disproved 1834 death date. All **82 filled ancestor slots** are listed below alongside their live GEDCOM source counts (`sours=0` highlights profiles requiring immediate citation attachment or verification).
 
 | Ahnentafel # | Gen | Name | Birth | Birthplace | Death | GEDCOM Sources |
 |---:|---:|---|---|---|---|---:|
@@ -535,30 +545,30 @@ Generated directly from `robinson-tree-latest.ged` (commit `d78d740`, 26 Decembe
 | Surname | Count | Primary Geographic Region(s) |
 |---|---:|---|
 | Shelley | 42 | Staffordshire (Eccleshall, Croxton, Blymhill), Cheshire |
-| Yates | 23 | Wiltshire (Dinton, Barford St Martin), Denbighshire (Chirk), Cheshire (Birkenhead) |
 | Robinson | 23 | Yorkshire (Nun Monkton, Batley), County Durham (Wingate, Coxhoe), Cheshire (Birkenhead) |
+| Yates | 23 | Wiltshire (Dinton, Barford St Martin), Denbighshire (Chirk), Cheshire (Birkenhead) |
 | Cargill | 14 | Angus (Guthrie, St Vigeans), Perthshire, Cheshire (Bidston, Claughton) |
 | Smith | 13 | Unst (Shetland), Aberdeen, Liverpool (Toxteth Park), Cheshire |
 | Henderson | 11 | County Durham (Wingate, Castle Eden, Easington), Unst (Shetland) |
 | Lewis | 11 | Flintshire (Mold, Bistre, Kinnerton), Cheshire |
-| Shelley-Thompson | 10 | Cheshire (Birkenhead), Kent (Thanet) |
-| Thompson | 10 | Surrey (Farnham), London, Cheshire (Birkenhead) |
 | Webberley | 10 | Staffordshire |
+| Thompson | 10 | Surrey (Farnham), London, Cheshire (Birkenhead) |
+| Shelley-Thompson | 10 | Cheshire (Birkenhead), Kent (Thanet) |
 | Johnston | 8 | Unst (Shetland), Liverpool |
 | Griffiths | 7 | Flintshire (Hawarden), Cheshire |
 | Jones | 5 | England / Scotland / Wales |
 | Johnson | 5 | England / Scotland / Wales |
 | Davenport | 4 | Cheshire (Baddiley, Acton) |
-| Edwardson | 3 | Unst & Yell (Shetland), Liverpool |
-| Johnstone | 3 | England / Scotland / Wales |
-| Williams | 3 | England / Scotland / Wales |
-| Warlow | 3 | Pembrokeshire, Hampshire (Lymington), Liverpool, Cheshire (Tranmere) |
-| Batt | 3 | Somerset (Curry Mallett, Staple Fitzpaine, Langport, Taunton) |
-| Shawcross | 3 | England / Scotland / Wales |
 | Green | 3 | England / Scotland / Wales |
+| Shawcross | 3 | England / Scotland / Wales |
+| Williams | 3 | England / Scotland / Wales |
+| Batt | 3 | Somerset (Curry Mallett, Staple Fitzpaine, Langport, Taunton) |
+| Johnstone | 3 | England / Scotland / Wales |
+| Warlow | 3 | Pembrokeshire, Hampshire (Lymington), Liverpool, Cheshire (Tranmere) |
 | Gledhill | 3 | England / Scotland / Wales |
-| Benn | 2 | England / Scotland / Wales |
-| Bateman | 2 | England / Scotland / Wales |
+| Edwardson | 3 | Unst & Yell (Shetland), Liverpool |
+| Jack | 2 | England / Scotland / Wales |
+| Furber | 2 | England / Scotland / Wales |
 
 ### B.2 Major Geographic Regions
 
@@ -575,9 +585,9 @@ Generated directly from `robinson-tree-latest.ged` (commit `d78d740`, 26 Decembe
 | Shetland, Scotland | 8 | Unst (Stove, Longhouse, Watquoy, Burrafirth, Northdale), Yell |
 | England, United Kingdom | 8 | — |
 | Liverpool | 8 | — |
-| Croxton, Staffordshire. | 7 | — |
 | Staffordshire, United Kingdom | 7 | — |
 | Angus, Scotland | 7 | Guthrie, St Vigeans, Oathlaw |
+| Croxton, Staffordshire. | 7 | — |
 | Somerset, England | 6 | Curry Mallett, Staple Fitzpaine, Langport, Taunton, Muchelney |
 
 ---

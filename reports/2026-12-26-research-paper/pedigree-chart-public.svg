@@ -10,7 +10,7 @@
 <title>Pedigree</title>
 <polygon fill="white" stroke="transparent" points="-4,4 -4,-880 2046,-880 2046,4 -4,4"/>
 <text text-anchor="start" x="710" y="-861.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">Robinson–Yates Direct Ancestral Pedigree (Deceased Ancestors, Public Edition)</text>
-<text text-anchor="start" x="600" y="-850.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#555555">Green = Confirmed/Record&#45;Backed | Blue = Documented, Link Pending/Probable | Amber = Probable/Index&#45;Only | Dashed Red = Cut/Unproven Boundary</text>
+<text text-anchor="start" x="490.5" y="-850.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#555555">Green = Confirmed/Proven Chain (Whole&#45;Chain Rule) | Blue = Documented, Link Pending (M1/R1) | Amber = Strongly Probable / Pending Upstream Link | Dashed Red = Cut/Unproven Boundary</text>
 <!-- G1 -->
 <g id="node1" class="node">
 <title>G1</title>
@@ -382,7 +382,7 @@
 <!-- G5_29 -->
 <g id="node27" class="node">
 <title>G5_29</title>
-<path fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" d="M1011.5,-192C1011.5,-192 871.5,-192 871.5,-192 865.5,-192 859.5,-186 859.5,-180 859.5,-180 859.5,-168 859.5,-168 859.5,-162 865.5,-156 871.5,-156 871.5,-156 1011.5,-156 1011.5,-156 1017.5,-156 1023.5,-162 1023.5,-168 1023.5,-168 1023.5,-180 1023.5,-180 1023.5,-186 1017.5,-192 1011.5,-192"/>
+<path fill="#fff8e1" stroke="#f57f17" stroke-width="1.5" d="M1011.5,-192C1011.5,-192 871.5,-192 871.5,-192 865.5,-192 859.5,-186 859.5,-180 859.5,-180 859.5,-168 859.5,-168 859.5,-162 865.5,-156 871.5,-156 871.5,-156 1011.5,-156 1011.5,-156 1017.5,-156 1023.5,-162 1023.5,-168 1023.5,-168 1023.5,-180 1023.5,-180 1023.5,-186 1017.5,-192 1011.5,-192"/>
 <text text-anchor="middle" x="941.5" y="-177.2" font-family="Helvetica,sans-Serif" font-size="11.00">Esther Shelley</text>
 <text text-anchor="middle" x="941.5" y="-165.2" font-family="Helvetica,sans-Serif" font-size="11.00">1839–1916 Croxton, Staffs</text>
 </g>
@@ -395,7 +395,7 @@
 <!-- G5_30 -->
 <g id="node28" class="node">
 <title>G5_30</title>
-<path fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" d="M1000.5,-36C1000.5,-36 882.5,-36 882.5,-36 876.5,-36 870.5,-30 870.5,-24 870.5,-24 870.5,-12 870.5,-12 870.5,-6 876.5,0 882.5,0 882.5,0 1000.5,0 1000.5,0 1006.5,0 1012.5,-6 1012.5,-12 1012.5,-12 1012.5,-24 1012.5,-24 1012.5,-30 1006.5,-36 1000.5,-36"/>
+<path fill="#fff8e1" stroke="#f57f17" stroke-width="1.5" d="M1000.5,-36C1000.5,-36 882.5,-36 882.5,-36 876.5,-36 870.5,-30 870.5,-24 870.5,-24 870.5,-12 870.5,-12 870.5,-6 876.5,0 882.5,0 882.5,0 1000.5,0 1000.5,0 1006.5,0 1012.5,-6 1012.5,-12 1012.5,-12 1012.5,-24 1012.5,-24 1012.5,-30 1006.5,-36 1000.5,-36"/>
 <text text-anchor="middle" x="941.5" y="-21.2" font-family="Helvetica,sans-Serif" font-size="11.00">Joseph Warlow</text>
 <text text-anchor="middle" x="941.5" y="-9.2" font-family="Helvetica,sans-Serif" font-size="11.00">1844–c.1937 Liverpool</text>
 </g>
@@ -408,7 +408,7 @@
 <!-- G5_31 -->
 <g id="node29" class="node">
 <title>G5_31</title>
-<path fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" d="M1005,-88C1005,-88 878,-88 878,-88 872,-88 866,-82 866,-76 866,-76 866,-64 866,-64 866,-58 872,-52 878,-52 878,-52 1005,-52 1005,-52 1011,-52 1017,-58 1017,-64 1017,-64 1017,-76 1017,-76 1017,-82 1011,-88 1005,-88"/>
+<path fill="#fff8e1" stroke="#f57f17" stroke-width="1.5" d="M1005,-88C1005,-88 878,-88 878,-88 872,-88 866,-82 866,-76 866,-76 866,-64 866,-64 866,-58 872,-52 878,-52 878,-52 1005,-52 1005,-52 1011,-52 1017,-58 1017,-64 1017,-64 1017,-76 1017,-76 1017,-82 1011,-88 1005,-88"/>
 <text text-anchor="middle" x="941.5" y="-73.2" font-family="Helvetica,sans-Serif" font-size="11.00">Mary Ann Bowker</text>
 <text text-anchor="middle" x="941.5" y="-61.2" font-family="Helvetica,sans-Serif" font-size="11.00">1850–aft.1901 Nantwich</text>
 </g>
@@ -524,7 +524,7 @@
 <!-- G6_58 -->
 <g id="node39" class="node">
 <title>G6_58</title>
-<path fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" d="M1349.5,-194C1349.5,-194 1196.5,-194 1196.5,-194 1190.5,-194 1184.5,-188 1184.5,-182 1184.5,-182 1184.5,-160 1184.5,-160 1184.5,-154 1190.5,-148 1196.5,-148 1196.5,-148 1349.5,-148 1349.5,-148 1355.5,-148 1361.5,-154 1361.5,-160 1361.5,-160 1361.5,-182 1361.5,-182 1361.5,-188 1355.5,-194 1349.5,-194"/>
+<path fill="#fff8e1" stroke="#f57f17" stroke-width="1.5" d="M1349.5,-194C1349.5,-194 1196.5,-194 1196.5,-194 1190.5,-194 1184.5,-188 1184.5,-182 1184.5,-182 1184.5,-160 1184.5,-160 1184.5,-154 1190.5,-148 1196.5,-148 1196.5,-148 1349.5,-148 1349.5,-148 1355.5,-148 1361.5,-154 1361.5,-160 1361.5,-160 1361.5,-182 1361.5,-182 1361.5,-188 1355.5,-194 1349.5,-194"/>
 <text text-anchor="middle" x="1273" y="-180.2" font-family="Helvetica,sans-Serif" font-size="11.00">Joseph Shelley (1793–1854)</text>
 <text text-anchor="middle" x="1273" y="-168.2" font-family="Helvetica,sans-Serif" font-size="11.00">&amp; Hannah Lowe (1797–1882)</text>
 <text text-anchor="middle" x="1273" y="-156.2" font-family="Helvetica,sans-Serif" font-size="11.00">Eccleshall, Staffs</text>
@@ -606,7 +606,7 @@
 <!-- G7_116 -->
 <g id="node45" class="node">
 <title>G7_116</title>
-<path fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" d="M1582,-194C1582,-194 1437,-194 1437,-194 1431,-194 1425,-188 1425,-182 1425,-182 1425,-160 1425,-160 1425,-154 1431,-148 1437,-148 1437,-148 1582,-148 1582,-148 1588,-148 1594,-154 1594,-160 1594,-160 1594,-182 1594,-182 1594,-188 1588,-194 1582,-194"/>
+<path fill="#fff8e1" stroke="#f57f17" stroke-width="1.5" d="M1582,-194C1582,-194 1437,-194 1437,-194 1431,-194 1425,-188 1425,-182 1425,-182 1425,-160 1425,-160 1425,-154 1431,-148 1437,-148 1437,-148 1582,-148 1582,-148 1588,-148 1594,-154 1594,-160 1594,-160 1594,-182 1594,-182 1594,-188 1588,-194 1582,-194"/>
 <text text-anchor="middle" x="1509.5" y="-180.2" font-family="Helvetica,sans-Serif" font-size="11.00">James Shelley (1760–1838)</text>
 <text text-anchor="middle" x="1509.5" y="-168.2" font-family="Helvetica,sans-Serif" font-size="11.00">&amp; Mary Furber (1760–1831)</text>
 <text text-anchor="middle" x="1509.5" y="-156.2" font-family="Helvetica,sans-Serif" font-size="11.00">Blymhill / Eccleshall, Staffs</text>
