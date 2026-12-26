@@ -213,13 +213,8 @@ Parked for the signed-in subscription pass (no new spend):
 - Still open, subscription image: the 1881 census reads James for the son aged 5, while the baptism and burial name Samuel. A baptism or burial image, or the birth registration, might show whether James and Samuel are the same child. No new spend proposed.
 
 
-## UPDATE 26 Dec 2026 (~12:35 AM ET) — batch 85, Paid queue additions
+## UPDATE 26 Dec 2026 — Paid queue correction
 
-Parked for Glyn's Pay tap. No new spend. Generic record types only; living-person detail is in the private repo.
+Removed the two generic GRO marriage certificates added in batch 85, because neither had an exact index reference (volume/page). They will be re-added only with an exact volume/page after free and subscribed sources are exhausted.
 
-| # | Site and exact record | Cost | Settles (current evidence) | Next step once bought | Priority |
-|---|---|---|---|---|---|
-| P18 | GRO marriage certificate to tie a Henderson-descendant marriage (the children's generation of David Henderson's sons). Exact index reference to be chosen once a candidate marriage is selected. | £12.50 each | Settles a living-relative link. Free marriage index gives no age or parents, so candidate marriages are not tied. | Read ages, fathers and witnesses, then trace the next generation. | Morning review |
-| P19 | GRO marriage certificate to tie a Goldsworthy-descendant marriage. Exact index reference to be chosen once a candidate marriage is selected. | £12.50 each | Settles a living-relative link for the next generation. Candidate marriages exist on the free index but are not tied. | Read ages, fathers and witnesses. | Morning review |
-
-Running total for these two new items: £25.00 if one certificate of each is ordered. Nothing ordered.
+**Running total for the batch 85 additions: £0.00** (previously £25.00; reduced by £25.00). Earlier Paid queue items and their totals are unchanged. Nothing ordered.
