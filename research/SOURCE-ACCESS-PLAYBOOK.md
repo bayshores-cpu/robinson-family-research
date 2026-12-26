@@ -274,3 +274,7 @@ Clicking a page number in FreeBMD opens the other entries on that register page 
 ### FreeBMD rate limit (25 Dec 2026, batch 73)
 - FreeBMD search posts can return **HTTP 429 "Access blocked … rate-limit"** after heavy scripted use, especially letter-by-letter sweeps of a common surname across many years. Stop the sweep when this happens; do not try to get around the block. FreeCEN and FreeREG stayed available during the block.
 - While FreeBMD is blocked, use FreeCEN (1841–1891, some 1901/1911) and FreeREG, and retry FreeBMD later. Do not record a FreeBMD "no results" from a blocked session: a 429 page parses as no results.
+
+### FreeCEN common-surname searches (25 Dec 2026, batch 77)
+- A FreeCEN search on a common surname (for example Robinson) with no county can return "more than 1000 results" and then show almost no rows, so a birthplace match can be missed. Limit the search to one county (chapman code, for example NRY, WRY, DUR) and a narrow birth-year range, then filter the rows by birthplace.
+- FreeBMD results laid out one field per line are missed by the older parser, which then reports NO RESULTS even though the page lists entries. Read the result text field by field before recording a nil. This is a parsing issue, not a block.
