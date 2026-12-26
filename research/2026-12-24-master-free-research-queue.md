@@ -168,7 +168,14 @@ These were found during the evening free sweep. Each would upgrade a PROBABLE li
 ## UPDATE 25 Dec 2026 (~11:20 AM ET) — FreeREG/FreeCEN checks (batch 71); SP Jan-5 queue unchanged but corroborated
 - **Aaron Carr's parents = Robert Carr (tailor) × Mary Whitaker — STRONGLY PROBABLE, free BT found** (Kelloe baptism 2 Jun 1826, father Robert Carr tailor, matches the 1852 marriage record's groom-father). HOLD off tree pending independent second assessment (ChatGPT). No purchase needed — the baptism is a free record. If second assessment confirms, accept the existing "Robert Carr / Mary Whitacar" hints on Aaron Carr (id 262824975470).
 - **SP Jan-5 images now census-corroborated (keep in queue, buy after SP reopens 5 Jan, spend from the 12 on-hand credits, image=6cr):**
-  - 818/5 — 1861 Dalton marriage of Jane Bell's parents: FreeCEN 1861 puts John Bell (b.Middlebie) × Helen (b.Cummertrees) + dau Jane 21 (b.Annan) in Dalton piece 818 — same district as 818/5, so the image is correctly targeted. Priority.
+  - 818/5 — 1861 Dalton marriage of **David Henderson × Jane Bell** (their own marriage, not Jane Bell's parents' marriage; corrected 25 Dec evening). The image should name both spouses' parents. FreeCEN 1861 puts John Bell (b.Middlebie) × Helen (b.Cummertrees) + dau Jane 21 (b.Annan) in Dalton piece 818 — same district as 818/5. Priority.
   - 840 30/118 — OPR birth David Henderson: 1841+1861 censuses confirm David Henderson × Agnes Byers of Lochmaben with son David (1 in 1841, 20 in 1861).
   - 813/B 10/8 — OPR birth Jane Bell, Brydekirk.
 - FreeCEN has no 1851 Dumfriesshire coverage; FreeREG has no Kelloe marriages 1840–59 (logged to playbook). No new paid items this batch.
+
+## UPDATE 25 Dec 2026 (~8:30 PM ET) — evening free pass (batch 72)
+- **Correction:** SP 818/5 = 1861 Dalton marriage of David Henderson × Jane Bell (their own marriage), not Jane Bell's parents' marriage. Note above corrected.
+- Mother's-side collaterals: Warlow line advanced (George Picton Warlow's marriages 1899/1907 both on pages listing a Cater bride; a 1914 son with MMN Cater named "Russell Picton" in the London Gazette 1947). PROBABLE; living-era descendants logged privately. No new CONFIRMED living relative.
+- Parked for signed-in pass (no new spend proposed):
+  - GRO online index (FREE sign-in), birth: WARLOW, Russell P, Sep q 1914, Birkenhead, 8a/958. Settles: father's name (expected George Picton Warlow). Current evidence: MMN Cater; both George Picton Warlow marriage pages (1899 8a/910, 1907 8a/1072) list a Cater bride; middle name Picton in London Gazette 38137 suppl. p.5703. Next: if the index names the father, upgrade; if silent, GRO birth certificate PDF (£8) / certificate (£12.50).
+  - Cheshire marriage register images (Findmypast, subscribed): George Picton WARLOW marriages, Jun q 1899 Birkenhead 8a/910 and Dec q 1907 Birkenhead 8a/1072. Settles: which bride (Eva Cater / Bella Robins Cater) and fathers. Cost: subscription (no new money).

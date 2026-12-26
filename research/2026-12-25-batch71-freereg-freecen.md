@@ -21,7 +21,7 @@ FreeCEN Dumfriesshire covers **1841 and 1861 only** (no 1851 data at all).
 ### (b) Jane Bell, Brydekirk/Annan — no 1841 match; one strong 1861 candidate
 - **1841: no match.** Opened all 189 John Bell households in Dumfriesshire; none has wife Helen/Ellen + daughter Jane ~2 + a Bryden. Brydekirk-address Bells in 1841 don't fit.
 - **1861 Dalton, Rammerscales (piece 818, ED1, p3, sch11):** John Bell, 45, Farmer 150 acres, b. Middlebie; **Helen, 44, b. Cummertrees; Jane, dau, 21, unmarried, b. Annan;** Mary 17, James 14, Robert 12 (all b. Annan). Jane 21 ⇒ ~1839/40 birth; Brydekirk was in civil parish of Annan, so "b. Annan" fits; parents John & Helen match the SP index. Helen's maiden surname not given in census. → **PROBABLE**, pending SP image.
-- NOTE: this household sits in **piece 818 (Dalton)** — the SAME place as the queued SP 1861 Dalton marriage image **818/5** for Jane Bell's parents' marriage. The census now corroborates that the Jan-5 SP image is correctly targeted.
+- NOTE: this household sits in **piece 818 (Dalton)** — the SAME place as the queued SP 1861 Dalton marriage image **818/5**, which is the 1861 marriage of David Henderson × Jane Bell themselves (not Jane Bell's parents' marriage; corrected 25 Dec evening). The census now corroborates that the Jan-5 SP image is correctly targeted.
 
 ## Net
 - No tree edits from this batch (strongly-probable Aaron parents held for second assessment; Henderson/Bell parentage still needs SP images). Jan-5 SP queue (818/5 marriage; OPR births 813/B 10/8 Jane Bell, 840 30/118 David Henderson) UNCHANGED but now census-corroborated.

@@ -162,3 +162,4 @@ Status 25 Dec 2026:
 - Henderson descendant line WORKED — confirmed living relatives found and recorded privately (see private repo file dated 25 Dec); being added to the tree as Private. One confirmed child died in infancy (1942); one probable grandchild held off the tree.
 - Mother's side (Yates/Thompson/Cargill) — in progress.
 - Each confirmed living relative's name sent to Chief of Staff to pass to Glyn (not written here).
+- 25 Dec evening (batch 72): mother's-side collaterals worked on free sources (Warlow, Scarratt, Batt; Yates: John Hubert). No new CONFIRMED living relative; PROBABLE Warlow chain held privately. SP 818/5 label corrected (David Henderson × Jane Bell's own 1861 Dalton marriage). See research/2026-12-25-batch72-evening-maternal-collaterals.md.
