@@ -207,3 +207,7 @@ Parked for the signed-in subscription pass (no new spend):
 - 1911 or 1921 census, or the 1939 Register, for Harry Robinson × Elizabeth Snowdon (m. Sep q 1921 Easington 10a/941). Settles whether this Harry is George's brother, born about 1892, Coxhoe.
 - Wirral / Birkenhead census households, 1871–1911, of John Scarratt × Rosetta Thompson. Settles which Wirral Scarratt births are their children. Current evidence: Joseph Thompson Scarratt, Mar q 1868 Wirral 8a/401, PROBABLE son; other births POSSIBLE.
 - 1881–1911 census images and Durham marriage images for Henderson siblings David, James, William, Joseph and Jane E. Settles spouses. FreeCEN has only the 1871 household, and the Easington marriage pages do not print spouse surnames before 1912.
+
+## UPDATE 25 Dec 2026 (~11:45 PM ET) — batch 78
+- The batch 76 subscription items for Daisy's married surname and for Agnes Ellen Henderson's 1886 marriage are now answered by the subscription pass, with the Daisy name corrected to Barons. See research/2026-12-25-batch78-subscription-fold-in.md.
+- Still open, subscription image: the 1881 census reads James for the son aged 5, while the baptism and burial name Samuel. A baptism or burial image, or the birth registration, might show whether James and Samuel are the same child. No new spend proposed.
