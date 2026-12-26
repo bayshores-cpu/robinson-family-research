@@ -218,3 +218,6 @@ Parked for the signed-in subscription pass (no new spend):
 Removed the two generic GRO marriage certificates added in batch 85, because neither had an exact index reference (volume/page). They will be re-added only with an exact volume/page after free and subscribed sources are exhausted.
 
 **Running total for the batch 85 additions: £0.00** (previously £25.00; reduced by £25.00). Earlier Paid queue items and their totals are unchanged. Nothing ordered.
+
+## UPDATE 26 Dec 2026 (~11:00 AM ET) — free index retry, Warlow and Batt/Yates
+- FreeBMD is working again. Russell P Warlow, Sep q 1914, Birkenhead, 8a/958, MMN Cater, and Daisy Teggins Batt, Mar q 1904, Taunton, 5c/269, rechecked. New lead: Robert Yates, Dec q 1900, Bridgwater, 5c/315, POSSIBLE as Christiana's son Robert Batt. No marriage tied to Christiana. GRO online index still needs a free signed-in browser pass. No BNA corroborating snippet found. See research/2026-12-26-warlow-batt-yates-free-index-retry.md. No new paid items; no tree edits.
