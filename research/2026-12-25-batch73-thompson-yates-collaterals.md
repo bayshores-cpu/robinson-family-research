@@ -61,3 +61,22 @@ From about 9:05 PM ET, FreeBMD search posts returned HTTP 429 "Access blocked �
 - 1939 Register, Thanet: Charles Albert J Shelley-Thompson (b. 14 Feb 1895) and Lilian Doris J Shelley-Thompson (b. 30 Nov 1896). Settles whether they are husband and wife, and names anyone else in the household.
 - Birth indexes with mother's maiden name, or birth certificates, for Emily Batt (~1892 Otterford), Robert Batt (~1901 Bridgwater) and Daisy Batt (~1905 Creech St Michael), and Emma Yates (Mar q 1890 Taunton 5c/311). Settles the mother's name and whether Emma and Emily are one child.
 - Marriage index, Christiana Yates or Christiana Batt, 1891–1911, Taunton / Bridgwater / Wellington districts. Settles whether she married and to whom.
+
+
+## Addendum, ~9:40 PM ET — FreeBMD available again
+
+FreeBMD answered again by about 9:30 PM ET. Checks below were paced, one query at a time.
+
+### Sarah Yates (b. 26 Feb 1863, Chirk)
+- FreeBMD marriage, Jun q 1886, Wrexham, 11b/379, Sarah Yates. The register page lists only two people: **EVANS, Albert** and **Yates, Sarah**. Before 1912 the page does not print the spouse's surname, but with only one groom and one bride on the page, the couple is Sarah Yates × Albert Evans. No other Sarah Yates marriage in Wrexham, Ellesmere, Oswestry or Chester, 1881–1891.
+- With the 1891 visitor "Sarah Evans, married, 28, born Chirk" and son Bertie, 4, born Ohio, in Benjamin and Emma Yates's household, this is **PROBABLE (strong)** that Sarah Yates married Albert Evans, Jun q 1886, Wrexham, and that the 1891 visitors are she and her son. Not CONFIRMED: the index does not name her father, and the census does not call her a daughter.
+- No Evans birth with mother's maiden name Yates, 1886–1910. Expected, because mother's maiden name is not printed before Sep 1911. Not evidence against children.
+- FreeCEN has no later entry for Sarah Evans born Chirk beyond 1891.
+
+### Christiana's children
+- Births: no Emily Batt in Taunton, Wellington or Bridgwater, 1891–93. One Taunton birth, Jun q 1893, is Ethel May Batt, not Emily. No Robert Batt birth in Bridgwater, 1899–1902. **Daisy Teggins Batt, Mar q 1904, Taunton, 5c/269: PROBABLE** the Daisy aged 6 in 1911, born Creech St Michael (Taunton district). The middle name Teggins is unexplained.
+- Emma Yates, Mar q 1890, Taunton, 5c/311, remains the only Taunton Emma Yates birth in 1890. No Emma Yates death in Taunton or Bridgwater, 1890–1900.
+- Marriages: Emily Batt, Jun q 1909, Taunton, 5c/576. The page lists Batt, Emily; Hartnell, Elsie Dora; Lock, William; Maynard, William Ewart. Spouse not identifiable. POSSIBLE her marriage.
+- **Robert Batt × Mary A Mitchell, Sep q 1931, Taunton, 5c/625**, both sides on the page. POSSIBLE the Robert born about 1901 (he would be about 30). Not tied.
+- No Daisy Batt marriage in Taunton, Bridgwater or Wellington, 1922–1940.
+- No death of Christiana Batt or Christian Batt, 1911–1970.
