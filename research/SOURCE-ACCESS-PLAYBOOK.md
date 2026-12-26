@@ -270,3 +270,7 @@ Only genuinely post-2007 births (e.g. ~2010+ great-grandchildren) still need the
 
 ### FreeBMD register-page views (25 Dec 2026, batch 72)
 Clicking a page number in FreeBMD opens the other entries on that register page (marriage spouse pairings from 1912; before 1912 the other brides and grooms on the page). The rows are drawn by JavaScript, so the stripped page text looks empty. The entries are in the HTML source as `var searchData = new Array (...)` (URL-encoded, semicolon-separated). Read that array. The page link must be fetched in the same session, with the `db` and `v` values from the search result.
+
+### FreeBMD rate limit (25 Dec 2026, batch 73)
+- FreeBMD search posts can return **HTTP 429 "Access blocked … rate-limit"** after heavy scripted use, especially letter-by-letter sweeps of a common surname across many years. Stop the sweep when this happens; do not try to get around the block. FreeCEN and FreeREG stayed available during the block.
+- While FreeBMD is blocked, use FreeCEN (1841–1891, some 1901/1911) and FreeREG, and retry FreeBMD later. Do not record a FreeBMD "no results" from a blocked session: a 429 page parses as no results.
