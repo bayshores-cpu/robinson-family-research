@@ -211,3 +211,15 @@ Parked for the signed-in subscription pass (no new spend):
 ## UPDATE 25 Dec 2026 (~11:45 PM ET) — batch 78
 - The batch 76 subscription items for Daisy's married surname and for Agnes Ellen Henderson's 1886 marriage are now answered by the subscription pass, with the Daisy name corrected to Barons. See research/2026-12-25-batch78-subscription-fold-in.md.
 - Still open, subscription image: the 1881 census reads James for the son aged 5, while the baptism and burial name Samuel. A baptism or burial image, or the birth registration, might show whether James and Samuel are the same child. No new spend proposed.
+
+
+## UPDATE 26 Dec 2026 (~12:35 AM ET) — batch 85, Paid queue additions
+
+Parked for Glyn's Pay tap. No new spend. Generic record types only; living-person detail is in the private repo.
+
+| # | Site and exact record | Cost | Settles (current evidence) | Next step once bought | Priority |
+|---|---|---|---|---|---|
+| P18 | GRO marriage certificate to tie a Henderson-descendant marriage (the children's generation of David Henderson's sons). Exact index reference to be chosen once a candidate marriage is selected. | £12.50 each | Settles a living-relative link. Free marriage index gives no age or parents, so candidate marriages are not tied. | Read ages, fathers and witnesses, then trace the next generation. | Morning review |
+| P19 | GRO marriage certificate to tie a Goldsworthy-descendant marriage. Exact index reference to be chosen once a candidate marriage is selected. | £12.50 each | Settles a living-relative link for the next generation. Candidate marriages exist on the free index but are not tied. | Read ages, fathers and witnesses. | Morning review |
+
+Running total for these two new items: £25.00 if one certificate of each is ordered. Nothing ordered.
