@@ -14,3 +14,29 @@ Richard · Research. Free, no-login sources only. Historical, deceased people on
 - A Find a Grave search for Thomas Smith did not apply the Shetland location filter, so it is not counted as a negative result.
 
 **Remaining:** signed-in free index check on ScotlandsPeople OPR deaths and Findmypast SCOT/OPR, to confirm the transcription missed nothing. No specific paid image is identified; do not repurchase the 1817 marriage (011 10/91), already held.
+
+## RQ-003 — Martha Johnsdaughter / Jameson
+
+**NEW: Martha Smith, widow, 72, born Scotland, was a lodger at Brunswick Place, Toxteth Park, in the 1861 census, in the schedule immediately before Magnus Smith's household. PROBABLE (strong) that she is Magnus's mother.**
+
+- [FreeCEN 1861](https://www.freecen.org.uk/search_records/59034fc4e9379091b15226b3/martha-smith-1861-lancashire-toxteth-park-1789-): RG9/2697, folio 86, page 42, **schedule 212**, Brunswick Place, Toxteth Park. Arthur Leask, head, 28, mariner, Scotland; Sinclair Leask, wife, 27, Scotland; Isabella Leask, daughter, 1, Liverpool; **Martha Smith, lodger, widow, 72, none, Scotland**.
+- [FreeCEN 1861](https://www.freecen.org.uk/search_records/59034fc4e9379091b15226b5/): same piece, folio, page and street, **schedule 213**: Magnus Smith, 39, with his family.
+- The already-held image of this page (previously saved locally as `/workspace/1861-census-Magnus-Smith-Toxteth.jpg`; not republished here) was checked on 27 Dec and confirms the Martha Smith entry at the top of the page: lodger, widow, 72, born Scotland.
+- Age and status agree with the 1851 Aberdeen census, where Martha Smith, Magnus's widowed mother, was 62 and born in Shetland ([FreeCEN](https://www.freecen.org.uk/search_records/5902671be9379091b1cbaa31/magnus-smith-1851-aberdeenshire-aberdeen-1823-)). Leask is a common Shetland surname, but no relationship between the Leasks and Martha is recorded. The 1861 entry does not itself state a relationship to Magnus, so the identification is not graded CONFIRMED.
+
+**Consequence:** previous searches for Martha's death concentrated on Scotland and on 1851–1861. She was probably alive in England in April 1861. Search English death and burial records from April 1861 onward. An English adult death entry would not name her parents.
+
+**FreeBMD deaths, Martha Smith, 1861–1865**, Liverpool-area candidates (all POSSIBLE only; the index before 1866 gives no ages):
+- West Derby, Jun qtr 1861, 8b/266
+- West Derby, Sep qtr 1862, 8b/233
+- West Derby, Mar qtr 1863, 8b/329
+- West Derby, Mar qtr 1863, 8b/391
+- Liverpool, Mar qtr 1862, 8b/106
+
+**Other free checks:**
+- [Shetland FHS Unst OPR Deaths](https://members.shetland-fhs.org.uk/wp-content/uploads/2022/07/Unst-OPR-Deaths.pdf): no Martha under Smith, Jameson, Jamieson or Johnson. John Jameson deaths: 23 Nov 1845, Upswell (entry 68), and 1850, Bighton, South Voe (entry 170); neither gives an age or a family relationship.
+- FreeCEN 1841 Unst: [John Jameson, 70, agricultural labourer, Bighton, with Janet Jameson, 70](https://www.freecen.org.uk/search_records/59047fbce9379091b15a241c); [John Jameson, 60, farmer and fisherman, Baliasta, with Elizabeth, 65, Peter, 30, and Thomas, 25](https://www.freecen.org.uk/search_records/59047fbfe9379091b15a27a5). These households were noted in earlier helper research. Neither is at Greenfield, and neither identifies Martha's parents. The Bighton couple is compatible with, but not shown to be, the John Jamison and Jannet Williamsdaughter married in Mid & South Yell in 1781.
+- FreeCEN: no Martha Jameson or Jamieson born 1784–1796 in Shetland or Aberdeenshire; no Martha Smith born 1784–1796 in Shetland or Aberdeenshire in 1861, or in Lancashire or Cheshire in 1871.
+- FreeREG: no Martha Jameson or Jamieson records in Shetland or Aberdeenshire, 1750–1880; no Martha Smith burials there, 1830–1880. Lancashire Martha Smith burials 1861–1875: 33 results, none in Toxteth; the only Liverpool one is a Quaker burial on 30 Jul 1862, with no known connection.
+
+**Parents remain unresolved.** Martha Joan Jameson, baptised 27 Feb 1791, daughter of John Jameson of Greenfield, remains the previous candidate; her mother is still unknown. No tree edit.

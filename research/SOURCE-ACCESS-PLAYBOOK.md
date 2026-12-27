@@ -281,3 +281,7 @@ Clicking a page number in FreeBMD opens the other entries on that register page 
 
 ### 1939 Register later-surname annotations (25 Dec 2026, batch 78)
 - A later surname written in blue or red above a 1939 Register name can be misread (B read as A, so Barons was read as Aarons). Enlarge the annotation, then check FreeBMD for a marriage of the original surname to the annotated surname. From 1912 the FreeBMD marriage page prints the spouse surname, so the pairing can be confirmed on the free index. Daisy Batt, Tavistock, 1939, annotation BARONS: Daisy Batt × Gilbert Barons, Jun q 1950, Tavistock, 7a/1629.
+
+### Searching for Shetland migrants in England, and adjacent census schedules (27 Dec 2026)
+- When a Shetland person disappears from Scottish and Shetland records, search FreeCEN in the English county where their children later lived. Martha Smith, Magnus Smith's mother, was absent from FreeCEN in Shetland and Aberdeenshire after 1851 but appears in **Lancashire (Toxteth) in 1861**, as a lodger in another household.
+- Re-read the **whole page** of an already-held census image, including neighbouring schedules. The saved 1861 image of Magnus Smith's household (RG9/2697 f86 p42, schedule 213) also shows Martha Smith in schedule 212 at the top of the same page. FreeCEN record IDs for neighbouring people may be close, but verify by opening the household.
