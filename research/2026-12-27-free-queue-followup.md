@@ -109,3 +109,16 @@ No tree edit.
 - FreeBMD death candidates for John J Robinson, none identified as this man: September 1921, Guisborough, aged 61, 9d/495; June 1922, Stockton, aged 64, 10a/108; March 1938, Northallerton, aged 79, 9d/667. The Stockton and Northallerton entries are geographically nearer to Picton.
 - Free newspaper and web searches for John Joseph Robinson with Picton or Cassop found no relevant notice. Internet Archive full-text search returned none; Trove returned HTTP 418.
 - **Remaining:** optional subscribed census check, 1871–1911, to trace the Cassop-born farmer to Picton, and British Newspaper Archive for his death. No tree edit.
+
+## RQ-015 — Norman Robinson and the 1930 marriage
+
+**Result: John and Norman remain probable twins; Norman's 1901 death remains probable. The 1930 marriage hint is indexed under Norman, not John, and should not be transferred to his brother John.**
+
+- [FreeBMD](https://www.freebmd.org.uk/search), births, March quarter 1900, Easington, 10a/474: John Robinson and Norman Robinson are consecutive entries on the same index page. The earlier [24 December notes](2026-12-24-exhaustive-session-findings.md) list both under mother's maiden name Carr and record both boys, aged 1, in the 1901 Castle Eden household (RG13/4685, folio 108, page 47). Norman is absent from the 1911 household.
+- FreeBMD death: Norman Robinson, aged 1, June quarter 1901, Easington, 10a/243. **PROBABLE** identification, as previously recorded.
+- FreeBMD marriage: **Norman Robinson**, spouse surname **Wood**, September quarter 1930, Sedgefield, 10a/424. The earlier hint named the bride Elsie S Wood. FreeBMD shows no John Robinson marriage in Sedgefield or Easington in 1930.
+- Another **Norman Robinson** was born June quarter 1900, **Sedgefield**, 10a/111. He is a **POSSIBLE** candidate for the 1930 Sedgefield groom.
+- The earlier [12 December review of John Robinson (1900–1971)](../reviews/richard-2026-12-12-john-robinson-1900.md) gives John's own birth date as 23 February 1900 and his wife in 1939 as Margaret Eleanor, with a strongly probable marriage to Margaret E Sedgwick in 1925. The 1939 Register hint attached to Norman gave the same birth date. It may be a misindexed or duplicate hint; the image needs checking. Do not reassign the 1930 marriage to John.
+- FreeBMD later death candidates for a Norman Robinson born about 1900: March 1956, Durham East, aged 62, 1a/457; December 1964, Durham South East, aged 64, 1a/668. Neither is identified.
+- FreeREG Durham and North Riding, Norman Robinson, 1900–1940, all record types: no results. FreeCEN Durham, Norman Robinson born 1899–1901: no results. The Durham County Council local index failed over HTTPS. Free web and Internet Archive searches for the 1930 marriage found no relevant notice.
+- **Remaining:** Ancestry or Findmypast 1939 Register image and 1911/1921 censuses for Norman Robinson born 1899–1900, County Durham; GRO index mother's maiden name for the Sedgefield birth; British Newspaper Archive, September–October 1930, Robinson–Wood. No tree edit.
