@@ -52,3 +52,22 @@ Richard · Research. Free, no-login sources only. Historical, deceased people on
 - The [1851 household of Magnus Smith](https://www.freecen.org.uk/search_records/5902671be9379091b1cbaa31/magnus-smith-1851-aberdeenshire-aberdeen-1823-) contains only his infant daughter Johanna, 7 months, born Aberdeen. She must not be confused with the adult Johann Smith, domestic servant, who died in Aberdeen in 1858 (168/1/407, image already held).
 
 The earlier evidence and the 27 Dec sibling-link findings are unchanged. **Remaining:** Ancestry.com and Findmypast 1851 Scotland census, and the free ScotlandsPeople census index.
+
+## RQ-005 — Yell, Edward Donaldson and Bretta Jack
+
+**Result: parents of Edward Donaldson and Bretta Jack remain unidentified.**
+
+- [Shetland FHS parish map](https://www.shetland-fhs.org.uk/research/parish-map), read 27 Dec 2026, describes the surviving Mid & South Yell registers:
+  - Marriages listed under South Yell: 1730–1783, with **a gap from November 1774 to January 1780**. The separate Mid Yell entry lists marriages 1800–1820. North Yell marriages begin in 1801.
+  - Baptisms: 1730–1772, blank June 1744–April 1760; another Mid Yell entry gives 1723–1821, blank October 1758–January 1771.
+  - Burials: none, apart from a single 1740 burial entry under Mid Yell and one 1833 entry in the later combined register.
+  - **Additional source:** Shetland Archives **D23/154/10**, including baptisms 1778–1801, **"Neglected entries" D23/154/10/5**. These supplementary baptisms may name other children of Edward and Bretta or relatives of the Jack family.
+- The stated marriage gap overlaps the couple's marriage. The already-held image nevertheless records Edward Donaldson and Bretta Jack married **21 October 1778 at Niveshoull, Yell** (006 10/235). The gap therefore cannot be read as meaning that every entry from those years is absent. See [24 Dec image readings](2026-12-24-scotlandspeople-p5-p6-p10-findings.md).
+- **Correction to the queue:** the Unst death of Bretta Jack on 17 April 1834 (OPR 011, ref. 20/193) was already viewed on 24 Dec. She was **aged 17**, so she was not the 1778 bride. Do not buy or search that image again. The older Bretta's death remains unknown.
+- FreeREG Shetland: Jack, 1740–1855, gave only two Papa Stour burials (Christian Jack, Jul 1774; Margaret Jack, Dec 1783). Donaldson, 1730–1855, and Edwardson burials, 1730–1855: no results. FreeREG does not appear to cover Yell or Unst.
+- FreeCEN Shetland: no Edward Donaldson born 1730–1770. [Edward Edwardson, 89, Bighton, Unst, 1841](https://www.freecen.org.uk/search_records/59047fb8e9379091b15a1a4a), lived in the household of Magnus Edwardson, 36. This agrees with the previously recorded Bayanne entry for Edward at Bighton; the 1841 census gives no relationships or parents.
+- [FreeCEN 1841 Yell](https://www.freecen.org.uk/search_records/59047f73e9379091b1597b59): Ursula Jack, 80, pauper, West Brough, in the household of John Christie. No evidence connects her to Bretta.
+- [Shetland FHS Unst OPR Deaths](https://members.shetland-fhs.org.uk/wp-content/uploads/2022/07/Unst-OPR-Deaths.pdf): no death of an Edward Donaldson or Edward Edwardson. Other entries: Catherine Edwardson, 1848, aged 87, Gunister; Ann Jack, 1853, aged 84, Westing; Margery Donaldson, 1854, aged 70, Norwick. None is linked to this couple.
+- The Shetland Archives online catalogue returned a page requiring JavaScript; the catalogue entry itself was not read.
+
+No tree edit.
