@@ -234,3 +234,18 @@ Removed the two generic GRO marriage certificates added in batch 85, because nei
 
 ## UPDATE 27 Dec 2026 — For Glyn when back (archive only)
 - **RQ-005:** Shetland Archives **D23/154/10/5**, Mid & South Yell "Neglected entries", baptisms 1778–1801, listed by the Shetland FHS parish map. Could name further children of Edward Donaldson and Bretta Jack or other Jack families. Cost unknown; no online image found. **Parked indefinitely** under the 27 Dec rule: only records viewable online immediately are eligible for purchase. No contact without Glyn's approval. First check in a signed-in browser whether the catalogue has a digital copy.
+
+## UPDATE 27 Dec 2026 — Paid queue, conditional items from today's free pass
+Nothing bought. All require Glyn's Pay tap. Prices below are those previously recorded in this queue and should be rechecked. GRO PDFs were previously ordered, but delivery is not immediate; under the 27 Dec rule, park these indefinitely unless the item is confirmed to be viewable online immediately.
+
+| Site and exact record | Cost | Settles (current evidence) | Next step once bought |
+|---|---|---|---|
+| GRO, death: Charles H M Cargill, Jun qtr 1960, Liverpool North 10d/394 (RQ-009) | PDF previously £8; paper £12.50 | Whether this is Charles Hector M Cargill, son of Arthur Cargill and Emily Warburton. Current evidence: matching initials, age 60, nearby district. PROBABLE (strong). | If confirmed, consider adding the death to the tree with citation. |
+| GRO, birth: Emma Jane Barnett, Mar qtr 1877, Birkenhead 8a/500 (RQ-019) | PDF previously £8; paper £12.50 | Emma Jane Barnett's parents. Current evidence: only Birkenhead birth of that name found 1870–1879; her 1937 death age implies birth about 1878–79. POSSIBLE. | Check the 1904 Bidston marriage register first; buy only if that names the same father. |
+| GRO, death: Albert Griffiths, Sep qtr 1932, Chester 8a/388 (RQ-019) | PDF previously £8; paper £12.50 | Death of Lilian Warburton Cargill's husband. Current evidence: age 39 fits a birth about 1893. POSSIBLE; an alternative burial exists at Penymynydd in 1937. | Check the informant. |
+| GRO, death: Norman Robinson, Jun qtr 1901, Easington 10a/243 (RQ-015) | PDF previously £8; paper £12.50 | Confirms the infant death of Norman, son of John Robinson and Mary Carr. Current evidence: age 1, same district as his birth. PROBABLE. Low priority. | Record confirmation. |
+| GRO, marriage: Thomas William Robinson, Jun qtr 1908, Auckland 10a/422 (RQ-016) | PDF previously £8; paper £12.50 | Identifies the 1908 groom and his father, distinguishing him from Thomas William Robinson of Coxhoe. Current evidence: different marriage date and place. PROBABLE different man. Low priority. | Record rejection or link. |
+
+Running total if all five were bought as PDFs: £40; as paper certificates: £62.50. None is recommended for purchase before the browser checks above.
+
+- Browser hand-off for all rows worked on 27 Dec: [exact search specifications](2026-12-27-free-queue-followup.md#browser-hand-off--27-december-2026).
