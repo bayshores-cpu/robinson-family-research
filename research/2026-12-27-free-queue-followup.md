@@ -17,6 +17,21 @@ Richard · Research. Free, no-login sources only. Historical, deceased people on
 
 **Remaining:** signed-in free index check on ScotlandsPeople OPR deaths and Findmypast SCOT/OPR, to confirm the transcription missed nothing. No specific paid image is identified; do not repurchase the 1817 marriage (011 10/91), already held.
 
+### ScotlandsPeople index pass — 27 Dec PM (RQ-002)
+
+Signed-in ScotlandsPeople index search, free index only. **No credits spent; balance still 68.**
+
+**Result: Thomas Smith's death NOT FOUND in Unst, 1833–1855.**
+
+OPR Shetland adult "Thomas Smith" deaths found elsewhere:
+- Walls/Sandness/Papa Stour/Foula, 04/02/1840, age 86 (ref 012, 20/131)
+- Lerwick, 20/11/1848, age 63 (ref 005, 20/189)
+- Lerwick, 20/02/1852, age 71 (ref 005, 20/195)
+- Lerwick, 22/04/1853, age 59 (ref 005, 20/199)
+- Also an infant, Thomas Morton Smith, 27/12/1833, Lerwick.
+
+None of these is in Unst, and the index shows no spouse, so none is identifiable as Martha's husband. Statutory deaths, 1855: none. **The search for Thomas Smith's death remains open.**
+
 ## RQ-003 — Martha Johnsdaughter / Jameson
 
 **Assessment, 27 Dec 2026 (supersedes the earlier correction in commit 24014bd): Martha Smith, widow, 72, born Scotland, in the [1861 Toxteth Park census](https://www.ancestry.com/search/collections/8767/records/23086461) was PROBABLY Magnus Smith's mother and the widow of his father Thomas Smith.** The 1861 schedule does not formally label her as his mother: she was a lodger in Arthur Leask's household, schedule 212, next to Magnus's separate household, schedule 213. The [1851 Aberdeen census](https://www.freecen.org.uk/search_records/5902671be9379091b1cbaa31), however, independently records Martha Smith, widow, 62, born Shetland, as Magnus's mother. Her name, age, widowhood, Scottish birth and proximity to Magnus support the probable identification.
@@ -53,6 +68,29 @@ Richard · Research. Free, no-login sources only. Historical, deceased people on
 - FreeREG: no Martha Jameson or Jamieson records in Shetland or Aberdeenshire, 1750–1880; no Martha Smith burials there, 1830–1880. Lancashire Martha Smith burials 1861–1875: 33 results, none in Toxteth; the only Liverpool one is a Quaker burial on 30 Jul 1862, with no known connection.
 
 **Parents remain unresolved.** Martha Joan Jameson, baptised 27 Feb 1791, daughter of John Jameson of Greenfield, remains the previous candidate; her mother is still unknown. No tree edit.
+
+### FAM-U3 / RQ-003 — ScotlandsPeople index pass, 27 Dec PM: Unst baptisms, father Thomas Smith, 1817–1835
+
+Signed-in ScotlandsPeople index search, free index only. **No credits spent; balance still 68.**
+
+Full set of Unst baptisms with father Thomas/Thos Smith, 1817–1835. **The mother is NOT named in the index.**
+
+| Child | Baptised | OPR ref |
+|---|---|---|
+| Thomas Edmondston | 11/05/1817 | 011, 10/69 (already-owned image) |
+| Catharine | 03/07/1818 | 011, 10/71 (already-owned image) |
+| Magnus | 16/11/1822 | 011, 20/9 (already-owned image) |
+| Joanna | 07/03/1825 | 011, 20/14 |
+| James Ogilvy | 19/09/1827 | 011, 20/18 |
+| William | 13/09/1829 | 011, 20/23 |
+| John | 27/11/1830 | 011, 30/90 (already-owned image) |
+| John | 24/01/1832 | 011, 20/28 (already-owned image) |
+| Thomas | 03/08/1832 | 011, 20/28 |
+| James Lawrence | 01/04/1834 | 011, 20/32 |
+
+The target children Joanna (1825), James Ogilvy (1827), William (1829) and Thomas (1832), and Magnus (1822), are all present.
+
+**Caveat:** two separate "John" baptisms (1830 and 1832), and a Thomas Edmondston in 1817, suggest that more than one Thomas Smith may have fathered children in Unst. Confirmation of the mother from the register images is pending. No image was bought in this pass.
 
 ## Smith–Henderson — Isabella Henderson, mother of Ann Smith, 1861
 
@@ -111,6 +149,26 @@ The earlier evidence and the 27 Dec sibling-link findings are unchanged. **Remai
 - The Shetland Archives online catalogue returned a page requiring JavaScript; the catalogue entry itself was not read.
 
 No tree edit.
+
+### FAM-U5 / RQ-005 — ScotlandsPeople index pass, 27 Dec PM: children of Edward Donaldson and Bretta Jack
+
+Signed-in ScotlandsPeople index search, free index only. **No credits spent; balance still 68.**
+
+Unst/Yell Donaldson baptisms with father Edward Donaldson, 1778–1800 (mother not named in the index):
+- Willamina, 13/08/1780, Yell (Mid & South) (ref 006, 10/162)
+- Henry, 02/05/1790, Yell (ref 006, 10/172)
+
+**No Daniel Donaldson baptism was found anywhere in Shetland, 1778–1800.**
+
+Also noted: a **Bretta Jack death, 17/04/1834, Unst** (OPR ref 011, 20/193) is present in the index. It was previously assessed as not our Bretta (aged 17; see the correction above) and is kept here as noted only.
+
+### Elizabeth Jack (wife of Daniel Edwardson) — burial, ScotlandsPeople index pass, 27 Dec PM
+
+**NOT FOUND.** OPR Shetland, 1830–1855, and statutory deaths, 1855–1860, were searched under both the Jack and Edwardson surnames; no Elizabeth. **Her parents remain unresolved.**
+
+Collateral note: statutory Unst death of **Magnus Edwardson, age 54, 1856**, mother's maiden surname **Jack** (ref 011/33).
+
+No tree edits, no spend.
 
 ## RQ-010 — Charles Cooper / Charles Cargill, born 1855
 
