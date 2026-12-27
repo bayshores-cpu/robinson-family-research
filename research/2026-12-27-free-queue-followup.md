@@ -219,6 +219,22 @@ No tree edits, no spend.
 
 **What Ancestry.com would add:** complete 1861 and 1871 Scottish census images, showing which surname Charles used in his grandparents' household, and the 1881, 1891 and 1901 Scottish censuses, which FreeCEN largely lacks for this family. Findmypast and the free ScotlandsPeople index offer the same censuses; ScotlandsPeople also indexes Scottish marriages and deaths, which would name his parents. No specific paid image is identified yet.
 
+### Census confirmation — 27 Dec PM (RQ-010)
+
+Findmypast Scottish census transcripts (subscription-covered). Nothing bought, no credits spent.
+
+**Result: resolved as far as the censuses allow.** Charles's early life is in **Scotland (Forfarshire)**, not England. He appears as **"Charles Cooper" in every census found**, never as "Cargill".
+
+- **1861**, Turin Muir, Guthrie, Forfarshire (ED 2, sched. 49; Findmypast GBC/1861/0022663061): head **Charles Cargil**, 65, farmer, born St Vigeans; wife **Barbara**, 59, born Guthrie; daughter **Agnes Cargil**, 34, unmarried, linen weaver, born Guthrie; son Alexander, 15; **grandson Charles Cooper, 5, born Guthrie**.
+- **1871**, Wood Side Turin, Guthrie (ED 1, sched. 38; GBC/1871/0025872263): head widow **Barbra Cargill**, 70; son James, 35; **grandson Charles Cooper, 15, agricultural labourer, born Guthrie**.
+- **1881, PROBABLE (unproven):** Raigmore Mains, Inverness (sched. 10; GBC/1881/0026893914): **Charles Cooper**, 23, unmarried, gardener, born Guthrie, Forfarshire, a servant in coachman John Forbes's household. He is about two years younger than expected and no relatives are named. The two men named "Charles Cargill" of about this age in 1881 were Arbroath/St Vigeans fishermen, born elsewhere, and are not him.
+
+**Reading:** Charles was raised in the Cargill household. Per existing family notes, his 1855 birth names father William Cooper and mother Agnes Cargill (unmarried); Agnes Cargill, 34, in the 1861 household is his mother. That explains the dual surname, **but every census records him as COOPER**, and the censuses alone do not show a surname change. Keep him recorded as **Charles Cooper, illegitimate son of Agnes Cargill**. The 1881 Inverness identification is **PROBABLE only**.
+
+This supersedes the earlier "no later record identified under either surname" result above, which rested on FreeCEN coverage.
+
+No tree edits.
+
 ## RQ-044 — William Edward Robinson, carter, Toxteth
 
 **DONE 27 Dec 2026, after a view-only Ancestry census search: William Edward Robinson, carter, was born about 1875–76 in Liverpool (West Derby/Everton), probably the son of George Robinson and Amelia Robinson of Liverpool. Nothing found connects this family to George Robinson of Wingate, Durham, who married Matilda Smith in 1919.**
@@ -481,6 +497,19 @@ Yates births, mother's maiden name **CARGILL**, **Birkenhead** district (childre
 
 No tree edits.
 
+### Census confirmation — 27 Dec PM (FAM-Y2)
+
+Findmypast census transcripts (subscription-covered). Nothing bought. Glyn's maternal line.
+
+- **1901**, 44 Mornington St, Birkenhead (RG13/3392 f113 p17, ED 32, sched. 113): **Benjamin Yates**, 30, head, borough police constable, born **Chirk, Denbighshire**; **Florence**, 30, wife, born Birkenhead; Florence E, 6; Hannah, 3; Benjamin, 2; Agatha, 0.
+- **1911**, 15 Asquith Ave, Birkenhead (RG14/22046, RG78/1309, RD 452, sd 2, ED 43, sched. 52): Benjamin, 40, police sergeant, born Chirk; Florence, 40, born Birkenhead; Florence Emma, 16; Hannah Dorethy, 13; **Benjamin Cargill**, 12; Winifred, 8; Mary Kathleen, 6; Susan Alice, 4. Married 17 years (marriage about 1894).
+
+**CONFIRMED:** the Yates household and all six surviving children. Agatha is present as an infant in 1901 and absent in 1911, consistent with her death as a young child on 3 Dec 1903. **NEW:** Benjamin Yates was born in **Chirk, Denbighshire, Wales**, and was a police officer.
+
+**FLAG for living-relatives descent work:** Benjamin Cargill Yates's siblings (Florence Emma, Hannah Dorothy, Winifred, Mary Kathleen, Susan Alice) should be traced for descendants toward the present. Any LIVING descendants and their details go to the PRIVATE repo robinson-dna-research-private ONLY, not here.
+
+No tree edits.
+
 ## FAM-C2 — David Cargill × Emma Lewis: children (Florence Cargill's siblings)
 
 ### GRO maiden-name index pass 2 — 27 Dec PM (FAM-C2)
@@ -522,5 +551,41 @@ Thompson births, mother's maiden name **WARLOW**, **Birkenhead** district (child
 - No hits 1903–1912.
 - The mother's maiden name WARLOW on **Charles Albert Joseph** and **Irene Bateman** supports both as children of Margaret Josephine Warlow. This fits the later FAM-T1 summary in [exhaustive session findings](2026-12-24-exhaustive-session-findings.md), which lists all three as CONFIRMED children. The older "POSSIBLE" note on Irene in [batch 47](2026-12-24-batch47-thompson-shelley-warlow.md) rested on a supposed 1899 death of Margaret, which that batch's own correction retracted (Margaret died 1947).
 - All three were born 1895–1902 and are deceased, so they are safe for the public repo.
+
+No tree edits.
+
+### Census confirmation — 27 Dec PM (FAM-T1)
+
+Findmypast census transcripts (subscription-covered). Nothing bought.
+
+- **1901**, 44 Hamilton St, Birkenhead (RG13/3388 f147 p35, ED 6, sched. 203): **Albert J Thompson**, 30, head, produce merchant, born Birkenhead; **Margaret J**, 25, wife, born Rock Ferry; Charles A J, 5, born Tranmere; plus a servant. (Dorothy was living with her grandparents; see FAM-T2.)
+- **1911**, 5 Park Way, Hoylake (RG14/21948, RG78/1307, RD 451, sd 4, ED 7, sched. 407): **Margaret Thompson**, 35, head, married, private means, born Rock Ferry; Irene Bateman Thompson, 8, born Birkenhead; plus a servant. Albert is absent in 1911; an unverified Ancestry tree suggests Connecticut. **UNVERIFIED.**
+
+**CONFIRMED:** the Thompson household. Children confirmed: **Charles Albert Joseph** (1896), **Dorothy Esther** (1895) and **Irene Bateman** (1902). No others found.
+
+No tree edits.
+
+## FAM-T2 — Charles Thompson × Esther Shelley: children (Dorothy Esther's paternal grandparents)
+
+### Census confirmation — 27 Dec PM (FAM-T2)
+
+Findmypast census transcripts (subscription-covered). Nothing bought.
+
+- **1901**, Mission Hall, Hemingford St, Birkenhead (RG13/3389 f187 p34, ED 14, sched. 205): **Charles Thompson**, 58, head, missionary, born London; **Esther**, 60, wife, born Stoke-on-Trent; children Lilly, 28; Ettie, 24; Bateman, 26 (purser); Hugh, 17; Annie, 27; plus **granddaughter Dorothy Thompson, 6, born Birkenhead**.
+- **1911**, 2 Hemingford St, Birkenhead (RG14/21970, RG78/1308, RD 452, sd 1, ED 13): **Esther Thompson**, 70, widow, born Croxton, Staffs; sons Joseph Bateman, 35, and Hugh Owen, 27; daughters Lizzie Mary, 38, Annie Maria Nicol, 36, and **Ettie Shelley Thompson**, 33; plus **granddaughter Dorothy Thompson, 15, school**.
+
+**Esther's maiden name = SHELLEY, CONFIRMED** by the daughter recorded as "Ettie Shelley Thompson" and by Dorothy's full name "Dorothy Esther Shelley Thompson" (1921, below). This is the Shelley direct line (Esther married Charles Thompson 1867).
+
+No tree edits.
+
+## RQ-043 / T1 — 1921 "niece" puzzle RESOLVED
+
+### Census confirmation — 27 Dec PM (RQ-043 / T1)
+
+Findmypast 1921 census transcript (subscription-covered). Nothing bought.
+
+- **1921**, 2 Hemingford St, Birkenhead (RG15/17152, RD 452, ED 13, sched. 379): head **Annie Nicol Thompson**, 46, lady superintendent; **Dorothy Esther Shelley Thompson**, 25, **niece**, typist clerk; Joseph Bateman Thompson, 45, visitor; plus a housekeeper and a visitor.
+
+**RESOLVED:** Dorothy is correctly recorded as "niece" here because the head, Annie, is Dorothy's **aunt** (Albert's sister). In 1901 and 1911 she was the "granddaughter" of the head, Esther. There is no contradiction, only different household heads. This closes the niece question.
 
 No tree edits.
