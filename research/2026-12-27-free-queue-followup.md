@@ -340,3 +340,72 @@ All Ancestry record URLs below prefix with https://www.ancestry.com/search/colle
 **Unconfirmed candidates (NOT attributed):** William G marriages Margaret A Wilson 1938 / Jane Adams 1934; Ethel marriages Thomas Quirk 1932 / John C Higgins 1938 / George Stretten 1940; Magnus marriages Myra Robertson 1944 Staines / Pamela A Baker 1947 Winchester. None confirmed to this family.
 
 No tree edits (held for Glyn's review per live-tree rule).
+
+## FAM-R1 — John Robinson (b. 1858) × Mary Carr: children (George's siblings)
+
+### GRO maiden-name index pass — 27 Dec PM (FAM-R1)
+
+GRO online birth index, free index search only. Nothing ordered, no spend. Raw dump: `/workspace/gro/final.txt` (local box, not in the repo).
+
+Robinson births, mother's maiden name **CARR**, **Easington** district, 1882–1905:
+
+| Child | Quarter | District | Vol/page |
+|---|---|---|---|
+| Margaret Beatrice | 1885 D | Easington | 10A/404 |
+| Evelyn | 1894 M | Easington | 10A/406 |
+| George | 1894 S | Easington | 10A/435 |
+| Arkless | 1897 S | Easington | 10A/444 |
+| John | 1900 M | Easington | 10A/474 |
+| Norman | 1900 M | Easington | 10A/474 |
+
+- **George**, 1894 S (10A/435), is the likely ancestor George Robinson.
+- **John** and **Norman**, both 1900 M at the same vol/page (10A/474), are likely twins.
+- **CAVEAT:** Evelyn, 1894 M (Jan–Mar), and George, 1894 S (Jul–Sep), cannot be full siblings (same year, only about 3–4 months apart), so at least **two** Robinson × Carr couples were registering births in Easington. This Easington set must be confirmed against the census before children are assigned to John × Mary Carr.
+- The previously assumed **"Jane 1883"** sibling is **not** supported in Easington. The only Jane Robinson, mmn Carr, around 1883 is **Jane Ann, 1883 J, STOCKTON (10A/118)**, a different registration district. **Arkless**, 1897, Easington, is confirmed on the index.
+
+**Reconciliation with earlier findings (added when recording this pass):**
+- The Stockton district for Jane Ann does not by itself exclude her. [Batch 25](2026-12-24-exhaustive-session-findings.md) already records **Jane Ann, 1883 Q2 Stockton, as CONFIRMED**, from the 1891 census at Coxhoe, Cornforth (Stockton registration district; RG12/4055 f.142), where Jane Ann, 7, and Thomas W, 5, are with John and Mary, and from the 1901 Castle Eden household (RG13/4685 f.108), which lists Jane A 17, Thomas W 15, Harry 9, George 6, Arkless 3, and twins John and Norman 1. The same batch lists the Stockton mmn-Carr births Thomas William 1885 Q2 (10A/107), Frederick 1887 Q2 (10A/70), Mary 1888 Q4 (10A/103) and Henry 1892 Q1 (10A/109), all of which appear in this pass's dump.
+- Batch 25 also already **excluded Margaret Beatrice** (1885 Easington, same mmn), because she is not in any census household of this family, and it queried Evelyn ("One quarter before George. Query whether a different family"). The two-couple caveat above agrees with that earlier query.
+- Net effect of this pass: the Easington index confirms George, Arkless, and John and Norman (twins). It does not change the earlier sibling list. Evelyn and Margaret Beatrice stay unassigned to John × Mary Carr.
+
+No tree edits.
+
+## FAM-R2 — John Robinson Sr (c. 1819) × Jane (Ward/Wade): children 1840–1861
+
+### GRO maiden-name index pass — 27 Dec PM (FAM-R2)
+
+GRO online birth index, free index search only. Nothing ordered, no spend.
+
+**Result: INCONCLUSIVE.** The national index returned **153** Robinson births with mmn **WARD** and **18** with mmn **WADE**, 1840–1861, with no district anchor applied, so none can be attributed to this family.
+
+Possible north-east England **Wade** candidates only:
+- Jane, 1841 S, Sunderland (24/299)
+- George, 1861 M, Guisbrough (09D/422)
+
+**PARKED** until the family's residence or registration district is known, which is needed to filter the results. Confirm John Robinson Sr's district from the census first.
+
+No tree edits.
+
+## FAM-MH / RQ-025 — Magnus Henderson Smith × Ann Woolliscroft: children
+
+### GRO maiden-name index pass — 27 Dec PM (FAM-MH / RQ-025)
+
+GRO online birth index, free index search only. Nothing ordered, no spend.
+
+Smith births, mother's maiden name **WOOLLISCROFT**, Liverpool-area districts:
+
+| Child | Quarter | District | Vol/page |
+|---|---|---|---|
+| Magnus Rowland | 1897 M | Toxteth Park | 08B/234 |
+| William Bruce | 1899 M | Toxteth Park | 08B/224 |
+| Dorothy Ann | 1900 J | West Derby | 08B/236 |
+| George Trevor | 1902 D | West Derby | 08B/234 |
+
+- Excluded: Reginald Edward Bridgwood, 1900 J, **Wolstanton** 06B/144. That is Staffordshire, a different Smith × Woolliscroft family.
+- These four are strong candidates for children of Magnus Henderson Smith × Ann Woolliscroft (married 1895).
+- **Matilda's own birth was NOT found** with mmn Woolliscroft in 1895–1910, and the **WOLLISCROFT** spelling variant returned nothing for 1895–1910. Her birth is therefore outside that window (before 1895 or after 1910) or under another mmn spelling. Flagged for a separate search.
+- All four were born 1897–1902 and are deceased, so they are safe for the public repo. Any living descendants traced from them go to the PRIVATE repo only.
+
+**Relationship note (added when recording this pass):** the queue row for FAM-MH describes these children as "Matilda's siblings". Earlier research ([batch 53 analysis](2026-12-24-exhaustive-session-findings.md)) concluded that Magnus Henderson Smith (b. 1858 Aberdeen) is **PROBABLE (strong)** Matilda's **half-brother**: Matilda Smith, born 26 January 1883, Toxteth Park, was the daughter of the elder Magnus Smith (shipwright) and Williamina Jemima Edwardson. On that reading, these four are Matilda's half-nieces and half-nephews, not her siblings, and Matilda's 1883 birth falls before the 1895–1910 window and before the 1895 marriage, which explains why it was not found there. The index entries themselves are unaffected.
+
+No tree edits.
