@@ -10,7 +10,7 @@
 <title>PaternalPedigree</title>
 <polygon fill="white" stroke="transparent" points="-4,4 -4,-545 1465,-545 1465,4 -4,4"/>
 <text text-anchor="start" x="364" y="-526.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">Figure 1a: Paternal Pedigree — Robinson / Carr / Smith / Edwardson (Gens 1–7, Public Edition)</text>
-<text text-anchor="start" x="238" y="-515.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#555555">Green = Confirmed/Record&#45;Backed | Blue = Documented, Link Pending/Probable | Amber = Probable/Index&#45;Only | Dotted Red = Strongly Probable Uncle–Niece Link (Held Off Tree)</text>
+<text text-anchor="start" x="238" y="-515.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#555555">Green = Confirmed/Record&#45;Backed | Blue = Documented, Link Pending/Probable | Amber = Probable/Index&#45;Only | Dotted Red = Confirmed Uncle–Niece Link (Held Off Tree)</text>
 <!-- G1 -->
 <g id="node1" class="node">
 <title>G1</title>
@@ -94,7 +94,7 @@
 <text text-anchor="middle" x="904.5" y="-233.4" font-family="Helvetica,sans-Serif" font-size="12.00">Magnus Smith</text>
 <text text-anchor="middle" x="904.5" y="-220.4" font-family="Helvetica,sans-Serif" font-size="12.00">c.1822–1918, Unst, Shetland</text>
 <text text-anchor="middle" x="904.5" y="-207.4" font-family="Helvetica,sans-Serif" font-size="12.00">(son of Thomas &amp; Martha;</text>
-<text text-anchor="middle" x="904.5" y="-194.4" font-family="Helvetica,sans-Serif" font-size="12.00">strongly probable brother of Catherine)</text>
+<text text-anchor="middle" x="904.5" y="-194.4" font-family="Helvetica,sans-Serif" font-size="12.00">confirmed brother of Catherine)</text>
 </g>
 <!-- G3_FM&#45;&gt;G4_FMF -->
 <g id="edge6" class="edge">
