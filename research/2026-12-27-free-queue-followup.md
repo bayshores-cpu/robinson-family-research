@@ -94,6 +94,8 @@ The target children Joanna (1825), James Ogilvy (1827), William (1829) and Thoma
 
 Owned-image review (27 Dec PM): the five already-owned Unst OPR Smith baptism images were read. ALL record only the FATHER and his residence — the MOTHER is not recorded in any. Entries: Thomas Edmondston Smith 1817 (father 'Thos. Smith in Midland'); Catharine 1818 ('Thomas Smith in Longhouse'); Magnus 1822 ('Thomas Smith Stove'); John 1830 ('Thomas Smith Ramnagoe'); John 1832 ('Thomas Smith Ramnagoe'). CONSEQUENCE: Magnus Smith's mother being Martha is NOT provable from the OPR baptism; that identification rests on the 1851 Aberdeen census (Martha Smith, widow, 62, named as Magnus's mother). The differing residences (Midland/Longhouse/Stove/Ramnagoe) and two John baptisms ~14 months apart indicate there may be more than one Thomas Smith fathering children in Unst in this window, so the full sibling set should be treated as probable, not proven. No credit image can resolve this because the register format omits mothers.
 
+Cross-reference (27 Dec PM, signed-in 1851 census pass): the 1851 census household of Magnus Smith at 4 Link Street, Aberdeen, records **Martha Smith, 62, widow, "mother"**, which independently confirms Martha as Magnus's mother. See "RQ-036 / RQ-038 + RQ-003 — Magnus Smith household, 1851 Census, Aberdeen" below.
+
 ## Smith–Henderson — Isabella Henderson, mother of Ann Smith, 1861
 
 **CONFIRMED by the 1861 census: Isabella Henderson, born about 1794 in Scotland, was the mother of Ann (Henderson) Smith, wife of Magnus Smith.** In schedule 213 of the same Toxteth Park census page (RG9/2697, folio 86, page 42), Isabella Henderson is recorded as Magnus Smith's **mother-in-law**, a widow aged 67, born Scotland ([Ancestry transcript](https://www.ancestry.com/search/collections/8767/records/23086462); [image](https://www.ancestry.com/imageviewer/collections/8767/images/LANRG9_2696_2698-0208?pid=23086461)). Ann's maiden name was therefore Henderson. This is a direct Smith–Henderson link relevant to RR-27.
@@ -132,6 +134,37 @@ No tree edit.
 - The [1851 household of Magnus Smith](https://www.freecen.org.uk/search_records/5902671be9379091b1cbaa31/magnus-smith-1851-aberdeenshire-aberdeen-1823-) contains only his infant daughter Johanna, 7 months, born Aberdeen. She must not be confused with the adult Johann Smith, domestic servant, who died in Aberdeen in 1858 (168/1/407, image already held).
 
 The earlier evidence and the 27 Dec sibling-link findings are unchanged. **Remaining:** Ancestry.com and Findmypast 1851 Scotland census, and the free ScotlandsPeople census index.
+
+### RQ-036 / RQ-038 + RQ-003 — Magnus Smith household, 1851 Census, Aberdeen (KEY CORROBORATION) — signed-in pass, 27 Dec PM
+
+Source: Findmypast + Ancestry 1851 Scotland census, subscription-covered. **NO spend; no images ordered.**
+
+Located Magnus Smith's household in the 1851 census at **4 Link Street, Aberdeen St Clements** (parish 168A, ED 2, page 56, schedule 255, roll CSSCT1851_37):
+
+- **Magnus Smith**, 28 (b. ~1823), head, labourer, born Shetland — matches Magnus bapt. 1822 Unst.
+- **Ann Smith**, 29, wife, born Shetland.
+- **Ann Smith**, 6, daughter, born Aberdeen.
+- **Jemima Smith**, 4, daughter, born Aberdeen.
+- **Johanna Smith**, 7 months, daughter, born Aberdeen (an **INFANT** — NOT the adult Joanna bapt. 1825 Unst).
+- **Martha Smith, 62, widow, "mother", born Shetland** — **INDEPENDENTLY CONFIRMS Martha as Magnus's mother** and that his father (her late husband, i.e. Thomas Smith) had died before 1851. This is the primary evidence for the Thomas Smith × Martha → Magnus parentage; the Unst OPR baptism (father-only) does not carry it. See RQ-003 above.
+- **Nicholas Mair**, 36, visitor, seaman, widower, born Shetland.
+
+Record refs: [Ancestry 1076/600730](https://www.ancestry.com/search/collections/1076/records/600730) ; [Findmypast GBC/1851/0018561164](https://www.findmypast.co.uk/transcript?id=GBC%2F1851%2F0018561164)
+
+Consistency note: this is the same household already held in the repo and transcribed in [batch 57](2026-12-24-batch57-mother-reconciliation.md) (Findmypast GBC/1851/0018561160; 0018561164 above is a different person-level transcript id for the same schedule 255). The household members and relationships agree. This signed-in pass re-confirms that earlier reading on both Findmypast and Ancestry.
+
+**RESOLUTION of RQ-036/038:** The "Johanna" in Aberdeen in 1851 is Magnus's infant daughter, so she is NOT the adult Joanna bapt. 1825 Unst, and does not bear on the 1858 "Johann" question. The adult Joanna (Thomas & Martha's daughter, b. 1825 Unst) was NOT found as an adult in Aberdeen in 1851.
+
+**CANDIDATE for the adult daughter Joanna (b. 1825 Unst), UNCONFIRMED:** "Joan Smith", age 25 (b. ~1826 Unst), unmarried house servant, in the household of mason-crofter Andrew Bruce at Baliasta, Unst (parish 11, Lordship of Shetland, ED 7, page 7, schedule 24, line 14). Parents not identified in the record, so this is a lead only, not proof. Refs: [Findmypast GBC/1851/0019723692](https://www.findmypast.co.uk/transcript?id=GBC%2F1851%2F0019723692) ; [Ancestry 1076/459557](https://www.ancestry.com/search/collections/1076/records/459557)
+
+**OTHER same-name entries ruled out:**
+- Joanna Smith b. ~1826 Whiteness (daughter of Thomas & Philadelphia Smith — different mother)
+- Johanna b. ~1825 Dunrossness (daughter of Agnes)
+- Johanna b. ~1829 Burra (daughter of John & Elizabeth)
+- Joanna b. ~1822 Clothan (head of household, Mid & South Yell)
+- Johana b. ~1823 Dumfriesshire
+
+All individuals here are 19th-century and deceased — safe for the public repo. No tree edits.
 
 ## RQ-005 — Yell, Edward Donaldson and Bretta Jack
 
