@@ -17,16 +17,27 @@ Richard · Research. Free, no-login sources only. Historical, deceased people on
 
 ## RQ-003 — Martha Johnsdaughter / Jameson
 
-**NEW: Martha Smith, widow, 72, born Scotland, was a lodger at Brunswick Place, Toxteth Park, in the 1861 census, in the schedule immediately before Magnus Smith's household. PROBABLE (strong) that she is Magnus's mother.**
+**CORRECTED 27 Dec 2026: Martha Smith, widow, 72, in the 1861 Toxteth Park census was a same-surname neighbour, with no proven connection to Magnus Smith.** The earlier inference that she was probably his mother is withdrawn.
 
-- [FreeCEN 1861](https://www.freecen.org.uk/search_records/59034fc4e9379091b15226b3/martha-smith-1861-lancashire-toxteth-park-1789-): RG9/2697, folio 86, page 42, **schedule 212**, Brunswick Place, Toxteth Park. Arthur Leask, head, 28, mariner, Scotland; Sinclair Leask, wife, 27, Scotland; Isabella Leask, daughter, 1, Liverpool; **Martha Smith, lodger, widow, 72, none, Scotland**.
-- [FreeCEN 1861](https://www.freecen.org.uk/search_records/59034fc4e9379091b15226b5/): same piece, folio, page and street, **schedule 213**: Magnus Smith, 39, with his family.
-- The already-held image of this page (previously saved locally as `/workspace/1861-census-Magnus-Smith-Toxteth.jpg`; not republished here) was checked on 27 Dec and confirms the Martha Smith entry at the top of the page: lodger, widow, 72, born Scotland.
-- Age and status agree with the 1851 Aberdeen census, where Martha Smith, Magnus's widowed mother, was 62 and born in Shetland ([FreeCEN](https://www.freecen.org.uk/search_records/5902671be9379091b1cbaa31/magnus-smith-1851-aberdeenshire-aberdeen-1823-)). Leask is a common Shetland surname, but no relationship between the Leasks and Martha is recorded. The 1861 entry does not itself state a relationship to Magnus, so the identification is not graded CONFIRMED.
+1861 England census, Toxteth Park, St James, West Derby registration district, ED 3, RG9/2697, folio 86, page 42. Checked against the Ancestry image ([image](https://www.ancestry.com/imageviewer/collections/8767/images/LANRG9_2696_2698-0208?pid=23086461)). The street is transcribed as Brunswick Row on Ancestry and Brunswick Place on FreeCEN.
 
-**Consequence:** previous searches for Martha's death concentrated on Scotland and on 1851–1861. She was probably alive in England in April 1861. Search English death and burial records from April 1861 onward. An English adult death entry would not name her parents.
+- **Schedule 212** ([Ancestry transcript](https://www.ancestry.com/search/collections/8767/records/23086461); [FreeCEN](https://www.freecen.org.uk/search_records/59034fc4e9379091b15226b3)):
+  - Arthur Leask, head, married, 28, mariner, born Scotland.
+  - Sinclair Leask, wife, 27, born Scotland.
+  - Isabella Leask, daughter, 1, born Liverpool.
+  - **Martha Smith, lodger, widow, 72, occupation none, born Scotland.**
+- A household separator is drawn between schedules 212 and 213.
+- **Schedule 213**, a separate adjacent household ([Ancestry transcript](https://www.ancestry.com/search/collections/8767/records/23086462); [FreeCEN](https://www.freecen.org.uk/search_records/59034fc4e9379091b15226b5)):
+  - Magnus Smith, head, married, 39, mariner, born Scotland.
+  - Ann Smith, wife, married, 40, born Scotland.
+  - Joan Smith, daughter, 9, born Scotland.
+  - Magnus Smith, son, 3, born Scotland.
+  - **Isabella Henderson, mother-in-law, widow, 67, born Scotland.**
+  - Peter Rane, lodger, about 50, labourer, born Scotland.
 
-**FreeBMD deaths, Martha Smith, 1861–1865**, Liverpool-area candidates (all POSSIBLE only; the index before 1866 gives no ages):
+Martha's age and widowhood are compatible with Magnus's mother, who was a widow aged 62 in Aberdeen in 1851 ([FreeCEN](https://www.freecen.org.uk/search_records/5902671be9379091b1cbaa31/magnus-smith-1851-aberdeenshire-aberdeen-1823-)), but the 1861 census states no relationship between Martha and Magnus. This entry is not evidence that Magnus's mother was alive in England in 1861. Her death remains unknown; continue to search Scotland as well as England from 1851.
+
+**FreeBMD deaths, Martha Smith, 1861–1865**, Liverpool-area entries checked during this search. None is identified as Magnus's mother, and the index before 1866 gives no ages:
 - West Derby, Jun qtr 1861, 8b/266
 - West Derby, Sep qtr 1862, 8b/233
 - West Derby, Mar qtr 1863, 8b/329
@@ -40,6 +51,18 @@ Richard · Research. Free, no-login sources only. Historical, deceased people on
 - FreeREG: no Martha Jameson or Jamieson records in Shetland or Aberdeenshire, 1750–1880; no Martha Smith burials there, 1830–1880. Lancashire Martha Smith burials 1861–1875: 33 results, none in Toxteth; the only Liverpool one is a Quaker burial on 30 Jul 1862, with no known connection.
 
 **Parents remain unresolved.** Martha Joan Jameson, baptised 27 Feb 1791, daughter of John Jameson of Greenfield, remains the previous candidate; her mother is still unknown. No tree edit.
+
+## Smith–Henderson — Isabella Henderson, mother of Ann Smith, 1861
+
+**CONFIRMED by the 1861 census: Isabella Henderson, born about 1794 in Scotland, was the mother of Ann (Henderson) Smith, wife of Magnus Smith.** In schedule 213 of the same Toxteth Park census page (RG9/2697, folio 86, page 42), Isabella Henderson is recorded as Magnus Smith's **mother-in-law**, a widow aged 67, born Scotland ([Ancestry transcript](https://www.ancestry.com/search/collections/8767/records/23086462); [image](https://www.ancestry.com/imageviewer/collections/8767/images/LANRG9_2696_2698-0208?pid=23086461)). Ann's maiden name was therefore Henderson. This is a direct Smith–Henderson link relevant to RR-27.
+
+Isabella's presence in this household was already recorded in earlier research, including [RQ-024](../research-queue.md#rq-024--isabella-henderson-the-son-thomas-b-1849-the-name-mowat) and [batch 53](2026-12-24-batch53-magnus-henderson-smith-origin.md). Her identification with Isabella Williamsdaughter, who married Peter Henderson at Houlland, Unst, on 30 November 1819 (OPR 011 10/98), remains **PROBABLE**; the 1861 census itself gives only Scotland as her birthplace.
+
+**Next free steps:**
+- Find Ann Henderson's and Isabella Henderson's Scottish and Shetland origins through ScotlandsPeople OPR index, FreeCEN and other free sources: Ann/Ann Margaret Henderson, born about 1820–1821, and Isabella/Isabel Henderson, born about 1794, starting with Unst and the rest of Shetland, then Aberdeen.
+- Find Isabella Henderson's death from April 1861 onward, starting with FreeBMD and FreeREG in West Derby and Liverpool, then widening across England; also check the free ScotlandsPeople index in case she returned to Scotland.
+
+No tree edit.
 
 ## RQ-036 / RQ-038 — Johanna/Johann Smith, 1851 Aberdeen
 
@@ -155,7 +178,8 @@ No tree edit. Remaining GRO index and subscribed checks are listed in the browse
 Use free indexes and sites Glyn already has access to. Buy nothing and spend no credits without Glyn's approval. Do not repurchase images already held.
 
 1. **RQ-002 — ScotlandsPeople and Findmypast.** ScotlandsPeople, Old Parish Registers, Deaths and Burials: Thomas Smith, 1833–1855, Unst, Shetland; also search all Shetland with no forename restriction only if needed. Repeat on Findmypast SCOT/OPR (Scotland, Births & Baptisms / Deaths & Burials, Old Parish Registers), and Ancestry.com Scotland, Select Deaths and Burials. Then ScotlandsPeople statutory deaths, Thomas Smith, 1855–1860, Unst, low priority. A death naming Martha as wife would identify him. The surviving Unst transcription has no Thomas Smith.
-2. **RQ-003 — Ancestry.com, Findmypast, ScotlandsPeople, GRO.** First priority England: Ancestry.com and Findmypast burials, Martha Smith, April 1861–1870, Toxteth Park and Liverpool, Lancashire, looking for a widow aged about 72 or older, or a widow of Thomas Smith. GRO online death index: Martha Smith, 1861–1865, West Derby and Liverpool; candidates West Derby June 1861 8b/266, September 1862 8b/233, March 1863 8b/329 and 8b/391; Liverpool March 1862 8b/106. ScotlandsPeople statutory deaths: children of Thomas Smith and Martha, maiden surname Jameson, Jamieson, Johnson or Johnsdaughter, 1855–1900, Unst and all Scotland, especially Gilbert (1837) and John Ogilvy (1836); a child's death naming Martha's parents would settle her parentage. Also ScotlandsPeople OPR deaths, Martha Smith or Martha Jameson, 1833–1855, Unst, and Findmypast SCOT/OPR, as a completeness check.
+2. **RQ-003 — ScotlandsPeople, Findmypast, Ancestry.com, GRO.** First priority: ScotlandsPeople statutory deaths, children of Thomas Smith and Martha, maiden surname Jameson, Jamieson, Johnson or Johnsdaughter, 1855–1900, Unst and all Scotland, especially Gilbert (1837) and John Ogilvy (1836); a child's death naming Martha's parents would settle her parentage. Also ScotlandsPeople statutory deaths, Martha Smith, 1855–1880, Unst and Aberdeen, and OPR deaths, Martha Smith or Martha Jameson, 1833–1855, Unst; repeat OPR on Findmypast SCOT/OPR. England remains a secondary search: GRO online death index and Ancestry.com or Findmypast burials, Martha Smith, 1851–1880, West Derby and Liverpool. The Martha Smith lodging with Arthur Leask in Toxteth in 1861 is a same-surname neighbour with no proven connection to Magnus; do not use her as evidence that his mother moved to England.
+   - **Smith–Henderson (RR-27):** ScotlandsPeople OPR index: Ann/Ann Margaret Henderson, baptisms 1818–1823, and Isabella/Isabel Henderson or Williamsdaughter, marriages 1810–1830, Unst and all Shetland, then Aberdeen. GRO online death index: Isabella/Isabel Henderson, April 1861–1880, West Derby and Liverpool, then all England; ScotlandsPeople statutory deaths, same names and years, if she returned to Scotland.
 3. **RQ-036 / RQ-038 — Ancestry.com, Findmypast, ScotlandsPeople.** 1851 Scotland census: Johanna, Johann, Johan, Joanna, Joan, Jane or Hannah Smith, female, born 1822–1830 in Shetland or Unst, enumerated in Aberdeen. If none, repeat with birthplace blank and check birthplaces such as Zetland, Unst or Scotland, and search servants in the same Aberdeen enumeration district as Magnus Smith. Then widen to all Scotland. A household naming her as sister or daughter would connect her to Martha and Thomas.
 4. **RQ-005 — ScotlandsPeople and Findmypast.** ScotlandsPeople OPR marriages, 1770–1780, Mid & South Yell (006), and Findmypast SCOT/OPR: surnames Donaldson, Donald, Edwardson, Edwards and Jack; also all Shetland. OPR deaths and burials: Edward Donaldson or Edward Edwardson, and Bretta, Britta, Bridget or Bretta Jack, Donaldson or Edwardson, 1778–1855, Yell and Unst. Statutory deaths 1855–1870, Unst: Edward Donaldson or Edward Edwardson, and Bretta. Skip the Unst 1834 Bretta Jack death (011 20/193): already viewed, a 17-year-old. Check whether Shetland Archives D23/154/10/5, Mid & South Yell "Neglected entries", baptisms 1778–1801, has an online digital copy.
 5. **RQ-009 / RQ-019 — FreeBMD and GRO online index.** FreeBMD already worked over HTTP on 27 Dec; use the browser only to recheck. GRO birth index: (a) Florence Cargill and Edith Cargill, September quarter 1908, Birkenhead 8a/467 — matching mother's maiden name Barnett would support twins; (b) Charles Hector M Cargill, March quarter 1900, Chester 8a/422 — mother's maiden name Warburton would confirm Emily as mother; (c) Emma Jane Barnett, March quarter 1877, Birkenhead 8a/500, and Emma Barnett, June quarter 1875, Wrexham 11b/326 — record mother's maiden names. GRO death index: Charles H M Cargill, June quarter 1960, Liverpool North 10d/394; Florence Cargill, September quarter 1908, Birkenhead 8a/282; Emma J Cargill, March quarter 1937, Birkenhead 8a/779; Albert Griffiths, September quarter 1932, Chester 8a/388, and Albert Griffiths, 1920–1939, Hawarden, Chester, Wrexham and Holywell, especially May–June 1937 for the Penymynydd burial. FreeBMD: repeat those death searches if the browser is needed. Ancestry.com or Findmypast: 1921 census and 1939 Register, Charles Cargill born about 1899–1900, Birkenhead or Liverpool, with wife Lilian; 1881 and 1891 censuses, Emma Barnett born 1872–1879, Birkenhead, Cheshire; 1904 marriage register, Bidston St Oswald (BK1/2/147), for Emma Jane Barnett's father.
