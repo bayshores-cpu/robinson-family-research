@@ -96,3 +96,11 @@ Richard · Research. Free sources only. No spending, no contact, no Ancestry tre
 | 31 | Births | Bat* | all | 1889–1905 | Taunton | No additional Batt, Bat or Batte birth; no other close variant matching Daisy, Robert or Emily |
 | 32 | Births | Bat* | all | 1889–1905 | Bridgwater | No additional Batt, Bat or Batte birth; no other close variant matching Daisy, Robert or Emily |
 | 33 | Deaths | Yates | Robert | 1900–1911 | all | Hits; see above |
+
+## GRO online birth-index — mother's maiden name (MMN) check (26 Dec 2026, signed-in, read-only, no spend)
+All four births located in the GRO online birth index, each a single exact match on quarter/year/district/volume/page.
+1. **WARLOW, Russell Picton** — Sep q 1914, Birkenhead, 8a/958 — **MMN: CATER** (shown). Matches expected. → **CONFIRMED** as son of George Picton Warlow and a Cater wife (almost certainly Bella Robina Cater, m.1907; surname Warlow + MMN Cater + Birkenhead district + George Picton Warlow's two Cater marriages). The index does not name the father, but the combination settles it. Upgrades Russell from STRONGLY PROBABLE to CONFIRMED. (Note: his registered middle name is "Picton", matching George Picton Warlow.)
+2. **BATT, Daisy Teggins** — Mar q 1904, Taunton, 5c/269 — **MMN: YATES** (shown). → **CONFIRMS** Daisy's mother's maiden name was Yates, i.e. Christiana (née Yates) Batt. Upgrades the Daisy → Christiana → Yates chain from STRONGLY PROBABLE to CONFIRMED. "Teggins" is indexed as Daisy's second forename.
+3. **YATES, Emma** — Mar q 1890, Taunton, 5c/311 — **MMN: not shown** (index column displays a dash). No upgrade; mother still unidentified from the index.
+4. **YATES, Robert** — Dec q 1900, Bridgwater, 5c/315 — **MMN: not shown** (dash). Neither confirms nor rules out that this is Christiana Batt's son Robert Batt; remains POSSIBLE.
+No certificate/PDF was ordered; index views only.
