@@ -85,3 +85,15 @@ No tree edit.
 - The previously noted Find a Grave candidate, Charles Cargill died 1881 at Arbroath, remains unverified. A public 1881 surname page returned HTTP 403 and was not used.
 
 **What Ancestry.com would add:** complete 1861 and 1871 Scottish census images, showing which surname Charles used in his grandparents' household, and the 1881, 1891 and 1901 Scottish censuses, which FreeCEN largely lacks for this family. Findmypast and the free ScotlandsPeople index offer the same censuses; ScotlandsPeople also indexes Scottish marriages and deaths, which would name his parents. No specific paid image is identified yet.
+
+## RQ-044 — William Edward Robinson, carter, Toxteth
+
+**Result: William Edward Robinson's birthplace and father remain unknown. Nothing found connects him to George Robinson of Wingate, Durham, who married Matilda Smith in 1919.** The known 1904 Toxteth Park marriage to Johanna Magnusina Johnston is unchanged.
+
+- FreeCEN, Lancashire and Cheshire, all census years: no Johanna, Johannah or Joanna Robinson born 1878–1884; no Johanna Johnston born 1879–1883. FreeCEN Lancashire: no William Edward Robinson born 1865–1885 under that two-part forename. A search for William Robinson born 1878–1882, Lancashire 1891, returned 110 results. One Toxteth example, [William Robinson, 10, born Middlesbrough](https://www.freecen.org.uk/search_records/6086a66bf4040b40fe2adcf7), was the son of George Robinson, a bricklayer born in Dudley, Worcestershire; nothing identifies him as the later carter.
+- FreeREG Lancashire baptisms, William Edward Robinson, 1860–1925: 14 results. The nearest in place and plausible age is [William Edward Robinson, born 28 Oct 1875, baptised 7 Nov 1877, Everton St Ambrose](https://www.freereg.org.uk/search_records/65e734c4f493fd23f29d58ee), **son of George Robinson, labourer, and Amelia**. **POSSIBLE only**: the shared name is the only connection. This George is not shown to be related to George Robinson of Wingate.
+- FreeREG Lancashire burials, William Edward Robinson, 1890–1960: four results. The [Walton burial of 11 Oct 1911](https://www.freereg.org.uk/search_records/6a86d894b0215c54e15d2efc) was an infant aged five months. The others were at Bolton-le-Sands (1900), Wigan (1940) and Manchester (1947), with no known connection.
+- FreeBMD deaths: Johanna Robinson, 1904–1960, and Joanna, Johannah and Johanna M variants through 1965–1980: no Liverpool-area death matching a woman born about 1881. FreeBMD death search for William Edward Robinson, 1917–1950: no matches; FreeBMD warns that a search using two forenames can miss entries indexed with an initial.
+- Lancashire BMD death searches returned no usable results, including for broader test searches, so they are not treated as negative evidence.
+
+**Remaining:** Ancestry.com or Findmypast censuses 1901, 1911 and 1921, searching first for the wife under Johanna/Joanna/Johannah Robinson, born about 1881. No tree edit.

@@ -44,7 +44,7 @@ Richard · Research, started 24 Dec 2026, about 4:20 AM ET. Public repo: decease
 | 22 | RQ-025 | Magnus Henderson Smith and Woolliscroft | Ann Woolliscroft's parents; children of Magnus's marriages | Households 1901–1921 found; 1895 marriage index | Marriage certificate (COL775172 in progress) | FreeREG Ann Woolliscroft baptisms (SELF, done: 2 candidates, neither tied) | — | SELF | — |
 | 23 | RQ-009 / RQ-019 | Cargill: Arthur, Emily, Emma Jane Barnett; Lilian | Parents and deaths | Earlier rounds | FreeBMD, GRO index | FreeBMD deaths | — | BROWSER (FreeBMD script did not return results) | — |
 | 24 | RQ-010 | Cargill: Charles Cooper / Charles Cargill (b. 1855) | Same man? | — | Censuses | Ancestry 1861–1881 | FreeCEN | FREE PASS DONE 27 Dec; later life not found; birth parentage already documented; browser census search remains — [27 Dec findings](2026-12-27-free-queue-followup.md#rq-010--charles-cooper--charles-cargill-born-1855) | — |
-| 25 | RQ-044 | Robinson: William Edward (carter, Toxteth) | Related to George? | Local index step | Censuses | Ancestry 1881–1911 | — | BROWSER | — |
+| 25 | RQ-044 | Robinson: William Edward (carter, Toxteth) | Related to George? | Local index step | Censuses | Ancestry 1881–1911 | — | FREE PASS DONE 27 Dec; birthplace and father unidentified; no link to George shown; browser census search remains — [27 Dec findings](2026-12-27-free-queue-followup.md#rq-044--william-edward-robinson-carter-toxteth) | — |
 | 26 | RQ-014/015/016 | Robinson: John Joseph 1921; Norman; Thomas W | Identity questions | Earlier rounds | Censuses, BNA | — | — | BROWSER | — |
 
 ### Sibling sets and descendants (whole family)
