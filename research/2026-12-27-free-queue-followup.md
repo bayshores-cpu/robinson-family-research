@@ -135,3 +135,17 @@ No tree edit.
 - FreeCEN 1911 searches for Thomas William Robinson born 1883–1889 (all counties) and Annie Elizabeth Robinson born 1880–1890 (Durham) returned nothing. FreeREG Durham found no 1908 marriage for Thomas William Robinson and no Durham baptisms for Thomas Robinson in 1884–1889. FreeCEN 1901 Durham found no Thomas Robinson born 1887–1889. Free web and Internet Archive searches found no relevant newspaper notice.
 - The earlier conflict over the Coxhoe man's own parentage remains as recorded in [batch 64](2026-12-25-batch64-gro-mmn-confirms.md); today's marriage evidence does not resolve it.
 - **Remaining:** open the WWI service record on Ancestry or Findmypast for birthplace and next of kin; search the 1911 census at Heighington and Darlington district; British Newspaper Archive, April–May 1908, Bishop Auckland. No tree edit.
+
+## RQ-009 / RQ-019 — Cargill, Emma Jane Barnett and Albert Griffiths
+
+**Result: the plain [FreeBMD](https://www.freebmd.org.uk/search) index search worked on 27 Dec without a browser. It produced several new death and marriage candidates.**
+
+- **Charles Hector M Cargill** (birth March quarter 1900, Chester, 8a/422): FreeBMD death **Charles H M Cargill, aged 60, June quarter 1960, Liverpool North, 10d/394**. The three initials, age and location agree. **PROBABLE (strong)** his death.
+- FreeBMD marriage, March quarter 1920, Birkenhead, 8a/995: **Charles Cargill**, spouse surname Brodrick; the cross-entry is **Lilian Brodrick**, spouse surname Cargill. **POSSIBLE** marriage for Charles Hector; the groom is indexed without a middle name.
+- **Florence Cargill** (birth September quarter 1908, Birkenhead, 8a/467, same index page as Edith): FreeBMD death **Florence Cargill, aged 0, September quarter 1908, Birkenhead, 8a/282**. **PROBABLE** that this infant died in the quarter her birth was registered, which explains her absence from later censuses. Whether she was Edith's twin still depends on the GRO birth index mother's maiden names.
+- **Emma Jane Cargill**: FreeBMD death **Emma J Cargill, aged 58, March quarter 1937, Birkenhead, 8a/779**. This fits her previously recorded 1937 death. Age 58 implies a birth about 1878–79, closer to the about-1878 birth noted from the 1901 census than to 1872 or 1874.
+- FreeBMD births, Emma Barnett, 1870–1879: the only nearby entries were **Emma Jane Barnett, March quarter 1877, Birkenhead, 8a/500**, and Emma Barnett, June quarter 1875, Wrexham, 11b/326. Both **POSSIBLE**; her parents remain unknown. FreeCEN Cheshire and Flintshire, Emma Barnett born 1870–1879, and Lancashire 1881, Emma Barnett born 1872–1879: no results. FreeREG Cheshire and Flintshire baptisms, Emma Barnett, 1870–1880: no results.
+- **Albert Griffiths**, husband of Lilian Warburton Cargill: FreeBMD deaths 1920–1939 rechecked. The earlier candidate remains: Albert Griffiths, 39, September quarter 1932, Chester, 8a/388. Another adult in the wider area: Albert Griffiths, 47, December quarter 1929, Wrexham, 11b/257, less likely by age. [FreeREG](https://www.freereg.org.uk/search_records/5bdbac49f493fd2d2753e0bd) records the burial of an **Albert Griffiths on 29 May 1937 at Penymynydd St John, Flintshire**, with no age or other details transcribed. **POSSIBLE only.**
+- FreeREG Cheshire and Flintshire: no records for Florence Cargill 1908–1912 or Charles Cargill 1899–1910.
+
+No tree edit. Remaining GRO index and subscribed checks are listed in the browser hand-off below.
