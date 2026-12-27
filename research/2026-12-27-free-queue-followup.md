@@ -40,3 +40,15 @@ Richard · Research. Free, no-login sources only. Historical, deceased people on
 - FreeREG: no Martha Jameson or Jamieson records in Shetland or Aberdeenshire, 1750–1880; no Martha Smith burials there, 1830–1880. Lancashire Martha Smith burials 1861–1875: 33 results, none in Toxteth; the only Liverpool one is a Quaker burial on 30 Jul 1862, with no known connection.
 
 **Parents remain unresolved.** Martha Joan Jameson, baptised 27 Feb 1791, daughter of John Jameson of Greenfield, remains the previous candidate; her mother is still unknown. No tree edit.
+
+## RQ-036 / RQ-038 — Johanna/Johann Smith, 1851 Aberdeen
+
+**Result: Johanna/Johann Smith, born about 1825–26 in Shetland, was not found in FreeCEN's 1851 Aberdeenshire transcriptions.** This is a coverage or transcription limit, not evidence that she was absent from Aberdeen.
+
+- Exact FreeCEN searches, 1851 Aberdeenshire, Smith with forename Johanna, Johann, Johan or Joanna, born 1820–1830 (or 1822–1829): no results. Hannah Smith: one result, born in Aberdeen in 1829.
+- A broader scan of **all Smiths in FreeCEN's 1851 Aberdeenshire census, born 1820–1829**, read every result in three searches: [1820–1823](https://www.freecen.org.uk/search_queries/6b3137329c122cf75492885f) (356), [1824–1826](https://www.freecen.org.uk/search_queries/6b3137549c122cf754929284) and [1827–1829](https://www.freecen.org.uk/search_queries/6b31375e257e26536312cd37). Only five distinct Smiths were recorded as born in Shetland: Magnus and his wife Ann (known household); Robert Smith, born Dunrossness; and [Catherine Smith](https://www.freecen.org.uk/search_records/590268a0e9379091b1d1e280), unmarried, 28, lodger at Hadden's Cotton Village, Old Machar, born **Lerwick**. Nothing links Catherine of Lerwick to the Unst family.
+- FreeCEN Shetland, Johanna Smith born 1820–1830, all census years: four results, all 1841, including the known Johanna, 15, in Martha Johnson's Unst household.
+- FreeREG, Johanna Smith, Shetland and Aberdeenshire, 1840–1858: no results.
+- The [1851 household of Magnus Smith](https://www.freecen.org.uk/search_records/5902671be9379091b1cbaa31/magnus-smith-1851-aberdeenshire-aberdeen-1823-) contains only his infant daughter Johanna, 7 months, born Aberdeen. She must not be confused with the adult Johann Smith, domestic servant, who died in Aberdeen in 1858 (168/1/407, image already held).
+
+The earlier evidence and the 27 Dec sibling-link findings are unchanged. **Remaining:** Ancestry.com and Findmypast 1851 Scotland census, and the free ScotlandsPeople census index.
