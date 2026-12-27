@@ -245,3 +245,38 @@ Use free indexes and sites Glyn already has access to. Buy nothing and spend no 
 - Thomas Smith "of Stove" (Magnus's father) not independently touched in this pass; that generation remains as previously graded.
 
 **Significance:** this is the bridge that unites the Robinson research line with the Shetland Smith–Henderson cluster. No tree edit made (held for Glyn's review per standing rule on live tree additions).
+
+## RQ-044 extension — children of William Edward Robinson & Johanna Magnusina (Johnston) traced forward (27 Dec 2026, signed-in pass)
+
+**Result: the full family located in 1911, 1921 and the 1939 Register; TWO additional children found (Ethel and Magnus A); birth years corrected. All four children were born before 1926; no living descendants identified on this branch in this pass.** No credits/money spent (SP still 68); no tree edits; view-only transcriptions.
+
+All Ancestry record URLs below prefix with https://www.ancestry.com/search/collections/
+
+**1911 census** — Toxteth Park, Liverpool; RD 454 Toxteth Park Central, ED 05, RG14 piece 22256:
+- William Edward Robinson, head, 35, carter, b. Liverpool (`2352/records/6240338`); Johanna Magnusina, wife, 30 (`2352/records/6240339`); William George, son, 6 (`2352/records/6240340`); Dorothy Maud, dau, 3 (`2352/records/6240341`); Mary Owen, boarder, 64, retired nurse (`2352/records/6240342`).
+
+**1921 census** — Dingle ward, Toxteth Park; RG15/17417 ED2 sch 28 (all b. Liverpool):
+- William E, head, 45y8m, grocer's carter (wholesale) (`63150/records/24106448`); Johanna M, wife, 41y2m (`63150/records/24106449`); William G, son, 14y8m, lift attendant, Dunlop Rubber Co (`63150/records/24106450`); Dorothy M, dau, 14y1m, full-time education (`63150/records/24106451`); **Ethel, dau, 7y3m** (`63150/records/24106452`); **Magnus A, son, 4y4m** (`63150/records/24106453`).
+
+**1939 Register** — Liverpool; RG101/4337A, RD 453-3, sch 124:
+- William E, b. 28 Oct 1875, provision merchant's carter (`61596/records/25721649`); Johanna M, b. 4 Apr 1880 (`61596/records/25721650`); Dorothy M **Keeling**, b. 22 May 1907, "Viewer Small Motor", married (`61596/records/25721651`).
+
+**Civil index — births, marriages, deaths:**
+- William George Robinson b. reg. Oct–Dec **1904**, Toxteth Park, 8b/162 (`8912/records/47209824`) — CORRECTS prior "1905".
+- Dorothy Maud Robinson b. reg. Apr–Jun **1907**, Toxteth Park, 8b/217 (`8912/records/47029785`) — CORRECTS prior "1908" (1921 census, 1939 Register and death index all support 1907).
+- Magnus A Robinson b. reg. Jan–Mar 1917, Toxteth Park (mother's surname Johnston) (`8782/records/45862164`).
+- Dorothy M Robinson m. Henry J Keeling, Apr–Jun 1935, Liverpool, 8b/539 (`8753/records/54827495`).
+- Dorothy Maud Keeling d. (b. 22 May 1907) reg. Jan–Mar 1981, Birkenhead (`7579/records/47604566`).
+- William E Robinson d. aged 72, reg. Apr–Jun 1948, Liverpool South, 10d/559 (`7579/records/30132433`).
+- Johanna M Robinson d. aged 85, reg. Jul–Sep 1965, Wirral, 10a/630 (`7579/records/42780595`); buried 16 Jul 1965 Allerton Cemetery (`9041/records/3896546`).
+
+**Children summary / living-relatives check:**
+- William George Robinson (b. 1904): death unconfirmed; a tree-attached death (b.1 Oct 1904, d. aged 65, reg. Oct–Dec 1969 Kingston upon Thames, `7579/records/39735544`) FITS the 1904 birth but is not independently tied to this family (1921 age implies ~Oct 1906). No confirmed marriage/children.
+- Dorothy Maud (Keeling) (b. 22 May 1907): m. Henry J Keeling 1935; d. 1981 Birkenhead. (Keeling children search 1930–1950 returned none in Liverpool area.)
+- Ethel Robinson (b. ~1914): no death identified; marriage unconfirmed.
+- Magnus A Robinson (b. ~1917): no death identified; marriage unconfirmed.
+- **All four born before 1926; no possibly-living individual identified on this branch. No confirmed grandchildren.** Note: a public "Oldham Family Tree 21092014" lists the same four children (Ethel b. 14 May 1914 per that tree).
+
+**Unconfirmed candidates (NOT attributed):** William G marriages Margaret A Wilson 1938 / Jane Adams 1934; Ethel marriages Thomas Quirk 1932 / John C Higgins 1938 / George Stretten 1940; Magnus marriages Myra Robertson 1944 Staines / Pamela A Baker 1947 Winchester. None confirmed to this family.
+
+No tree edits (held for Glyn's review per live-tree rule).
