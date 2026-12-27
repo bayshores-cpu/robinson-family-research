@@ -71,3 +71,17 @@ The earlier evidence and the 27 Dec sibling-link findings are unchanged. **Remai
 - The Shetland Archives online catalogue returned a page requiring JavaScript; the catalogue entry itself was not read.
 
 No tree edit.
+
+## RQ-010 — Charles Cooper / Charles Cargill, born 1855
+
+**Result: no later record identified under either surname.** The existing evidence already documents his birth: 16 Aug 1855, Turin Muir, Guthrie, son of Agnes Cargill and William Cooper (Guthrie statutory birth 291/11, image previously viewed). He appears as the grandson in the 1861 and 1871 Cargill households. The open question is which surname he used as an adult and what became of him after 1871.
+
+- [FreeCEN](https://www.freecen.org.uk/) (search 27 Dec 2026), Charles Cargill born 1852–1858, all counties and census years: three results, all for a Charles (E.) Cargill born **North Newbald, Yorkshire**, in 1856. Excluded by birthplace.
+- FreeCEN, Charles Cooper born 1853–1857, Angus: no results. The same search for 1871 and 1891 in Angus, Kincardineshire, Perthshire, Aberdeenshire, Lanarkshire, Midlothian and Fife: no results.
+- [FreeCEN 1871](https://www.freecen.org.uk/search_queries/6b3137df3f4e496bcfe34041) and [FreeCEN 1881](https://www.freecen.org.uk/search_queries/6b3137cff44bb98bdfa42131), Charles Cooper nationwide: 1871 (born 1853–1857), 83 results; 1881 (born 1854–1856), 6 results. None recorded as born in Scotland.
+- FreeCEN searches for his mother Agnes Cargill and grandmother Barbara Cargill returned only 1841 and 1851 entries, so they did not lead to a later household containing Charles.
+- FreeREG Angus: no Charles Cooper marriages 1870–1920 and no Charles Cargill burials 1855–1920.
+- FreeBMD England and Wales: no Charles Cargill marriages 1871–1900. Four Charles Cargill deaths 1871–1920, none with an age matching an 1855 birth: an infant in 1885; Charles Edward, 38, Hull, 1894; Charles, 50, Chelsea, 1899; Charles Edward, 45, Gainsborough, 1907.
+- The previously noted Find a Grave candidate, Charles Cargill died 1881 at Arbroath, remains unverified. A public 1881 surname page returned HTTP 403 and was not used.
+
+**What Ancestry.com would add:** complete 1861 and 1871 Scottish census images, showing which surname Charles used in his grandparents' household, and the 1881, 1891 and 1901 Scottish censuses, which FreeCEN largely lacks for this family. Findmypast and the free ScotlandsPeople index offer the same censuses; ScotlandsPeople also indexes Scottish marriages and deaths, which would name his parents. No specific paid image is identified yet.
