@@ -9,7 +9,7 @@ The single record the reviewer said would lift **link (a)** (Magnus = son of Tho
 - Mother: **Martha Johnson**
 - Residence: **Stove**
 
-Stove is Magnus's own baptism township (011 20/9, 1822) and Catherine's stated residence at her 1839 marriage. This places the named couple Thomas Smith × Martha Johnson in Magnus's township in 1836, between his 1822 baptism and the 1841 census — exactly the test the reviewer set, and it does **not** reopen the "two couples" alternative (the township matches rather than differing).
+Stove is Magnus's own baptism township (011 20/9, 1822, where the residence was read "Stova?" with a query) and Catherine's stated residence at her 1839 marriage. This places the named couple Thomas Smith × Martha Johnson in Magnus's township in 1836, between his 1822 baptism and the 1841 census — exactly the test the reviewer set. Because the township matches rather than differing, the "two couples" alternative gains no support. NOTE: this residence currently comes from the Findmypast third-party transcription; the original ScotlandsPeople image of 011 20/36 is still to be read to confirm the hand (the 1822 "Stova?" shows the place-name can be ambiguous in these registers).
 
 Sources (both viewed free, included in subscription):
 - Findmypast transcript SCOT/OPR/BAP/0972832 (OPR 11/2), birth 30 May 1836 — https://www.findmypast.co.uk/transcript?id=SCOT%2FOPR%2FBAP%2F0972832
@@ -26,7 +26,7 @@ Sources (both viewed free, included in subscription):
 ## Where this leaves the grade
 Link (a) — Magnus = son of Thomas Smith × Martha Johnson — now rests on **four of his own records** (1822 baptism, 1836 sibling baptism at Stove, 1841 Watquoy, 1851 Aberdeen) plus the free Findmypast OPR transcription giving the township. Catherine is tied to the same couple by her 1818 Langhouse baptism, 1839 "of Stove" marriage, 1841 residence at Stove, and her 1890 death record naming Thomas Smith & Martha. The only surviving doubt is a hypothetical second Thomas-and-Martha Smith couple in the same township, for which no evidence exists.
 
-**Recommended grade: proven/confirmed sibling link → confirmed uncle–niece marriage**, resting on a reliable OPR transcription rather than the original image. The original ScotlandsPeople image of 011 20/36 (6 credits) remains an optional belt-and-braces step for the paper, not a necessity.
+**Recommended grade: confirmed on the combined records.** Magnus = son of Thomas Smith × Martha Johnson, and Catherine = daughter of the same couple, are each established by several records in combination (no single record names the two as siblings — the proof is cumulative, matching how the brief grades the groom's identity). This confirms the 1882 marriage as an uncle–niece union. Until the original register image is read, word the paper as: *"confirmed, residence from the Findmypast transcription, original image pending."* Glyn has authorised buying the ScotlandsPeople image of 011 20/36 (6 credits) to confirm the residence in the original hand; the other 6 credits (and the 1832 image 011 20/28) stay untouched.
 
 ## Reviewer corrections to fold into the paper
 - **DNA Line B:** remove **Henry Charles Edwardson** (1866/1868 births matched only on surname "Smith"; a Henry C. Edwardson 14 was son of Robert & Mary A. Edwardson in North Leith 1881). Keep **Robert, Magnus John, Mary Ann Edwardson** as valid Line B candidates.
