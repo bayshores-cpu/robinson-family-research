@@ -301,6 +301,17 @@ No tree edits, no spend.
 
 No tree edit. Remaining GRO index and subscribed checks are listed in the browser hand-off below.
 
+### GRO maiden-name index pass 2 — 27 Dec PM (RQ-019)
+
+GRO online birth index, free index search only. Nothing ordered, no spend.
+
+- **Emma Jane Barnett**, 1877 M, **Birkenhead**, 08A/500: mother's maiden surname **ROTHWELL**.
+- So Emma Jane Barnett's mother was a **Rothwell**. This settles the mother's side of the open parentage question (the earlier FreeBMD entry above was only POSSIBLE) without buying the certificate.
+- Her **father's** name is still unknown. It would come from the 1904 Bidston St Oswald marriage register (BK1/2/147) or the birth certificate. Do not buy.
+- Born 1877 and deceased, so safe for the public repo.
+
+No tree edits.
+
 ## Browser hand-off — 27 December 2026
 
 Use free indexes and sites Glyn already has access to. Buy nothing and spend no credits without Glyn's approval. Do not repurchase images already held.
@@ -440,5 +451,76 @@ Smith births, mother's maiden name **WOOLLISCROFT**, Liverpool-area districts:
 - All four were born 1897–1902 and are deceased, so they are safe for the public repo. Any living descendants traced from them go to the PRIVATE repo only.
 
 **Relationship note (added when recording this pass):** the queue row for FAM-MH describes these children as "Matilda's siblings". Earlier research ([batch 53 analysis](2026-12-24-exhaustive-session-findings.md)) concluded that Magnus Henderson Smith (b. 1858 Aberdeen) is **PROBABLE (strong)** Matilda's **half-brother**: Matilda Smith, born 26 January 1883, Toxteth Park, was the daughter of the elder Magnus Smith (shipwright) and Williamina Jemima Edwardson. On that reading, these four are Matilda's half-nieces and half-nephews, not her siblings, and Matilda's 1883 birth falls before the 1895–1910 window and before the 1895 marriage, which explains why it was not found there. The index entries themselves are unaffected.
+
+No tree edits.
+
+## FAM-Y2 — Benjamin Yates (b. 1870) × Florence Cargill: children (Benjamin Cargill Yates's siblings)
+
+### GRO maiden-name index pass 2 — 27 Dec PM (FAM-Y2)
+
+GRO online birth index, free index search only. Nothing ordered, no spend. Glyn's maternal line.
+
+Yates births, mother's maiden name **CARGILL**, **Birkenhead** district (children of Benjamin Yates b. 1870 × Florence Cargill):
+
+| Child | Quarter | District | Vol/page |
+|---|---|---|---|
+| Florence Emma | 1895 M | Birkenhead | 08A/538 |
+| Hannah Dorothy | 1897 D | Birkenhead | 08A/466 |
+| Benjamin Cargill | 1899 J | Birkenhead | 08A/498 |
+| Agatha Sarah | 1901 M | Birkenhead | 08A/449 |
+| Winifred | 1902 D | Birkenhead | 08A/459 |
+| Mary Kathleen | 1904 S | Birkenhead | 08A/524 |
+| Susan Alice | 1906 S | Birkenhead | 08A/532 |
+
+- **Benjamin Cargill**, 1899 J (08A/498), was already known; he is Glyn's maternal grandfather.
+- No hits 1890–1894 or 1908–1912.
+- **Agatha Sarah Yates**, b. 1901 M (08A/449), matches the already-recorded Agatha Sarah Yates who died 3 Dec 1903 (December quarter 1903, Birkenhead 8a/321, aged 3; see [batch 58](2026-12-24-batch58-cole-back-and-infant-deaths.md)). She died as a young child, not in infancy.
+- These seven match the sibling set already listed for FAM-Y2 in [exhaustive session findings](2026-12-24-exhaustive-session-findings.md), now with the mother's maiden name Cargill on each index entry.
+- **FLAG for living-relatives descent work:** these seven are Glyn's maternal Yates line. Trace their descendants toward the present. Any LIVING descendants and their details go to the PRIVATE repo robinson-dna-research-private ONLY, not here.
+- All seven were born 1895–1906 and are deceased, so they are safe for the public repo.
+
+No tree edits.
+
+## FAM-C2 — David Cargill × Emma Lewis: children (Florence Cargill's siblings)
+
+### GRO maiden-name index pass 2 — 27 Dec PM (FAM-C2)
+
+GRO online birth index, free index search only. Nothing ordered, no spend.
+
+Cargill births, mother's maiden name **LEWIS**, Birkenhead / West Derby districts (children of David Cargill × Emma Lewis):
+
+| Child | Quarter | District | Vol/page |
+|---|---|---|---|
+| Florence | 1870 S | Birkenhead | 08A/483 |
+| Arthur | 1871 D | Birkenhead | 08A/467 |
+| Agatha | 1873 M | Birkenhead | 08A/547 |
+| Charles Lewis | 1875 M | West Derby & Toxteth Park | 08B/516 |
+| William Edward | 1876 J | West Derby & Toxteth Park | 08B/588 |
+
+- **Florence**, 1870 S, Birkenhead (08A/483), is Florence Cargill who married Benjamin Yates (the direct line). Her mmn LEWIS entry was already recorded on 22 Dec ([GRO index maiden-name results](2026-12-22-gro-index-maiden-name-results.md)).
+- No hits 1863–1867 or 1878–1888.
+- These five match the sibling set already listed for FAM-C2 in [exhaustive session findings](2026-12-24-exhaustive-session-findings.md).
+- All five were born 1870–1876 and are deceased, so they are safe for the public repo.
+
+No tree edits.
+
+## FAM-T1 — Albert James Thompson × Margaret Josephine Warlow: children (Dorothy Esther's siblings)
+
+### GRO maiden-name index pass 2 — 27 Dec PM (FAM-T1)
+
+GRO online birth index, free index search only. Nothing ordered, no spend.
+
+Thompson births, mother's maiden name **WARLOW**, **Birkenhead** district (children of Albert James Thompson × Margaret Josephine Warlow):
+
+| Child | Quarter | District | Vol/page |
+|---|---|---|---|
+| Dorothy Esther | 1895 M | Birkenhead | 08A/564 |
+| Charles Albert Joseph | 1896 M | Birkenhead | 08A/550 |
+| Irene Bateman | 1902 S | Birkenhead | 08A/491 |
+
+- **Dorothy Esther**, 1895 M (08A/564), was already known (Glyn's grandmother).
+- No hits 1903–1912.
+- The mother's maiden name WARLOW on **Charles Albert Joseph** and **Irene Bateman** supports both as children of Margaret Josephine Warlow. This fits the later FAM-T1 summary in [exhaustive session findings](2026-12-24-exhaustive-session-findings.md), which lists all three as CONFIRMED children. The older "POSSIBLE" note on Irene in [batch 47](2026-12-24-batch47-thompson-shelley-warlow.md) rested on a supposed 1899 death of Margaret, which that batch's own correction retracted (Margaret died 1947).
+- All three were born 1895–1902 and are deceased, so they are safe for the public repo.
 
 No tree edits.
