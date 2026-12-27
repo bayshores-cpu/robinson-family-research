@@ -31,3 +31,13 @@ No single record directly states the maiden surname of Magnus's mother. It is in
 - **DNA from living descendants** could provide an independent test of whether Magnus and Catherine were siblings.
 - **Unst kirk session records (CH2/385)**, available free on ScotlandsPeople Virtual Volumes, are a documentary source not yet fully examined.
 - Viewing again Magnus's 1822 baptism (011 20/9), the 1817 marriage (011 10/91), or Catherine's 1839 marriage (011 30/212) would not help: all three are already held, and none names Magnus's mother's maiden surname.
+
+## Addendum — Unst Kirk Session records (CH2/385) checked, 26 Dec 2026
+
+This check completes the kirk session avenue listed above as not yet fully examined.
+
+- **Records browsed — confirmed.** The Unst kirk session records CH2/385, available free on ScotlandsPeople Virtual Volumes, were browsed. The relevant volume, CH2/385/2, contains minutes for 1797–1843, communicant rolls for 1823–1832, accounts, and births for 1825–26. The minutes are sparse and jump from 1800 to 1828, so they do not cover the key marriage and baptism years, 1817–1825.
+- **Result.** No entry was found in CH2/385/2 for Magnus Smith, John Edwardson, or a Thomas Smith of Langhouse or Stove. Nothing found states Martha's maiden surname or names her father, and no entry lists the family's children together. These records therefore do not supply the missing direct evidence for Magnus's mother's maiden surname and do not change the grade.
+- **Unlinked item — entry confirmed; identification possible.** A "Martha Jamieson" appears among the 1831 communicants at Norwick, in the same group as a "Henry Edwardson" (CH2/385/2, communicant rolls 1823–1832). This confirms that a Martha Jamieson lived on Unst in 1831. It is consistent with identifying Magnus's mother as Martha Jamieson, but does not prove it, because the roll does not connect her to any Smith.
+- **Other people with the same surnames — confirmed.** Several other Smiths and Jamiesons appear on Unst in this period; for example, a John Smith of Stove served as a kirk elder in an 1841 discipline case (CH2/385/2). Names alone therefore cannot resolve the family.
+- **Conclusion unchanged.** The 1882 marriage (LRO 283-CAT-3-1, p. 235, entry 470) remains graded **strongly probable** as an uncle–niece marriage. The documentary avenues for establishing Magnus's mother's maiden surname are now effectively exhausted; DNA testing of living descendants is the remaining independent test. No ScotlandsPeople credits were spent, and the balance of 12 credits was retained.
