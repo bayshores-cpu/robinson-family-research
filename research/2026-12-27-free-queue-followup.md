@@ -97,3 +97,15 @@ No tree edit.
 - Lancashire BMD death searches returned no usable results, including for broader test searches, so they are not treated as negative evidence.
 
 **Remaining:** Ancestry.com or Findmypast censuses 1901, 1911 and 1921, searching first for the wife under Johanna/Joanna/Johannah Robinson, born about 1881. No tree edit.
+
+## RQ-014 — John Joseph Robinson, Picton 1921
+
+**Result: the 1921 Picton farmer is PROBABLE a different man. Do not attach him to John Robinson and Mary Carr.**
+
+- [FreeCEN 1861 census, Kelloe, Durham St Nicholas](https://www.freecen.org.uk/search_records/5902f241e9379091b1fc701b), piece 3740, folio 3, page 47, schedule 61: **John Jospeh Robinson** (as transcribed), 2, born Cassop, son of **Joseph Robinson**, 34, butcher and farmer, and **Elizabeth**, 33. Siblings, all born Cassop: James Shotton 7, Catherine Judith 6, Frances Annie 5, Andrew Lee 1.
+- [FreeBMD](https://www.freebmd.org.uk/search): birth of John Joseph Robinson, December quarter 1858, Durham, 10a/242, fits this child.
+- The 1921 Picton man was a single farmer, 62, born Cassop. The Cassop birth, age and farming household agree. Earlier research already found our John Robinson, widower, in the 1921 census with his family (batch 62). The two men are separate.
+- FreeCEN searches for brothers James Shotton Robinson and Andrew Lee Robinson returned only the same 1861 household. FreeCEN 1881 and 1891 North Riding searches for John Robinson born 1858–1860 returned nothing. FreeREG Durham baptisms for John Robinson, 1857–1860, returned four entries, none at Kelloe or Cassop.
+- FreeBMD death candidates for John J Robinson, none identified as this man: September 1921, Guisborough, aged 61, 9d/495; June 1922, Stockton, aged 64, 10a/108; March 1938, Northallerton, aged 79, 9d/667. The Stockton and Northallerton entries are geographically nearer to Picton.
+- Free newspaper and web searches for John Joseph Robinson with Picton or Cassop found no relevant notice. Internet Archive full-text search returned none; Trove returned HTTP 418.
+- **Remaining:** optional subscribed census check, 1871–1911, to trace the Cassop-born farmer to Picton, and British Newspaper Archive for his death. No tree edit.
