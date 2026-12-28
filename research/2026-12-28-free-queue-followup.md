@@ -423,3 +423,115 @@ The index alone cannot distinguish these nine, and none has a known connection t
 - The family's Norman Robinson's **PROBABLE** infant death, aged 1, Jun qtr 1901, Easington 10a/243, stands.
 - **The 1930 marriage must NOT be reassigned to his brother John.**
 - **Remaining:** Ancestry or Findmypast 1939 Register image, 1911 and 1921 censuses, and the RQ-016 WWI service record — browser pass pending. Only the GRO part of RQ-015 is done. No tree edit.
+
+## RQ-015 / RQ-016 — Robinson twins of Easington — Findmypast browser pass, 28 December 2026
+
+Richard · Research. Signed-in Findmypast pass, read-only. Nothing bought, no credits spent, no one contacted, no tree edits. Continues the [28 Dec GRO pass](#rq-015--robinson-births-1900--gro-online-index-28-dec) and the [27 Dec RQ-015](2026-12-27-free-queue-followup.md#rq-015--norman-robinson-and-the-1930-marriage) and [27 Dec RQ-016](2026-12-27-free-queue-followup.md#rq-016--thomas-william-robinson-and-the-wwi-service-record) findings.
+
+**Results:** Norman Robinson, the Easington twin (mother Carr), died as an infant — **CONFIRMED**. John Robinson's life is traced from 1901 to 1939, with the 1939 Register identification **PROBABLE**. The 1930 Sedgefield groom was the separate Sedgefield Norman (mother Fenwick), concluded by elimination. WWI service is **NOT FOUND** for either twin.
+
+> **Cross-link between the Robinson and Henderson lines — CONFIRMED.** The John Bell Handerson, aged 11, grandson, in the 1921 census household of John Robinson Sr at North Road, West Wingate, is **John Bell Henderson** of the Henderson line already under research ([batch 59](2026-12-25-batch59-john-bell-henderson.md)). The Robinson and Henderson lines shared one household at North Road, West Wingate, in 1921, through **Jane Ann (Robinson) Henderson**, daughter of John Robinson Sr. Jane Ann was therefore a sister of the 1900 twins, John and Norman, and the record gives the Henderson line a documented tie into the Robinson household. Earlier notes already recorded this connection ([batch 62](2026-12-25-batch62-robinson-carr.md)); this pass cites the 1921 transcript directly.
+
+### Identifying records — 1901 census and Norman's burial
+
+- **1901 census:** John and Norman Robinson, both sons aged 1, with parents John Robinson (42, limestone quarryman) and Mary Robinson (38), at North Road, Castle Eden Wingate, Easington. RG13/4685, folio 108, page 47, schedule 278. [Findmypast GBC/1901/0031063476](https://www.findmypast.co.uk/transcript?id=GBC%2F1901%2F0031063476).
+- **Burial:** Norman Robinson of Wingate, aged 16 months, buried 23 June 1901, Parish of Wingate. [Findmypast R_277713363](https://www.findmypast.co.uk/transcript?id=R_277713363).
+- **Norman Robinson, the Easington twin (mother Carr), died as an infant — CONFIRMED.** Upgraded from the earlier **PROBABLE** 1901 infant death (civil death index, Jun qtr 1901, Easington 10a/243).
+- No census names the mother's maiden name. The link to **Carr** rests on the GRO index entry (both twins registered Mar qtr 1900, Easington, 10A/474, mother Carr) together with the twins appearing together in Easington.
+
+### RQ-015 — John Robinson, born 1900, Easington: 1911, 1921 and 1939
+
+**1911 census — CONFIRMED same household as the 1901 twins.** North Road, Wingate, Castle Eden, Easington R.D. RG14PN29994 RG78PN1734 RD552 SD1 ED2 SN246. [Findmypast GBC/1911/RG14/29994/0491/6](https://www.findmypast.co.uk/transcript?id=GBC%2F1911%2FRG14%2F29994%2F0491%2F6).
+
+| Name | Relation | Age | Birthplace | Occupation or status |
+|---|---|---|---|---|
+| John Robinson | Head | 53 | Yorkshire, Chapel Fold (transcribed "Chapel Gold") | Limestone quarryman, rockman |
+| Mary Robinson | Wife | 47 | Durham, Coxhoe | — |
+| Henry Robinson | Son | 19 | Coxhoe | Quarry clerk |
+| George Robinson | Son | 17 | Wingate | Colliery weighman, above ground |
+| Arkless Robinson | Son | 14 | Wingate | At school |
+| John Robinson | Son | 11 | Wingate | At school |
+
+- Norman is absent, consistent with his 1901 death.
+- The image **appears** to show 8 children born, 6 living and 2 dead. **This reading is slightly uncertain.**
+
+**1921 census — CONFIRMED same household.** North Road, West Wingate, Castle Eden; Easington district, Wingate sub-district. RG15/24662, RD 552, RS 1, ED 2, schedule 75. [Findmypast GBC/1921/RG15/24662/0155/02](https://www.findmypast.co.uk/transcript?id=GBC%2F1921%2FRG15%2F24662%2F0155%2F02).
+
+| Name | Relation | Age | Birthplace | Occupation or status |
+|---|---|---|---|---|
+| John Robinson | Head | 62 | Yorkshire | Limestone quarryman (rockman), M Greenwell Wingate Limestone Company |
+| John Robinson | Son | 21 years 4 months | Index: "Burham, Kent"; original: "Burham, North Road, Wingate Co Dhm" | Single; limestone quarryman (rockman), same employer |
+| Jane Ann Handerson | Daughter | 38 | Cornforth Lane, Durham | Home duties |
+| Robert Henderson | Son-in-law | 43 | Wingate | Coal hewer, C H Leeds Wingate Grange Coal Company; out of work |
+| John Bell Handerson | Grandson | 11 | Wingate | — |
+
+- John's age, 21 years 4 months, fits a February 1900 birth. The index misreads his birthplace as "Burham, Kent"; the original reads "Burham, North Road, Wingate Co Dhm".
+- Mary, the mother, is absent from this household.
+- Jane Ann Handerson, Robert Henderson and John Bell Handerson are the Robinson–Henderson cross-link described above.
+
+**1939 Register — PROBABLE.** Johnson Buildings, Wingate, Easington R.D., Durham. RG101/2859C/021/25, letter code FHKC, schedule 251. [Findmypast TNA/R39/2859/2859C/021/25](https://www.findmypast.co.uk/transcript?id=TNA%2FR39%2F2859%2F2859C%2F021%2F25). The image was opened and agrees with the transcript.
+
+- John Robinson, born 23 February 1900, married, road labourer.
+- Margaret E Robinson, born 19 August 1901, married, unpaid domestic duties.
+- Iris Robinson, born 1 March 1925, household member.
+- One officially closed record.
+- This was the only exact-1900 result born early enough for a March-quarter registration, and it is in the same village as the census family.
+- **Privacy:** Iris Robinson and the closed record may concern living people. Iris's later life and any descendants are to be tracked only in the private repo `bayshores-cpu/robinson-dna-research-private`.
+
+Five other exact-1900 Durham results are **RULED OUT** by birth date:
+
+| Place | Name and birth date | Reference |
+|---|---|---|
+| Horden | John Robinson, born 5 November 1900 | RG101/2856H/009/13 |
+| Spennymoor | John Robinson, born 25 April 1900 | RG101/2803E/002/44 |
+| Cassop | John Robinson, born 13 April 1900 | RG101/2850A/010/29 |
+| South Shields | John F Robinson, born 15 May 1900 | RG101/2694J/010/16 |
+| 36 School Square, Easington | John Robinson, born 24 August, year unknown | RG101/2861B/020/37 |
+
+### RQ-016 — WWI service of the twins: NOT FOUND
+
+**Norman Robinson, born 1900 ±2, Durham: 7 military results.**
+
+- WO 363, service no. 1449528, age 41, resident Great Yarmouth — **RULED OUT** by age. [Findmypast GBM/WO363-4/7341135/19/521](https://www.findmypast.co.uk/transcript?id=GBM%2FWO363-4%2F7341135%2F19%2F521).
+- WO 363, Labour Corps, 471st Home Service Employment Company, service no. 317016, resident Sunderland; no age or next of kin. Discharge address read as "8 The Royalty, Sunderland" (**uncertain reading**). Nothing links him to Wingate. [Findmypast GBM/WO363-4/7341135/24/627](https://www.findmypast.co.uk/transcript?id=GBM%2FWO363-4%2F7341135%2F24%2F627).
+- Norman Michael Robinson, RN J84900, born 20 August 1900, Darlington. ADM 188/816/84900.
+- Norman Campbell Robinson, KOYLI 39235, born Stockton-on-Tees, died 19 June 1918.
+- Also Norman K (1944) and Norman Spencer (1928).
+- **WWI service by the Easington twin Norman is RULED OUT** by his confirmed burial in 1901.
+- The earlier **PROBABLE** "different man" judgement recorded under RQ-016 concerns the WWI service record of a **Thomas William Robinson**, born about 1887, who married in April 1908 in the Bishop Auckland district ([27 Dec RQ-016](2026-12-27-free-queue-followup.md#rq-016--thomas-william-robinson-and-the-wwi-service-record)). Norman's death does not identify that soldier, so that judgement remains **PROBABLE** and that part of RQ-016 stays open.
+
+**John Robinson, born 1900, Durham: 69 military results** (reported as 45 WWI, 7 medal rolls and 13 regimental/service), many without a birth year. Opened:
+
+- WO 364 pension claim, King's Royal Rifle Corps, 15th Bn, R/15980, age 16 in 1916, born Stanhope, resident Gateshead. [Findmypast GBM/WO363-4/7273532/25/255](https://www.findmypast.co.uk/transcript?id=GBM%2FWO363-4%2F7273532%2F25%2F255).
+- RN J86284, born 4 March 1900, Durham. ADM 188/819/86284.
+- Merchant Navy medal index card, born 1900, Cassop. BT 351/1/121158.
+- WO 364, 5th (Reserve) Bn, 95571, born Trimdon.
+
+None of these matches Wingate, and none listed next of kin.
+
+**Targeted searches:**
+
+- John Robinson, military, location Wingate: 0.
+- Keyword Wingate: only 8 RAF lists, 1939–1941.
+- Norman Robinson, location Wingate: 0.
+- John Robinson, location Castle Eden: 3 records for a John William Robinson of Bishop Auckland.
+
+**Not all 69 John Robinson military results were reviewed, so WWI service by John is not completely excluded.**
+
+### RQ-015 — 1930 Sedgefield marriage: index CONFIRMED, fathers NOT FOUND
+
+- Norman Robinson married in qtr 3 (Jul–Sep) 1930, Sedgefield, Durham, vol 10A, page 424. Findmypast names the spouse as **Elsie S Wood**. [Findmypast BMD/M/1930/3/AZ/001206/062](https://www.findmypast.co.uk/transcript?id=BMD%2FM%2F1930%2F3%2FAZ%2F001206%2F062) (Robinson) and [Findmypast BMD/M/1930/3/AZ/001574/081](https://www.findmypast.co.uk/transcript?id=BMD%2FM%2F1930%2F3%2FAZ%2F001574%2F081) (Wood), same reference.
+- A Wood marriage search for Sedgefield 1930 returned only her entry.
+- The image is the civil index page only, not the marriage register. No parish register for this marriage surfaced on Findmypast. Ages, addresses, occupations and both fathers' names remain **NOT FOUND**.
+- The index itself does not identify which Norman married her. Norman, the Easington twin, is **RULED OUT** outright by his 1901 death. **Conclusion:** the 1930 Sedgefield groom was the **Sedgefield Norman Robinson** (born Jun qtr 1900, Sedgefield 10A/111, mother **Fenwick**), the remaining one of the two candidates. This rests on elimination; the marriage register would be needed to confirm it directly. Do not reassign this marriage to John.
+- **Separate Sedgefield Norman in 1911:** 16 Hurford Terrace, Ferryhill, aged 11, with John Robinson (48, master tailor) and Annie Robinson (50). RG14PN29695 RG78PN1720 RD546 SD2 ED14 SN24. [Findmypast GBC/1911/RG14/29695/0047/5](https://www.findmypast.co.uk/transcript?id=GBC%2F1911%2FRG14%2F29695%2F0047%2F5).
+
+### Still outstanding
+
+- British Newspaper Archive pass for the 1930 Robinson–Wood notice and the 1908 Bishop Auckland marriage.
+- The parish register for the 1930 Sedgefield marriage, if it exists elsewhere.
+- Review of the remaining results in the 69-result John Robinson military list.
+- RQ-014: Ancestry/Findmypast census pass for the Picton farmer remains open.
+- Original RQ-016 question: the WWI service record of Thomas William Robinson and his 1908 marriage remain unresolved.
+
+No tree edit.
