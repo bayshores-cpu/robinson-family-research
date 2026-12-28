@@ -4,7 +4,7 @@ Richard · Research. Free, no-login sources only. Historical, deceased people on
 
 ## RQ-003 — Martha Johnsdaughter / Jameson
 
-**Result: Martha Smith's death is not identified. All entries below are POSSIBLE candidates only.** The most informative new burial is Martha Smith, widow, 73, buried at Toxteth Park Cemetery on 1 April 1870, but her recorded age is about seven or eight years too young for the Martha who was 62 in 1851 and 72 in 1861. A separate burial in the same cemetery is a strong candidate for Isabella Henderson's death (below).
+**Result: Martha Smith's death is not identified.** Entries below are POSSIBLE candidates only, except those marked ruled out. **Update, 28 Dec GRO pass:** the five previously flagged candidates of 1861–1863 are **ruled out by age** ([GRO pass](#rq-003--martha-smith--gro-online-index-28-dec)). The most informative new burial is Martha Smith, widow, 73, buried at Toxteth Park Cemetery on 1 April 1870, but her recorded age is about seven or eight years too young for the Martha who was 62 in 1851 and 72 in 1861. A separate burial in the same cemetery is a strong candidate for Isabella Henderson's death (below).
 
 Martha was 62 in the 1851 Aberdeen census and 72 in the 1861 Toxteth Park census (7 April 1861), so she was born about 1788–1789. She would have been about 76–77 in 1866, 80–81 in 1870 and 90–91 in 1880.
 
@@ -16,17 +16,17 @@ Searched surname **Smith**, forename **Martha**, Jun qtr 1861–Dec qtr 1880, in
 
 | Quarter and year | Name | District | Vol/page | Age | Implied birth year |
 |---|---|---|---|---|---|
-| Jun qtr 1861 | Martha Smith | West Derby | 8b/266 | not given | — |
+| Jun qtr 1861 | Martha Smith | West Derby | 8b/266 | 29 (GRO, 28 Dec) | **Ruled out** |
 | Sep qtr 1861 | Martha Smith | Wirral | 8a/251 | not given | — |
 | Dec qtr 1861 | Martha Smith | Prescot | 8b/409 | not given | — |
-| Dec qtr 1861 | Martha Veeles Smith | Liverpool | 8b/30 | not given | — |
-| Dec qtr 1861 | Martha Veles Smith | Liverpool | 8b/30 | not given | — |
-| Mar qtr 1862 | Martha Smith | Liverpool | 8b/106 | not given | — |
+| Dec qtr 1861 | Martha Veeles Smith | Liverpool | 8b/30 | 0 (GRO, 28 Dec: Martha Yeeles Smith) | **Ruled out** |
+| Dec qtr 1861 | Martha Veles Smith | Liverpool | 8b/30 | 0 (GRO, 28 Dec: Martha Yeeles Smith) | **Ruled out** |
+| Mar qtr 1862 | Martha Smith | Liverpool | 8b/106 | 0 (GRO, 28 Dec) | **Ruled out** |
 | Mar qtr 1862 | Martha Smith | Birkenhead | 8a/328 | not given | — |
 | Jun qtr 1862 | Martha Smith | Ormskirk | 8b/394 | not given | — |
-| Sep qtr 1862 | Martha Smith | West Derby | 8b/233 | not given | — |
-| Mar qtr 1863 | Martha Smith | West Derby | 8b/329 | not given | — |
-| Mar qtr 1863 | Martha Smith | West Derby | 8b/391 | not given | — |
+| Sep qtr 1862 | Martha Smith | West Derby | 8b/233 | 46 (GRO, 28 Dec) | **Ruled out** |
+| Mar qtr 1863 | Martha Smith | West Derby | 8b/329 | 1 (GRO, 28 Dec) | **Ruled out** |
+| Mar qtr 1863 | Martha Smith | West Derby | 8b/391 | 24 (GRO, 28 Dec) | **Ruled out** |
 | Mar qtr 1864 | Martha Mary Ann Smith | Birkenhead | 6d/41 | not given | — |
 | Mar qtr 1864 | Martha Mary Ann Smith | Birkenhead | 8a/41 | not given | — |
 | Dec qtr 1864 | Martha Ellen Smith | Prescot | 4a/523 | not given | — |
@@ -178,7 +178,7 @@ Martha Smith born 1783–1797, 1871 census, in [Lancashire](https://www.freecen.
 
 ### Collateral finding — Isabella Henderson, probable burial 1865
 
-The same cemetery transcription has **Isabella Henderson, buried 25 November 1865, 72 years, widow, 168 Mann Street**. Liverpool Record Office 352 CEM 9/2/1, folio 322, entry 6424, unconsecrated section F, grave 441 (a shared grave). The corresponding civil death is FreeBMD **Dec qtr 1865, West Derby 8b/364**, Isabella Henderson, age not given in the index.
+The same cemetery transcription has **Isabella Henderson, buried 25 November 1865, 72 years, widow, 168 Mann Street**. Liverpool Record Office 352 CEM 9/2/1, folio 322, entry 6424, unconsecrated section F, grave 441 (a shared grave). The corresponding civil death is FreeBMD **Dec qtr 1865, West Derby 8b/364**, Isabella Henderson, age not given in the FreeBMD index. The GRO index gives her age as **73**, confirming that the civil death and this burial are the same person ([GRO pass](#rq-003--isabella-henderson-collateral--gro-online-index-28-dec)).
 
 **PROBABLE (strong)** identification as Isabella Henderson, Magnus Smith's mother-in-law, who was a widow aged 67 in his household in 1861. Name, widowhood and age agree, and on 28 October 1864 Ann Smith, daughter of Magnus Smith, married Andrew Sinclair while living at **168 Upper Mann Street** ([RQ-022](../reviews/richard-2026-12-02-0530-1864-sinclair-smith-marriage.md)). The burial entry does not name relatives, so it is not confirmed.
 
@@ -186,7 +186,7 @@ FreeBMD, Henderson, forename beginning Isab, Lancashire, Jun qtr 1861–Dec qtr 
 
 ### Remaining
 
-- GRO online index check — browser pass pending: Martha Smith deaths, especially West Derby Jun qtr 1861–Dec qtr 1865.
+- GRO online index check — **done 28 Dec**: West Derby and Liverpool 1861–1880, and nationwide age-limited searches. The five 1861–1863 candidates are ruled out; Martha's death is still not identified ([GRO pass](#rq-003--martha-smith--gro-online-index-28-dec)).
 - FamilySearch Liverpool burials, Ancestry and Findmypast burial and cemetery records, and BNA death notices — browser pass pending.
 - ScotlandsPeople statutory deaths, Martha Smith, Shetland, 1855 onward — **done 28 Dec**; no death identified ([ScotlandsPeople pass](#rq-003--smith-statutory-deaths-in-shetland--scotlandspeople-index-28-dec)). ScotlandsPeople statutory deaths for Martha Smith outside Shetland, such as Aberdeen, and for the children of Thomas and Martha — browser pass pending.
 
@@ -204,7 +204,7 @@ FreeBMD, Henderson, forename beginning Isab, Lancashire, Jun qtr 1861–Dec qtr 
 
 ## RQ-009 / RQ-019 — Cargill, Emily Warburton, Emma Jane Barnett and Lilian
 
-**Status: GRO online index check — browser pass pending.** The 27 Dec FreeBMD results stand: Charles H M Cargill, death Jun qtr 1960, Liverpool North 10d/394, age 60; Florence Cargill, death Sep qtr 1908, Birkenhead 8a/282, age 0. The 27 Dec GRO pass already recorded Rothwell as the mother's maiden surname for Emma Jane Barnett's 1877 birth.
+**Status: GRO online index check — main checks done 28 Dec** ([Charles Hector](#rq-009--charles-hector-mcdonald-cargill--gro-online-index-28-dec), [Florence and Edith](#rq-009--florence-and-edith-cargill--gro-online-index-28-dec), [Emma Jane](#rq-019--emma-jane-barnett--gro-online-index-28-dec)). Charles Hector's 1960 death cannot be searched on GRO, which skips from 1957 to 1984. Some secondary birth entries remain unchecked (see Remaining below). The 27 Dec FreeBMD results stand: Charles H M Cargill, death Jun qtr 1960, Liverpool North 10d/394, age 60; Florence Cargill, death Sep qtr 1908, Birkenhead 8a/282, age 0. The 27 Dec GRO pass already recorded Rothwell as the mother's maiden surname for Emma Jane Barnett's 1877 birth.
 
 ### Arthur Cargill and Emily Warburton
 
@@ -232,7 +232,7 @@ FreeBMD, Henderson, forename beginning Isab, Lancashire, Jun qtr 1861–Dec qtr 
   - John Alfred Barnett, birth **Dec qtr 1879, Birkenhead 8a/475**; death **Sep qtr 1880, Birkenhead 8a/312, age 0**.
   - John Alfred Barnett, death **Sep qtr 1888, Birkenhead 8a/292, age 37** (implies birth about 1851).
   - Mary Ann Barnett, death **Mar qtr 1902, Birkenhead 8a/309, age 45**.
-- **Assessment:** John Alfred Barnett and Mary Ann Rothwell move from an unsupported suggestion to **PROBABLE** parents of Emma Jane Barnett, if the 1877 birth is hers. Her father is still not named in any record read. The 1904 Bidston St Oswald marriage register (BK1/2/147) would settle it.
+- **Assessment:** John Alfred Barnett and Mary Ann Rothwell move from an unsupported suggestion to **PROBABLE (strong)** parents of Emma Jane Barnett (upgraded after the [28 Dec GRO pass](#rq-019--emma-jane-barnett--gro-online-index-28-dec), which found no other Emma Jane Barnett in 08A for 1875–1879), if the 1877 birth is hers. Her father is still not named in any record read. The 1904 Bidston St Oswald marriage register (BK1/2/147) would settle it.
 - FreeBMD births, Barnett, Birkenhead district, 1874–1895: 30 results; the only Emma is the 1877 Emma Jane.
 - [FreeREG](https://www.freereg.org.uk/search_queries/6b32887aac4ffcd52de7e6c8), all Barnett records, Cheshire, 1874–1890: 15 results, none for Emma. The six Birkenhead St John baptism entries name other parents (Thomas and Catherine Barnett, or Thomas Henry Rushton and Elizabeth Barnett).
 - FreeCEN, all Barnetts born 1830–1890: Cheshire, Lancashire and Flintshire 1881, no results; Cheshire 1891 (64), Lancashire 1891 (488) and Flintshire 1891 (19), none identifying this family in Birkenhead. Searches: [Cheshire 1881](https://www.freecen.org.uk/search_queries/6b3288464139d1a36f4b5968), [Cheshire 1891](https://www.freecen.org.uk/search_queries/6b3288492a1b54edf8a8b273), [Lancashire 1881](https://www.freecen.org.uk/search_queries/6b32884c4139d1a36f4b5968), [Lancashire 1891](https://www.freecen.org.uk/search_queries/6b3288522a12bdac4dce13a4), [Flintshire 1881](https://www.freecen.org.uk/search_queries/6b32885b4139d1a36f4b6234), [Flintshire 1891](https://www.freecen.org.uk/search_queries/6b3288612ec505d236d7e78f).
@@ -253,7 +253,8 @@ FreeBMD, Henderson, forename beginning Isab, Lancashire, Jun qtr 1861–Dec qtr 
 
 ### Remaining
 
-- **GRO online index check — browser pass pending:** mother's maiden names for Florence and Edith Cargill (Sep qtr 1908, Birkenhead 8a/467), Charles Hector M Cargill (Mar qtr 1900, Chester 8a/422), Emily Jane Cargill (Sep qtr 1894, Birkenhead 8a/524), William Edward Cargill (Sep qtr 1906, Birkenhead 8a/480), Dorothy Cargill (Jun qtr 1909, Birkenhead 8a/466), and John Alfred Barnett (Dec qtr 1879, Birkenhead 8a/475); also Emily Warburton's birth around 1870.
+- **GRO online index check — done 28 Dec:** Florence and Edith Cargill (Sep qtr 1908, Birkenhead 8a/467), both mother Barnett, **CONFIRMED twins** ([GRO pass](#rq-009--florence-and-edith-cargill--gro-online-index-28-dec)); Charles Hector McDonald Cargill (Mar qtr 1900, Chester 8a/422), mother Warburton, **CONFIRMED** ([GRO pass](#rq-009--charles-hector-mcdonald-cargill--gro-online-index-28-dec)).
+- **GRO online index check — still browser pass pending:** mother's maiden names for Emily Jane Cargill (Sep qtr 1894, Birkenhead 8a/524), William Edward Cargill (Sep qtr 1906, Birkenhead 8a/480), Dorothy Cargill (Jun qtr 1909, Birkenhead 8a/466), and John Alfred Barnett (Dec qtr 1879, Birkenhead 8a/475); also Emily Warburton's birth around 1870.
 - Ancestry or Findmypast: 1881, 1891 and 1901 censuses for Emma Jane Barnett and John Alfred Barnett, Birkenhead; 1904 Bidston St Oswald marriage register — browser pass pending.
 
 ## RQ-036 / RQ-038 — Magnus, Catherine and Johanna Smith
@@ -309,3 +310,116 @@ The most geographically relevant are the Unst entries:
 - **No Johanna Smith death in Unst** was returned.
 
 **Assessment:** no Scottish death is identified for Martha Smith or Thomas Smith from these results. Martha's death remains **NOT FOUND** in this index pass. No tree edit.
+
+## GRO online index pass — 28 December 2026
+
+[GRO online index](https://www.gro.gov.uk/gro/content/certificates/indexes_search.asp), **search only**. Nothing was ordered or added to the basket. No tree edits. Full transcription of every result: [GRO raw results, 28 Dec](2026-12-28-gro-index-raw-results.md).
+
+**Method:**
+- GRO requires a sex on every search.
+- The maximum year range is ±2, so 1861–1880 was covered as 1863, 1868, 1873 and 1878, each ±2.
+- GRO displayed **age at death** for all years, including post-1866. This supplies the ages that FreeBMD lacks for deaths before 1866.
+- "Exact Matches Only" still returns entries with extra forenames.
+- Quarters: **M** = March, **J** = June, **S** = September, **D** = December.
+
+## RQ-003 — Martha Smith — GRO online index, 28 Dec
+
+**Result: Martha Smith's death remains NOT IDENTIFIED. All five previously flagged Liverpool-area candidates from 1861–1863 are RULED OUT by age.** Martha was 72 at the census of 7 April 1861, so she was born about 1788–1789.
+
+Source: [GRO online index](https://www.gro.gov.uk/gro/content/certificates/indexes_search.asp); [full raw results](2026-12-28-gro-index-raw-results.md).
+
+| Quarter and year | District | Vol/page | GRO age at death | Assessment |
+|---|---|---|---|---|
+| Jun qtr 1861 | West Derby | 08B/266 | 29 | **Ruled out** |
+| Sep qtr 1862 | West Derby | 08B/233 | 46 | **Ruled out** |
+| Mar qtr 1863 | West Derby | 08B/329 | 1 | **Ruled out** |
+| Mar qtr 1863 | West Derby | 08B/391 | 24 | **Ruled out** |
+| Mar qtr 1862 | Liverpool | 08B/106 | 0 | **Ruled out** |
+
+GRO gives the Dec qtr 1861 Liverpool entry 08B/30 as **Martha Yeeles Smith, age 0**. FreeBMD had transcribed the same entry as Martha Veeles Smith and Martha Veles Smith. This infant is also excluded.
+
+**Remaining local candidates, West Derby and Liverpool, 1861–1880.** Only two entries fall in a plausible age band of 70–90:
+- **West Derby, Jun qtr 1868, 08B/236, age 73** (born about 1795). **POSSIBLE** at best.
+- **West Derby, Mar qtr 1870, 08B/418, age 73** (born about 1797). **POSSIBLE** at best. Matches the free [Toxteth Park Cemetery transcription, 1870–1879](https://www.toxtethparkcemetery.co.uk/Decades/1870s.pdf): Martha Smith, widow, 73, of 43 West Derby Street, buried 1 April 1870 (Liverpool Record Office 352 CEM 9/1/7, entry 32923).
+
+Both are well off the expected birth about 1789: the 1868 entry implies about 1795 and the 1870 entry about 1797, the latter eight years later.
+
+**Nationwide searches**, district blank, age-limited ±5 for each five-year period. Nine entries have a death year minus age of exactly 1789:
+
+| Quarter and year | District | Vol/page | Age | Assessment |
+|---|---|---|---|---|
+| Mar qtr 1862 | Manchester | 08D/148 | 73 | POSSIBLE |
+| Sep qtr 1863 | Nantwich | 08A/215 | 74 | POSSIBLE |
+| Sep qtr 1865 | Dudley | 06C/21 | 76 | POSSIBLE |
+| Dec qtr 1868 | Tadcaster | 09C/410 | 79 | POSSIBLE |
+| Jun qtr 1869 | Spalding | 07A/209 | 80 | POSSIBLE |
+| Dec qtr 1869 | Wolverhampton | 06B/329 | 80 | POSSIBLE |
+| Jun qtr 1872 | Clifton | 06A/69 | 83 | POSSIBLE |
+| Mar qtr 1879 | Walsall | 06B/500 | 90 | POSSIBLE |
+| Mar qtr 1879 | Derby | 07B/386 | 90 | POSSIBLE |
+
+The index alone cannot distinguish these nine, and none has a known connection to the family.
+
+**Verdict: Martha Smith's death remains NOT IDENTIFIED.** No tree edit.
+
+## RQ-003 — Isabella Henderson (collateral) — GRO online index, 28 Dec
+
+[GRO online index](https://www.gro.gov.uk/gro/content/certificates/indexes_search.asp), local deaths of Isabella Henderson ([full raw results](2026-12-28-gro-index-raw-results.md)):
+
+| Quarter and year | District | Vol/page | Age | Assessment |
+|---|---|---|---|---|
+| Dec qtr 1864 | West Derby | 08B/438 | 55 | Age does not fit |
+| **Dec qtr 1865** | **West Derby** | **08B/364** | **73** | **Matches the 1865 burial** |
+| Jun qtr 1871 | West Derby | 08B/281 | 0 | Age does not fit |
+| Sep qtr 1879 | West Derby | 08B/297 | 44 | Age does not fit |
+| Mar qtr 1877 | Liverpool | 08B/44 | 58 | Age does not fit |
+
+- The 1865 entry, age 73, matches the [Toxteth Park Cemetery transcription, 1860–1869](https://www.toxtethparkcemetery.co.uk/Decades/1860s.pdf): Isabella Henderson, widow, 72, of 168 Mann Street, buried 25 November 1865 (Liverpool Record Office 352 CEM 9/2/1, entry 6424). The civil death and the burial are **CONFIRMED as the same person**: the name, district and quarter agree, and the ages differ by only one year.
+- This person is **PROBABLE (strong)** as Magnus Smith's mother-in-law. She was a widow aged 67 in his household in 1861, and Magnus's daughter Ann lived at 168 Upper Mann Street in 1864 ([RQ-022](../reviews/richard-2026-12-02-0530-1864-sinclair-smith-marriage.md)). The civil age adds independent support to the earlier burial-based assessment. Neither record names her relatives, so the family identification is not confirmed.
+- The other local entries do not fit her age. No tree edit.
+
+## RQ-019 — Emma Jane Barnett — GRO online index, 28 Dec
+
+[GRO online index](https://www.gro.gov.uk/gro/content/certificates/indexes_search.asp), births ([full raw results](2026-12-28-gro-index-raw-results.md)):
+- **Emma Jane Barnett, Mar qtr 1877, Birkenhead, 08A/500, mother's maiden name ROTHWELL. CONFIRMED.** This repeats the [27 Dec GRO result](2026-12-27-free-queue-followup.md#gro-maiden-name-index-pass-2--27-dec-pm-rq-019).
+- This corroborates the [FreeBMD](https://www.freebmd.org.uk/search) marriage index entry for **John Alfred Barnett and Mary Ann Rothwell, Jun qtr 1874, Birkenhead 8a/658**. John Alfred Barnett and Mary Ann Rothwell are upgraded to **PROBABLE (strong)** parents of Emma Jane Barnett.
+- Other Emma Barnett births in Cheshire (volume 08A):
+
+| Name | Mother's maiden name | Quarter and year | District | Vol/page |
+|---|---|---|---|---|
+| Emma Barnett | POTTS | Jun qtr 1870 | Macclesfield | 08A/136 |
+| Emma Elizabeth Barnett | HANLEY | Mar qtr 1873 | Nantwich | 08A/359 |
+| Emma Barnett | EGERTON | Dec qtr 1873 | Northwich | 08A/254 |
+| Emma Barnett | WALTON | Jun qtr 1878 | Congleton | 08A/328 |
+
+- **No other Emma Jane Barnett** was found in 08A for 1875–1879.
+- **Remaining:** her father is still not named in any record read. The 1904 Bidston St Oswald marriage register (BK1/2/147) would name him. No tree edit.
+
+## RQ-009 — Charles Hector McDonald Cargill — GRO online index, 28 Dec
+
+- **Birth CONFIRMED:** [GRO online index](https://www.gro.gov.uk/gro/content/certificates/indexes_search.asp), **Charles Hector McDonald Cargill, mother's maiden name WARBURTON, Mar qtr 1900, Chester, 08A/422** ([raw results](2026-12-28-gro-index-raw-results.md)). The full middle names and the Warburton mother confirm him as the son of **Arthur Cargill and Emily Warburton**.
+- **Blocker for the death:** the GRO death index **cannot be searched for 1960**. The death-year dropdown skips from **1957 straight to 1984**. No age or date of birth could be retrieved from GRO for the death of Charles H M Cargill, Jun qtr 1960, Liverpool North 10d/394.
+- GRO deaths search, CARGILL / CHARLES / male / Liverpool North, 1955–1959: **no results**.
+- **Assessment:** the 1960 death remains **PROBABLE (strong)**, on the [FreeBMD](https://www.freebmd.org.uk/search) evidence only (Charles H M Cargill, age 60). No tree edit.
+
+## RQ-009 — Florence and Edith Cargill — GRO online index, 28 Dec
+
+- [GRO online index](https://www.gro.gov.uk/gro/content/certificates/indexes_search.asp): **Florence Cargill** and **Edith Cargill**, both born **Sep qtr 1908, Birkenhead, 08A/467**, both with mother's maiden name **BARNETT** ([raw results](2026-12-28-gro-index-raw-results.md)).
+- The same quarter, district, volume and page, and the same mother's maiden name **CONFIRM that Florence and Edith were twins**. This settles the previously open question.
+- Florence's death aged 0 in the same quarter, Birkenhead 8a/282 ([FreeBMD](https://www.freebmd.org.uk/search)), explains her absence from later censuses. No tree edit.
+
+## RQ-015 — Robinson births, 1900 — GRO online index, 28 Dec
+
+[GRO online index](https://www.gro.gov.uk/gro/content/certificates/indexes_search.asp), births ([full raw results](2026-12-28-gro-index-raw-results.md)):
+
+| Name | Quarter and year | District | Vol/page | Mother's maiden name |
+|---|---|---|---|---|
+| Norman Robinson | Jun qtr 1900 | Sedgefield | 10A/111 | **FENWICK** |
+| Norman Robinson | Mar qtr 1900 | Easington | 10A/474 | **CARR** |
+| John Robinson | Mar qtr 1900 | Easington | 10A/474 | **CARR** |
+
+- **(a)** John and Norman Robinson of Easington share the mother **Carr** and the same index page. They are **CONFIRMED twins, sons of John Robinson and Mary Carr**, consistent with both boys in the 1901 Castle Eden household ([FAM-R1](2026-12-27-free-queue-followup.md#fam-r1--john-robinson-b-1858--mary-carr-children-georges-siblings)).
+- **(b)** The Sedgefield Norman Robinson had a different mother, **Fenwick**, and is a **different man**. This strengthens the case that the Sep qtr 1930 Sedgefield marriage of **Norman Robinson** to a **Wood** ([FreeBMD](https://www.freebmd.org.uk/search), 10a/424) was the marriage of the Fenwick Norman and **not** of the family's Norman. The 1930 groom is not yet confirmed; the 1939 Register and census records still need checking.
+- The family's Norman Robinson's **PROBABLE** infant death, aged 1, Jun qtr 1901, Easington 10a/243, stands.
+- **The 1930 marriage must NOT be reassigned to his brother John.**
+- **Remaining:** Ancestry or Findmypast 1939 Register image, 1911 and 1921 censuses, and the RQ-016 WWI service record — browser pass pending. Only the GRO part of RQ-015 is done. No tree edit.
