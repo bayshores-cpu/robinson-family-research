@@ -188,7 +188,7 @@ FreeBMD, Henderson, forename beginning Isab, Lancashire, Jun qtr 1861–Dec qtr 
 
 - GRO online index check — browser pass pending: Martha Smith deaths, especially West Derby Jun qtr 1861–Dec qtr 1865.
 - FamilySearch Liverpool burials, Ancestry and Findmypast burial and cemetery records, and BNA death notices — browser pass pending.
-- ScotlandsPeople statutory deaths, Martha Smith, 1861 onward — browser pass pending, in case she returned to Scotland.
+- ScotlandsPeople statutory deaths, Martha Smith, Shetland, 1855 onward — **done 28 Dec**; no death identified ([ScotlandsPeople pass](#rq-003--smith-statutory-deaths-in-shetland--scotlandspeople-index-28-dec)). ScotlandsPeople statutory deaths for Martha Smith outside Shetland, such as Aberdeen, and for the children of Thomas and Martha — browser pass pending.
 
 ## RQ-002 — Thomas Smith, married 1817
 
@@ -200,7 +200,7 @@ FreeBMD, Henderson, forename beginning Isab, Lancashire, Jun qtr 1861–Dec qtr 
 - FreeBMD, Thomas Smith deaths, Lancashire, 1837–1851: 618 results, including many in Liverpool and West Derby. These early index entries give no ages, and there is no evidence that Thomas left Shetland, so none can be treated as a specific candidate.
 - FamilySearch: not readable without a browser (see RQ-003); not a negative result.
 
-**Remaining:** ScotlandsPeople index, Unst and wider Shetland, and Findmypast Scottish records — browser pass pending. The 27 Dec ScotlandsPeople pass already found no Thomas Smith death in Unst for 1833–1855; no Unst death lists survive for 1835–1844.
+**Remaining:** the ScotlandsPeople index for Unst was checked again on 28 Dec with no results ([ScotlandsPeople pass](#rq-002--thomas-smith-married-1817--scotlandspeople-index-28-dec)). Findmypast Scottish records — browser pass pending. The 27 Dec ScotlandsPeople pass already found no Thomas Smith death in Unst for 1833–1855; no Unst death lists survive for 1835–1844.
 
 ## RQ-009 / RQ-019 — Cargill, Emily Warburton, Emma Jane Barnett and Lilian
 
@@ -263,3 +263,49 @@ Queue maintenance only; no new search in this section. Commit 2d492d2 (27 Dec 20
 ## RQ-010 — Charles Cooper / Charles Cargill, born 1855
 
 Queue maintenance only; no new search in this section. Commit 06e7d37 (27 Dec 2026) recorded Findmypast census transcripts: [findings](2026-12-27-free-queue-followup.md#census-confirmation--27-dec-pm-rq-010). Charles Cooper was the grandson in the Guthrie Cargill household in 1861 and 1871. The 1881 Inverness gardener is PROBABLE only. Remaining: 1891–1911 censuses, ScotlandsPeople marriages and deaths under both surnames, and the 1881 Arbroath death candidate — browser pass pending.
+
+## ScotlandsPeople index pass — 28 December 2026
+
+Signed-in [ScotlandsPeople](https://www.scotlandspeople.gov.uk/) index searches only. **No credits spent and no images opened in this pass.** No tree edits. Search defaults throughout: surname exact, forename "begins with", gender Both; for the Old Parish Registers, Church of Scotland OPR.
+
+## RQ-005 — Yell, Edward Donaldson and Bretta Jack — ScotlandsPeople index, 28 Dec
+
+**Result: the 1778 marriage is CONFIRMED by index as to date and place. The parents of both Edward Donaldson and Bretta Jack remain UNRESOLVED.**
+
+- **OPR marriages**, surname DONALDSON, forename EDWARD, 1770–1780, Shetland, parishes Yell and North Yell: one result. **Edward Donaldson, spouse Bretta Jack, 21 October 1778, Yell (Mid and South), parish 006, ref 10 / 235.**
+- Reciprocal search, surname **JACK**, all forenames, same years and parishes: the same single marriage, indexed under the bride.
+- No index entry names the parents of either party, and no John Jack appears in these results.
+- **OPR deaths**, surname DONALDSON, all forenames, 1770–1840, Yell and North Yell: two results only.
+  - Elizabeth Donaldson, female, age blank, 5 October 1833, Yell (Mid and South), parish 006, ref 20 / 72.
+  - James Donaldson, male, age 0, 16 December 1821, Fetlar and North Yell, parish 004, ref 20 / 73.
+  - Neither shows any link to this couple.
+- **OPR deaths**, surname JACK, all forenames, 1770–1840, Yell and North Yell: **no results**. The deaths of Edward Donaldson and Bretta Jack are **NOT FOUND** in these searches.
+
+**Marriage image:** this index pass did not open the image. However, the 1778 marriage image (ScotlandsPeople, 6 credits, parish 006, ref 10/235) **was already bought and read on 24 December 2026** and is saved in the private backup ([24 Dec image readings](2026-12-24-scotlandspeople-p5-p6-p10-findings.md); Paid queue P6). The saved image records the couple's contract and their marriage on 21 October 1778; neither entry names a parent. **Do not buy this image again.** The image is instantly viewable online, and its cost would be credits already held under the 25 December allowance, but spending those credits is unnecessary.
+
+**Remaining:** Findmypast Scottish records, variant surnames (Donald, Edwardson) and wider Shetland — browser pass pending. The Shetland Archives supplementary baptisms D23/154/10/5 remain parked. No tree edit.
+
+## RQ-002 — Thomas Smith, married 1817 — ScotlandsPeople index, 28 Dec
+
+- [ScotlandsPeople](https://www.scotlandspeople.gov.uk/) OPR deaths and burials, **SMITH, THOMAS, 1833–1855, parish Unst: no results.** This is a clean negative for that search and repeats the [27 Dec result](2026-12-27-free-queue-followup.md#scotlandspeople-index-pass--27-dec-pm-rq-002).
+- **Thomas Smith's death remains NOT FOUND.** As recorded earlier, no Unst death lists survive for 1835–1844, the most likely period of his death, so the negative search does not show that he died elsewhere.
+- **Remaining:** Findmypast Scottish records — browser pass pending. No tree edit.
+
+## RQ-003 — Smith statutory deaths in Shetland — ScotlandsPeople index, 28 Dec
+
+[ScotlandsPeople](https://www.scotlandspeople.gov.uk/) statutory deaths index, Shetland, from 1855:
+
+| Search | Results |
+|---|---|
+| SMITH, THOMAS | 82 |
+| SMITH, JOHANNA | 9 |
+| SMITH, MARTHA | 20 |
+
+Without identifying details, none of these entries can be singled out. The default forename matching also returned Thomasina entries and names in which Thomas is a second forename.
+
+The most geographically relevant are the Unst entries:
+- Five male deaths in Unst before 1900 with first name Thomas: **1861, 1874, 1878, 1885 and 1886**. None is identified as Martha's husband.
+- Two Marthas in Unst: **1903, age 75**, and **1906, Martha Ann, age 31**. Both were already assessed and neither is Magnus Smith's mother. The 1903 image, read on 24 December, is Martha Smith, widow of John Smith and daughter of Andrew and Agnes Sinclair ([24 Dec image readings](2026-12-24-scotlandspeople-p5-p6-p10-findings.md)). The 1906 Martha Ann was too young ([24 Dec batch 33](2026-12-24-exhaustive-session-findings.md)).
+- **No Johanna Smith death in Unst** was returned.
+
+**Assessment:** no Scottish death is identified for Martha Smith or Thomas Smith from these results. Martha's death remains **NOT FOUND** in this index pass. No tree edit.
