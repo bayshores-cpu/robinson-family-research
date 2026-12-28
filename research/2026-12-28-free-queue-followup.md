@@ -255,3 +255,11 @@ FreeBMD, Henderson, forename beginning Isab, Lancashire, Jun qtr 1861–Dec qtr 
 
 - **GRO online index check — browser pass pending:** mother's maiden names for Florence and Edith Cargill (Sep qtr 1908, Birkenhead 8a/467), Charles Hector M Cargill (Mar qtr 1900, Chester 8a/422), Emily Jane Cargill (Sep qtr 1894, Birkenhead 8a/524), William Edward Cargill (Sep qtr 1906, Birkenhead 8a/480), Dorothy Cargill (Jun qtr 1909, Birkenhead 8a/466), and John Alfred Barnett (Dec qtr 1879, Birkenhead 8a/475); also Emily Warburton's birth around 1870.
 - Ancestry or Findmypast: 1881, 1891 and 1901 censuses for Emma Jane Barnett and John Alfred Barnett, Birkenhead; 1904 Bidston St Oswald marriage register — browser pass pending.
+
+## RQ-036 / RQ-038 — Magnus, Catherine and Johanna Smith
+
+Queue maintenance only; no new search in this section. Commit 2d492d2 (27 Dec 2026) recorded the signed-in Ancestry and Findmypast 1851 census pass: [findings](2026-12-27-free-queue-followup.md#rq-036--rq-038--rq-003--magnus-smith-household-1851-census-aberdeen-key-corroboration--signed-in-pass-27-dec-pm). The Johanna in Magnus Smith's 1851 Aberdeen household was his infant daughter. Martha Smith, widow, 62, is named there as Magnus's mother. Joan Smith, a servant at Baliasta, Unst, remains an unconfirmed candidate for the adult Joanna. The master queue row no longer says the whole browser pass is still needed. Whether Magnus and Catherine were full siblings remains PROBABLE (strong), and Martha's death is unresolved (see RQ-003 above).
+
+## RQ-010 — Charles Cooper / Charles Cargill, born 1855
+
+Queue maintenance only; no new search in this section. Commit 06e7d37 (27 Dec 2026) recorded Findmypast census transcripts: [findings](2026-12-27-free-queue-followup.md#census-confirmation--27-dec-pm-rq-010). Charles Cooper was the grandson in the Guthrie Cargill household in 1861 and 1871. The 1881 Inverness gardener is PROBABLE only. Remaining: 1891–1911 censuses, ScotlandsPeople marriages and deaths under both surnames, and the 1881 Arbroath death candidate — browser pass pending.
