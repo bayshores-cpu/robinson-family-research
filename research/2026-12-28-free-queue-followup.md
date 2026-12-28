@@ -201,3 +201,57 @@ FreeBMD, Henderson, forename beginning Isab, Lancashire, Jun qtr 1861–Dec qtr 
 - FamilySearch: not readable without a browser (see RQ-003); not a negative result.
 
 **Remaining:** ScotlandsPeople index, Unst and wider Shetland, and Findmypast Scottish records — browser pass pending. The 27 Dec ScotlandsPeople pass already found no Thomas Smith death in Unst for 1833–1855; no Unst death lists survive for 1835–1844.
+
+## RQ-009 / RQ-019 — Cargill, Emily Warburton, Emma Jane Barnett and Lilian
+
+**Status: GRO online index check — browser pass pending.** The 27 Dec FreeBMD results stand: Charles H M Cargill, death Jun qtr 1960, Liverpool North 10d/394, age 60; Florence Cargill, death Sep qtr 1908, Birkenhead 8a/282, age 0. The 27 Dec GRO pass already recorded Rothwell as the mother's maiden surname for Emma Jane Barnett's 1877 birth.
+
+### Arthur Cargill and Emily Warburton
+
+- Arthur Cargill, birth: **Dec qtr 1871, Birkenhead 8a/467**.
+- First marriage: **Mar qtr 1894, Birkenhead 8a/641**, Arthur Cargill and Emily Warburton on the same index page. Agrees with the known marriage of 1 Jan 1894 at Birkenhead St Mary.
+- Second marriage: **Mar qtr 1904, Birkenhead 8a/607**, Arthur Cargill (already held).
+- Arthur Cargill, death: **Mar qtr 1954, Birkenhead 10a/31, age 82**. Agrees with his recorded death on 13 Mar 1954. FreeBMD deaths, Arthur Cargill, all districts, 1927–1960: three results; the other two are Chesterfield 1951 and Newark 1956.
+- FreeBMD marriages, Arthur Cargill, all districts, 1890–1954: no later marriage in Birkenhead, Wirral or Chester after Emma Jane's death in 1937.
+- Emily Cargill, death: **Mar qtr 1902, Chester 8a/273, age 30**, consistent with her [FreeREG burial](https://www.freereg.org.uk/search_records/5c06af37f493fd908127fd3a) on 9 Jan 1902 at Broughton St Mary, Flintshire (already held).
+- Emily Warburton's civil birth was **not found**. She was baptised 27 Jul 1870 at Northwich, daughter of Henry and Mary Jane Warburton. FreeBMD births, Warburton, forename beginning E, all districts, 1869–1871 (90 results): no Emily Warburton in Northwich. The only Northwich entries in that search were Ernest Parker Warburton (Jun qtr 1870, 8a/225) and Eunice Mary Warburton (Jun qtr 1871, 8a/271). Other Cheshire Emily Warburton births, 1868–1872: Mar qtr 1871, Altrincham 8a/157; Jun qtr 1871, Chester 8a/387. Neither is linked to her.
+- FreeBMD marriages, Henry Warburton, all districts, 1860–1870: 31 results, none in Northwich. No marriage of Emily's parents was identified.
+- **Possible additional infant children**, from FreeBMD births, marriages and deaths for all Cargills, 1865–1926 (filtered to Birkenhead, Chester, Wirral and Flintshire):
+  - **Emily Jane Cargill**, birth **Sep qtr 1894, Birkenhead 8a/524**; death **Sep qtr 1894, Birkenhead 8a/282, age 0**. Eight or nine months after Arthur and Emily married in Birkenhead. **POSSIBLE** first child of Arthur and Emily; the free birth index does not name the parents.
+  - **Dorothy Cargill**, birth **Jun qtr 1909, Birkenhead 8a/466**; death **Mar qtr 1910, Birkenhead 8a/327, age 0**. **POSSIBLE** child of Arthur and Emma Jane; Arthur and Emma Jane later named a daughter Winifred Dorothy (1912).
+  - William Edward Cargill, birth Sep qtr 1906, Birkenhead 8a/480; death William E Cargill, Sep qtr 1906, Birkenhead 8a/318, age 0. **POSSIBLE**, no distinguishing evidence.
+  - Emily Turnbull Cargill (1903) and Charles Lewis Cargill (1905), Birkenhead, carry names associated with Arthur's brother Charles Lewis Cargill and his wife Mary Turnbull McGowan; they are not attributed to Arthur.
+- Births of Charles Cargill and a mother surnamed **Brodrick**, Birkenhead: Lilian A Cargill, Mar qtr 1921, 8a/850; Arthur H Cargill, Dec qtr 1923, 8a/769 (death Arthur H Cargill, Jun qtr 1924, Birkenhead 8a/569, age 0); Irene Cargill, Mar qtr 1925, 8a/759. The names Lilian and Arthur H repeat those of Charles Hector M Cargill's sister and brother. This is weak supporting evidence for the previously **POSSIBLE** marriage of Charles Cargill and Lilian Brodrick, Mar qtr 1920, Birkenhead 8a/995; the grade is unchanged. No death was found for Lilian A (1921) or Irene (1925) in this pass, and nothing further about them is recorded here.
+
+### Emma Jane Barnett
+
+- **FreeBMD marriage: Jun qtr 1874, Birkenhead 8a/658. John Alfred Barnett and Mary Ann Rothwell are on the same index page.** This is the marriage of the couple previously suggested as Emma Jane's parents. The GRO index already gives Rothwell as the mother's maiden surname for Emma Jane Barnett, born Mar qtr 1877, Birkenhead 8a/500.
+- Method: compared FreeBMD marriages under Barnett and under Rothwell, 1855–1877, in Cheshire, Lancashire, Flintshire and Denbighshire. Two other same-page pairs were in Lancashire and do not fit as well: Betsy Barnett and Ann Rothwell, Jun qtr 1869, Barton 8c/612; Abel Barnett and Joseph Rothwell, Dec qtr 1875, Bolton 8c/446. Before 1912 a shared index page does not by itself prove that two people married each other.
+- Other Birkenhead Barnett entries consistent with the same couple, **POSSIBLE**:
+  - John Alfred Barnett, birth **Sep qtr 1851, Wirral 19/372**.
+  - John Alfred Barnett, birth **Dec qtr 1879, Birkenhead 8a/475**; death **Sep qtr 1880, Birkenhead 8a/312, age 0**.
+  - John Alfred Barnett, death **Sep qtr 1888, Birkenhead 8a/292, age 37** (implies birth about 1851).
+  - Mary Ann Barnett, death **Mar qtr 1902, Birkenhead 8a/309, age 45**.
+- **Assessment:** John Alfred Barnett and Mary Ann Rothwell move from an unsupported suggestion to **PROBABLE** parents of Emma Jane Barnett, if the 1877 birth is hers. Her father is still not named in any record read. The 1904 Bidston St Oswald marriage register (BK1/2/147) would settle it.
+- FreeBMD births, Barnett, Birkenhead district, 1874–1895: 30 results; the only Emma is the 1877 Emma Jane.
+- [FreeREG](https://www.freereg.org.uk/search_queries/6b32887aac4ffcd52de7e6c8), all Barnett records, Cheshire, 1874–1890: 15 results, none for Emma. The six Birkenhead St John baptism entries name other parents (Thomas and Catherine Barnett, or Thomas Henry Rushton and Elizabeth Barnett).
+- FreeCEN, all Barnetts born 1830–1890: Cheshire, Lancashire and Flintshire 1881, no results; Cheshire 1891 (64), Lancashire 1891 (488) and Flintshire 1891 (19), none identifying this family in Birkenhead. Searches: [Cheshire 1881](https://www.freecen.org.uk/search_queries/6b3288464139d1a36f4b5968), [Cheshire 1891](https://www.freecen.org.uk/search_queries/6b3288492a1b54edf8a8b273), [Lancashire 1881](https://www.freecen.org.uk/search_queries/6b32884c4139d1a36f4b5968), [Lancashire 1891](https://www.freecen.org.uk/search_queries/6b3288522a12bdac4dce13a4), [Flintshire 1881](https://www.freecen.org.uk/search_queries/6b32885b4139d1a36f4b6234), [Flintshire 1891](https://www.freecen.org.uk/search_queries/6b3288612ec505d236d7e78f).
+
+### Lilian Warburton Cargill
+
+- Birth: **Mar qtr 1898, Chester 8a/418**, Lilian Warburton Cargill.
+- Marriage: **Mar qtr 1917, Hawarden 11b/259**, Lilian W Cargill, spouse surname Griffiths.
+- Death: **Dec qtr 1980, Delyn 24/432**, Lilian Warburton Griffiths, born 29 Nov 1897. The full name and birth date agree with her earlier records. FreeBMD deaths searched for Lilian and Lillian Griffiths, all districts, 1945–1990.
+- FreeBMD marriages, Griffiths, forename beginning Lil, 1932–1960: no remarriage identified as hers. She died under the surname Griffiths.
+
+### Other free checks
+
+- FreeCEN, all Cargills born 1840–1910, all census years: [Cheshire](https://www.freecen.org.uk/search_queries/6b328872e601115c0d5e8200) and [Flintshire](https://www.freecen.org.uk/search_queries/6b3288778e46678e2d619df2), no results. [Arthur Cargill born 1869–1873, Lancashire](https://www.freecen.org.uk/search_queries/6b3288b774dc2cd79f58b5ff): no results.
+- [Emily Warburton born 1868–1873, Cheshire, FreeCEN](https://www.freecen.org.uk/search_queries/6b3288b256857fc7f7118e50): no results. [FreeREG, Emily Warburton, Cheshire, 1868–1894](https://www.freereg.org.uk/search_queries/6b3288b4579648f06d145820): no results.
+- FreeREG, all Cargills, 1870–1920: [Cheshire](https://www.freereg.org.uk/search_queries/6b32886bcf832a74c2a660d9), one unrelated baptism (Florence Ainslie Cargill, Disley, 1894); [Flintshire](https://www.freereg.org.uk/search_queries/6b328875ef3c1fa0716f2d9b), only Emily's 1902 burial.
+- Find a Grave: direct search returned HTTP 403 earlier in this session; web searches found no matching memorial for these four people. Not a negative result.
+
+### Remaining
+
+- **GRO online index check — browser pass pending:** mother's maiden names for Florence and Edith Cargill (Sep qtr 1908, Birkenhead 8a/467), Charles Hector M Cargill (Mar qtr 1900, Chester 8a/422), Emily Jane Cargill (Sep qtr 1894, Birkenhead 8a/524), William Edward Cargill (Sep qtr 1906, Birkenhead 8a/480), Dorothy Cargill (Jun qtr 1909, Birkenhead 8a/466), and John Alfred Barnett (Dec qtr 1879, Birkenhead 8a/475); also Emily Warburton's birth around 1870.
+- Ancestry or Findmypast: 1881, 1891 and 1901 censuses for Emma Jane Barnett and John Alfred Barnett, Birkenhead; 1904 Bidston St Oswald marriage register — browser pass pending.
